@@ -956,7 +956,12 @@
         "副議長氏名": "浜田一哉",
         "status": "有",
         "出典_grok": "https://www.pref.tottori.lg.jp/dd.aspx?itemid=276822",
-        "出典_composer": "https://www.pref.tottori.lg.jp/gikai/gichou/aisatsu.html"
+        "出典_composer": "https://www.pref.tottori.lg.jp/gikai/gichou/aisatsu.html",
+        "議長就任日": "2025-06-09",
+        "議長就任日_出典": "https://www.pref.tottori.lg.jp/76208.htm",
+        "副議長就任日": "2025-06-09",
+        "副議長就任日_出典": "https://www.gichokai.gr.jp/a06.asp",
+        "就任日_基準日": "2026-10-25"
       },
       "会派": {
         "会派一覧_grok": "鳥取県議会自由民主党:19;鳥取県議会民主とっとり:6;公明党鳥取県議会議員団:3;無所属:7",
@@ -970,10 +975,13 @@
         "公開形式": "本会議は検索システム、委員会はHTML本文",
         "url": [
           "https://www.pref.tottori.dbsr.jp/index.php/",
-          "委員会例 https://www.pref.tottori.lg.jp/item/1433299.htm"
+          "https://www.pref.tottori.lg.jp/item/1433299.htm"
         ],
         "出典": "recon/pref-gikai-koho-20260905.md"
-      }
+      },
+      "data_correction_log": [
+        "2026-10-25 議事録公開.url の2件目が「委員会例 」という説明文つきでリンクにならない形だったため、URLだけにした（説明は公開形式の文言に含まれる）。"
+      ]
     },
     {
       "pref_code": "32",
@@ -984,10 +992,15 @@
       "status": "確定",
       "正副議長": {
         "議長氏名": "山根成二",
-        "副議長氏名": "",
+        "副議長氏名": "吉田雅紀",
         "status": "有",
         "出典_grok": "https://www1.pref.shimane.lg.jp/gikai/gaido/shiori.data/R8_shiori.pdf",
-        "出典_composer": "https://www1.pref.shimane.lg.jp/gikai/gityou/aisatu.html"
+        "出典_composer": "https://www1.pref.shimane.lg.jp/gikai/gityou/aisatu.html",
+        "議長就任日": "2026-06-09",
+        "議長就任日_出典": "https://www.pref.shimane.lg.jp/gikai/gityou/gityou-2.data/r080609_rekidai_meibo.pdf",
+        "副議長就任日": "2026-06-09",
+        "副議長就任日_出典": "https://www.pref.shimane.lg.jp/gikai/gityou/gityou-2.data/r080609_rekidai_meibo.pdf",
+        "就任日_基準日": "2026-10-25"
       },
       "会派": {
         "会派一覧_grok": "自由民主党島根県議会議員連盟:15;自由民主党ネクスト島根:10;民主県民クラブ:5;公明党島根県議団:2;日本共産党島根県議団:2",
@@ -1001,7 +1014,10 @@
         "公開形式": "全文検索テキスト（dbsr）",
         "url": "https://www2.pref.shimane.dbsr.jp/",
         "出典": "recon/pref-gikai-koho-20260905.md"
-      }
+      },
+      "data_correction_log": [
+        "2026-10-25 副議長氏名が空だったため、Grok と Composer が一致した氏名で補った（https://www.pref.shimane.lg.jp/gikai/gaido/meibo/simeibetu/giin12_yoshida.html）。"
+      ]
     },
     {
       "pref_code": "33",
@@ -1198,7 +1214,12 @@
         "副議長氏名": "土居央",
         "status": "有",
         "出典_grok": "https://gikai.pref.kochi.lg.jp/chairman/index.html",
-        "出典_composer": "https://www.pref.kochi.lg.jp/gikai/gichou/aisatsu.html"
+        "出典_composer": "https://www.pref.kochi.lg.jp/gikai/gichou/aisatsu.html",
+        "議長就任日": "2026-03-24",
+        "議長就任日_出典": "https://gikai.pref.kochi.lg.jp/chairman/",
+        "副議長就任日": "2026-03-24",
+        "副議長就任日_出典": "https://gikai.pref.kochi.lg.jp/chairman/",
+        "就任日_基準日": "2026-10-25"
       },
       "会派": {
         "会派一覧_grok": "自由民主党:20;一燈立志の会:2;公明党:3;自由の風:1;県民の会:4;日本共産党:6（令和8年7月30日現在・定数37・現員36・欠員1）",
@@ -1211,11 +1232,13 @@
         "status": "有",
         "公開形式": "会議録PDF（本会議「本文」）＋検索システム",
         "url": [
-          "https://gikai.pref.kochi.lg.jp/minutes/",
-          "本文例 `0802teireikaihonbun.pdf`"
+          "https://gikai.pref.kochi.lg.jp/minutes/"
         ],
         "出典": "recon/pref-gikai-koho-20260905.md"
-      }
+      },
+      "data_correction_log": [
+        "2026-10-25 議事録公開.url の2件目「本文例 `0802teireikaihonbun.pdf`」はURLではなくファイル名の例だったため外した。"
+      ]
     },
     {
       "pref_code": "40",

@@ -364,6 +364,176 @@
       "ja": "白川村",
       "en": "Shirakawa Village"
     },
+    "221007": {
+      "ja": "静岡市",
+      "en": "Shizuoka City"
+    },
+    "221015": {
+      "ja": "静岡市葵区",
+      "en": "Aoi Ward, Shizuoka City",
+      "short_en": "Aoi Ward"
+    },
+    "221023": {
+      "ja": "静岡市駿河区",
+      "en": "Suruga Ward, Shizuoka City",
+      "short_en": "Suruga Ward"
+    },
+    "221031": {
+      "ja": "静岡市清水区",
+      "en": "Shimizu Ward, Shizuoka City",
+      "short_en": "Shimizu Ward"
+    },
+    "221309": {
+      "ja": "浜松市",
+      "en": "Hamamatsu City"
+    },
+    "221384": {
+      "ja": "浜松市中央区",
+      "en": "Chuo Ward, Hamamatsu City",
+      "short_en": "Chuo Ward"
+    },
+    "221392": {
+      "ja": "浜松市浜名区",
+      "en": "Hamana Ward, Hamamatsu City",
+      "short_en": "Hamana Ward"
+    },
+    "221406": {
+      "ja": "浜松市天竜区",
+      "en": "Tenryu Ward, Hamamatsu City",
+      "short_en": "Tenryu Ward"
+    },
+    "222038": {
+      "ja": "沼津市",
+      "en": "Numazu City"
+    },
+    "222054": {
+      "ja": "熱海市",
+      "en": "Atami City"
+    },
+    "222062": {
+      "ja": "三島市",
+      "en": "Mishima City"
+    },
+    "222071": {
+      "ja": "富士宮市",
+      "en": "Fujinomiya City"
+    },
+    "222089": {
+      "ja": "伊東市",
+      "en": "Ito City"
+    },
+    "222097": {
+      "ja": "島田市",
+      "en": "Shimada City"
+    },
+    "222101": {
+      "ja": "富士市",
+      "en": "Fuji City"
+    },
+    "222119": {
+      "ja": "磐田市",
+      "en": "Iwata City"
+    },
+    "222127": {
+      "ja": "焼津市",
+      "en": "Yaizu City"
+    },
+    "222135": {
+      "ja": "掛川市",
+      "en": "Kakegawa City"
+    },
+    "222143": {
+      "ja": "藤枝市",
+      "en": "Fujieda City"
+    },
+    "222151": {
+      "ja": "御殿場市",
+      "en": "Gotenba City"
+    },
+    "222160": {
+      "ja": "袋井市",
+      "en": "Fukuroi City"
+    },
+    "222194": {
+      "ja": "下田市",
+      "en": "Shimoda City"
+    },
+    "222208": {
+      "ja": "裾野市",
+      "en": "Susono City"
+    },
+    "222216": {
+      "ja": "湖西市",
+      "en": "Kosai City"
+    },
+    "222224": {
+      "ja": "伊豆市",
+      "en": "Izu City"
+    },
+    "222232": {
+      "ja": "御前崎市",
+      "en": "Omaezaki City"
+    },
+    "222241": {
+      "ja": "菊川市",
+      "en": "Kikugawa City"
+    },
+    "222259": {
+      "ja": "伊豆の国市",
+      "en": "Izunokuni City"
+    },
+    "222267": {
+      "ja": "牧之原市",
+      "en": "Makinohara City"
+    },
+    "223018": {
+      "ja": "東伊豆町",
+      "en": "Higashiizu Town"
+    },
+    "223026": {
+      "ja": "河津町",
+      "en": "Kawazu Town"
+    },
+    "223042": {
+      "ja": "南伊豆町",
+      "en": "Minamiizu Town"
+    },
+    "223051": {
+      "ja": "松崎町",
+      "en": "Matsuzaki Town"
+    },
+    "223069": {
+      "ja": "西伊豆町",
+      "en": "Nishiizu Town"
+    },
+    "223255": {
+      "ja": "函南町",
+      "en": "Kannami Town"
+    },
+    "223417": {
+      "ja": "清水町",
+      "en": "Shimizu Town"
+    },
+    "223425": {
+      "ja": "長泉町",
+      "en": "Nagaizumi Town"
+    },
+    "223441": {
+      "ja": "小山町",
+      "en": "Oyama Town"
+    },
+    "224243": {
+      "ja": "吉田町",
+      "en": "Yoshida Town"
+    },
+    "224294": {
+      "ja": "川根本町",
+      "en": "Kawanehon Town"
+    },
+    "224618": {
+      "ja": "森町",
+      "en": "Mori Town"
+    },
     "231002": {
       "ja": "名古屋市",
       "en": "Nagoya City"
@@ -776,6 +946,354 @@
       "ja": "紀宝町",
       "en": "Kiho Town"
     },
+    "252018": {
+      "ja": "大津市",
+      "en": "Otsu City"
+    },
+    "252026": {
+      "ja": "彦根市",
+      "en": "Hikone City"
+    },
+    "252034": {
+      "ja": "長浜市",
+      "en": "Nagahama City"
+    },
+    "252042": {
+      "ja": "近江八幡市",
+      "en": "Omihachiman City"
+    },
+    "252069": {
+      "ja": "草津市",
+      "en": "Kusatsu City"
+    },
+    "252077": {
+      "ja": "守山市",
+      "en": "Moriyama City"
+    },
+    "252085": {
+      "ja": "栗東市",
+      "en": "Ritto City"
+    },
+    "252093": {
+      "ja": "甲賀市",
+      "en": "Koka City"
+    },
+    "252107": {
+      "ja": "野洲市",
+      "en": "Yasu City"
+    },
+    "252115": {
+      "ja": "湖南市",
+      "en": "Konan City"
+    },
+    "252123": {
+      "ja": "高島市",
+      "en": "Takashima City"
+    },
+    "252131": {
+      "ja": "東近江市",
+      "en": "Higashiomi City"
+    },
+    "252140": {
+      "ja": "米原市",
+      "en": "Maibara City"
+    },
+    "253839": {
+      "ja": "日野町",
+      "en": "Hino Town"
+    },
+    "253847": {
+      "ja": "竜王町",
+      "en": "Ryuo Town"
+    },
+    "254258": {
+      "ja": "愛荘町",
+      "en": "Aisho Town"
+    },
+    "254410": {
+      "ja": "豊郷町",
+      "en": "Toyosato Town"
+    },
+    "254428": {
+      "ja": "甲良町",
+      "en": "Kora Town"
+    },
+    "254436": {
+      "ja": "多賀町",
+      "en": "Taga Town"
+    },
+    "302015": {
+      "ja": "和歌山市",
+      "en": "Wakayama City"
+    },
+    "302023": {
+      "ja": "海南市",
+      "en": "Kainan City"
+    },
+    "302031": {
+      "ja": "橋本市",
+      "en": "Hashimoto City"
+    },
+    "302040": {
+      "ja": "有田市",
+      "en": "Arida City"
+    },
+    "302058": {
+      "ja": "御坊市",
+      "en": "Gobo City"
+    },
+    "302066": {
+      "ja": "田辺市",
+      "en": "Tanabe City"
+    },
+    "302074": {
+      "ja": "新宮市",
+      "en": "Shingu City"
+    },
+    "302082": {
+      "ja": "紀の川市",
+      "en": "Kinokawa City"
+    },
+    "302091": {
+      "ja": "岩出市",
+      "en": "Iwade City"
+    },
+    "303046": {
+      "ja": "紀美野町",
+      "en": "Kimino Town"
+    },
+    "303411": {
+      "ja": "かつらぎ町",
+      "en": "Katsuragi Town"
+    },
+    "303437": {
+      "ja": "九度山町",
+      "en": "Kudoyama Town"
+    },
+    "303445": {
+      "ja": "高野町",
+      "en": "Koya Town"
+    },
+    "303615": {
+      "ja": "湯浅町",
+      "en": "Yuasa Town"
+    },
+    "303623": {
+      "ja": "広川町",
+      "en": "Hirogawa Town"
+    },
+    "303666": {
+      "ja": "有田川町",
+      "en": "Aridagawa Town"
+    },
+    "303810": {
+      "ja": "美浜町",
+      "en": "Mihama Town"
+    },
+    "303828": {
+      "ja": "日高町",
+      "en": "Hidaka Town"
+    },
+    "303836": {
+      "ja": "由良町",
+      "en": "Yura Town"
+    },
+    "303909": {
+      "ja": "印南町",
+      "en": "Inami Town"
+    },
+    "303917": {
+      "ja": "みなべ町",
+      "en": "Minabe Town"
+    },
+    "303925": {
+      "ja": "日高川町",
+      "en": "Hidakagawa Town"
+    },
+    "304018": {
+      "ja": "白浜町",
+      "en": "Shirahama Town"
+    },
+    "304042": {
+      "ja": "上富田町",
+      "en": "Kamitonda Town"
+    },
+    "304069": {
+      "ja": "すさみ町",
+      "en": "Susami Town"
+    },
+    "304212": {
+      "ja": "那智勝浦町",
+      "en": "Nachikatsuura Town"
+    },
+    "304221": {
+      "ja": "太地町",
+      "en": "Taiji Town"
+    },
+    "304247": {
+      "ja": "古座川町",
+      "en": "Kozagawa Town"
+    },
+    "304271": {
+      "ja": "北山村",
+      "en": "Kitayama Village"
+    },
+    "304280": {
+      "ja": "串本町",
+      "en": "Kushimoto Town"
+    },
+    "312011": {
+      "ja": "鳥取市",
+      "en": "Tottori City"
+    },
+    "312029": {
+      "ja": "米子市",
+      "en": "Yonago City"
+    },
+    "312037": {
+      "ja": "倉吉市",
+      "en": "Kurayoshi City"
+    },
+    "312045": {
+      "ja": "境港市",
+      "en": "Sakaiminato City"
+    },
+    "313025": {
+      "ja": "岩美町",
+      "en": "Iwami Town"
+    },
+    "313254": {
+      "ja": "若桜町",
+      "en": "Wakasa Town"
+    },
+    "313289": {
+      "ja": "智頭町",
+      "en": "Chizu Town"
+    },
+    "313297": {
+      "ja": "八頭町",
+      "en": "Yazu Town"
+    },
+    "313645": {
+      "ja": "三朝町",
+      "en": "Misasa Town"
+    },
+    "313700": {
+      "ja": "湯梨浜町",
+      "en": "Yurihama Town"
+    },
+    "313718": {
+      "ja": "琴浦町",
+      "en": "Kotoura Town"
+    },
+    "313726": {
+      "ja": "北栄町",
+      "en": "Hokuei Town"
+    },
+    "313840": {
+      "ja": "日吉津村",
+      "en": "Hiezu Village"
+    },
+    "313866": {
+      "ja": "大山町",
+      "en": "Daisen Town"
+    },
+    "313891": {
+      "ja": "南部町",
+      "en": "Nanbu Town"
+    },
+    "313904": {
+      "ja": "伯耆町",
+      "en": "Hoki Town"
+    },
+    "314013": {
+      "ja": "日南町",
+      "en": "Nichinan Town"
+    },
+    "314021": {
+      "ja": "日野町",
+      "en": "Hino Town"
+    },
+    "314030": {
+      "ja": "江府町",
+      "en": "Kofu Town"
+    },
+    "322016": {
+      "ja": "松江市",
+      "en": "Matsue City"
+    },
+    "322024": {
+      "ja": "浜田市",
+      "en": "Hamada City"
+    },
+    "322032": {
+      "ja": "出雲市",
+      "en": "Izumo City"
+    },
+    "322041": {
+      "ja": "益田市",
+      "en": "Masuda City"
+    },
+    "322059": {
+      "ja": "大田市",
+      "en": "Oda City"
+    },
+    "322067": {
+      "ja": "安来市",
+      "en": "Yasugi City"
+    },
+    "322075": {
+      "ja": "江津市",
+      "en": "Gotsu City"
+    },
+    "322091": {
+      "ja": "雲南市",
+      "en": "Unnan City"
+    },
+    "323438": {
+      "ja": "奥出雲町",
+      "en": "Okuizumo Town"
+    },
+    "323861": {
+      "ja": "飯南町",
+      "en": "Iinan Town"
+    },
+    "324418": {
+      "ja": "川本町",
+      "en": "Kawamoto Town"
+    },
+    "324485": {
+      "ja": "美郷町",
+      "en": "Misato Town"
+    },
+    "324493": {
+      "ja": "邑南町",
+      "en": "Onan Town"
+    },
+    "325015": {
+      "ja": "津和野町",
+      "en": "Tsuwano Town"
+    },
+    "325058": {
+      "ja": "吉賀町",
+      "en": "Yoshika Town"
+    },
+    "325252": {
+      "ja": "海士町",
+      "en": "Ama Town"
+    },
+    "325261": {
+      "ja": "西ノ島町",
+      "en": "Nishinoshima Town"
+    },
+    "325279": {
+      "ja": "知夫村",
+      "en": "Chibu Village"
+    },
+    "325287": {
+      "ja": "隠岐の島町",
+      "en": "Okinoshima Town"
+    },
     "331007": {
       "ja": "岡山市",
       "en": "Okayama City"
@@ -1111,6 +1629,142 @@
     "355020": {
       "ja": "阿武町",
       "en": "Abu Town"
+    },
+    "392014": {
+      "ja": "高知市",
+      "en": "Kochi City"
+    },
+    "392022": {
+      "ja": "室戸市",
+      "en": "Muroto City"
+    },
+    "392031": {
+      "ja": "安芸市",
+      "en": "Aki City"
+    },
+    "392049": {
+      "ja": "南国市",
+      "en": "Nankoku City"
+    },
+    "392057": {
+      "ja": "土佐市",
+      "en": "Tosa City"
+    },
+    "392065": {
+      "ja": "須崎市",
+      "en": "Susaki City"
+    },
+    "392081": {
+      "ja": "宿毛市",
+      "en": "Sukumo City"
+    },
+    "392090": {
+      "ja": "土佐清水市",
+      "en": "Tosashimizu City"
+    },
+    "392103": {
+      "ja": "四万十市",
+      "en": "Shimanto City"
+    },
+    "392111": {
+      "ja": "香南市",
+      "en": "Konan City"
+    },
+    "392120": {
+      "ja": "香美市",
+      "en": "Kami City"
+    },
+    "393011": {
+      "ja": "東洋町",
+      "en": "Toyo Town"
+    },
+    "393029": {
+      "ja": "奈半利町",
+      "en": "Nahari Town"
+    },
+    "393037": {
+      "ja": "田野町",
+      "en": "Tano Town"
+    },
+    "393045": {
+      "ja": "安田町",
+      "en": "Yasuda Town"
+    },
+    "393053": {
+      "ja": "北川村",
+      "en": "Kitagawa Village"
+    },
+    "393061": {
+      "ja": "馬路村",
+      "en": "Umaji Village"
+    },
+    "393070": {
+      "ja": "芸西村",
+      "en": "Geisei Village"
+    },
+    "393410": {
+      "ja": "本山町",
+      "en": "Motoyama Town"
+    },
+    "393444": {
+      "ja": "大豊町",
+      "en": "Otoyo Town"
+    },
+    "393631": {
+      "ja": "土佐町",
+      "en": "Tosa Town"
+    },
+    "393649": {
+      "ja": "大川村",
+      "en": "Okawa Village"
+    },
+    "393860": {
+      "ja": "いの町",
+      "en": "Ino Town"
+    },
+    "393878": {
+      "ja": "仁淀川町",
+      "en": "Niyodogawa Town"
+    },
+    "394017": {
+      "ja": "中土佐町",
+      "en": "Nakatosa Town"
+    },
+    "394025": {
+      "ja": "佐川町",
+      "en": "Sakawa Town"
+    },
+    "394033": {
+      "ja": "越知町",
+      "en": "Ochi Town"
+    },
+    "394050": {
+      "ja": "梼原町",
+      "en": "Yusuhara Town"
+    },
+    "394106": {
+      "ja": "日高村",
+      "en": "Hidaka Village"
+    },
+    "394114": {
+      "ja": "津野町",
+      "en": "Tsuno Town"
+    },
+    "394122": {
+      "ja": "四万十町",
+      "en": "Shimanto Town"
+    },
+    "394246": {
+      "ja": "大月町",
+      "en": "Otsuki Town"
+    },
+    "394271": {
+      "ja": "三原村",
+      "en": "Mihara Village"
+    },
+    "394289": {
+      "ja": "黒潮町",
+      "en": "Kuroshio Town"
     }
   }
 }

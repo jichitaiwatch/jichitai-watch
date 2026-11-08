@@ -7,6 +7,11 @@ import { getTrendsCard, getTrendsCategory, listTrendsCategories } from "@/lib/ca
 import { shouldSuppressComparison } from "@/lib/staleness";
 import { SITE_NAME, govPath, pageMeta, pageTitleIn } from "@/lib/site";
 import { t, tf } from "@/lib/i18n";
+import { TabTrendChart } from "@/components/TabTrendChart";
+import { TAB_TREND_KEYS, buildTabTrend, type TabTrendKey } from "@/lib/tab-trends";
+import { ENTRANCE_TABS } from "@/lib/card-registry";
+
+const isTabTrend = (c: string): c is TabTrendKey => (TAB_TREND_KEYS as readonly string[]).includes(c);
 
 type PageParams = { pref: string; gov: string; category: string };
 
@@ -19,9 +24,14 @@ type PageParams = { pref: string; gov: string; category: string };
  */
 export function generateStaticParams() {
   const cats = listTrendsCategories();
-  return MUNICIPALITIES.flatMap((m) =>
-    cats.map((c) => ({ pref: m.prefSlug, gov: m.slug, category: c.category })),
-  );
+  return MUNICIPALITIES.flatMap((m) => [
+    // 描画できない（その県・団体に系列が無い）カテゴリは作らない。作ると notFound のエラー画面が出力に残る（L-18）
+    ...cats
+      .filter((c) => getTrendsCard(c.category)?.trends?.render(m))
+      .map((c) => ({ pref: m.prefSlug, gov: m.slug, category: c.category })),
+    // タブ単位の推移（B方式）。系列のある団体だけ
+    ...TAB_TREND_KEYS.filter((k) => buildTabTrend(k, m)).map((k) => ({ pref: m.prefSlug, gov: m.slug, category: k })),
+  ]);
 }
 
 export const dynamicParams = false;
@@ -33,6 +43,14 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { pref, gov, category } = await params;
   const municipality = getMunicipalityBySlug(gov, pref);
+  if (municipality && isTabTrend(category)) {
+    const tabLabel = ENTRANCE_TABS.find((et) => et.tab === category)?.label ?? "";
+    return pageMeta({
+      title: pageTitleIn(tf("p-trends", { card: tabLabel }), municipality.label),
+      description: tf("p-desc-trends", { name: municipality.label, card: tabLabel }),
+      path: `${govPath(municipality.prefSlug, municipality.slug)}/trends/${category}`,
+    });
+  }
   const cat = getTrendsCategory(category);
   if (!municipality || !cat) return { title: SITE_NAME }; // dynamicParams=false のため到達しない
   return pageMeta({
@@ -49,6 +67,7 @@ export default async function TrendsPage({
 }) {
   const { pref, gov, category } = await params;
   const municipality = getMunicipalityBySlug(gov, pref);
+  if (municipality && isTabTrend(category)) return <TabTrendView municipality={municipality} tab={category} />;
   const cat = getTrendsCategory(category);
   const card = getTrendsCard(category);
   if (!municipality || !cat || !card || !card.trends) {
@@ -130,6 +149,66 @@ export default async function TrendsPage({
             {t("ui-dot-sep")}
           </span>
           {trends.note}
+        </footer>
+      </div>
+    </main>
+  );
+}
+
+/** タブ単位の推移ページ（B方式）。節ごとに折れ線グラフ。出典・更新日・注記はページ下部にまとめる */
+function TabTrendView({ municipality, tab }: { municipality: NonNullable<ReturnType<typeof getMunicipalityBySlug>>; tab: TabTrendKey }) {
+  const page = buildTabTrend(tab, municipality);
+  if (!page) notFound();
+  const tabLabel = ENTRANCE_TABS.find((et) => et.tab === tab)?.label ?? "";
+  const tabHref = `/${municipality.prefSlug}/${municipality.slug}/${tab}`;
+  const noteIds = [...new Set(page.sections.flatMap((s) => s.noteIds)), "tn-nodata-years"];
+  return (
+    <main id="main" tabIndex={-1} className="focus:outline-none min-h-screen bg-stone-100 px-3 py-6 sm:px-8 sm:py-10 type-large">
+      <div className="mx-auto max-w-5xl">
+        <Breadcrumb
+          items={[
+            { label: t("crumb-japan"), href: "/" },
+            { label: municipality.prefectureLabel, href: `/${municipality.prefSlug}` },
+            { label: municipality.label, href: `/${municipality.prefSlug}/${municipality.slug}` },
+            { label: tabLabel, href: tabHref },
+            { label: tf("p-trends", { card: tabLabel }) },
+          ]}
+        />
+        <Link href={tabHref} className="mt-1 inline-block py-1.5 fs-back text-teal-700 hover:underline">
+          {tf("p-back-to-tab", { tab: tabLabel })}
+        </Link>
+        <h1 className="mt-2 text-xl font-bold text-teal-950 sm:text-2xl">
+          {tf("p-trends-h1", { city: municipality.label, card: tabLabel })}
+        </h1>
+        <p className="mt-1 fs-label text-stone-600">{t(page.leadId)}</p>
+        <div className="mt-5 flex flex-col gap-4">
+          {page.sections.map((s) => (
+            <section key={s.id} className="overflow-hidden rounded-xl border border-teal-900/10 bg-white p-3 shadow-sm sm:p-6">
+              <TabTrendChart
+                {...s.chart}
+                unitNote={tf("p-unit-note", { u: s.chart.unit.trim() })}
+                yearPattern={t(s.yearPatternId ?? page.yearPatternId)}
+                noData={t("val-no-data")}
+                yearHeader={t({ "p-fy": "col-fiscal-year", "p-kaigo-term": "col-term" }[s.yearPatternId ?? page.yearPatternId] ?? "col-year")}
+                graphLabel={tf("p-kz-graph", { label: s.chart.title })}
+                scrollLabel={tf("p-scroll-region", { label: tf("p-kz-graph", { label: s.chart.title }) })}
+              />
+            </section>
+          ))}
+        </div>
+        <footer className="mt-3 flex flex-col gap-1 fs-note text-stone-600">
+          <p>
+            {t("frame-source")} {page.sourceIds.map((id) => t(id)).join(t("ui-dot-sep"))}
+            {page.updated && (
+              <>
+                <span aria-hidden className="mx-2 text-stone-300">{t("ui-dot-sep")}</span>
+                {t("frame-updated")}{page.updated}
+              </>
+            )}
+          </p>
+          {noteIds.map((id) => (
+            <p key={id}>{t(id)}</p>
+          ))}
         </footer>
       </div>
     </main>

@@ -51,9 +51,12 @@ _spec.loader.exec_module(_gmm)
 
 # 機械の結果を直したもの：area_code → (名前の部分の英語, 根拠)
 OVERRIDES: dict[str, tuple[str, str]] = {
+    "253847": ("Ryuo", "竜王町＝りゅうおう（総務省カナ リユウオウ は小さい字を大きく書いたもの。伸ばす音を畳む）"),
+    "304212": ("Nachikatsuura", "那智勝浦町＝なちかつうら（勝・浦の境目。伸ばす音ではない）"),
     "213829": ("Wanouchi", "輪之内町＝わのうち（輪・之・内の境目。町の公式サイトのドメイン town.wanouchi.gifu.jp。URL も wanouchi-cho）"),
     "332089": ("Soja", "総社市＝そうじゃ（総務省カナ ｿｳｼﾞﾔ は小さい字を大きく書いたもの。統計年鑑 2026 表2-4：Soja-shi）"),
     "332127": ("Setouchi", "瀬戸内市＝せとうち（瀬戸・内の境目。統計年鑑 2026 表2-4：Setouchi-shi）"),
+    "313718": ("Kotoura", "琴浦町＝ことうら（琴・浦の境目。伸ばす音ではない）"),
     "335860": ("Shinjo", "新庄村＝しんじょうそん（総務省カナ ｼﾝｼﾞﾖｳ は小さい字を大きく書いたもの。港区の資料 https://www.city.minato.tokyo.jp/documents/162102/29_shinjo.pdf の読み仮名）"),
 }
 
@@ -61,6 +64,20 @@ OVERRIDES: dict[str, tuple[str, str]] = {
 _LONG_IN_ONE_KANJI = "伸ばす音は1つの漢字の読みの中（境目をまたがない）"
 _CITY_IN_NENKAN = "統計年鑑 2026 表2-4 の英語と一致"
 REVIEWED: dict[str, str] = {
+    # 静岡・滋賀・和歌山（2026-11-08 追加。読みは各自治体名の一般的な読みで確認）
+    "221384": "中央（ちゅう・おう）。伸ばす音（Chuo-ku）",
+    "222071": "富士宮（ふじ・の・みや）。ヤは大きい字（Fujinomiya-shi）",
+    "222089": "伊東（い・とう）。伸ばす音（Ito-shi）",
+    "252018": "大津（おお・つ）。伸ばす音（Otsu-shi）",
+    "252042": "近江八幡（おう・み・はちまん）。伸ばす音（Omihachiman-shi）",
+    "252077": "守山（もり・やま）。ヤは大きい字（Moriyama-shi）",
+    "252085": "栗東（りっ・とう）。伸ばす音（Ritto-shi）",
+    "252093": "甲賀（こう・か）。伸ばす音（Koka-shi）",
+    "252131": "東近江（ひがし・おう・み）。伸ばす音（Higashiomi-shi）",
+    "254428": "甲良（こう・ら）。伸ばす音（Kora-cho）",
+    "302058": "御坊（ご・ぼう）。伸ばす音（Gobo-shi）",
+    "302074": "新宮（しん・ぐう）。伸ばす音（Shingu-shi）",
+    "303445": "高野（こう・や）。ヤは大きい字（Koya-cho）",
     # 岐阜
     "212024": f"大垣（おお）。{_CITY_IN_NENKAN}（Ogaki-shi）",
     "213411": f"養老（よう・ろう）。{_LONG_IN_ONE_KANJI}",
@@ -101,6 +118,21 @@ REVIEWED: dict[str, str] = {
     "352063": f"防府（ほう・ふ）。{_CITY_IN_NENKAN}（Hofu-shi）",
     "352161": f"山陽小野田（さん・よう・お・の・だ）。{_CITY_IN_NENKAN}（Sanyoonoda-shi）",
     "353051": f"周防大島（す・おう・おお・しま）＝Suooshima。{_LONG_IN_ONE_KANJI}",
+    # 鳥取
+    "313904": f"伯耆（ほう・き）＝Hoki。{_LONG_IN_ONE_KANJI}",
+    "314030": f"江府（こう・ふ）＝Kofu。{_LONG_IN_ONE_KANJI}",
+    # 島根
+    "322059": f"大田（おお・だ）＝Oda。{_LONG_IN_ONE_KANJI}",
+    "322075": f"江津（ごう・つ）＝Gotsu。{_LONG_IN_ONE_KANJI}",
+    "324493": f"邑南（おお・なん）＝Onan。{_LONG_IN_ONE_KANJI}",
+    # 高知
+    "392014": f"高知（こう・ち）＝Kochi。{_LONG_IN_ONE_KANJI}",
+    "392111": f"香南（こう・なん）＝Konan。{_LONG_IN_ONE_KANJI}",
+    "393011": f"東洋（とう・よう）＝Toyo。{_LONG_IN_ONE_KANJI}",
+    "393444": f"大豊（おお・とよ）＝Otoyo。{_LONG_IN_ONE_KANJI}",
+    "393649": f"大川（おお・かわ）＝Okawa。{_LONG_IN_ONE_KANJI}",
+    "393878": "仁淀川（に・よど・がわ）。ヨは大きい字（淀＝よど）＝Niyodogawa",
+    "394246": f"大月（おお・つき）＝Otsuki。{_LONG_IN_ONE_KANJI}",
 }
 
 # 止める形

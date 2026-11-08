@@ -2353,6 +2353,504 @@
    "family_en": "Hagino",
    "given_en": "Shinya"
   },
+  "31000|平井伸治": {
+   "family_ja": "平井",
+   "given_ja": "伸治",
+   "family_en": "Hirai",
+   "given_en": "Shinji"
+  },
+  "31000|浜田一哉": {
+   "family_ja": "浜田",
+   "given_ja": "一哉",
+   "family_en": "Hamada",
+   "given_en": "Kazuya"
+  },
+  "31000|福田俊史": {
+   "family_ja": "福田",
+   "given_ja": "俊史",
+   "family_en": "Fukuta",
+   "given_en": "Shunji"
+  },
+  "31201|星見健蔵": {
+   "family_ja": "星見",
+   "given_ja": "健蔵",
+   "family_en": "Hoshimi",
+   "given_en": "Kenzo"
+  },
+  "31201|深澤義彦": {
+   "family_ja": "深澤",
+   "given_ja": "義彦",
+   "family_en": "Fukazawa",
+   "given_en": "Yoshihiko"
+  },
+  "31201|長坂則翁": {
+   "family_ja": "長坂",
+   "given_ja": "則翁",
+   "family_en": "Nagasaka",
+   "given_en": "Norio"
+  },
+  "31202|今城雅子": {
+   "family_ja": "今城",
+   "given_ja": "雅子",
+   "family_en": "Imaki",
+   "given_en": "Masako"
+  },
+  "31202|伊木隆司": {
+   "family_ja": "伊木",
+   "given_ja": "隆司",
+   "family_en": "Igi",
+   "given_en": "Takashi"
+  },
+  "31202|渡邉穣爾": {
+   "family_ja": "渡邉",
+   "given_ja": "穣爾",
+   "family_en": "Watanabe",
+   "given_en": "Joji"
+  },
+  "31203|朝日等治": {
+   "family_ja": "朝日",
+   "given_ja": "等治",
+   "family_en": "Asahi",
+   "given_en": "Toji"
+  },
+  "31203|福谷直美": {
+   "family_ja": "福谷",
+   "given_ja": "直美",
+   "family_en": "Fukutani",
+   "given_en": "Naomi"
+  },
+  "31204|伊達憲太郎": {
+   "family_ja": "伊達",
+   "given_ja": "憲太郎",
+   "family_en": "Date",
+   "given_en": "Kentaro"
+  },
+  "31204|加藤文治": {
+   "family_ja": "加藤",
+   "given_ja": "文治",
+   "family_en": "Kato",
+   "given_en": "Bunji"
+  },
+  "31204|吉井巧": {
+   "family_ja": "吉井",
+   "given_ja": "巧",
+   "family_en": "Yoshii",
+   "given_en": "Takumi"
+  },
+  "31302|寺垣智章": {
+   "family_ja": "寺垣",
+   "given_ja": "智章",
+   "family_en": "Teragaki",
+   "given_en": "Tomoaki"
+  },
+  "31302|田中伸吾": {
+   "family_ja": "田中",
+   "given_ja": "伸吾",
+   "family_en": "Tanaka",
+   "given_en": "Shingo"
+  },
+  "31370|宮脇正道": {
+   "family_ja": "宮脇",
+   "given_ja": "正道",
+   "family_en": "Miyawaki",
+   "given_en": "Masamichi"
+  },
+  "31371|前田智章": {
+   "family_ja": "前田",
+   "given_ja": "智章",
+   "family_en": "Maeta",
+   "given_en": "Tomoaki"
+  },
+  "31371|小椋憲浩": {
+   "family_ja": "小椋",
+   "given_ja": "憲浩",
+   "family_en": "Ogura",
+   "given_en": "Norihiro"
+  },
+  "31371|福本まり子": {
+   "family_ja": "福本",
+   "given_ja": "まり子",
+   "family_en": "Fukumoto",
+   "given_en": "Mariko"
+  },
+  "31386|竹口大紀": {
+   "family_ja": "竹口",
+   "given_ja": "大紀",
+   "family_en": "Takeguchi",
+   "given_en": "Hironori"
+  },
+  "31389|陶山清孝": {
+   "family_ja": "陶山",
+   "given_ja": "清孝",
+   "family_en": "Suyama",
+   "given_en": "Kiyotaka"
+  },
+  "31390|勝部俊德": {
+   "family_ja": "勝部",
+   "given_ja": "俊德",
+   "family_en": "Katsube",
+   "given_en": "Toshinori"
+  },
+  "31390|小澤敦彦": {
+   "family_ja": "小澤",
+   "given_ja": "敦彦",
+   "family_en": "Kozawa",
+   "given_en": "Atsuhiko"
+  },
+  "31390|永井欣也": {
+   "family_ja": "永井",
+   "given_ja": "欣也",
+   "family_en": "Nagai",
+   "given_en": "Kinya"
+  },
+  "31402|中原信男": {
+   "family_ja": "中原",
+   "given_ja": "信男",
+   "family_en": "Nakahara",
+   "given_en": "Nobuo"
+  },
+  "31402|松本利秋": {
+   "family_ja": "松本",
+   "given_ja": "利秋",
+   "family_en": "Matsumoto",
+   "given_en": "Toshiaki"
+  },
+  "31403|川端登志一": {
+   "family_ja": "川端",
+   "given_ja": "登志一",
+   "family_en": "Kawabata",
+   "given_en": "Toshikazu"
+  },
+  "31403|阿部朝親": {
+   "family_ja": "阿部",
+   "given_ja": "朝親",
+   "family_en": "Abe",
+   "given_en": "Tomochika"
+  },
+  "32000|丸山達也": {
+   "family_ja": "丸山",
+   "given_ja": "達也",
+   "family_en": "Maruyama",
+   "given_en": "Tatsuya"
+  },
+  "32000|吉田雅紀": {
+   "family_ja": "吉田",
+   "given_ja": "雅紀",
+   "family_en": "Yoshida",
+   "given_en": "Masanori"
+  },
+  "32000|山根成二": {
+   "family_ja": "山根",
+   "given_ja": "成二",
+   "family_en": "Yamane",
+   "given_en": "Seiji"
+  },
+  "32201|上定昭仁": {
+   "family_ja": "上定",
+   "given_ja": "昭仁",
+   "family_en": "Uesada",
+   "given_en": "Akihito"
+  },
+  "32201|細木明美": {
+   "family_ja": "細木",
+   "given_ja": "明美",
+   "family_en": "Hosogi",
+   "given_en": "Akemi"
+  },
+  "32201|野々内誠": {
+   "family_ja": "野々内",
+   "given_ja": "誠",
+   "family_en": "Nonouchi",
+   "given_en": "Makoto"
+  },
+  "32202|三浦大紀": {
+   "family_ja": "三浦",
+   "given_ja": "大紀",
+   "family_en": "Miura",
+   "given_en": "Hiroki"
+  },
+  "32202|澁谷幹雄": {
+   "family_ja": "澁谷",
+   "given_ja": "幹雄",
+   "family_en": "Shibutani",
+   "given_en": "Mikio"
+  },
+  "32202|笹田卓": {
+   "family_ja": "笹田",
+   "given_ja": "卓",
+   "family_en": "Sasada",
+   "given_en": "Taku"
+  },
+  "32203|伊藤繁満": {
+   "family_ja": "伊藤",
+   "given_ja": "繁満",
+   "family_en": "Ito",
+   "given_en": "Shigemitsu"
+  },
+  "32203|大場利信": {
+   "family_ja": "大場",
+   "given_ja": "利信",
+   "family_en": "Oba",
+   "given_en": "Toshinobu"
+  },
+  "32203|飯塚俊之": {
+   "family_ja": "飯塚",
+   "given_ja": "俊之",
+   "family_en": "Iitsuka",
+   "given_en": "Toshiyuki"
+  },
+  "32204|佐々木惠二": {
+   "family_ja": "佐々木",
+   "given_ja": "惠二",
+   "family_en": "Sasaki",
+   "given_en": "Keiji"
+  },
+  "32204|山本浩章": {
+   "family_ja": "山本",
+   "given_ja": "浩章",
+   "family_en": "Yamamoto",
+   "given_en": "Hiroaki"
+  },
+  "32205|小川和也": {
+   "family_ja": "小川",
+   "given_ja": "和也",
+   "family_en": "Ogawa",
+   "given_en": "Kazuya"
+  },
+  "32205|楫野弘和": {
+   "family_ja": "楫野",
+   "given_ja": "弘和",
+   "family_en": "Kajino",
+   "given_en": "Hirokazu"
+  },
+  "32205|石田洋治": {
+   "family_ja": "石田",
+   "given_ja": "洋治",
+   "family_en": "Ishida",
+   "given_en": "Yoji"
+  },
+  "32206|岩崎勉": {
+   "family_ja": "岩崎",
+   "given_ja": "勉",
+   "family_en": "Iwasaki",
+   "given_en": "Tsutomu"
+  },
+  "32206|田中武夫": {
+   "family_ja": "田中",
+   "given_ja": "武夫",
+   "family_en": "Tanaka",
+   "given_en": "Takeo"
+  },
+  "32206|飯橋由久": {
+   "family_ja": "飯橋",
+   "given_ja": "由久",
+   "family_en": "Hannoe",
+   "given_en": "Yoshihisa"
+  },
+  "32207|中村中": {
+   "family_ja": "中村",
+   "given_ja": "中",
+   "family_en": "Nakamura",
+   "given_en": "Ataru"
+  },
+  "32207|坂手洋介": {
+   "family_ja": "坂手",
+   "given_ja": "洋介",
+   "family_en": "Sakate",
+   "given_en": "Yosuke"
+  },
+  "32207|植田好雄": {
+   "family_ja": "植田",
+   "given_ja": "好雄",
+   "family_en": "Ueda",
+   "given_en": "Yoshio"
+  },
+  "32209|中林孝": {
+   "family_ja": "中林",
+   "given_ja": "孝",
+   "family_en": "Nakabayashi",
+   "given_en": "Takashi"
+  },
+  "32209|矢壁正弘": {
+   "family_ja": "矢壁",
+   "given_ja": "正弘",
+   "family_en": "Yakabe",
+   "given_en": "Masahiro"
+  },
+  "32209|石飛厚志": {
+   "family_ja": "石飛",
+   "given_ja": "厚志",
+   "family_en": "Ishitobi",
+   "given_en": "Atsushi"
+  },
+  "32343|石原武志": {
+   "family_ja": "石原",
+   "given_ja": "武志",
+   "family_en": "Ishihara",
+   "given_en": "Takeshi"
+  },
+  "32343|糸原保": {
+   "family_ja": "糸原",
+   "given_ja": "保",
+   "family_en": "Itohara",
+   "given_en": "Tamotsu"
+  },
+  "32386|内藤眞一": {
+   "family_ja": "内藤",
+   "given_ja": "眞一",
+   "family_en": "Naito",
+   "given_en": "Shinichi"
+  },
+  "32386|塚原隆昭": {
+   "family_ja": "塚原",
+   "given_ja": "隆昭",
+   "family_en": "Tsukahara",
+   "given_en": "Takaaki"
+  },
+  "32386|早樋徹雄": {
+   "family_ja": "早樋",
+   "given_ja": "徹雄",
+   "family_en": "Hayahi",
+   "given_en": "Tetsuo"
+  },
+  "32441|本山修二": {
+   "family_ja": "本山",
+   "given_ja": "修二",
+   "family_en": "Motoyama",
+   "given_en": "Shuji"
+  },
+  "32441|杉本政輝": {
+   "family_ja": "杉本",
+   "given_ja": "政輝",
+   "family_en": "Sugimoto",
+   "given_en": "Masaki"
+  },
+  "32441|野坂一弥": {
+   "family_ja": "野坂",
+   "given_ja": "一弥",
+   "family_en": "Nosaka",
+   "given_en": "Kazuya"
+  },
+  "32448|原克美": {
+   "family_ja": "原",
+   "given_ja": "克美",
+   "family_en": "Hara",
+   "given_en": "Katsumi"
+  },
+  "32449|大屋光宏": {
+   "family_ja": "大屋",
+   "given_ja": "光宏",
+   "family_en": "Oya",
+   "given_en": "Mitsuhiro"
+  },
+  "32449|平野一成": {
+   "family_ja": "平野",
+   "given_ja": "一成",
+   "family_en": "Hirano",
+   "given_en": "Issei"
+  },
+  "32449|漆谷光夫": {
+   "family_ja": "漆谷",
+   "given_ja": "光夫",
+   "family_en": "Urushidani",
+   "given_en": "Mitsuo"
+  },
+  "32501|下森博之": {
+   "family_ja": "下森",
+   "given_ja": "博之",
+   "family_en": "Shitamori",
+   "given_en": "Hiroyuki"
+  },
+  "32501|川田剛": {
+   "family_ja": "川田",
+   "given_ja": "剛",
+   "family_en": "Kawada",
+   "given_en": "Tsuyoshi"
+  },
+  "32501|横山元志": {
+   "family_ja": "横山",
+   "given_ja": "元志",
+   "family_en": "Yokoyama",
+   "given_en": "Motoshi"
+  },
+  "32505|岩本一巳": {
+   "family_ja": "岩本",
+   "given_ja": "一巳",
+   "family_en": "Iwamoto",
+   "given_en": "Kazumi"
+  },
+  "32505|河村隆行": {
+   "family_ja": "河村",
+   "given_ja": "隆行",
+   "family_en": "Kawamura",
+   "given_en": "Takayuki"
+  },
+  "32525|前田昇": {
+   "family_ja": "前田",
+   "given_ja": "昇",
+   "family_en": "Maeda",
+   "given_en": "Noboru"
+  },
+  "32525|大江和彦": {
+   "family_ja": "大江",
+   "given_ja": "和彦",
+   "family_en": "Oe",
+   "given_en": "Kazuhiko"
+  },
+  "32525|石塚芳秀": {
+   "family_ja": "石塚",
+   "given_ja": "芳秀",
+   "family_en": "Ishizuka",
+   "given_en": "Yoshihide"
+  },
+  "32526|吉田歳造": {
+   "family_ja": "吉田",
+   "given_ja": "歳造",
+   "family_en": "Yoshida",
+   "given_en": "Saizo"
+  },
+  "32526|坂榮一秀": {
+   "family_ja": "坂榮",
+   "given_ja": "一秀",
+   "family_en": "Sakae",
+   "given_en": "Kazuhide"
+  },
+  "32526|柴田輝": {
+   "family_ja": "柴田",
+   "given_ja": "輝",
+   "family_en": "Shibata",
+   "given_en": "Hikaru"
+  },
+  "32527|平木伴佳": {
+   "family_ja": "平木",
+   "given_ja": "伴佳",
+   "family_en": "Hiraki",
+   "given_en": "Tomoyoshi"
+  },
+  "32527|萬康": {
+   "family_ja": "萬",
+   "given_ja": "康",
+   "family_en": "Yorozu",
+   "given_en": "Yasushi"
+  },
+  "32528|安部大助": {
+   "family_ja": "安部",
+   "given_ja": "大助",
+   "family_en": "Abe",
+   "given_en": "Daisuke"
+  },
+  "32528|池田高世偉": {
+   "family_ja": "池田",
+   "given_ja": "高世偉",
+   "family_en": "Ikeda",
+   "given_en": "Kosei"
+  },
+  "32528|髙宮陽一": {
+   "family_ja": "髙宮",
+   "given_ja": "陽一",
+   "family_en": "Takamiya",
+   "given_en": "Yoichi"
+  },
   "33000|上田勝義": {
    "family_ja": "上田",
    "given_ja": "勝義",
@@ -3588,6 +4086,264 @@
    "given_ja": "憲彦",
    "family_en": "Hanada",
    "given_en": "Norihiko"
+  },
+  "39000|土居央": {
+   "family_ja": "土居",
+   "given_ja": "央",
+   "family_en": "Doi",
+   "given_en": "Hisashi"
+  },
+  "39000|明神健夫": {
+   "family_ja": "明神",
+   "given_ja": "健夫",
+   "family_en": "Myojin",
+   "given_en": "Takeo"
+  },
+  "39000|濵田省司": {
+   "family_ja": "濵田",
+   "given_ja": "省司",
+   "family_en": "Hamada",
+   "given_en": "Seiji"
+  },
+  "39201|伊藤弘幸": {
+   "family_ja": "伊藤",
+   "given_ja": "弘幸",
+   "family_en": "Ito",
+   "given_en": "Hiroyuki"
+  },
+  "39201|桑名龍吾": {
+   "family_ja": "桑名",
+   "given_ja": "龍吾",
+   "family_en": "Kuwana",
+   "given_en": "Ryugo"
+  },
+  "39201|清水おさむ": {
+   "family_ja": "清水",
+   "given_ja": "おさむ",
+   "family_en": "Shimizu",
+   "given_en": "Osamu"
+  },
+  "39202|植田壯一郎": {
+   "family_ja": "植田",
+   "given_ja": "壯一郎",
+   "family_en": "Ueta",
+   "given_en": "Soichiro"
+  },
+  "39203|西内直彦": {
+   "family_ja": "西内",
+   "given_ja": "直彦",
+   "family_en": "Nishiuchi",
+   "given_en": "Naohiko"
+  },
+  "39204|植田豊": {
+   "family_ja": "植田",
+   "given_ja": "豊",
+   "family_en": "Ueta",
+   "given_en": "Yutaka"
+  },
+  "39204|西本良平": {
+   "family_ja": "西本",
+   "given_ja": "良平",
+   "family_en": "Nishimoto",
+   "given_en": "Ryohei"
+  },
+  "39206|土居信一": {
+   "family_ja": "土居",
+   "given_ja": "信一",
+   "family_en": "Doi",
+   "given_en": "Shinichi"
+  },
+  "39208|三木健正": {
+   "family_ja": "三木",
+   "given_ja": "健正",
+   "family_en": "Miki",
+   "given_en": "Kensei"
+  },
+  "39208|野々下昌文": {
+   "family_ja": "野々下",
+   "given_ja": "昌文",
+   "family_en": "Nonoshita",
+   "given_en": "Masafumi"
+  },
+  "39209|吉村政朗": {
+   "family_ja": "吉村",
+   "given_ja": "政朗",
+   "family_en": "Yoshimura",
+   "given_en": "Seiro"
+  },
+  "39209|山崎誠一": {
+   "family_ja": "山崎",
+   "given_ja": "誠一",
+   "family_en": "Yamasaki",
+   "given_en": "Seiichi"
+  },
+  "39209|橋本敏男": {
+   "family_ja": "橋本",
+   "given_ja": "敏男",
+   "family_en": "Hashimoto",
+   "given_en": "Toshio"
+  },
+  "39210|寺尾真吾": {
+   "family_ja": "寺尾",
+   "given_ja": "真吾",
+   "family_en": "Terao",
+   "given_en": "Shingo"
+  },
+  "39210|山崎司": {
+   "family_ja": "山崎",
+   "given_ja": "司",
+   "family_en": "Yamasaki",
+   "given_en": "Tsukasa"
+  },
+  "39212|山崎晃子": {
+   "family_ja": "山崎",
+   "given_ja": "晃子",
+   "family_en": "Yamasaki",
+   "given_en": "Akiko"
+  },
+  "39212|村田珠美": {
+   "family_ja": "村田",
+   "given_ja": "珠美",
+   "family_en": "Murata",
+   "given_en": "Tamami"
+  },
+  "39301|安岡良仁": {
+   "family_ja": "安岡",
+   "given_ja": "良仁",
+   "family_en": "Yasuoka",
+   "given_en": "Yoshihito"
+  },
+  "39301|廣田斎史": {
+   "family_ja": "廣田",
+   "given_ja": "斎史",
+   "family_en": "Hirota",
+   "given_en": "Masashi"
+  },
+  "39302|坂本年男": {
+   "family_ja": "坂本",
+   "given_ja": "年男",
+   "family_en": "Sakamoto",
+   "given_en": "Toshio"
+  },
+  "39302|木下清": {
+   "family_ja": "木下",
+   "given_ja": "清",
+   "family_en": "Kinoshita",
+   "given_en": "Kiyoshi"
+  },
+  "39303|小笹孝彰": {
+   "family_ja": "小笹",
+   "given_ja": "孝彰",
+   "family_en": "Osasa",
+   "given_en": "Takaaki"
+  },
+  "39303|西岡恒雄": {
+   "family_ja": "西岡",
+   "given_ja": "恒雄",
+   "family_en": "Nishioka",
+   "given_en": "Tsuneo"
+  },
+  "39304|佐竹正利": {
+   "family_ja": "佐竹",
+   "given_ja": "正利",
+   "family_en": "Satake",
+   "given_en": "Masatoshi"
+  },
+  "39304|鶴田亀代志": {
+   "family_ja": "鶴田",
+   "given_ja": "亀代志",
+   "family_en": "Tsuruta",
+   "given_en": "Kiyoshi"
+  },
+  "39307|松本巧": {
+   "family_ja": "松本",
+   "given_ja": "巧",
+   "family_en": "Matsumoto",
+   "given_en": "Takumi"
+  },
+  "39386|池沢紀子": {
+   "family_ja": "池沢",
+   "given_ja": "紀子",
+   "family_en": "Ikezawa",
+   "given_en": "Noriko"
+  },
+  "39386|筒井一水": {
+   "family_ja": "筒井",
+   "given_ja": "一水",
+   "family_en": "Tsutsui",
+   "given_en": "Kazumi"
+  },
+  "39387|若藤敏久": {
+   "family_ja": "若藤",
+   "given_ja": "敏久",
+   "family_en": "Wakafuji",
+   "given_en": "Toshihisa"
+  },
+  "39387|藤原大": {
+   "family_ja": "藤原",
+   "given_ja": "大",
+   "family_en": "Fujihara",
+   "given_en": "Dai"
+  },
+  "39401|福永守恭": {
+   "family_ja": "福永",
+   "given_ja": "守恭",
+   "family_en": "Fukunaga",
+   "given_en": "Moriyasu"
+  },
+  "39401|金子裕之": {
+   "family_ja": "金子",
+   "given_ja": "裕之",
+   "family_en": "Kaneko",
+   "given_en": "Hiroyuki"
+  },
+  "39402|岡林哲司": {
+   "family_ja": "岡林",
+   "given_ja": "哲司",
+   "family_en": "Okabayashi",
+   "given_en": "Tetsuji"
+  },
+  "39402|松浦隆起": {
+   "family_ja": "松浦",
+   "given_ja": "隆起",
+   "family_en": "Matsuura",
+   "given_en": "Takaoki"
+  },
+  "39403|小田範博": {
+   "family_ja": "小田",
+   "given_ja": "範博",
+   "family_en": "Koda",
+   "given_en": "Norihiro"
+  },
+  "39403|森下安志": {
+   "family_ja": "森下",
+   "given_ja": "安志",
+   "family_en": "Morishita",
+   "given_en": "Yasushi"
+  },
+  "39405|市川岩亀": {
+   "family_ja": "市川",
+   "given_ja": "岩亀",
+   "family_en": "Ichikawa",
+   "given_en": "Iwaki"
+  },
+  "39405|森田呂弥": {
+   "family_ja": "森田",
+   "given_ja": "呂弥",
+   "family_en": "Morita",
+   "given_en": "Tomohiro"
+  },
+  "39412|下元真之": {
+   "family_ja": "下元",
+   "given_ja": "真之",
+   "family_en": "Shimomoto",
+   "given_en": "Masayuki"
+  },
+  "39412|緒方正綱": {
+   "family_ja": "緒方",
+   "given_ja": "正綱",
+   "family_en": "Ogata",
+   "given_en": "Masatsuna"
   }
  }
 }

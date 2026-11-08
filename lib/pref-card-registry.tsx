@@ -69,6 +69,8 @@ import { GikaihiCard } from "@/components/GikaihiCard";
 import { GijirokuCard } from "@/components/GijirokuCard";
 import { toFixedHalfUp } from "@/lib/format-decimal";
 import { ForestTaxCard } from "@/components/ForestTaxCard";
+import { PrefFactCard, type PrefFactItem } from "@/components/PrefFactCard";
+import { getFireCard, getNursingCard, getPoliceCard } from "@/lib/pref-fact-cards";
 import { getForestTaxPref, type ForestTaxRow } from "@/lib/forest-tax";
 
 /** getter が返す {row, meta} の共通形。Row はカードごとに異なる */
@@ -154,7 +156,7 @@ function withUnit(num: string, unit: "人" | "世帯" | "万円" | "%" | ""): st
  * まち（machi）：§0.7確定7枚。
  * 行政（gyosei）：§0.9案A 4枚。trendsCategory は県V1では設定しない。
  * 議会（gikai）：§0.10案A 5枚。
- * くらし（kurashi）：V1見送り（content-spec §7.16）。エントリなし。
+ * くらし（kurashi）：森林環境譲与税＋看護・消防と救急・警察と安全（L-18・2026-11-08追加）。
  */
 export const PREF_CARD_REGISTRY: PrefCardDefinition<unknown>[] = [
   // ── まち（machi）§0.7 案A・7枚 ──
@@ -539,6 +541,40 @@ export const PREF_CARD_REGISTRY: PrefCardDefinition<unknown>[] = [
       );
     },
   }),
+  // 県版くらし3枚（L-18・2026-11-08）：看護・消防と救急・警察と安全。実数と人口10万人あたり・全国値・順位（単一指標の事実）。
+  definePrefCard<{ items: PrefFactItem[] }>({
+    id: "l18-pref-nursing",
+    tab: "kurashi",
+    order: 50,
+    title: t("card-nursing"),
+    updateFrequency: t("freq-once-a-year"),
+    sourceLabel: t("src-ssds-estat"),
+    note: t("pn-nursing"),
+    resolve: (p) => getNursingCard(p.prefCode),
+    renderVisualization: (data) => <PrefFactCard items={data.row.items} />,
+  }),
+  definePrefCard<{ items: PrefFactItem[] }>({
+    id: "l18-pref-fire",
+    tab: "kurashi",
+    order: 60,
+    title: t("card-fire"),
+    updateFrequency: t("freq-once-a-year"),
+    sourceLabel: t("src-ssds-estat"),
+    note: t("pn-fire"),
+    resolve: (p) => getFireCard(p.prefCode),
+    renderVisualization: (data) => <PrefFactCard items={data.row.items} />,
+  }),
+  definePrefCard<{ items: PrefFactItem[] }>({
+    id: "l18-pref-police",
+    tab: "kurashi",
+    order: 70,
+    title: t("card-police"),
+    updateFrequency: t("freq-once-a-year"),
+    sourceLabel: t("src-ssds-estat"),
+    note: t("pn-police"),
+    resolve: (p) => getPoliceCard(p.prefCode),
+    renderVisualization: (data) => <PrefFactCard items={data.row.items} />,
+  }),
 ];
 
 /** 指定入口のカードを order 昇順で返す（並びは非評価的・D-4/D-6/D-12） */
@@ -613,14 +649,15 @@ export function getPrefEntranceSummary(tab: IaTab, p: PrefectureConfig): Entranc
     ];
   }
 
-  // kurashi: 県V1は指標なし（content-spec §7.16.3）。入口カードは表示し、
-  // 情報画面はプレースホルダー（ui-vi §0.12 差分6）。
-  // EntranceCard は `summary && summary.length > 0` のときだけ行を描き
-  // （components/EntranceCard.tsx L23）、各行は `{item.label}：{item.value}`
-  // （同 L27）。カード見出しも「くらし」だが、label に別語（例:「情報」）を
-  // 置くと「情報：準備中」になり指標名のように読める。推奨どおり
-  // label="くらし" / value="準備中" なら画面は「くらし：準備中」となり、
-  // ダミー指標値を出さず「準備中」の事実だけを伝えられる。
+  // kurashi：看護師数と警察官数（最新年の実数）。データが無い県は従来どおり「準備中」（D-25）。
+  const nursing = getNursingCard(p.prefCode)?.row.items.find((i) => i.labelId === "pl-nurses");
+  const police = getPoliceCard(p.prefCode)?.row.items.find((i) => i.labelId === "pl-police");
+  if (nursing && police) {
+    return [
+      { label: t("pl-nurses"), value: tf("p-people", { n: nursing.value.toLocaleString() }) },
+      { label: t("pl-police"), value: tf("p-people", { n: police.value.toLocaleString() }) },
+    ];
+  }
   return [{ label: t("tab-kurashi"), value: t("val-in-preparation") }];
 }
 

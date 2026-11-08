@@ -24,6 +24,7 @@ LEDGER_AM = ROOT / "poc" / "recon-20261018-gikai-aichi-mie"
 LEDGER_OKA = ROOT / "poc" / "recon-20261019-gikai-okayama"
 LEDGER_HIRO = ROOT / "poc" / "recon-20261019-gikai-hiroshima"
 LEDGER_YAM = ROOT / "poc" / "recon-20261019-gikai-yamaguchi"
+LEDGER_TSK = ROOT / "poc" / "recon-20261025-tottori-shimane-kochi"
 # 県コード → [(台帳のフォルダ, 確定CSV)]。広島・山口は調査が済み次第ここに足す
 INPUTS = {
     "23": [(LEDGER_AM, "aichi1-final.csv"), (LEDGER_AM, "aichi2-final.csv")],
@@ -31,6 +32,9 @@ INPUTS = {
     "33": [(LEDGER_OKA, "okayama-final.csv")],
     "34": [(LEDGER_HIRO, "hiroshima-final.csv")],
     "35": [(LEDGER_YAM, "yamaguchi-final.csv")],
+    "31": [(LEDGER_TSK, "tottori-final.csv")],
+    "32": [(LEDGER_TSK, "shimane-final.csv")],
+    "39": [(LEDGER_TSK, "kochi-final.csv")],
 }
 FORMAT = {"会議録検索システム": "会議録検索システム", "PDF": "PDF", "その他": "その他（HTML等）"}
 

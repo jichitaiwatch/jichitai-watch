@@ -198,6 +198,7 @@ parse_error      : 取得はできたが構造解析に失敗
 - `ui-vi-handoff.md` §5.3 の `[category]` を**カードレジストリ（`lib/card-registry`）由来のカードキー**として供給。年度・カテゴリをルートに直書きしない（`pre-launch-blockers.md` #11.1 の負債再発防止）。
 - 既存名（finance/spending/fiscal-health/child-medical/care-premium）はカードキーとして踏襲。
 - **カードキーは append-only 凍結**（§5.1のスラッグ凍結を経年URLへ拡張）＝推移URL不変性の前提。
+- **タブ単位の推移（B方式・2026-11-08・launch-backlog.md L-18）**：`/{pref}/{gov}/trends/{tab}`（`tab` ∈ `machi`｜`gikai`｜`kurashi`）。そのタブの推移グラフを1ページにまとめる（カード単位のページは増やさない）。タブ名はカードキーと別の名前空間として凍結し、**cardKey にタブ名と同じ綴りを使わない**（`machi`・`gikai`・`kurashi` は cardKey 予約）。市区町村のみ（県庁・区には作らない）。系列のある団体だけ生成する（`lib/tab-trends.ts` の `buildTabTrend`）。1ページ約45KB（岐阜市まち・8グラフ）で目安100KBの内。実装済み＝`machi`・`gikai`（議会費の総額と内訳の10年度）・`kurashi`（介護保険料第8・9期、ふるさと納税、医療、保育、学校、森林環境譲与税。岐阜市で約53KB）。
 
 **5.6.4 予約セグメント**
 - `trends`・`search`・県接尾辞 `-pref`/`-to`/`-do`/`-fu`/`-ken` は予約語。`{gov-slug}`/`{tab}`/`{cardKey}` に流用しない。

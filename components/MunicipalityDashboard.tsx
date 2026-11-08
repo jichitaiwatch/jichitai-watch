@@ -6,6 +6,7 @@ import { Breadcrumb, type BreadcrumbItem } from "./Breadcrumb";
 import type { MunicipalityConfig } from "@/lib/municipalities";
 import { isStale, shouldSuppressComparison } from "@/lib/staleness";
 import { findUnderReview } from "@/lib/under-review";
+import { TAB_TREND_KEYS, buildTabTrend, type TabTrendKey } from "@/lib/tab-trends";
 import {
   cardsForTab,
   resolveSourceLabel as defaultResolveSourceLabel,
@@ -88,6 +89,13 @@ export function MunicipalityDashboard<E = MunicipalityConfig>({
   const wardParent = isWard ? (muni.parentLabel ?? "") : "";
   const wardNote = tf("p-db-ward-note", { city: wardParent });
 
+  // タブ単位の推移ページ（B方式）への導線。市区町村の入口だけ・系列のあるタブだけ（県庁・区には出さない）
+  const tabTrendHref =
+    displayName === undefined && !isWard && (TAB_TREND_KEYS as readonly string[]).includes(tab) &&
+    buildTabTrend(tab as TabTrendKey, muni)
+      ? `/${muni.prefSlug}/${muni.slug}/trends/${tab}`
+      : null;
+
   const renderCard = (def: CardDefinition<unknown, E>) => {
     const data = def.resolve(municipality);
     const source = resolveLabel(def, municipality);
@@ -157,6 +165,16 @@ export function MunicipalityDashboard<E = MunicipalityConfig>({
         <h1 className="mt-1 text-2xl font-bold sm:text-3xl" style={identityStyle}>
           {tabLabel}
         </h1>
+
+        {tabTrendHref && (
+          <Link
+            href={tabTrendHref}
+            className="mt-3 inline-flex w-fit items-center gap-1 rounded-full border px-3 py-1.5 fs-sub font-medium hover:bg-[var(--identity-soft)]"
+            style={{ color: identity, borderColor: `color-mix(in srgb, ${identity} 30%, transparent)` }}
+          >
+            {t("db-see-tab-trends")}
+          </Link>
+        )}
 
         {cards.length === 0 ? (
           <EmptyTabPlaceholder />

@@ -45,7 +45,7 @@ PREF_FILTER = "21"
 PREF_SLUG_V1 = "gifu-pref"
 # 県コード → 地域スラッグ（lib/prefectures.ts の prefSlug と同じ値。D-24 共通化で --pref を足した。
 # 岐阜（21）の出力は従来と同一。岐阜以外は試作で、出力先も別ファイル）
-PREF_SLUGS = {"21": "gifu-pref", "23": "aichi-pref", "24": "mie-pref", "33": "okayama-pref", "34": "hiroshima-pref", "35": "yamaguchi-pref"}
+PREF_SLUGS = {"21": "gifu-pref", "23": "aichi-pref", "24": "mie-pref", "33": "okayama-pref", "34": "hiroshima-pref", "35": "yamaguchi-pref", "31": "tottori-pref", "32": "shimane-pref", "39": "kochi-pref", "22": "shizuoka-pref", "25": "shiga-pref", "30": "wakayama-pref"}
 GIFU_PREF_CODE = "21"
 USER_AGENT = "Mozilla/5.0 (jichitai-watch municipality-master generator)"
 

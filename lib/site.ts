@@ -19,6 +19,7 @@ import { PREFECTURES, REGION_NAMES } from "@/lib/prefectures";
 import { STAGING } from "@/lib/staging";
 import { ENTRANCE_TABS, entranceTabsFor, listTrendsCategories } from "@/lib/card-registry";
 import { t, tf } from "@/lib/i18n";
+import { TAB_TREND_KEYS, buildTabTrend } from "@/lib/tab-trends";
 
 export const SITE_URL = "https://jichitaiwatch.jp";
 export const SITE_NAME = t("ui-site-name");
@@ -122,7 +123,7 @@ export function govPath(prefSlug: string, govSlug: string): string {
  *   - 文書ページ：/ /about /data /corrections /search
  *   - 地域：PREFECTURES の prefSlug
  *   - 政府入口・4入口：市区町村 ∪ 県庁 × ENTRANCE_TABS
- *   - 経年：市区町村 × listTrendsCategories（県庁は経年なし）
+ *   - 経年：市区町村 × listTrendsCategories（県庁は経年なし）＋ タブ単位の推移（TAB_TREND_KEYS のうち系列のある団体だけ）
  *   - 政令市の区（WARDS・試作ビルドだけに入る）：入口 ＋ entranceTabsFor の入口だけ（区の経年は作らない＝
  *     launch-backlog.md L-9）。公開用ビルドでは WARDS が空なので出力は変わらない。
  */
@@ -141,9 +142,10 @@ export function publicPaths(): string[] {
     ...PREFECTURES.map((p) => regionPath(p.prefSlug)),
     ...govs,
     ...govs.flatMap((g) => ENTRANCE_TABS.map(({ tab }) => `${g}/${tab}`)),
-    ...MUNICIPALITIES.flatMap((m) =>
-      cats.map((c) => `${govPath(m.prefSlug, m.slug)}/trends/${c.category}`),
-    ),
+    ...MUNICIPALITIES.flatMap((m) => [
+      ...cats.map((c) => `${govPath(m.prefSlug, m.slug)}/trends/${c.category}`),
+      ...TAB_TREND_KEYS.filter((k) => buildTabTrend(k, m)).map((k) => `${govPath(m.prefSlug, m.slug)}/trends/${k}`),
+    ]),
     ...WARDS.flatMap((w) => [
       govPath(w.prefSlug, w.slug),
       ...entranceTabsFor(w).map(({ tab }) => `${govPath(w.prefSlug, w.slug)}/${tab}`),

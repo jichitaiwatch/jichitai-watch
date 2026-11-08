@@ -113,6 +113,9 @@ import { GikaiChoFukuchoCard } from "@/components/GikaiChoFukuchoCard";
 import { CouncilSeatsCard } from "@/components/CouncilSeatsCard";
 import { KaihaCard } from "@/components/KaihaCard";
 import { GikaihiCard } from "@/components/GikaihiCard";
+import { FactGridCard, type FactItem } from "@/components/FactGridCard";
+import { getMedicalCard, getNurseryCard, getSchoolCard } from "@/lib/fact-cards";
+import { getCouncilBreakdown } from "@/lib/council-breakdown";
 import { GijirokuCard } from "@/components/GijirokuCard";
 import { toFixedHalfUp } from "@/lib/format-decimal";
 
@@ -877,8 +880,12 @@ export const CARD_REGISTRY: CardDefinition<unknown>[] = [
     sourceLabel: t("src-mic-municipal-accounts"),
     note: t("note-same-as-overview"),
     resolve: (m) => getGikaihi(m.areaCode) ?? getGikaihiTrial(m.areaCode),
-    renderVisualization: (data) => (
-      <GikaihiCard current={data.row.議会費_千円} prior={data.row.議会費_前年_千円} />
+    renderVisualization: (data, m) => (
+      <GikaihiCard
+        current={data.row.議会費_千円}
+        prior={data.row.議会費_前年_千円}
+        breakdown={getCouncilBreakdown(m.areaCode, data.row.議会費_千円)}
+      />
     ),
   }),
   defineCard<GikaiCouncilRow>({
@@ -1023,6 +1030,40 @@ export const CARD_REGISTRY: CardDefinition<unknown>[] = [
         />
       );
     },
+  }),
+  // 次版の拡充（L-18・2026-11-08）：医療・保育所等・学校・園。最新値のみ（推移は trends/kurashi）。
+  defineCard<{ items: FactItem[] }>({
+    id: "l18-medical",
+    tab: "kurashi",
+    order: 50,
+    title: t("card-medical"),
+    updateFrequency: t("freq-once-a-year"),
+    sourceLabel: t("src-ssds-estat"),
+    note: t("tn-iryo"),
+    resolve: (m) => getMedicalCard(m.areaCode),
+    renderVisualization: (data) => <FactGridCard items={data.row.items} />,
+  }),
+  defineCard<{ items: FactItem[] }>({
+    id: "l18-nursery",
+    tab: "kurashi",
+    order: 60,
+    title: t("card-nursery"),
+    updateFrequency: t("freq-once-a-year"),
+    sourceLabel: t("src-ssds-cfa"),
+    note: `${t("tn-nursery")} ${t("tn-nursery-cap")}`,
+    resolve: (m) => getNurseryCard(m.areaCode),
+    renderVisualization: (data) => <FactGridCard items={data.row.items} />,
+  }),
+  defineCard<{ items: FactItem[] }>({
+    id: "l18-school",
+    tab: "kurashi",
+    order: 70,
+    title: t("card-school"),
+    updateFrequency: t("freq-once-a-year"),
+    sourceLabel: t("src-ssds-estat"),
+    note: t("tn-school"),
+    resolve: (m) => getSchoolCard(m.areaCode),
+    renderVisualization: (data) => <FactGridCard items={data.row.items} />,
   }),
 ];
 
