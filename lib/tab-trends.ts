@@ -10,7 +10,7 @@ import { getKaigoPremium } from "@/lib/metrics";
 import { getKaigoPremiumTrial } from "@/lib/trial-datasets";
 import type { TrendChartProps } from "@/components/TabTrendChart";
 
-export const TAB_TREND_KEYS = ["machi", "gikai", "kurashi"] as const;
+export const TAB_TREND_KEYS = ["machi", "gikai", "kurashi", "gyosei"] as const;
 export type TabTrendKey = (typeof TAB_TREND_KEYS)[number];
 
 export interface TabTrendSection {
@@ -51,6 +51,37 @@ function industryShares(s: Record<string, ExpPoint[]>) {
   }));
 }
 
+type ExpSeriesResult = { series: Record<string, ExpPoint[]>; updated: string } | null;
+
+/** 「まち」の推移ページ（市町村・県で共通）。住民基本台帳系（juki）と国勢調査・課税系（census）の系列から、あるものだけ節にする（D-25） */
+export function buildMachiPage(juki: ExpSeriesResult, census: ExpSeriesResult): TabTrendPage | null {
+  if (!juki && !census) return null;
+  const sections: TabTrendSection[] = [];
+  const add = (id: string, titleId: string, unitId: string, decimals: number, lines: { label: string; points: ExpPoint[] }[], noteIds: string[]) => {
+    if (lines.length === 0) return;
+    sections.push({ id, chart: { title: t(titleId), unit: t(unitId), decimals, lines }, noteIds });
+  };
+  const j = juki?.series ?? {};
+  const c = census?.series ?? {};
+  add("population", "tt-population", "tu-persons", 0, line("tt-population", only(j.population)), ["tn-juki"]);
+  add("natural", "tt-natural", "tu-persons", 0, [...line("tl-births", only(j.births)), ...line("tl-deaths", only(j.deaths))], ["tn-juki"]);
+  add("social", "tt-social", "tu-persons", 0, [...line("tl-in", only(j.in_migration)), ...line("tl-out", only(j.out_migration))], ["tn-juki"]);
+  add("households", "tt-households", "tu-households", 0, line("tt-households", only(j.households)), ["tn-juki"]);
+  add("aging", "tt-aging", "tu-pct", 2, line("tt-aging", only(j.aging_rate_pct)), ["tn-juki"]);
+  add("single", "tt-single", "tu-pct", 1, line("tt-single", only(c.single_household_ratio_pct)), ["tn-single"]);
+  const sh = industryShares(c);
+  add("industry", "tt-industry", "tu-pct", 1, sh ? ["tl-ind1", "tl-ind2", "tl-ind3"].map((id, i) => ({ label: t(id), points: sh[i] })) : [], ["tn-industry"]);
+  add("income", "tt-income", "tu-man-yen", 1, line("tt-income", only(c.taxable_income_per_taxpayer_man)), ["tn-income"]);
+  if (sections.length === 0) return null;
+  return {
+    leadId: "tr-lead-machi",
+    yearPatternId: "p-cal-year",
+    sourceIds: [...(juki ? ["ts-juki"] : []), ...(census ? ["ts-ssds"] : [])],
+    updated: [juki?.updated, census?.updated].filter(Boolean).sort().slice(-1)[0] ?? "",
+    sections,
+  };
+}
+
 export interface TrendMunicipality {
   areaCode: string;
   prefectureName: string;
@@ -59,35 +90,10 @@ export interface TrendMunicipality {
 }
 
 export function buildTabTrend(tab: TabTrendKey, muni: TrendMunicipality): TabTrendPage | null {
+  if (tab === "gyosei") return null; // 行政は lib/gyosei-trend.ts（カード別の経年を節として並べる）
   const areaCode = muni.areaCode;
   if (tab === "machi") {
-    const juki = getExpSeries("exp_juki", areaCode);
-    const census = getExpSeries("exp_machi_census", areaCode);
-    if (!juki && !census) return null;
-    const sections: TabTrendSection[] = [];
-    const add = (id: string, titleId: string, unitId: string, decimals: number, lines: { label: string; points: ExpPoint[] }[], noteIds: string[]) => {
-      if (lines.length === 0) return;
-      sections.push({ id, chart: { title: t(titleId), unit: t(unitId), decimals, lines }, noteIds });
-    };
-    const j = juki?.series ?? {};
-    const c = census?.series ?? {};
-    add("population", "tt-population", "tu-persons", 0, line("tt-population", only(j.population)), ["tn-juki"]);
-    add("natural", "tt-natural", "tu-persons", 0, [...line("tl-births", only(j.births)), ...line("tl-deaths", only(j.deaths))], ["tn-juki"]);
-    add("social", "tt-social", "tu-persons", 0, [...line("tl-in", only(j.in_migration)), ...line("tl-out", only(j.out_migration))], ["tn-juki"]);
-    add("households", "tt-households", "tu-households", 0, line("tt-households", only(j.households)), ["tn-juki"]);
-    add("aging", "tt-aging", "tu-pct", 2, line("tt-aging", only(j.aging_rate_pct)), ["tn-juki"]);
-    add("single", "tt-single", "tu-pct", 1, line("tt-single", only(c.single_household_ratio_pct)), ["tn-single"]);
-    const sh = industryShares(c);
-    add("industry", "tt-industry", "tu-pct", 1, sh ? ["tl-ind1", "tl-ind2", "tl-ind3"].map((id, i) => ({ label: t(id), points: sh[i] })) : [], ["tn-industry"]);
-    add("income", "tt-income", "tu-man-yen", 1, line("tt-income", only(c.taxable_income_per_taxpayer_man)), ["tn-income"]);
-    if (sections.length === 0) return null;
-    return {
-      leadId: "tr-lead-machi",
-      yearPatternId: "p-cal-year",
-      sourceIds: [...(juki ? ["ts-juki"] : []), ...(census ? ["ts-ssds"] : [])],
-      updated: [juki?.updated, census?.updated].filter(Boolean).sort().slice(-1)[0] ?? "",
-      sections,
-    };
+    return buildMachiPage(getExpSeries("exp_juki", areaCode), getExpSeries("exp_machi_census", areaCode));
   }
   if (tab === "gikai") {
     const cost = getExpSeries("exp_council_cost", areaCode);

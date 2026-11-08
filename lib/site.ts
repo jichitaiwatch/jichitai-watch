@@ -19,7 +19,9 @@ import { PREFECTURES, REGION_NAMES } from "@/lib/prefectures";
 import { STAGING } from "@/lib/staging";
 import { ENTRANCE_TABS, entranceTabsFor, listTrendsCategories } from "@/lib/card-registry";
 import { t, tf } from "@/lib/i18n";
-import { TAB_TREND_KEYS, buildTabTrend } from "@/lib/tab-trends";
+import { TAB_TREND_KEYS } from "@/lib/tab-trends";
+import { hasTabTrend } from "@/lib/gyosei-trend";
+import { PREF_TAB_TREND_KEYS, buildPrefTabTrend } from "@/lib/pref-tab-trends";
 
 export const SITE_URL = "https://jichitaiwatch.jp";
 export const SITE_NAME = t("ui-site-name");
@@ -142,9 +144,10 @@ export function publicPaths(): string[] {
     ...PREFECTURES.map((p) => regionPath(p.prefSlug)),
     ...govs,
     ...govs.flatMap((g) => ENTRANCE_TABS.map(({ tab }) => `${g}/${tab}`)),
+    ...PREFECTURES.flatMap((p) => PREF_TAB_TREND_KEYS.filter((k) => buildPrefTabTrend(k, p.prefCode)).map((k) => `${govPath(p.prefSlug, p.govSlug)}/trends/${k}`)),
     ...MUNICIPALITIES.flatMap((m) => [
       ...cats.map((c) => `${govPath(m.prefSlug, m.slug)}/trends/${c.category}`),
-      ...TAB_TREND_KEYS.filter((k) => buildTabTrend(k, m)).map((k) => `${govPath(m.prefSlug, m.slug)}/trends/${k}`),
+      ...TAB_TREND_KEYS.filter((k) => hasTabTrend(k, m)).map((k) => `${govPath(m.prefSlug, m.slug)}/trends/${k}`),
     ]),
     ...WARDS.flatMap((w) => [
       govPath(w.prefSlug, w.slug),

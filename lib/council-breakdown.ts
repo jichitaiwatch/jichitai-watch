@@ -26,3 +26,29 @@ export function getCouncilBreakdown(areaCode: string, currentTotal: number | nul
   if (parts.some(([, v]) => v === null)) return null;
   return { fy, items: parts.map(([id, v]) => ({ id, thousandYen: v as number })) };
 }
+
+// 県庁ページ版（L-18）。系列は data/exp_pref_council_cost.json（全47県を1ファイル・地域コード NN000）。同じ規則で、総額が一致するときだけ出す。
+import { existsSync, readFileSync } from "node:fs";
+import { join } from "node:path";
+
+let prefCache: { data: { area_code: string; series: Record<string, [number, number][]> }[] } | null | undefined;
+
+export function getPrefCouncilBreakdown(prefCode: string, currentTotal: number | null): CouncilBreakdown | null {
+  if (prefCache === undefined) {
+    const p = join(process.cwd(), "data", "exp_pref_council_cost.json");
+    prefCache = existsSync(p) ? JSON.parse(readFileSync(p, "utf-8")) : null;
+  }
+  const s = prefCache?.data.find((r) => r.area_code === `${prefCode}000`)?.series;
+  if (!s || currentTotal === null) return null;
+  const at = (k: string, fy: number) => s[k]?.find((p) => p[0] === fy)?.[1] ?? null;
+  const fy = Math.max(...(s.council_total ?? []).map((p) => p[0]));
+  if (!Number.isFinite(fy) || at("council_total", fy) !== currentTotal) return null;
+  const parts = [
+    ["tl-member", at("council_member_pay", fy)],
+    ["tl-staff", at("council_staff_pay", fy)],
+    ["tl-supplies", at("council_supplies", fy)],
+    ["tl-other", at("council_other", fy)],
+  ] as const;
+  if (parts.some(([, v]) => v === null)) return null;
+  return { fy, items: parts.map(([id, v]) => ({ id, thousandYen: v as number })) };
+}

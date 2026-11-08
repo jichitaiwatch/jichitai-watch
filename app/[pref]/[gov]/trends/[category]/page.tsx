@@ -9,8 +9,13 @@ import { SITE_NAME, govPath, pageMeta, pageTitleIn } from "@/lib/site";
 import { t, tf } from "@/lib/i18n";
 import { TabTrendChart } from "@/components/TabTrendChart";
 import { TAB_TREND_KEYS, buildTabTrend, type TabTrendKey } from "@/lib/tab-trends";
+import { gyoseiTrendSections, hasTabTrend } from "@/lib/gyosei-trend";
+import { PREF_TAB_TREND_KEYS, buildPrefTabTrend, type PrefTabTrendKey } from "@/lib/pref-tab-trends";
+import { PREFECTURES, getPrefectureByGovSlug } from "@/lib/prefectures";
+import { prefLabel } from "@/lib/place-names";
 import { ENTRANCE_TABS } from "@/lib/card-registry";
 
+const isPrefTabTrend = (c: string): c is PrefTabTrendKey => (PREF_TAB_TREND_KEYS as readonly string[]).includes(c);
 const isTabTrend = (c: string): c is TabTrendKey => (TAB_TREND_KEYS as readonly string[]).includes(c);
 
 type PageParams = { pref: string; gov: string; category: string };
@@ -24,14 +29,16 @@ type PageParams = { pref: string; gov: string; category: string };
  */
 export function generateStaticParams() {
   const cats = listTrendsCategories();
-  return MUNICIPALITIES.flatMap((m) => [
+  // 県庁ページのくらしの推移（L-18）。系列のある県だけ
+  const prefParams = PREFECTURES.flatMap((p) => PREF_TAB_TREND_KEYS.filter((k) => buildPrefTabTrend(k, p.prefCode)).map((k) => ({ pref: p.prefSlug, gov: p.govSlug, category: k })));
+  return [...prefParams, ...MUNICIPALITIES.flatMap((m) => [
     // 描画できない（その県・団体に系列が無い）カテゴリは作らない。作ると notFound のエラー画面が出力に残る（L-18）
     ...cats
       .filter((c) => getTrendsCard(c.category)?.trends?.render(m))
       .map((c) => ({ pref: m.prefSlug, gov: m.slug, category: c.category })),
     // タブ単位の推移（B方式）。系列のある団体だけ
-    ...TAB_TREND_KEYS.filter((k) => buildTabTrend(k, m)).map((k) => ({ pref: m.prefSlug, gov: m.slug, category: k })),
-  ]);
+    ...TAB_TREND_KEYS.filter((k) => hasTabTrend(k, m)).map((k) => ({ pref: m.prefSlug, gov: m.slug, category: k })),
+  ])];
 }
 
 export const dynamicParams = false;
@@ -43,6 +50,16 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { pref, gov, category } = await params;
   const municipality = getMunicipalityBySlug(gov, pref);
+  const prefecture = getPrefectureByGovSlug(gov);
+  if (!municipality && prefecture && prefecture.prefSlug === pref && isPrefTabTrend(category)) {
+    const tabLabel = ENTRANCE_TABS.find((et) => et.tab === category)?.label ?? "";
+    const name = prefLabel(prefecture.prefectureName);
+    return pageMeta({
+      title: pageTitleIn(tf("p-trends", { card: tabLabel }), name),
+      description: tf("p-desc-trends", { name, card: tabLabel }),
+      path: `${govPath(prefecture.prefSlug, prefecture.govSlug)}/trends/${category}`,
+    });
+  }
   if (municipality && isTabTrend(category)) {
     const tabLabel = ENTRANCE_TABS.find((et) => et.tab === category)?.label ?? "";
     return pageMeta({
@@ -67,6 +84,9 @@ export default async function TrendsPage({
 }) {
   const { pref, gov, category } = await params;
   const municipality = getMunicipalityBySlug(gov, pref);
+  const prefecture = getPrefectureByGovSlug(gov);
+  if (!municipality && prefecture && prefecture.prefSlug === pref && isPrefTabTrend(category)) return <TabTrendView prefecture={prefecture} tab={category} />;
+  if (municipality && category === "gyosei") return <GyoseiTrendView municipality={municipality} />;
   if (municipality && isTabTrend(category)) return <TabTrendView municipality={municipality} tab={category} />;
   const cat = getTrendsCategory(category);
   const card = getTrendsCard(category);
@@ -156,20 +176,31 @@ export default async function TrendsPage({
 }
 
 /** タブ単位の推移ページ（B方式）。節ごとに折れ線グラフ。出典・更新日・注記はページ下部にまとめる */
-function TabTrendView({ municipality, tab }: { municipality: NonNullable<ReturnType<typeof getMunicipalityBySlug>>; tab: TabTrendKey }) {
-  const page = buildTabTrend(tab, municipality);
-  if (!page) notFound();
+function TabTrendView({ municipality, prefecture, tab }: { municipality?: NonNullable<ReturnType<typeof getMunicipalityBySlug>>; prefecture?: NonNullable<ReturnType<typeof getPrefectureByGovSlug>>; tab: TabTrendKey }) {
+  // 県庁ページのくらし（L-18）は系列を県のデータから、市町村は市町村のデータから組み立てる。見た目は同じ
+  const page = prefecture ? (isPrefTabTrend(tab) ? buildPrefTabTrend(tab, prefecture.prefCode) : null) : municipality && tab !== "gyosei" ? buildTabTrend(tab, municipality) : null;
+  if (!page || (!municipality && !prefecture)) notFound();
   const tabLabel = ENTRANCE_TABS.find((et) => et.tab === tab)?.label ?? "";
-  const tabHref = `/${municipality.prefSlug}/${municipality.slug}/${tab}`;
+  const subjectName = prefecture ? prefLabel(prefecture.prefectureName) : municipality!.label;
+  const tabHref = prefecture ? `/${prefecture.prefSlug}/${prefecture.govSlug}/${tab}` : `/${municipality!.prefSlug}/${municipality!.slug}/${tab}`;
+  const crumbs = prefecture
+    ? [
+        { label: t("crumb-japan"), href: "/" },
+        { label: subjectName, href: `/${prefecture.prefSlug}` },
+        { label: tf("p-pref-gov", { pref: subjectName }), href: `/${prefecture.prefSlug}/${prefecture.govSlug}` },
+      ]
+    : [
+        { label: t("crumb-japan"), href: "/" },
+        { label: municipality!.prefectureLabel, href: `/${municipality!.prefSlug}` },
+        { label: municipality!.label, href: `/${municipality!.prefSlug}/${municipality!.slug}` },
+      ];
   const noteIds = [...new Set(page.sections.flatMap((s) => s.noteIds)), "tn-nodata-years"];
   return (
     <main id="main" tabIndex={-1} className="focus:outline-none min-h-screen bg-stone-100 px-3 py-6 sm:px-8 sm:py-10 type-large">
       <div className="mx-auto max-w-5xl">
         <Breadcrumb
           items={[
-            { label: t("crumb-japan"), href: "/" },
-            { label: municipality.prefectureLabel, href: `/${municipality.prefSlug}` },
-            { label: municipality.label, href: `/${municipality.prefSlug}/${municipality.slug}` },
+            ...crumbs,
             { label: tabLabel, href: tabHref },
             { label: tf("p-trends", { card: tabLabel }) },
           ]}
@@ -178,7 +209,7 @@ function TabTrendView({ municipality, tab }: { municipality: NonNullable<ReturnT
           {tf("p-back-to-tab", { tab: tabLabel })}
         </Link>
         <h1 className="mt-2 text-xl font-bold text-teal-950 sm:text-2xl">
-          {tf("p-trends-h1", { city: municipality.label, card: tabLabel })}
+          {tf("p-trends-h1", { city: subjectName, card: tabLabel })}
         </h1>
         <p className="mt-1 fs-label text-stone-600">{t(page.leadId)}</p>
         <div className="mt-5 flex flex-col gap-4">
@@ -210,6 +241,59 @@ function TabTrendView({ municipality, tab }: { municipality: NonNullable<ReturnT
             <p key={id}>{t(id)}</p>
           ))}
         </footer>
+      </div>
+    </main>
+  );
+}
+
+/** 行政のすがたの推移（他のタブと同じタブ単位の1ページ）。既存のカード別の経年グラフを節として並べる */
+function GyoseiTrendView({ municipality }: { municipality: NonNullable<ReturnType<typeof getMunicipalityBySlug>> }) {
+  const sections = gyoseiTrendSections(municipality);
+  if (sections.length === 0) notFound();
+  const tabLabel = ENTRANCE_TABS.find((et) => et.tab === "gyosei")?.label ?? "";
+  const tabHref = `/${municipality.prefSlug}/${municipality.slug}/gyosei`;
+  return (
+    <main id="main" tabIndex={-1} className="focus:outline-none min-h-screen bg-stone-100 px-3 py-6 sm:px-8 sm:py-10 type-large">
+      <div className="mx-auto max-w-5xl">
+        <Breadcrumb
+          items={[
+            { label: t("crumb-japan"), href: "/" },
+            { label: municipality.prefectureLabel, href: `/${municipality.prefSlug}` },
+            { label: municipality.label, href: `/${municipality.prefSlug}/${municipality.slug}` },
+            { label: tabLabel, href: tabHref },
+            { label: tf("p-trends", { card: tabLabel }) },
+          ]}
+        />
+        <Link href={tabHref} className="mt-1 inline-block py-1.5 fs-back text-teal-700 hover:underline">
+          {tf("p-back-to-tab", { tab: tabLabel })}
+        </Link>
+        <h1 className="mt-2 text-xl font-bold text-teal-950 sm:text-2xl">
+          {tf("p-trends-h1", { city: municipality.label, card: tabLabel })}
+        </h1>
+        <p className="mt-1 fs-label text-stone-600">{t("tr-lead-gyosei")}</p>
+        <div className="mt-5 flex flex-col gap-4">
+          {sections.map((s) => (
+            <section key={s.category} className="overflow-hidden rounded-xl border border-teal-900/10 bg-white p-3 shadow-sm sm:p-6">
+              <h2 className="text-base font-bold text-teal-950">{s.title}</h2>
+              <p className="mt-1 fs-label text-stone-600">{s.lead}</p>
+              <div className="mt-3">{s.suppressed ? <p className="fs-label text-stone-600">{t("tr-suppressed")}</p> : s.chart}</div>
+              <p className="mt-3 fs-note text-stone-600">
+                {t("frame-source")}{" "}
+                {s.sourceUrl ? (
+                  <a href={s.sourceUrl} target="_blank" rel="noreferrer" className="underline decoration-dotted underline-offset-2 hover:text-teal-800">
+                    {s.sourceLabel}
+                  </a>
+                ) : (
+                  s.sourceLabel
+                )}
+                <span aria-hidden className="mx-2 text-stone-300">{t("ui-dot-sep")}</span>
+                {t("frame-updated")}{s.updated}
+                <span aria-hidden className="mx-2 text-stone-300">{t("ui-dot-sep")}</span>
+                {s.note}
+              </p>
+            </section>
+          ))}
+        </div>
       </div>
     </main>
   );

@@ -334,3 +334,5 @@ parse_error      : 取得はできたが構造解析に失敗
 横断的な公開前ブロッカー・未確定事項の状態は `docs/pre-launch-blockers.md`（live ledger）に集約した。個別の状態はそちらを正本とする。
 
 **試作モード（2026-10-17・D-24）**: 環境変数 `JICHITAI_TRIAL_PREFS`（県コード。例 `24`）があるビルドだけ、`data/municipality_master_{県コード}.json` の自治体と `PREFECTURES` の試作県（愛知・三重）がルートに加わる（`lib/trial.ts`・`lib/municipalities.ts`・`lib/prefectures.ts`）。未設定の公開用ビルドは岐阜のみ。自治体切替（`MunicipalitySwitcher`）は同一県の一覧をサーバー側から受け取る。政令市の区（`WARDS`）は `MUNICIPALITIES` に入れず、県のページの一覧と自治体切替では親の市（`parentAreaCode`）の直後に字下げで並べる（件数に数えない。2026-10-18・L-9）。
+
+> **追記（2026-11-08・L-18）**：タブ単位の推移 `/{県}/{市}/trends/{tab}` に `gyosei`（行政のすがた）を追加。他タブは系列（data/exp_*.json）から組み立てるが、行政は既存のカード別の経年（trends/finance・fiscal-health・spending）を節として並べる（`lib/gyosei-trend.ts`）。カード別URLは公開済みのため残す。

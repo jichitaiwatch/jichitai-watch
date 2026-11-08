@@ -7,6 +7,7 @@ import { ENTRANCE_TABS, cardsForTab, entranceTabsFor } from "@/lib/card-registry
 import { prefCardsForTab, resolvePrefSourceLabel } from "@/lib/pref-card-registry";
 import { MUNICIPALITIES, WARDS, getMunicipalityBySlug, getWardParent } from "@/lib/municipalities";
 import { PREFECTURES, getPrefectureByGovSlug } from "@/lib/prefectures";
+import { PREF_TAB_TREND_KEYS, buildPrefTabTrend, type PrefTabTrendKey } from "@/lib/pref-tab-trends";
 import { SITE_NAME, govPath, pageMeta, pageTitleIn, tabDescription } from "@/lib/site";
 
 type PageParams = { pref: string; gov: string; tab: string };
@@ -85,6 +86,7 @@ export default async function GovTabPage({
         // 従来は地域ページ /{pref} へ飛び、G-2 で新設した県庁入口を飛ばしていた）。
         backHref={`/${prefecture.prefSlug}/${prefecture.govSlug}`}
         identityColor="#073f91"
+        trendHref={(PREF_TAB_TREND_KEYS as readonly string[]).includes(tabDef.tab) && buildPrefTabTrend(tabDef.tab as PrefTabTrendKey, prefecture.prefCode) ? `/${prefecture.prefSlug}/${prefecture.govSlug}/trends/${tabDef.tab}` : undefined}
         breadcrumb={[
           { label: t("crumb-japan"), href: "/" },
           { label: prefLabel(prefecture.prefectureName), href: `/${prefecture.prefSlug}` },

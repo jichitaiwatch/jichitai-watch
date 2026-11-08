@@ -66,6 +66,7 @@ import { GikaiChoFukuchoCard } from "@/components/GikaiChoFukuchoCard";
 import { CouncilSeatsCard } from "@/components/CouncilSeatsCard";
 import { KaihaCard } from "@/components/KaihaCard";
 import { GikaihiCard } from "@/components/GikaihiCard";
+import { getPrefCouncilBreakdown } from "@/lib/council-breakdown";
 import { GijirokuCard } from "@/components/GijirokuCard";
 import { toFixedHalfUp } from "@/lib/format-decimal";
 import { ForestTaxCard } from "@/components/ForestTaxCard";
@@ -485,6 +486,7 @@ export const PREF_CARD_REGISTRY: PrefCardDefinition<unknown>[] = [
         <GikaihiCard
           current={d.row.議会費_千円}
           prior={d.row.議会費_前年_千円}
+          breakdown={getPrefCouncilBreakdown(p.prefCode, d.row.議会費_千円)}
           absoluteComparison={
             c
               ? { rankText: tf("p-rank-national-pref-total", { rank: `${c.absolute.rank}`, total: `${c.absolute.rankOutOf}` }), averageText: tf("p-national-avg-simple", { amount: tf("p-thousand-yen", { amount: thousandYenAmount(c.absolute.average) }) }) }

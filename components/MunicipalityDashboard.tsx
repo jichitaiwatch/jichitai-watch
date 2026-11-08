@@ -6,7 +6,8 @@ import { Breadcrumb, type BreadcrumbItem } from "./Breadcrumb";
 import type { MunicipalityConfig } from "@/lib/municipalities";
 import { isStale, shouldSuppressComparison } from "@/lib/staleness";
 import { findUnderReview } from "@/lib/under-review";
-import { TAB_TREND_KEYS, buildTabTrend, type TabTrendKey } from "@/lib/tab-trends";
+import { TAB_TREND_KEYS, type TabTrendKey } from "@/lib/tab-trends";
+import { hasTabTrend } from "@/lib/gyosei-trend";
 import {
   cardsForTab,
   resolveSourceLabel as defaultResolveSourceLabel,
@@ -25,6 +26,8 @@ interface MunicipalityDashboardProps<E = MunicipalityConfig> {
   identityColor?: string;
   /** パンくず（ui-vi §2.5）。呼び出し側が団体種別（県庁／市区町村）に応じて組み立てて渡す。 */
   breadcrumb?: BreadcrumbItem[];
+  /** 推移ページへの導線（県庁ページ用。市区町村は系列の有無から自動で決める） */
+  trendHref?: string;
 }
 
 function DataPlaceholder({ label }: { label: string }) {
@@ -60,6 +63,7 @@ export function MunicipalityDashboard<E = MunicipalityConfig>({
   backHref,
   identityColor,
   breadcrumb,
+  trendHref,
 }: MunicipalityDashboardProps<E>) {
   const resolveCards =
     cardsForTabFn ?? (cardsForTab as unknown as (tab: IaTab) => CardDefinition<unknown, E>[]);
@@ -90,11 +94,11 @@ export function MunicipalityDashboard<E = MunicipalityConfig>({
   const wardNote = tf("p-db-ward-note", { city: wardParent });
 
   // タブ単位の推移ページ（B方式）への導線。市区町村の入口だけ・系列のあるタブだけ（県庁・区には出さない）
-  const tabTrendHref =
-    displayName === undefined && !isWard && (TAB_TREND_KEYS as readonly string[]).includes(tab) &&
-    buildTabTrend(tab as TabTrendKey, muni)
+  const tabTrendHref = trendHref ??
+    (displayName === undefined && !isWard && (TAB_TREND_KEYS as readonly string[]).includes(tab) &&
+    hasTabTrend(tab as TabTrendKey, muni)
       ? `/${muni.prefSlug}/${muni.slug}/trends/${tab}`
-      : null;
+      : null);
 
   const renderCard = (def: CardDefinition<unknown, E>) => {
     const data = def.resolve(municipality);
