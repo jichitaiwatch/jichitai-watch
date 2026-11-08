@@ -39,3 +39,4 @@ i18n/_glossary_view.csv
 # 再取得できる原資料のダウンロード置き場（取得元の statInfId は各 scripts/build_*.py に記載）
 poc/recon-20261108-pref-council-cost/
 poc/recon-20261108-pref-juki/
+poc/recon-20261108-pref-kenzenka/

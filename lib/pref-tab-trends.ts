@@ -107,22 +107,31 @@ export function buildPrefGyoseiTrend(prefCode: string): TabTrendPage | null {
   if (scale.length) sections.push({ id: "finance-scale", chart: { title: t("tt-p-fin-scale"), unit: t("tu-kjpy"), decimals: 0, lines: scale }, noteIds: ["tn-pref-finance"] });
   const purpose = lines([["exp-public-welfare", "welfare"], ["exp-education", "education"], ["exp-civil-eng", "civil_eng"], ["exp-ordinary-construction", "ordinary_construction"]]);
   if (purpose.length) sections.push({ id: "finance-purpose", chart: { title: t("tt-p-fin-purpose"), unit: t("tu-kjpy"), decimals: 0, lines: purpose }, noteIds: ["tn-pref-finance"] });
+  // 健全化判断比率（総務省「健全化判断比率及び資金不足比率の概要」）。系列のある県だけ節にする（D-25）
+  const kz = loadDataFile("exp_pref_kenzenka.json")?.data.find((r) => r.area_code === `${prefCode}000`);
+  const kzOne = (id: string, titleId: string, k: string) => {
+    if (kz && only(kz.series[k])) sections.push({ id, chart: { title: t(titleId), unit: t("tu-pct"), decimals: 1, lines: [{ label: t(titleId), points: kz.series[k] }] }, noteIds: ["tn-pref-kenzenka"] });
+  };
+  kzOne("finance-debt-service", "tt-p-fin-health", "real_debt_service_pct");
+  kzOne("finance-future-burden", "tt-p-fin-burden", "future_burden_pct");
+  const kzLines = sections.filter((x) => x.id.startsWith("finance-") && x.noteIds.includes("tn-pref-kenzenka"));
   if (sections.length === 0) return null;
-  return { leadId: "tr-lead-pref-gyosei", yearPatternId: "p-fy", sourceIds: ["ts-zaisei"], updated: finCache.updated, sections };
+  const sourceIds = ["ts-zaisei", ...(kzLines.length ? ["ts-kenzenka"] : [])];
+  return { leadId: "tr-lead-pref-gyosei", yearPatternId: "p-fy", sourceIds, updated: finCache.updated, sections };
 }
 
 // 県庁ページの「まち」の推移。系列は data/exp_pref_juki.json（住基）・data/exp_pref_machi_census.json（国勢調査・課税）。節の構成は市町村と同じ（buildMachiPage）。
-const machiCache = new Map<string, File | null>();
-function loadMachi(name: string): File | null {
-  if (!machiCache.has(name)) {
+const dataFileCache = new Map<string, File | null>();
+function loadDataFile(name: string): File | null {
+  if (!dataFileCache.has(name)) {
     const p = join(process.cwd(), "data", name);
-    machiCache.set(name, existsSync(p) ? (JSON.parse(readFileSync(p, "utf-8")) as File) : null);
+    dataFileCache.set(name, existsSync(p) ? (JSON.parse(readFileSync(p, "utf-8")) as File) : null);
   }
-  return machiCache.get(name) ?? null;
+  return dataFileCache.get(name) ?? null;
 }
 export function buildPrefMachiTrend(prefCode: string): TabTrendPage | null {
   const pick = (name: string) => {
-    const f = loadMachi(name);
+    const f = loadDataFile(name);
     const row = f?.data.find((r) => r.area_code === `${prefCode}000`);
     return f && row ? { series: row.series, updated: f.updated } : null;
   };

@@ -7726,6 +7726,50 @@
       "gloss_en": ""
     },
     {
+      "id": "tt-p-fin-health",
+      "ja": "実質公債費比率",
+      "en": "Real debt service ratio",
+      "kind": "ui",
+      "official": false,
+      "source": "",
+      "decided_by": "Claude提案（運営者確認待ち）",
+      "decided_on": "2026-11-08",
+      "gloss_en": ""
+    },
+    {
+      "id": "tn-pref-kenzenka",
+      "ja": "総務省「健全化判断比率及び資金不足比率の概要」の都道府県分。実質公債費比率は3か年度平均です。実質赤字比率・連結実質赤字比率は、赤字額がない場合に原資料で「－」と表記され、2015〜2024年度は47都道府県すべてが「－」（赤字なし）だったため、グラフにしていません。",
+      "en": "From the prefecture table of the Ministry of Internal Affairs and Communications' summary of ratios for measuring financial soundness. The real debt service ratio is a three-year average. The real deficit ratio and consolidated real deficit ratio are shown as \"-\" in the source when there is no deficit; all 47 prefectures show \"-\" for fiscal 2015 to 2024, so they are not charted.",
+      "kind": "ui",
+      "official": false,
+      "source": "",
+      "decided_by": "Claude提案（運営者確認待ち）",
+      "decided_on": "2026-11-08",
+      "gloss_en": ""
+    },
+    {
+      "id": "ts-kenzenka",
+      "ja": "総務省「健全化判断比率及び資金不足比率の概要」",
+      "en": "Ministry of Internal Affairs and Communications, Summary of Ratios for Measuring Financial Soundness and Funding Shortage Ratios",
+      "kind": "ui",
+      "official": false,
+      "source": "",
+      "decided_by": "Claude提案（運営者確認待ち）",
+      "decided_on": "2026-11-08",
+      "gloss_en": ""
+    },
+    {
+      "id": "tt-p-fin-burden",
+      "ja": "将来負担比率",
+      "en": "Future burden ratio",
+      "kind": "ui",
+      "official": false,
+      "source": "",
+      "decided_by": "Claude提案（運営者確認待ち）",
+      "decided_on": "2026-11-08",
+      "gloss_en": ""
+    },
+    {
       "id": "gh-breakdown",
       "ja": "内訳（{y}年度）",
       "en": "Breakdown (FY{y})",
@@ -8860,8 +8904,8 @@
     },
     {
       "id": "tr-lead-pref-gyosei",
-      "ja": "歳入・歳出の決算総額と、主な費目の歳出額の長い期間の推移を並べています。値は事実の記録で、良し悪しの評価ではありません。",
-      "en": "Long-term trends in total revenue and expenditure and in expenditure on main items. The values are records of fact, not an evaluation.",
+      "ja": "歳入・歳出の決算総額、主な費目の歳出額、健全化判断比率の長い期間の推移を並べています。値は事実の記録で、良し悪しの評価ではありません。",
+      "en": "Long-term trends in total revenue and expenditure, expenditure on main items, and the ratios for measuring financial soundness. The values are records of fact, not an evaluation.",
       "kind": "ui",
       "official": false,
       "source": "",
