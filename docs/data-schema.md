@@ -185,6 +185,21 @@ M1〜M3のソースは**全国集約ファイル**（M1のPDFは1,741市区町�
 
 ---
 
+## 6. 議案・採決状況・議員別賛否（giketsu・3-5）
+
+追加: 2026-11-22。範囲は `content-spec-v1.md` §7.9（会議録は参照しない／過去V2設計・Gateは不適用）。試作の正本データ＝`data/giketsu/21/212016.json`（岐阜市・R4.3〜R8.9の24会期・720議案）。
+
+- **置き場所**: `data/giketsu/<都道府県コード2桁>/<area_code>.json`（議会ごと1ファイル。`gifu-pref` 固定にしない＝D-17）。
+- **会期**: `label`・`kind`（定例会/臨時会）・`source`（page_url／file／資料種類／format／fetched_at／sha256）・`legend`（原文）・`members`・`items`。
+- **members**: 会期ごとの名簿（`seat`／`name`／`group_abbr`／`group`）。会派略称「－」は原文どおり「会派の記載なし」と表示。名簿が機械照合のみの間は `roster_verified:false`。**2026-11-28 運営者裁定：議員は公人なので、未確認でも議員名は伏せず公開する**（フラグは確認状況の記録として残す）。
+- **items**: `no`（原文に無ければ null）／`title`／`result_orig`（原文の議決結果）／`counts`／`votes`（seat→`orig`記号＋`std`統一語＝賛成・反対・欠席・退席・除斥・議長）／`check`。議決日は元資料に無ければ載せない（D-25）。
+- **検算**: 議決結果と賛否内訳が食い違う議案は `check` を立て、人手確認まで公開しない。
+- **format**: `html-table`／`text-pdf-table`／`image-pdf-table` の3抽出器。試作は `scripts/giketsu/extract_textpdf_table.py`（座標から列を割り当て）。
+- **取得設定**: `data/giketsu/sources.json`（43議会。area_code・議決結果/賛否の有無・掲載URL・format・遡及の最古・status。元は `docs/giketsu-sanpi-survey-20261118.md` §4・§6）。format は実物を開いて確認できた分だけ入れる。status＝extracted／todo／out-of-scope-pending（無・確認できず・会議録のみ＝運営者確認待ち）。
+- **未決**: 各議会の資料の形式判定（実物を開く）／画像PDFの格子読み取りの組込み。
+
+---
+
 ## 未確定事項一覧
 
 1. スキーマ検証ツールの選定（1.1）

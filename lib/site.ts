@@ -11,6 +11,7 @@
 // - URL は凍結（frontend-architecture.md §5.1）。ここで作るパスは各ルートの generateStaticParams と同じ集合で、
 //   ビルド後の `out/` と一致することを検査で確認する（一致しなければ D-2 の受入れ不可）。
 
+import { giketsuYears, hasGiketsu } from "@/lib/giketsu";
 import { prefLabel } from "@/lib/place-names";
 import { BILINGUAL, LOCALE, localePath } from "@/lib/locale";
 import type { Metadata } from "next";
@@ -149,6 +150,11 @@ export function publicPaths(): string[] {
       ...cats.map((c) => `${govPath(m.prefSlug, m.slug)}/trends/${c.category}`),
       ...TAB_TREND_KEYS.filter((k) => hasTabTrend(k, m)).map((k) => `${govPath(m.prefSlug, m.slug)}/trends/${k}`),
     ]),
+    ...MUNICIPALITIES.flatMap((m) =>
+      hasGiketsu(m.areaCode)
+        ? [`${govPath(m.prefSlug, m.slug)}/gikai/giketsu`, ...giketsuYears(m.areaCode).map((y) => `${govPath(m.prefSlug, m.slug)}/gikai/giketsu/${y.year}`)]
+        : [],
+    ),
     ...WARDS.flatMap((w) => [
       govPath(w.prefSlug, w.slug),
       ...entranceTabsFor(w).map(({ tab }) => `${govPath(w.prefSlug, w.slug)}/${tab}`),

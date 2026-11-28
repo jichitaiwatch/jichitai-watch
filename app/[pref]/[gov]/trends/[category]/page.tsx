@@ -196,7 +196,7 @@ function TabTrendView({ municipality, prefecture, tab }: { municipality?: NonNul
       ];
   const noteIds = [...new Set(page.sections.flatMap((s) => s.noteIds)), "tn-nodata-years"];
   return (
-    <main id="main" tabIndex={-1} className="focus:outline-none min-h-screen bg-stone-100 px-3 py-6 sm:px-8 sm:py-10 type-large">
+    <main id="main" tabIndex={-1} className={`focus:outline-none min-h-screen bg-stone-100 px-3 py-6 sm:px-8 sm:py-10 type-large${prefecture ? " gov-pref" : ""}`}>
       <div className="mx-auto max-w-5xl">
         <Breadcrumb
           items={[

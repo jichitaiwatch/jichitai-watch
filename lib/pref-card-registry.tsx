@@ -68,6 +68,8 @@ import { KaihaCard } from "@/components/KaihaCard";
 import { GikaihiCard } from "@/components/GikaihiCard";
 import { getPrefCouncilBreakdown } from "@/lib/council-breakdown";
 import { GijirokuCard } from "@/components/GijirokuCard";
+import { GiketsuCard, type GiketsuCardRow } from "@/components/GiketsuCard";
+import { giketsuLatest } from "@/lib/giketsu";
 import { toFixedHalfUp } from "@/lib/format-decimal";
 import { ForestTaxCard } from "@/components/ForestTaxCard";
 import { PrefFactCard, type PrefFactItem } from "@/components/PrefFactCard";
@@ -469,6 +471,25 @@ export const PREF_CARD_REGISTRY: PrefCardDefinition<unknown>[] = [
         note={data.row.会派.参考メモ ? dataTextString("kaiha_memo", data.row.会派.参考メモ) : data.row.会派.参考メモ}
       />
     ),
+  }),
+  // 議案と議決（市区町村版 lib/card-registry.tsx の gikai-giketsu と同じ。県議会は会派ごとの賛否）。データの無い県は出さない（D-25）
+  definePrefCard<GiketsuCardRow>({
+    id: "gikai-giketsu",
+    iconId: "gikai-bills",
+    tab: "gikai",
+    order: 35,
+    title: t("card-bills-votes"),
+    updateFrequency: t("freq-each-session"),
+    sourceLabel: t("src-assembly-websites"),
+    resolve: (p) => {
+      const latest = p.areaCode ? giketsuLatest(p.areaCode) : null;
+      if (!latest) return null;
+      return {
+        row: { kind: "data", basePath: `/${p.prefSlug}/${p.govSlug}/gikai/giketsu`, year: latest.year, sessions: latest.sessions },
+        meta: { updated: latest.fetchedAt ?? "-", fetchedAt: latest.fetchedAt ?? undefined, sourceUrl: latest.sourceUrl ?? undefined, periodLabel: tf("gk-year-label", { year: String(latest.year) }) },
+      };
+    },
+    renderVisualization: (data) => <GiketsuCard row={data.row} />,
   }),
   definePrefCard<GikaihiRow>({
     id: "gikai-hi",

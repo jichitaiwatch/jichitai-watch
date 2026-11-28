@@ -18,7 +18,7 @@ export function EntranceCard({ href, label, summary }: EntranceCardProps) {
   return (
     <Link
       href={href}
-      className="flex min-h-[96px] flex-col items-center justify-center gap-1 rounded-lg border border-stone-200 bg-white px-3 py-6 text-center shadow-sm transition hover:border-teal-300 hover:shadow-md sm:min-h-[120px]"
+      className="flex min-h-[96px] flex-col items-center justify-center gap-1 rounded-lg border border-stone-200 bg-white px-3 py-6 text-center shadow-sm transition hover:border-[var(--current)] focus-visible:border-[var(--current)] hover:shadow-md sm:min-h-[120px]"
     >
       <span className="fs-title font-semibold text-teal-950">{label}</span>
       {summary && summary.length > 0 && (

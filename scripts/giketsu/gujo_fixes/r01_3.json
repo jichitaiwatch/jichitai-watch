@@ -1,0 +1,298 @@
+{
+ "7792_議員別採決結果一覧令和元年第3回定例会_676f5ede.pdf": {
+  "label": "令和元年第3回定例会",
+  "names": [
+   "三島一貴",
+   "森藤文男",
+   "原喜与美",
+   "野田勝彦",
+   "山川直保",
+   "田中康久",
+   "森喜人",
+   "田代はつ江",
+   "兼山悌孝",
+   "山田忠平",
+   "古川文雄",
+   "清水正照",
+   "上田謙市",
+   "武藤忠樹",
+   "尾村忠雄",
+   "渡辺友三",
+   "清水敏夫",
+   "美谷添生"
+  ],
+  "seeds": {},
+  "patch": {
+   "0": {
+    "no": "議案74号",
+    "title": "郡上市農業委員会委員に占める認定農業者等又はこれらに準ずる者の割合を4分の1以上とすることについて",
+    "date": "12月2日",
+    "result_orig": "原案同意",
+    "printed_yes": "17",
+    "printed_no": "0",
+    "check": null
+   },
+   "1": {
+    "no": "議案75号",
+    "title": "郡上市農業委員会委員の任命同意について",
+    "date": "12月2日",
+    "result_orig": "原案同意",
+    "printed_yes": "17",
+    "printed_no": "0",
+    "check": null
+   },
+   "2": {
+    "no": "議案76号",
+    "title": "郡上市議会議員の議員報酬、費用弁償等に関する条例の一部を改正する条例について",
+    "date": "12月23日",
+    "result_orig": "原案可決",
+    "printed_yes": "17",
+    "printed_no": "0",
+    "check": null
+   },
+   "3": {
+    "no": "議案77号",
+    "title": "郡上市常勤の特別職職員の給与に関する条例の一部を改正する条例について",
+    "date": "12月23日",
+    "result_orig": "原案可決",
+    "printed_yes": "17",
+    "printed_no": "0",
+    "check": null
+   },
+   "4": {
+    "no": "議案78号",
+    "title": "郡上市職員の給与に関する条例の一部を改正する条例について",
+    "date": "12月23日",
+    "result_orig": "原案可決",
+    "printed_yes": "17",
+    "printed_no": "0",
+    "check": null
+   },
+   "5": {
+    "no": "議案79号",
+    "title": "郡上市職員等の旅費に関する条例の一部を改正する条例について",
+    "date": "12月23日",
+    "result_orig": "原案可決",
+    "printed_yes": "17",
+    "printed_no": "0",
+    "check": null
+   },
+   "6": {
+    "no": "議案80号",
+    "title": "郡上市公の施設の設置及び管理に関する条例の一部を改正する条例について",
+    "date": "12月23日",
+    "result_orig": "原案可決",
+    "printed_yes": "17",
+    "printed_no": "0",
+    "check": null
+   },
+   "7": {
+    "no": "議案81号",
+    "title": "岐阜県市町村職員退職手当組合を組織する地方公共団体の数の減少及び岐阜県市町村職員退職手当組合規約の変更に関する協議について",
+    "date": "12月2日",
+    "result_orig": "原案可決",
+    "printed_yes": "17",
+    "printed_no": "0",
+    "check": null
+   },
+   "8": {
+    "no": "議案82号",
+    "title": "令和元年度郡上市一般会計補正予算(第4号)について",
+    "date": "12月3日",
+    "result_orig": "原案可決",
+    "printed_yes": "17",
+    "printed_no": "0",
+    "check": null
+   },
+   "9": {
+    "no": "議案83号",
+    "title": "令和元年度郡上市国民健康保険特別会計補正予算(第2号)について",
+    "date": "12月3日",
+    "result_orig": "原案可決",
+    "printed_yes": "17",
+    "printed_no": "0",
+    "check": null
+   },
+   "10": {
+    "no": "議案84号",
+    "title": "令和元年度郡上市下水道事業特別会計補正予算(第2号)について",
+    "date": "12月3日",
+    "result_orig": "原案可決",
+    "printed_yes": "17",
+    "printed_no": "0",
+    "check": null
+   },
+   "11": {
+    "no": "議案85号",
+    "title": "令和元年度郡上市介護保険特別会計補正予算(第3号)について",
+    "date": "12月3日",
+    "result_orig": "原案可決",
+    "printed_yes": "17",
+    "printed_no": "0",
+    "check": null
+   },
+   "12": {
+    "no": "議案86号",
+    "title": "令和元年度郡上市介護サービス事業特別会計補正予算(第1号)について",
+    "date": "12月3日",
+    "result_orig": "原案可決",
+    "printed_yes": "17",
+    "printed_no": "0",
+    "check": null
+   },
+   "13": {
+    "no": "議案87号",
+    "title": "令和元年度郡上市水道事業会計補正予算(第1号)について",
+    "date": "12月3日",
+    "result_orig": "原案可決",
+    "printed_yes": "17",
+    "printed_no": "0",
+    "check": null
+   },
+   "14": {
+    "no": "議案88号",
+    "title": "令和元年度郡上市病院事業会計補正予算(第1号)について",
+    "date": "12月3日",
+    "result_orig": "原案可決",
+    "printed_yes": "17",
+    "printed_no": "0",
+    "check": null
+   },
+   "15": {
+    "no": "議案89号",
+    "title": "郡上市郡上八幡駅観光案内所の指定管理者の指定について",
+    "date": "12月23日",
+    "result_orig": "原案可決",
+    "printed_yes": "17",
+    "printed_no": "0",
+    "check": null
+   },
+   "16": {
+    "no": "議案90号",
+    "title": "郡上市滞在型コンベンション施設「ホテル積翠園」の指定管理者の指定について",
+    "date": "12月23日",
+    "result_orig": "原案可決",
+    "printed_yes": "17",
+    "printed_no": "0",
+    "check": null
+   },
+   "17": {
+    "no": "議案91号",
+    "title": "日本まん真ん中温泉 子宝の湯の指定管理者の指定について",
+    "date": "12月23日",
+    "result_orig": "原案可決",
+    "printed_yes": "17",
+    "printed_no": "0",
+    "check": null
+   },
+   "18": {
+    "no": "議案92号",
+    "title": "明宝温泉 湯星館及び郡上市明宝食材供給施設の指定管理者の指定について",
+    "date": "12月23日",
+    "result_orig": "原案可決",
+    "printed_yes": "17",
+    "printed_no": "0",
+    "check": null
+   },
+   "19": {
+    "no": "議案93号",
+    "title": "財産の取得について",
+    "date": "12月23日",
+    "result_orig": "原案可決",
+    "printed_yes": "17",
+    "printed_no": "0",
+    "check": null
+   },
+   "20": {
+    "no": "議案94号",
+    "title": "財産の無償譲渡について(八幡町初音地内)",
+    "date": "12月23日",
+    "result_orig": "原案可決",
+    "printed_yes": "17",
+    "printed_no": "0",
+    "check": null
+   },
+   "21": {
+    "no": "議案95号",
+    "title": "財産の無償譲渡について(美並相戸公民館)",
+    "date": "12月23日",
+    "result_orig": "原案可決",
+    "printed_yes": "17",
+    "printed_no": "0",
+    "check": null
+   },
+   "22": {
+    "no": "議案96号",
+    "title": "物品売買契約の締結について(小中学校校務用端末整備事業)",
+    "date": "12月2日",
+    "result_orig": "原案可決",
+    "printed_yes": "17",
+    "printed_no": "0",
+    "check": null
+   },
+   "23": {
+    "no": "議案97号",
+    "title": "市道路線の認定について",
+    "date": "12月23日",
+    "result_orig": "原案可決",
+    "printed_yes": "17",
+    "printed_no": "0",
+    "check": null
+   },
+   "24": {
+    "no": "要望2号",
+    "title": "厚生年金への地方議会議員の加入を求める意見書の採択及び地元国会議員に対する要望活動について(依頼)",
+    "date": "12月23日",
+    "result_orig": "原案不採択",
+    "printed_yes": "17",
+    "printed_no": "0",
+    "check": null
+   },
+   "25": {
+    "no": "議発5号",
+    "title": "軽油引取税の課税免除制度の恒久化を求める意見書について",
+    "date": "12月23日",
+    "result_orig": "原案可決",
+    "printed_yes": "17",
+    "printed_no": "0",
+    "check": null
+   },
+   "26": {
+    "no": "議発6号",
+    "title": "議員派遣について",
+    "date": "12月23日",
+    "result_orig": "原案可決",
+    "printed_yes": "17",
+    "printed_no": "0",
+    "check": null
+   },
+   "27": {
+    "no": "報告16号",
+    "title": "専決処分の報告について",
+    "date": "12月2日",
+    "result_orig": "報告",
+    "printed_yes": null,
+    "printed_no": null,
+    "check": null
+   },
+   "28": {
+    "no": "議報告6号",
+    "title": "諸般の報告について(例月出納検査の結果)",
+    "date": "12月2日",
+    "result_orig": "報告",
+    "printed_yes": null,
+    "printed_no": null,
+    "check": null
+   },
+   "29": {
+    "no": "議報告7号",
+    "title": "諸般の報告について(議員派遣の報告)",
+    "date": "12月23日",
+    "result_orig": "報告",
+    "printed_yes": null,
+    "printed_no": null,
+    "check": null
+   }
+  }
+ }
+}

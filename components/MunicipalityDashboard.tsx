@@ -28,6 +28,9 @@ interface MunicipalityDashboardProps<E = MunicipalityConfig> {
   breadcrumb?: BreadcrumbItem[];
   /** 推移ページへの導線（県庁ページ用。市区町村は系列の有無から自動で決める） */
   trendHref?: string;
+  /** タブ上部に出す導線（議会タブの「議案と議決結果を見る」）。無ければ出さない */
+  extraLinkHref?: string;
+  extraLinkLabel?: string;
 }
 
 function DataPlaceholder({ label }: { label: string }) {
@@ -64,6 +67,8 @@ export function MunicipalityDashboard<E = MunicipalityConfig>({
   identityColor,
   breadcrumb,
   trendHref,
+  extraLinkHref,
+  extraLinkLabel,
 }: MunicipalityDashboardProps<E>) {
   const resolveCards =
     cardsForTabFn ?? (cardsForTab as unknown as (tab: IaTab) => CardDefinition<unknown, E>[]);
@@ -149,7 +154,7 @@ export function MunicipalityDashboard<E = MunicipalityConfig>({
   const standardCards = cards.filter((d) => d.gridSize !== "compact");
 
   return (
-    <main id="main" tabIndex={-1} className={`focus:outline-none min-h-screen bg-[var(--page)] px-3 py-6 sm:px-8 sm:py-10 type-large`}>
+    <main id="main" tabIndex={-1} className={`focus:outline-none min-h-screen bg-[var(--page)] px-3 py-6 sm:px-8 sm:py-10 type-large${identityColor ? " gov-pref" : ""}`}>
       {/* レイアウト（2026-09-14）: スマホ=1列／PC(lg≥1024px)=2列。compact指定のカード（人口/世帯/
           単身高齢のトリオ）のみ別グリッドで3列。実績のある grid-cols-1/2/3 のみ使用（旧実装の
           lg:grid-cols-6 + col-span は生成されず1列化したため撤去）。 */}
@@ -166,19 +171,44 @@ export function MunicipalityDashboard<E = MunicipalityConfig>({
         <p className="mt-3 text-sm font-medium" style={identityStyle}>
           {resolvedDisplayName}
         </p>
-        <h1 className="mt-1 text-2xl font-bold sm:text-3xl" style={identityStyle}>
-          {tabLabel}
-        </h1>
-
-        {tabTrendHref && (
-          <Link
-            href={tabTrendHref}
-            className="mt-3 inline-flex w-fit items-center gap-1 rounded-full border px-3 py-1.5 fs-sub font-medium hover:bg-[var(--identity-soft)]"
-            style={{ color: identity, borderColor: `color-mix(in srgb, ${identity} 30%, transparent)` }}
-          >
-            {t("db-see-tab-trends")}
-          </Link>
-        )}
+        {/* 見出しの横に導線を並べる（2026-11-28 運営者指示）：主＝「議案と議決結果を見る」（地の色に白文字）、
+            従＝「このタブの推移をまとめて見る」（淡い地に色文字）の順。スマホでは縦に並べる。「→」は付けない。
+            議決結果の一覧が無い議会は、押せない形で短い文を出す（理由の文はカードに出す） */}
+        <div className="mt-1 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center sm:gap-x-5">
+          <h1 className="text-2xl font-bold sm:text-3xl" style={identityStyle}>
+            {tabLabel}
+          </h1>
+          {(extraLinkLabel || tabTrendHref) && (
+            <div className="flex flex-col gap-2 sm:flex-row sm:flex-wrap sm:items-center">
+              {extraLinkHref && extraLinkLabel && (
+                <Link
+                  href={extraLinkHref}
+                  className="inline-flex w-full items-center justify-center rounded-full border px-5 py-2 fs-label font-semibold text-white shadow-sm hover:opacity-90 sm:w-fit"
+                  style={{ backgroundColor: identity, borderColor: identity }}
+                >
+                  {extraLinkLabel}
+                </Link>
+              )}
+              {!extraLinkHref && extraLinkLabel && (
+                <span
+                  aria-disabled="true"
+                  className="inline-flex w-full items-center justify-center rounded-full border border-dashed border-[var(--line)] px-5 py-2 fs-label font-medium text-[var(--muted)] sm:w-fit"
+                >
+                  {extraLinkLabel}
+                </span>
+              )}
+              {tabTrendHref && (
+                <Link
+                  href={tabTrendHref}
+                  className="inline-flex w-full items-center justify-center rounded-full border px-5 py-2 fs-label font-semibold hover:opacity-80 sm:w-fit"
+                  style={{ color: identity, backgroundColor: `color-mix(in srgb, ${identity} 10%, white)`, borderColor: `color-mix(in srgb, ${identity} 25%, transparent)` }}
+                >
+                  {t("db-see-tab-trends")}
+                </Link>
+              )}
+            </div>
+          )}
+        </div>
 
         {cards.length === 0 ? (
           <EmptyTabPlaceholder />

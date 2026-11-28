@@ -1,0 +1,4835 @@
+{
+ "area_code": "212202",
+ "council": "下呂市議会",
+ "schema": "giketsu-v0-draft",
+ "granularity": "議案×議決結果のみ（議員別の賛否なし）",
+ "roster_verified": null,
+ "legend_note": "市が公表する「議案詳細と審議結果」（議案番号・件名・付託委員会・審議結果）。審議結果の括弧書き（全会一致・賛成多数）は資料の文言のまま。議員別の賛否・議決日は含まない。",
+ "sessions": [
+  {
+   "label": "令和8年第5回臨時会",
+   "year": 2026,
+   "source": {
+    "file": "000.html",
+    "format": "html-table",
+    "sha256": "7ba385b504750b048cf2074236423b07f362dc08a6aeccb28712e4044410e7c0",
+    "kind": "市公表「議案詳細と審議結果」",
+    "fetched_at": "2026-11-27",
+    "url": "https://www.city.gero.lg.jp/site/gikai/40855.html"
+   },
+   "members": [],
+   "items": [
+    {
+     "no": "承第9号",
+     "title": "専決処分の承認について（令和8年度下呂市一般会計補正予算（第8号）",
+     "date": null,
+     "result_orig": "承認（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第102号",
+     "title": "令和8年度下呂市下呂温泉合掌村事業会計補正予算（第2号）",
+     "date": null,
+     "result_orig": "承認（全会一致）",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和8年第4回定例会",
+   "year": 2026,
+   "source": {
+    "file": "001.html",
+    "format": "html-table",
+    "sha256": "4e991468dae04e21e286bd53f3fb48bd6bd5e19e9602e0fd207e66ada6931974",
+    "kind": "市公表「議案詳細と審議結果」",
+    "fetched_at": "2026-11-27",
+    "url": "https://www.city.gero.lg.jp/site/gikai/40673.html"
+   },
+   "members": [],
+   "items": [
+    {
+     "no": "承第8号",
+     "title": "専決処分の承認について（令和8年度下呂市一般会計補正予算（第4号）",
+     "date": null,
+     "result_orig": "承認（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第76号",
+     "title": "下呂市火葬場基幹的設備改良工事請負契約の締結について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第77号",
+     "title": "令和8年度下呂市一般会計補正予算（第5号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第78号",
+     "title": "下呂市の執務時間を定める条例を廃止する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第79号",
+     "title": "地方自治法の一部改正に伴う関係条例の整理に関する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第80号",
+     "title": "下呂市認可地縁団体の印鑑の登録及び証明に関する条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第81号",
+     "title": "児童福祉法等の一部を改正する内閣府令に伴う関係条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第82号",
+     "title": "下呂市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第83号",
+     "title": "児童福祉・子ども子育て関係の基準府省令の一部改正に伴う関係条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第84号",
+     "title": "下呂市立休日診療所設置条例を廃止する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第85号",
+     "title": "下呂市附属機関設置条例及び下呂市非常勤の特別職職員の報酬及び費用弁償に関する条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第86号",
+     "title": "下呂市体育施設条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第87号",
+     "title": "下呂市分担金徴収条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第88号",
+     "title": "下呂市育英資金条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第89号",
+     "title": "令和8年度下呂市立金山病院事業会計への繰出について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第90号",
+     "title": "令和8年度下呂市一般会計補正予算（第6号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第91号",
+     "title": "令和8年度下呂市国民健康保険事業特別会計（事業勘定）補正予算（第2号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第92号",
+     "title": "令和8年度下呂市後期高齢者医療特別会計補正予算（第1号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第93号",
+     "title": "令和8年度下呂市介護保険特別会計（介護サービス事業勘定）補正予算（第2号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第94号",
+     "title": "令和8年度下呂市介護保険特別会計（保険事業勘定）補正予算（第2号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第95号",
+     "title": "令和8年度下呂市国民健康保険事業特別会計（診療施設勘定）補正予算（第2号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第96号",
+     "title": "令和8年度下呂市下呂財産区特別会計補正予算（第1号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第97号",
+     "title": "令和8年度下呂市学校給食費特別会計補正予算（第1号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第98号",
+     "title": "令和8年度下呂市下呂温泉合掌村事業会計補正予算（第1 号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第99号",
+     "title": "令和8年度下呂市立金山病院事業会計補正予算（第1号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第100号",
+     "title": "下呂大橋・下呂大橋歩道橋長寿命化補修工事請負契約の締結について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第101号",
+     "title": "令和8年度下呂市一般会計補正予算（第7号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和8年第3回定例会",
+   "year": 2026,
+   "source": {
+    "file": "002.html",
+    "format": "html-table",
+    "sha256": "51c8fa1cfa8aa3672d5ea4d7fcbeda71e67e9f692f9bad8dd7d2e52e274b036f",
+    "kind": "市公表「議案詳細と審議結果」",
+    "fetched_at": "2026-11-27",
+    "url": "https://www.city.gero.lg.jp/site/gikai/39161.html"
+   },
+   "members": [],
+   "items": [
+    {
+     "no": "承第7号",
+     "title": "専決処分の承認について（令和8年度下呂市一般会計補正予算（第1号））",
+     "date": null,
+     "result_orig": "承認（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第62号",
+     "title": "財産の取得について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第63号",
+     "title": "下呂市印鑑条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第64号",
+     "title": "下呂市介護保険法に基づく指定地域密着型サービスの事業の人員、設備及び運営に係る 基準に関する条例及び下呂市介護保険法に基づく指定地域密着型介護予防サービスの事業の人員、設備及び運営並びに指定地域密着型介護予防サービスに係る介護予防のための効果的な支援の方法に係る基準に関する条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第65号",
+     "title": "下呂市介護保険条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第66号",
+     "title": "下呂市元気ではつらつ増進施設条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第67号",
+     "title": "下呂市飛騨小坂ふれあいの森条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第68号",
+     "title": "下呂市消防団員等公務災害補償条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第69号",
+     "title": "令和8年度下呂市一般会計補正予算（第2号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第70号",
+     "title": "令和8年度下呂市国民健康保険事業特別会計（事業勘定）補正予算（第1号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第71号",
+     "title": "令和8年度下呂市介護保険特別会計（介護サービス事業勘定）補正予算（第1号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第72号",
+     "title": "令和8年度下呂市国民健康保険事業特別会計（診療施設勘定）補正予算（第1号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第73号",
+     "title": "令和8年度下呂市水道事業会計補正予算（第1号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第74号",
+     "title": "令和8年度下呂市一般会計補正予算（第3号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第75号",
+     "title": "令和8年度下呂市介護保険特別会計（保険事業勘定）補正予算（第1号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和8年第2回臨時会",
+   "year": 2026,
+   "source": {
+    "file": "003.html",
+    "format": "html-table",
+    "sha256": "edcfdacf23d5da18f91e1c3a70a62edce3dfb3e3dfe1065877e9ca18cd24df49",
+    "kind": "市公表「議案詳細と審議結果」",
+    "fetched_at": "2026-11-27",
+    "url": "https://www.city.gero.lg.jp/site/gikai/38789.html"
+   },
+   "members": [],
+   "items": [
+    {
+     "no": "承第4号",
+     "title": "専決処分の承認について（令和7年度下呂市一般会計補正予算（第18号））",
+     "date": null,
+     "result_orig": "承認（全会一致）",
+     "check": null
+    },
+    {
+     "no": "承第5号",
+     "title": "専決処分の承認について（下呂市税条例の一部を改正する条例）",
+     "date": null,
+     "result_orig": "承認（全会一致）",
+     "check": null
+    },
+    {
+     "no": "承第6号",
+     "title": "専決処分の承認について（下呂市国民健康保険税条例の一部を改正する条例）",
+     "date": null,
+     "result_orig": "承認（全会一致）",
+     "check": null
+    },
+    {
+     "no": "同第4号",
+     "title": "下呂市監査委員の選任について",
+     "date": null,
+     "result_orig": "同意（全会一致）",
+     "check": null
+    },
+    {
+     "no": "同第5号",
+     "title": "下呂市教育委員会委員の任命について",
+     "date": null,
+     "result_orig": "同意（全会一致）",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和8年第1回定例会",
+   "year": 2026,
+   "source": {
+    "file": "004.html",
+    "format": "html-table",
+    "sha256": "a1ce6ef7e0e6dd3fceff149cbdcc00a4f340c0993c06bace4539f08a82ff2780",
+    "kind": "市公表「議案詳細と審議結果」",
+    "fetched_at": "2026-11-27",
+    "url": "https://www.city.gero.lg.jp/site/gikai/37403.html"
+   },
+   "members": [],
+   "items": [
+    {
+     "no": "承第1号",
+     "title": "専決処分の承認について（令和7年度下呂市一般会計補正予算（第13 号））",
+     "date": null,
+     "result_orig": "承認（全会一致）",
+     "check": null
+    },
+    {
+     "no": "承第2号",
+     "title": "専決処分の承認について（令和7年度下呂市一般会計補正予算（第14 号））",
+     "date": null,
+     "result_orig": "承認（全会一致）",
+     "check": null
+    },
+    {
+     "no": "承第3号",
+     "title": "専決処分の承認について（令和7年度下呂市一般会計補正予算（第15 号））",
+     "date": null,
+     "result_orig": "承認（全会一致）",
+     "check": null
+    },
+    {
+     "no": "諮第1号",
+     "title": "人権擁護委員候補者の推薦について",
+     "date": null,
+     "result_orig": "適任（全会一致）",
+     "check": null
+    },
+    {
+     "no": "諮第2号",
+     "title": "人権擁護委員候補者の推薦について",
+     "date": null,
+     "result_orig": "適任（全会一致）",
+     "check": null
+    },
+    {
+     "no": "同第1号",
+     "title": "下呂市特別名誉市民表彰につき同意を求めることについて",
+     "date": null,
+     "result_orig": "同意（全会一致）",
+     "check": null
+    },
+    {
+     "no": "同第2号",
+     "title": "下呂市特別名誉市民表彰につき同意を求めることについて",
+     "date": null,
+     "result_orig": "同意（全会一致）",
+     "check": null
+    },
+    {
+     "no": "同第3号",
+     "title": "下呂市農業委員会委員の任命について",
+     "date": null,
+     "result_orig": "同意（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第1号",
+     "title": "下呂市職員の給与に関する条例及び下呂市一般職の任期付職員の採用等に関する条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第2号",
+     "title": "下呂市第1号会計年度任用職員の報酬等に関する条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第3号",
+     "title": "下呂市第2号会計年度任用職員の給与に関する条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第4号",
+     "title": "下呂市常勤の特別職職員の給与に関する条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第5号",
+     "title": "下呂市議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第6号",
+     "title": "令和7年度下呂市立金山病院事業会計への繰出について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第7号",
+     "title": "令和7年度下呂市一般会計補正予算（第16 号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第8号",
+     "title": "令和7年度下呂市国民健康保険事業特別会計（事業勘定）補正予算（第5号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第9号",
+     "title": "令和7年度下呂市後期高齢者医療特別会計補正予算（第4号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第10号",
+     "title": "令和7年度下呂市介護保険特別会計（介護サービス事業勘定）補正予算（第4号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第11号",
+     "title": "令和7年度下呂市介護保険特別会計（保険事業勘定）補正予算（第4号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第12号",
+     "title": "令和7年度下呂市国民健康保険事業特別会計（診療施設勘定）補正予算（第6号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第13号",
+     "title": "令和7年度下呂市下呂財産区特別会計補正予算（第2号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第14号",
+     "title": "令和7年度下呂市学校給食費特別会計補正予算（第3号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第15号",
+     "title": "令和7年度下呂市水道事業会計補正予算（第3号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第16号",
+     "title": "令和7年度下呂市下水道事業会計補正予算（第3号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第17号",
+     "title": "令和7年度下呂市下呂温泉合掌村事業会計補正予算（第3号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第18号",
+     "title": "令和7年度下呂市立金山病院事業会計補正予算（第4号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第19号",
+     "title": "財産の取得について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第20号",
+     "title": "下呂市過疎地域持続的発展計画の策定について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第21号",
+     "title": "下呂市職員定数条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第22号",
+     "title": "下呂市職員の特殊勤務手当に関する条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第23号",
+     "title": "下呂市条件付採用期間中の職員の分限に関する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第24号",
+     "title": "下呂市職員の給与に関する条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第25号",
+     "title": "下呂市国民健康保険税条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第26号",
+     "title": "下呂市一般住宅の設置等に関する条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第27号",
+     "title": "下呂市基金条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第28号",
+     "title": "下呂市まち・ひと・しごと情報交流施設条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第29号",
+     "title": "下呂市公民館条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第30号",
+     "title": "下呂市国民健康保険診療所設置条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第31号",
+     "title": "下呂市国民健康保険病院事業の設置に関する条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第32号",
+     "title": "下呂市国民健康保険条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第33号",
+     "title": "下呂市介護保険条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第34号",
+     "title": "下呂市障がい者支援施設設置条例を廃止する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第35号",
+     "title": "下呂市子育て・保育ステーション条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第36号",
+     "title": "下呂市乳児等通園支援事業の設備及び運営に関する基準を定める条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第37号",
+     "title": "下呂市乳児等通園支援事業の利用者負担額に関する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第38号",
+     "title": "下呂市放課後児童クラブ条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第39号",
+     "title": "下呂市放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第40号",
+     "title": "下呂市児童福祉金支給条例を廃止する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第41号",
+     "title": "下呂市観光交流センター条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第42号",
+     "title": "下呂市火葬場・斎場条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第43号",
+     "title": "下呂市消防団員等公務災害補償条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第44号",
+     "title": "下呂市奨学資金貸与条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第45号",
+     "title": "下呂市下水道条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第46号",
+     "title": "令和8年度下呂市水道事業会計への繰出について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第47号",
+     "title": "令和8年度下呂市下水道事業会計への繰出について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第48号",
+     "title": "令和8年度下呂市立金山病院事業会計への繰出について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第49号",
+     "title": "令和8年度下呂市一般会計予算",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第50号",
+     "title": "令和8年度下呂市国民健康保険事業特別会計（事業勘定）予算",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第51号",
+     "title": "令和8年度下呂市後期高齢者医療特別会計予算",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第52号",
+     "title": "令和8年度下呂市介護保険特別会計（介護サービス事業勘定）予算",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第53号",
+     "title": "令和8年度下呂市介護保険特別会計（保険事業勘定）予算",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第54号",
+     "title": "令和8年度下呂市国民健康保険事業特別会計（診療施設勘定）予算",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第55号",
+     "title": "令和8年度下呂市下呂財産区特別会計予算",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第56号",
+     "title": "令和8年度下呂市学校給食費特別会計予算",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第57号",
+     "title": "令和8年度下呂市水道事業会計予算",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第58号",
+     "title": "令和8年度下呂市下水道事業会計予算",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第59号",
+     "title": "令和8年度下呂市下呂温泉合掌村事業会計予算",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第60号",
+     "title": "令和8年度下呂市立金山病院事業会計予算",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第61号",
+     "title": "令和7年度下呂市一般会計補正予算（第17号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "委員会提出議案第1号",
+     "title": "下呂市議会委員会条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "委員会提出議案第2号",
+     "title": "下呂市議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "委員会提出議案第3号",
+     "title": "下呂市議会基本条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "委員会提出議案第4号",
+     "title": "下呂市議会会議規則の一部を改正する規則について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和7年第6回定例会",
+   "year": 2025,
+   "source": {
+    "file": "005.html",
+    "format": "html-table",
+    "sha256": "a4cf60977f1e5168e27dbb7ef857ef05d3330d858ec6e4725df6da437099870f",
+    "kind": "市公表「議案詳細と審議結果」",
+    "fetched_at": "2026-11-27",
+    "url": "https://www.city.gero.lg.jp/site/gikai/35997.html"
+   },
+   "members": [],
+   "items": [
+    {
+     "no": "承第7号",
+     "title": "専決処分の承認について（下呂市非常勤の特別職職員の報酬及び費用弁償に関する条例の一部を改正する条例)",
+     "date": null,
+     "result_orig": "承認（全会一致）",
+     "check": null
+    },
+    {
+     "no": "承第8号",
+     "title": "専決処分の承認について（令和7年度下呂市一般会計補正予算（第9号）)",
+     "date": null,
+     "result_orig": "承認（全会一致）",
+     "check": null
+    },
+    {
+     "no": "同第20号",
+     "title": "下呂市功労者表彰につき同意を求めることについて",
+     "date": null,
+     "result_orig": "同意（全会一致）",
+     "check": null
+    },
+    {
+     "no": "同第21号",
+     "title": "下呂市功労者表彰につき同意を求めることについて",
+     "date": null,
+     "result_orig": "同意（全会一致）",
+     "check": null
+    },
+    {
+     "no": "同第22号",
+     "title": "下呂市功労者表彰につき同意を求めることについて",
+     "date": null,
+     "result_orig": "同意（全会一致）",
+     "check": null
+    },
+    {
+     "no": "同第23号",
+     "title": "下呂市功労者表彰につき同意を求めることについて",
+     "date": null,
+     "result_orig": "同意（全会一致）",
+     "check": null
+    },
+    {
+     "no": "同第24号",
+     "title": "下呂市功労者表彰につき同意を求めることについて",
+     "date": null,
+     "result_orig": "同意（全会一致）",
+     "check": null
+    },
+    {
+     "no": "同第25号",
+     "title": "下呂市功労者表彰につき同意を求めることについて",
+     "date": null,
+     "result_orig": "同意（全会一致）",
+     "check": null
+    },
+    {
+     "no": "同第26号",
+     "title": "下呂市功労者表彰につき同意を求めることについて",
+     "date": null,
+     "result_orig": "同意（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第98号",
+     "title": "令和7年度下呂市一般会計補正予算（第10号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第99号",
+     "title": "令和7年度下呂市国民健康保険事業特別会計（事業勘定）補正予算（第4号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第100号",
+     "title": "令和7年度下呂市介護保険特別会計（介護サービス事業勘定）補正予算（第2号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第101号",
+     "title": "令和7年度下呂市介護保険特別会計（保険事業勘定）補正予算（第2号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第102号",
+     "title": "令和7年度下呂市国民健康保険事業特別会計（診療施設勘定）補正予算（第4号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第103号",
+     "title": "令和7年度下呂市学校給食費特別会計補正予算（第2号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第104号",
+     "title": "令和7年度下呂市下呂温泉合掌村事業会計補正予算（第1号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第105号",
+     "title": "市道の路線認定について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第106号",
+     "title": "市道の路線変更について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第107号",
+     "title": "下呂市下呂上ヶ平サンビレッジの指定管理者の指定について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第108号",
+     "title": "下呂市金山リバーサイドスポーツセンター等の指定管理者の指定について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第109号",
+     "title": "下呂市濁河温泉市営露天風呂の指定管理者の指定について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第110号",
+     "title": "下呂市道の駅馬瀬美輝の里の指定管理者の指定について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第111号",
+     "title": "下呂市デイサービスセンターの指定管理者の指定について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第112号",
+     "title": "下呂市老人福祉施設の指定管理者の指定について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第113号",
+     "title": "下呂市フィッシングセンター水辺の館の指定管理者の指定について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第114号",
+     "title": "岐阜県市町村会館組合規約の変更に関する協議について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第115号",
+     "title": "岐阜県市町村会館組合の解散及び財産処分並びに事務の承継等に関する協議について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第116号",
+     "title": "岐阜県市町村職員退職手当組合を組織する地方公共団体の数の減少及び岐阜県市町村職員退職手当組合規約の変更に関する協議について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第117号",
+     "title": "下呂市公告式条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第118号",
+     "title": "下呂市行政組織条例等の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第119号",
+     "title": "下呂市表彰条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第120号",
+     "title": "下呂市御嶽山五の池小屋条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第121号",
+     "title": "児童福祉法等の一部改正に伴う内閣府令の改正に伴う関係条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第122号",
+     "title": "下呂市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第123号",
+     "title": "下呂市観光交流センター条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第124号",
+     "title": "下呂市下呂温泉合掌村条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第125号",
+     "title": "下呂市水道事業給水条例及び下呂市下水道条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第126号",
+     "title": "下呂市消防団員の定員、任免、給与、服務等に関する条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第127号",
+     "title": "下呂市消防本部及び消防署の設置等に関する条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第128号",
+     "title": "下呂市火災予防条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第129号",
+     "title": "令和7年度下呂市水道事業会計への繰出について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第130号",
+     "title": "令和7年度下呂市一般会計補正予算（第11号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第131号",
+     "title": "令和7年度下呂市後期高齢者医療特別会計補正予算（第3号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第132号",
+     "title": "令和7年度下呂市介護保険特別会計（介護サービス事業勘定）補正予算（第3号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第133号",
+     "title": "令和7年度下呂市介護保険特別会計（保険事業勘定）補正予算（第3号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第134号",
+     "title": "令和7年度下呂市国民健康保険事業特別会計（診療施設勘定）補正予算（第5号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第135号",
+     "title": "令和7年度下呂市水道事業会計補正予算（第2号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第136号",
+     "title": "令和7年度下呂市下水道事業会計補正予算（第2号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第137号",
+     "title": "令和7年度下呂市下呂温泉合掌村事業会計補正予算（第2号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第138号",
+     "title": "令和7年度下呂市下水道事業会計補正予算（第2号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第139号",
+     "title": "令和7年度下呂市一般会計補正予算（第12号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第140号",
+     "title": "令和7年度下呂市立金山病院事業会計補正予算（第3号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "委員会提出議案第3号",
+     "title": "外国人観光客のレンタカー利用に関する意見書",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和7年第5回定例会",
+   "year": 2025,
+   "source": {
+    "file": "006.html",
+    "format": "html-table",
+    "sha256": "9f1acfb2f60b6a616d3cc244e44bd0a353d7bfdb66cc4ed083f9eccc43168fdd",
+    "kind": "市公表「議案詳細と審議結果」",
+    "fetched_at": "2026-11-27",
+    "url": "https://www.city.gero.lg.jp/site/gikai/34972.html"
+   },
+   "members": [],
+   "items": [
+    {
+     "no": "承第5号",
+     "title": "専決処分の承認について（下呂市国民健康保険税条例の一部を改正する条例)",
+     "date": null,
+     "result_orig": "承認（全会一致）",
+     "check": null
+    },
+    {
+     "no": "承第5号",
+     "title": "専決処分の承認について（令和7年度下呂市一般会計補正予算（第5号））",
+     "date": null,
+     "result_orig": "承認（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第77号",
+     "title": "財産の取得について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第78号",
+     "title": "坂本線2災害復旧工事請負契約の変更契約の締結について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第79号",
+     "title": "令和7年度下呂市一般会計補正予算（第6号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第80号",
+     "title": "令和7年度下呂市国民健康保険事業特別会計（診療施設勘定）補正予算（第2号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第81号",
+     "title": "下呂市行政手続における特定の個人を識別するための番号の利用等に関する法律に基づく個人番号の利用および特定個人情報の提供に関する条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第82号",
+     "title": "下呂市職員の育児休業等に関する条例および下呂市職員の勤務時間、休暇等に関する条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第83号",
+     "title": "下呂市基金条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第84号",
+     "title": "下呂市火入れに関する条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第85号",
+     "title": "下呂市消防団員等公務災害補償条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第86号",
+     "title": "令和7年度下呂市一般会計補正予算（第7号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第87号",
+     "title": "令和7年度下呂市国民健康保険事業特別会計（事業勘定）補正予算（第3号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第88号",
+     "title": "令和7年度下呂市後期高齢者医療特別会計補正予算（第2号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第89号",
+     "title": "令和7年度下呂市介護保険特別会計（介護サービス事業勘定）補正予算（第1号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第90号",
+     "title": "令和7年度下呂市介護保険特別会計（保険事業勘定）補正予算（第1号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第91号",
+     "title": "令和7年度下呂市国民健康保険事業特別会計（診療施設勘定）補正予算（第3号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第92号",
+     "title": "令和7年度下呂市下呂財産区特別会計補正予算（第1号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第93号",
+     "title": "令和7年度下呂市学校給食費特別会計補正予算（第1号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第94号",
+     "title": "令和7年度下呂市水道事業会計補正予算（第1号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第95号",
+     "title": "令和7年度下呂市立金山病院事業会計補正予算（第1号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第96号",
+     "title": "訴えの提起について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第97号",
+     "title": "令和7年度下呂市一般会計補正予算（第7号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和7年第4回定例会",
+   "year": 2025,
+   "source": {
+    "file": "007.html",
+    "format": "html-table",
+    "sha256": "4b9c5e8c648c3d379afaa8764b5daab8cfc904d11b1c3ac3326c379910ec1ccc",
+    "kind": "市公表「議案詳細と審議結果」",
+    "fetched_at": "2026-11-27",
+    "url": "https://www.city.gero.lg.jp/site/gikai/33775.html"
+   },
+   "members": [],
+   "items": [
+    {
+     "no": "承第4号",
+     "title": "専決処分の承認について（令和7年度下呂市一般会計補正予算（第2号）)",
+     "date": null,
+     "result_orig": "承認（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第61号",
+     "title": "財産の取得について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第62号",
+     "title": "令和7年度下呂市国民健康保険事業特別会計（事業勘定）補正予算（第1号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第63号",
+     "title": "下呂市過疎地域持続的発展計画の変更について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第64号",
+     "title": "小坂町湯屋大洞辺地に係る公共的施設の総合整備計画の策定について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第65号",
+     "title": "下呂上原辺地に係る公共的施設の総合整備計画の策定について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第66号",
+     "title": "金山町北部辺地に係る公共的施設の総合整備計画の策定について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第67号",
+     "title": "子ども・子育て支援法施行規則等の一部を改正する内閣府令に伴う関係条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第68号",
+     "title": "令和7年度下呂市一般会計補正予算（第3号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第69号",
+     "title": "令和7年度下呂市国民健康保険事業特別会計（事業勘定）補正予算（第2号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第70号",
+     "title": "令和7年度下呂市後期高齢者医療特別会計補正予算（第1号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第71号",
+     "title": "令和7年度下呂市国民健康保険事業特別会計（診療施設勘定）補正予算（第1号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第72号",
+     "title": "財産の取得について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第73号",
+     "title": "財産の取得について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第74号",
+     "title": "下呂市非常勤の特別職職員の報酬及び費用弁償に関する条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第75号",
+     "title": "令和7年度下呂市一般会計補正予算（第4号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "委員会提出議案第1号",
+     "title": "下呂市議会会議規則の一部を改正する規則について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "委員会提出議案第2号",
+     "title": "下呂市議会の個人情報の保護に関する条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和7年第3回臨時会",
+   "year": 2025,
+   "source": {
+    "file": "008.html",
+    "format": "html-table",
+    "sha256": "2a53b78668766efd3311a10bb6be8029852e335110ba286bc367371f3c7faae7",
+    "kind": "市公表「議案詳細と審議結果」",
+    "fetched_at": "2026-11-27",
+    "url": "https://www.city.gero.lg.jp/site/gikai/33774.html"
+   },
+   "members": [],
+   "items": [
+    {
+     "no": "承第2号",
+     "title": "専決処分の承認について（下呂市税条例及び下呂市宿泊税条例の一部を改正する条例）",
+     "date": null,
+     "result_orig": "承認（全会一致）",
+     "check": null
+    },
+    {
+     "no": "承第3号",
+     "title": "専決処分の承認について（下呂市国民健康保険税条例の一部を改正する条例）",
+     "date": null,
+     "result_orig": "承認（賛成多数）",
+     "check": null
+    },
+    {
+     "no": "同第5号",
+     "title": "下呂市教育委員会委員の任命について",
+     "date": null,
+     "result_orig": "同意（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第60号",
+     "title": "令和7年度下呂市一般会計補正予算（第1号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和7年第2回定例会",
+   "year": 2025,
+   "source": {
+    "file": "009.html",
+    "format": "html-table",
+    "sha256": "a207bd17272589bcb00a42b1c2aeb4db686907bd7ca10ac517e07a23d81d1189",
+    "kind": "市公表「議案詳細と審議結果」",
+    "fetched_at": "2026-11-27",
+    "url": "https://www.city.gero.lg.jp/site/gikai/32363.html"
+   },
+   "members": [],
+   "items": [
+    {
+     "no": "承第1号",
+     "title": "専決処分の承認について（令和6年度下呂市一般会計補正予算（第13号））",
+     "date": null,
+     "result_orig": "承認（全会一致）",
+     "check": null
+    },
+    {
+     "no": "諮第1号",
+     "title": "人権擁護委員候補者の推薦について",
+     "date": null,
+     "result_orig": "適任（全会一致）",
+     "check": null
+    },
+    {
+     "no": "諮第2号",
+     "title": "人権擁護委員候補者の推薦について",
+     "date": null,
+     "result_orig": "適任（全会一致）",
+     "check": null
+    },
+    {
+     "no": "諮第3号",
+     "title": "人権擁護委員候補者の推薦について",
+     "date": null,
+     "result_orig": "適任（全会一致）",
+     "check": null
+    },
+    {
+     "no": "諮第4号",
+     "title": "人権擁護委員候補者の推薦について",
+     "date": null,
+     "result_orig": "適任（全会一致）",
+     "check": null
+    },
+    {
+     "no": "諮第5号",
+     "title": "人権擁護委員候補者の推薦について",
+     "date": null,
+     "result_orig": "適任（全会一致）",
+     "check": null
+    },
+    {
+     "no": "同第1号",
+     "title": "下呂市固定資産評価審査委員会委員の選任について",
+     "date": null,
+     "result_orig": "同意（全会一致）",
+     "check": null
+    },
+    {
+     "no": "同第2号",
+     "title": "下呂市固定資産評価審査委員会委員の選任について",
+     "date": null,
+     "result_orig": "同意（全会一致）",
+     "check": null
+    },
+    {
+     "no": "同第3号",
+     "title": "下呂市固定資産評価審査委員会委員の選任について",
+     "date": null,
+     "result_orig": "同意（全会一致）",
+     "check": null
+    },
+    {
+     "no": "同第4号",
+     "title": "下呂市教育委員会教育長の任命について",
+     "date": null,
+     "result_orig": "同意（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第5号",
+     "title": "下呂市職員の給与に関する条例及び下呂市一般職の任期付職員の採用等に関する条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第6号",
+     "title": "下呂市常勤の特別職職員の給与に関する条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第7号",
+     "title": "下呂市議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第8号",
+     "title": "下呂市奨学資金貸与条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第9号",
+     "title": "下呂市基金条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第10号",
+     "title": "令和6年度下呂市立金山病院事業会計への繰出について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第11号",
+     "title": "令和6年度下呂市一般会計補正予算（第14号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第12号",
+     "title": "令和6年度下呂市国民健康保険事業特別会計（事業勘定）補正予算（第5号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第13号",
+     "title": "令和6年度下呂市後期高齢者医療特別会計補正予算（第2号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第14号",
+     "title": "令和6年度下呂市介護保険特別会計（介護サービス事業勘定）補正予算（第4号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第15号",
+     "title": "令和6年度下呂市介護保険特別会計（保険事業勘定）補正予算（第4号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第16号",
+     "title": "令和6年度下呂市国民健康保険事業特別会計（診療施設勘定）補正予算（第5号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第17号",
+     "title": "令和6年度下呂市下呂財産区特別会計補正予算（第2号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第18号",
+     "title": "令和6年度下呂市学校給食費特別会計補正予算（第3号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第19号",
+     "title": "令和6年度下呂市水道事業会計補正予算（第4号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第20号",
+     "title": "令和6年度下呂市下水道事業会計補正予算（第3号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第21号",
+     "title": "令和6年度下呂市下呂温泉合掌村事業会計補正予算（第4号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第22号",
+     "title": "令和6年度下呂市立金山病院事業会計補正予算（第2号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第23号",
+     "title": "財産の譲与について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第24号",
+     "title": "下呂市行政組織条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第25号",
+     "title": "下呂市職員定数条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第26号",
+     "title": "下呂市職員の給与に関する条例及び下呂市一般職の任期付職員の採用等に関する条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第27号",
+     "title": "下呂市第1号会計年度任用職員の報酬等に関する条例及び下呂市第2号会計年度任用職員の給与に関する条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第28号",
+     "title": "下呂市職員の特殊勤務手当に関する条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第29号",
+     "title": "下呂市職員の勤務時間、休暇等に関する条例及び下呂市職員の育児休業等に関する条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第30号",
+     "title": "下呂市職員の配偶者同行休業に関する条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第31号",
+     "title": "下呂市国民健康保険税条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第32号",
+     "title": "下呂市市営住宅条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第33号",
+     "title": "下呂市特定公共賃貸住宅条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第34号",
+     "title": "下呂市地域優良賃貸住宅条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第35号",
+     "title": "下呂市介護保険法に基づき地域包括支援センターの設置者が遵守すべき基準に関する条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第36号",
+     "title": "下呂市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第37号",
+     "title": "下呂市企業立地促進及び企業支援に関する条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第38号",
+     "title": "下呂市下水道条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第39号",
+     "title": "下呂市水道事業に係る布設工事監督者及び水道技術管理者に関する条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第40号",
+     "title": "下呂市消防団員等公務災害補償条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第41号",
+     "title": "令和7年度下呂市水道事業会計への繰出について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第42号",
+     "title": "令和7年度下呂市下水道事業会計への繰出について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第43号",
+     "title": "令和7年度下呂市立金山病院事業会計への繰出について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第44号",
+     "title": "令和7年度下呂市一般会計予算",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第45号",
+     "title": "令和7年度下呂市国民健康保険事業特別会計（事業勘定）予算",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第46号",
+     "title": "令和7年度下呂市後期高齢者医療特別会計予算",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第47号",
+     "title": "令和7年度下呂市介護保険特別会計（介護サービス事業勘定）予算",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第48号",
+     "title": "令和7年度下呂市介護保険特別会計（保険事業勘定）予算",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第49号",
+     "title": "令和7年度下呂市国民健康保険事業特別会計（診療施設勘定）予算",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第50号",
+     "title": "令和7年度下呂市下呂財産区特別会計予算",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第51号",
+     "title": "令和7年度下呂市学校給食費特別会計予算",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第52号",
+     "title": "令和7年度下呂市水道事業会計予算",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第53号",
+     "title": "令和7年度下呂市下水道事業会計予算",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第54号",
+     "title": "令和7年度下呂市下呂温泉合掌村事業会計予算",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第55号",
+     "title": "令和7年度下呂市立金山病院事業会計予算",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第56号",
+     "title": "財産の取得について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第57号",
+     "title": "下呂市長等の給与の特例に関する条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第58号",
+     "title": "令和6年度下呂市一般会計補正予算（第15号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第59号",
+     "title": "令和7年度下呂市下水道事業会計補正予算（第1号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "発第1号",
+     "title": "刑事訴訟法の再審規定の改正を求める意見書について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和7年第1回臨時会",
+   "year": 2025,
+   "source": {
+    "file": "010.html",
+    "format": "html-table",
+    "sha256": "6c0612e27c0a075e8381e63a486d6d188bffa99bca9e9d6ece3efc749bec29fe",
+    "kind": "市公表「議案詳細と審議結果」",
+    "fetched_at": "2026-11-27",
+    "url": "https://www.city.gero.lg.jp/site/gikai/32457.html"
+   },
+   "members": [],
+   "items": [
+    {
+     "no": "議第1号",
+     "title": "坂本線2災害復旧工事請負契約の変更契約の締結について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第2号",
+     "title": "令和6年度下呂市一般会計補正予算（第12号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第3号",
+     "title": "令和6年度下呂市学校給食費特別会計補正予算（第2号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第4号",
+     "title": "令和6年度下呂市水道事業会計補正予算（第3号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和6年第6回定例会",
+   "year": 2024,
+   "source": {
+    "file": "011.html",
+    "format": "html-table",
+    "sha256": "4c0ffcde56adc9465f35b18c5679acce6d73cacb72883a37f7dcacd329256f87",
+    "kind": "市公表「議案詳細と審議結果」",
+    "fetched_at": "2026-11-27",
+    "url": "https://www.city.gero.lg.jp/site/gikai/31150.html"
+   },
+   "members": [],
+   "items": [
+    {
+     "no": "承第6号",
+     "title": "専決処分の承認について（令和6年度下呂市一般会計補正予算（第8号）)",
+     "date": null,
+     "result_orig": "承認（全会一致）",
+     "check": null
+    },
+    {
+     "no": "同第12号",
+     "title": "下呂市功労者表彰につき同意を求めることについて",
+     "date": null,
+     "result_orig": "同意（全会一致）",
+     "check": null
+    },
+    {
+     "no": "同第13号",
+     "title": "下呂市功労者表彰につき同意を求めることについて",
+     "date": null,
+     "result_orig": "同意（全会一致）",
+     "check": null
+    },
+    {
+     "no": "同第14号",
+     "title": "下呂市功労者表彰につき同意を求めることについて",
+     "date": null,
+     "result_orig": "同意（全会一致）",
+     "check": null
+    },
+    {
+     "no": "同第15号",
+     "title": "下呂市功労者表彰につき同意を求めることについて",
+     "date": null,
+     "result_orig": "同意（全会一致）",
+     "check": null
+    },
+    {
+     "no": "同第16号",
+     "title": "下呂市功労者表彰につき同意を求めることについて",
+     "date": null,
+     "result_orig": "同意（全会一致）",
+     "check": null
+    },
+    {
+     "no": "同第17号",
+     "title": "下呂市功労者表彰につき同意を求めることについて",
+     "date": null,
+     "result_orig": "同意（全会一致）",
+     "check": null
+    },
+    {
+     "no": "同第18号",
+     "title": "下呂市功労者表彰につき同意を求めることについて",
+     "date": null,
+     "result_orig": "同意（全会一致）",
+     "check": null
+    },
+    {
+     "no": "同第19号",
+     "title": "下呂市功労者表彰につき同意を求めることについて",
+     "date": null,
+     "result_orig": "同意（全会一致）",
+     "check": null
+    },
+    {
+     "no": "同第20号",
+     "title": "下呂市功労者表彰につき同意を求めることについて",
+     "date": null,
+     "result_orig": "同意（全会一致）",
+     "check": null
+    },
+    {
+     "no": "同第21号",
+     "title": "下呂市功労者表彰につき同意を求めることについて",
+     "date": null,
+     "result_orig": "同意（全会一致）",
+     "check": null
+    },
+    {
+     "no": "同第22号",
+     "title": "下呂市功労者表彰につき同意を求めることについて",
+     "date": null,
+     "result_orig": "同意（全会一致）",
+     "check": null
+    },
+    {
+     "no": "同第23号",
+     "title": "下呂市功労者表彰につき同意を求めることについて",
+     "date": null,
+     "result_orig": "同意（全会一致）",
+     "check": null
+    },
+    {
+     "no": "同第24号",
+     "title": "下呂市功労者表彰につき同意を求めることについて",
+     "date": null,
+     "result_orig": "同意（全会一致）",
+     "check": null
+    },
+    {
+     "no": "同第25号",
+     "title": "下呂市功労者表彰につき同意を求めることについて",
+     "date": null,
+     "result_orig": "同意（全会一致）",
+     "check": null
+    },
+    {
+     "no": "同第26号",
+     "title": "下呂市功労者表彰につき同意を求めることについて",
+     "date": null,
+     "result_orig": "同意（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第92号",
+     "title": "財産の取得について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第93号",
+     "title": "令和6年度下呂市一般会計補正予算（第9号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第94号",
+     "title": "令和6年度下呂市国民健康保険事業特別会計（事業勘定）補正予算（第3号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第95号",
+     "title": "令和6年度下呂市介護保険特別会計（介護サービス事業勘定）補正予算（第2号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第96号",
+     "title": "令和6年度下呂市介護保険特別会計（保険事業勘定）補正予算（第2号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第97号",
+     "title": "令和6年度下呂市国民健康保険事業特別会計（診療施設勘定）補正予算（第3号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第98号",
+     "title": "令和6年度下呂市下呂温泉合掌村事業会計補正予算（第2号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第99号",
+     "title": "下呂市第三次総合計画基本構想の策定について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第100号",
+     "title": "下呂市過疎地域持続的発展計画の変更について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第101号",
+     "title": "財産の譲与について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第102号",
+     "title": "下呂市まち・ひと・しごと情報交流施設の指定管理者の指定について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第103号",
+     "title": "下呂市道の駅南飛騨小坂はなももの指定管理者の指定について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第104号",
+     "title": "下呂市飛騨小坂ふれあいの森の指定管理者の指定について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第105号",
+     "title": "下呂市飛騨川温泉しみずの湯の指定管理者の指定について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第106号",
+     "title": "字の区域の変更について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第107号",
+     "title": "下呂市税条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第108号",
+     "title": "下呂市宿泊税条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第109号",
+     "title": "下呂市市営住宅条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第110号",
+     "title": "下呂市基金条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第111号",
+     "title": "下呂市飛騨小坂ふれあいの森条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第112号",
+     "title": "下呂市印鑑条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第113号",
+     "title": "電子情報処理による戸籍事務の委託に関する協議について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第114号",
+     "title": "下呂市屋外広告物条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第115号",
+     "title": "下呂市市営駐車場条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第116号",
+     "title": "下呂市中小企業・小規模企業振興基本条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第117号",
+     "title": "令和6年度下呂市一般会計補正予算（第10号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第118号",
+     "title": "令和6年度下呂市国民健康保険事業特別会計（事業勘定）補正予算（第4号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第119号",
+     "title": "令和6年度下呂市介護保険特別会計（介護サービス事業勘定）補正予算（第3号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第120号",
+     "title": "令和6年度下呂市介護保険特別会計（保険事業勘定）補正予算（第3号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第121号",
+     "title": "令和6年度下呂市国民健康保険事業特別会計（診療施設勘定）補正予算（第4号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第122号",
+     "title": "令和6年度下呂市水道事業会計補正予算（第2号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第123号",
+     "title": "令和6年度下呂市下水道事業会計補正予算（第2号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第124号",
+     "title": "令和6年度下呂市下呂温泉合掌村事業会計補正予算（第3号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第125号",
+     "title": "財産の譲与について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第126号",
+     "title": "令和6年度下呂市一般会計補正予算（第11号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "発第5号",
+     "title": "議第117号 令和6年度下呂市一般会計補正予算（第10号）に対する附帯決議について",
+     "date": null,
+     "result_orig": "可決（賛成多数）",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和6年第5回定例会",
+   "year": 2024,
+   "source": {
+    "file": "012.html",
+    "format": "html-table",
+    "sha256": "d8b35dcfafa378bc2521a34065a515aaf44a416413b8554bc3e68d210f78f7ff",
+    "kind": "市公表「議案詳細と審議結果」",
+    "fetched_at": "2026-11-27",
+    "url": "https://www.city.gero.lg.jp/site/gikai/29954.html"
+   },
+   "members": [],
+   "items": [
+    {
+     "no": "承第5号",
+     "title": "専決処分の承認について（令和6年度下呂市一般会計補正予算（第5号）)",
+     "date": null,
+     "result_orig": "承認（全会一致）",
+     "check": null
+    },
+    {
+     "no": "諮第4号",
+     "title": "人権擁護委員候補者の推薦について",
+     "date": null,
+     "result_orig": "適任（全会一致）",
+     "check": null
+    },
+    {
+     "no": "同第11号",
+     "title": "下呂市副市長の選任について",
+     "date": null,
+     "result_orig": "同意（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第73号",
+     "title": "刑法等の一部を改正する法律の施行に伴う関係条例の整理に関する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第74号",
+     "title": "下呂市飛騨川温泉しみずの湯条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第75号",
+     "title": "下呂市国民健康保険条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第76号",
+     "title": "令和6年度下呂市一般会計補正予算（第6号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第77号",
+     "title": "令和6年度下呂市国民健康保険事業特別会計（事業勘定）補正予算（第2号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第78号",
+     "title": "令和6年度下呂市後期高齢者医療特別会計補正予算（第1号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第79号",
+     "title": "令和6年度下呂市介護保険特別会計（介護サービス事業勘定）補正予算（第1号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第80号",
+     "title": "令和6年度下呂市介護保険特別会計（保険事業勘定）補正予算（第1号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第81号",
+     "title": "令和6年度下呂市国民健康保険事業特別会計（診療施設勘定）補正予算（第2号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第82号",
+     "title": "令和6年度下呂市下呂財産区特別会計補正予算（第1号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第83号",
+     "title": "令和6年度下呂市学校給食費特別会計補正予算（第1号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第84号",
+     "title": "令和6年度下呂市水道事業会計補正予算（第1号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第85号",
+     "title": "令和6年度下呂市下水道事業会計補正予算（第1号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第86号",
+     "title": "令和6年度下呂市下呂温泉合掌村事業会計補正予算（第1号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第87号",
+     "title": "令和6年度下呂市立金山病院事業会計補正予算（第1号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "認第1号",
+     "title": "令和5年度下呂市一般会計決算の認定について",
+     "date": null,
+     "result_orig": "認定（全会一致）",
+     "check": null
+    },
+    {
+     "no": "認第2号",
+     "title": "令和5年度下呂市国民健康保険事業特別会計（事業勘定）決算の認定について",
+     "date": null,
+     "result_orig": "認定（全会一致）",
+     "check": null
+    },
+    {
+     "no": "認第3号",
+     "title": "令和5年度下呂市後期高齢者医療特別会計決算の認定について",
+     "date": null,
+     "result_orig": "認定（全会一致）",
+     "check": null
+    },
+    {
+     "no": "認第4号",
+     "title": "令和5年度下呂市介護保険特別会計（介護サービス事業勘定）決算の認定について",
+     "date": null,
+     "result_orig": "認定（全会一致）",
+     "check": null
+    },
+    {
+     "no": "認第5号",
+     "title": "令和5年度下呂市介護保険特別会計（保険事業勘定）決算の認定について",
+     "date": null,
+     "result_orig": "認定（全会一致）",
+     "check": null
+    },
+    {
+     "no": "認第6号",
+     "title": "令和5年度下呂市国民健康保険事業特別会計（診療施設勘定）決算の認定について",
+     "date": null,
+     "result_orig": "認定（全会一致）",
+     "check": null
+    },
+    {
+     "no": "認第7号",
+     "title": "令和5年度下呂市下呂財産区特別会計決算の認定について",
+     "date": null,
+     "result_orig": "認定（全会一致）",
+     "check": null
+    },
+    {
+     "no": "認第8号",
+     "title": "令和5年度下呂市学校給食費特別会計決算の認定について",
+     "date": null,
+     "result_orig": "認定（全会一致）",
+     "check": null
+    },
+    {
+     "no": "認第9号",
+     "title": "令和5年度下呂市水道事業会計決算の認定について",
+     "date": null,
+     "result_orig": "認定（全会一致）",
+     "check": null
+    },
+    {
+     "no": "認第10号",
+     "title": "令和5年度下呂市下水道事業会計決算の認定について",
+     "date": null,
+     "result_orig": "認定（全会一致）",
+     "check": null
+    },
+    {
+     "no": "認第11号",
+     "title": "令和5年度下呂市下呂温泉合掌村事業会計決算の認定について",
+     "date": null,
+     "result_orig": "認定（全会一致）",
+     "check": null
+    },
+    {
+     "no": "認第12号",
+     "title": "令和5年度下呂市立金山病院事業会計決算の認定について",
+     "date": null,
+     "result_orig": "認定（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第88号",
+     "title": "損害賠償の額を定めることについて（追認）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第89号",
+     "title": "財産の取得について（追認）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第90号",
+     "title": "下呂市福祉医療費助成条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第91号",
+     "title": "令和6年度下呂市一般会計補正予算（第7号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "委員会提出議案第3号",
+     "title": "下呂市議会委員会条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "委員会提出議案第4号",
+     "title": "下呂市議会会議規則の一部を改正する規則について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和6年第4回定例会",
+   "year": 2024,
+   "source": {
+    "file": "013.html",
+    "format": "html-table",
+    "sha256": "ad9b5150e9a039d7d99aa30da3e983948b36ac2f523cc1f0bd977f667bc69ef6",
+    "kind": "市公表「議案詳細と審議結果」",
+    "fetched_at": "2026-11-27",
+    "url": "https://www.city.gero.lg.jp/site/gikai/28869.html"
+   },
+   "members": [],
+   "items": [
+    {
+     "no": "同第6号",
+     "title": "下呂市公平委員会委員の選任について",
+     "date": null,
+     "result_orig": "同意（全会一致）",
+     "check": null
+    },
+    {
+     "no": "同第7号",
+     "title": "下呂市公平委員会委員の選任について",
+     "date": null,
+     "result_orig": "同意（全会一致）",
+     "check": null
+    },
+    {
+     "no": "同第8号",
+     "title": "下呂市公平委員会委員の選任について",
+     "date": null,
+     "result_orig": "同意（全会一致）",
+     "check": null
+    },
+    {
+     "no": "同第9号",
+     "title": "下呂財産区管理会財産区管理委員の選任について",
+     "date": null,
+     "result_orig": "同意（全会一致）",
+     "check": null
+    },
+    {
+     "no": "同第10号",
+     "title": "下呂市教育委員会委員の任命について",
+     "date": null,
+     "result_orig": "同意（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第58号",
+     "title": "益田橋長寿命化補修工事請負契約の変更契約の締結について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第59号",
+     "title": "令和6年度下呂市一般会計補正予算（第2号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第60号",
+     "title": "財産の譲与について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第61号",
+     "title": "財産の譲与について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第62号",
+     "title": "財産の譲与について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第63号",
+     "title": "岐阜県後期高齢者医療広域連合規約の一部を改正する規約について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第64号",
+     "title": "下呂市防災会議条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第65号",
+     "title": "下呂市市営駐車場条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第66号",
+     "title": "下呂市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第67号",
+     "title": "令和6年度下呂市一般会計補正予算（第3号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第68号",
+     "title": "令和6年度下呂市国民健康保険事業特別会計（事業勘定）補正予算（第1号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第69号",
+     "title": "令和6年度下呂市国民健康保険事業特別会計（診療施設勘定）補正予算（第1号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第70号",
+     "title": "消防救急デジタル無線設備更新工事請負契約の締結について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第71号",
+     "title": "星雲会館（福祉センター）空調設備更新工事（機械設備）請負契約の締結について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第72号",
+     "title": "令和6年度下呂市一般会計補正予算（第4号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "選第6号",
+     "title": "下呂市選挙管理委員の選挙について",
+     "date": null,
+     "result_orig": "4名の当選人が決定",
+     "check": null
+    },
+    {
+     "no": "選第7号",
+     "title": "下呂市選挙管理委員補充員の選挙について",
+     "date": null,
+     "result_orig": "4名の当選人が決定",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和6年第3回臨時会",
+   "year": 2024,
+   "source": {
+    "file": "014.html",
+    "format": "html-table",
+    "sha256": "ba8b57418056d53e044ee8c5d28c7f5cbec30d3b7c82711ef52c152fdb7d531a",
+    "kind": "市公表「議案詳細と審議結果」",
+    "fetched_at": "2026-11-27",
+    "url": "https://www.city.gero.lg.jp/site/gikai/28868.html"
+   },
+   "members": [],
+   "items": [
+    {
+     "no": "承第1号",
+     "title": "専決処分の承認について（下呂市税条例の一部を改正する条例）",
+     "date": null,
+     "result_orig": "承認（全会一致）",
+     "check": null
+    },
+    {
+     "no": "承第2号",
+     "title": "専決処分の承認について（下呂市国民健康保険税条例の一部を改正する条例）",
+     "date": null,
+     "result_orig": "承認（全会一致）",
+     "check": null
+    },
+    {
+     "no": "承第3号",
+     "title": "専決処分の承認について（過疎地域の持続的発展の支援に関する特別措置法の適用に伴う下呂市固定資産税の特例に関する条例の一部を改正する条例）",
+     "date": null,
+     "result_orig": "承認（全会一致）",
+     "check": null
+    },
+    {
+     "no": "承第4号",
+     "title": "専決処分の承認について（令和6年度下呂市一般会計補正予算（第1号））",
+     "date": null,
+     "result_orig": "承認（全会一致）",
+     "check": null
+    },
+    {
+     "no": "同第5号",
+     "title": "下呂市固定資産評価員の選任について",
+     "date": null,
+     "result_orig": "同意（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第57号",
+     "title": "下呂市職員定数条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和6年第2回定例会",
+   "year": 2024,
+   "source": {
+    "file": "015.html",
+    "format": "html-table",
+    "sha256": "3de15226ec230563b9ba74e98fb6f95cc26bc7d5ac08b3a8f1801cf34db714b4",
+    "kind": "市公表「議案詳細と審議結果」",
+    "fetched_at": "2026-11-27",
+    "url": "https://www.city.gero.lg.jp/site/gikai/27370.html"
+   },
+   "members": [],
+   "items": [
+    {
+     "no": "諮第1号",
+     "title": "人権擁護委員候補者の推薦について",
+     "date": null,
+     "result_orig": "適任（全会一致）",
+     "check": null
+    },
+    {
+     "no": "諮第2号",
+     "title": "人権擁護委員候補者の推薦について",
+     "date": null,
+     "result_orig": "適任（全会一致）",
+     "check": null
+    },
+    {
+     "no": "諮第3号",
+     "title": "人権擁護委員候補者の推薦について",
+     "date": null,
+     "result_orig": "適任（全会一致）",
+     "check": null
+    },
+    {
+     "no": "同第1号",
+     "title": "下呂市教育委員会委員の任命について",
+     "date": null,
+     "result_orig": "同意（全会一致）",
+     "check": null
+    },
+    {
+     "no": "同第2号",
+     "title": "下呂市教育委員会委員の任命について",
+     "date": null,
+     "result_orig": "同意（全会一致）",
+     "check": null
+    },
+    {
+     "no": "同第3号",
+     "title": "下呂市監査委員の選任について",
+     "date": null,
+     "result_orig": "同意（全会一致）",
+     "check": null
+    },
+    {
+     "no": "同第4号",
+     "title": "下呂市監査委員の選任について",
+     "date": null,
+     "result_orig": "同意（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第3号",
+     "title": "森8号線道路改良（2－2）工事請負契約の変更契約の締結について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第4号",
+     "title": "新子育て支援施設建設（建築）工事請負契約の変更契約の締結について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第5号",
+     "title": "下呂市複合型子ども・子育て支援拠点施設の指定管理者の指定期間の変更について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第6号",
+     "title": "下呂市複合型子ども・子育て支援拠点施設設置条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第7号",
+     "title": "下呂市職員の特殊勤務手当に関する条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第8号",
+     "title": "下呂市基金条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第9号",
+     "title": "下呂市医師確保奨学資金条例を廃止する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第10号",
+     "title": "令和5年度下呂市下呂温泉合掌村事業会計への繰出について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第11号",
+     "title": "令和5年度下呂市一般会計補正予算（第12号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第12号",
+     "title": "令和5年度下呂市国民健康保険事業特別会計（事業勘定）補正予算（第4号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第13号",
+     "title": "令和5年度下呂市後期高齢者医療特別会計補正予算（第2号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第14号",
+     "title": "令和5年度下呂市介護保険特別会計（介護サービス事業勘定）補正予算（第3号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第15号",
+     "title": "令和5年度下呂市介護保険特別会計（保険事業勘定）補正予算（第4号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第16号",
+     "title": "令和5年度下呂市国民健康保険事業特別会計（診療施設勘定）補正予算（第4号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第17号",
+     "title": "令和5年度下呂市下呂財産区特別会計補正予算（第2号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第18号",
+     "title": "令和5年度下呂市学校給食費特別会計補正予算（第4号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第19号",
+     "title": "令和5年度下呂市水道事業会計補正予算（第6号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第20号",
+     "title": "令和5年度下呂市下水道事業会計補正予算（第4号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第21号",
+     "title": "令和5年度下呂市下呂温泉合掌村事業会計補正予算（第5号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第22号",
+     "title": "令和5年度下呂市立金山病院事業会計補正予算（第4号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第23号",
+     "title": "証明書の交付等に関する事務の委託の廃止について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第24号",
+     "title": "市道の路線変更について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第25号",
+     "title": "下呂市第1号会計年度任用職員の報酬、期末手当及び費用弁償に関する条例及び下呂市第2号会計年度任用職員の給与に関する条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第26号",
+     "title": "下呂市職員の育児休業等に関する条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第27号",
+     "title": "下呂市行政手続における特定の個人を識別するための番号の利用等に関する法律に基づく個人番号の利用及び特定個人情報の提供に関する条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第28号",
+     "title": "下呂市市営住宅条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第29号",
+     "title": "下呂市ゆったり館条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第30号",
+     "title": "下呂市立休日診療所設置条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第31号",
+     "title": "下呂市特定教育・保育施設及び特定地域型保育事業並びに特定子ども・子育て支援施設等の運営に関する基準を定める条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第32号",
+     "title": "地方自治法の一部を改正する法律の施行に伴う関係条例の整理に関する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第33号",
+     "title": "下呂市道路占用料条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第34号",
+     "title": "下呂市水道事業給水条例等の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第35号",
+     "title": "下呂市農業集落排水処理施設等の設置及び管理に関する条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第36号",
+     "title": "下呂市消防団員等公務災害補償条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第37号",
+     "title": "下呂市消防関係手数料条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第38号",
+     "title": "令和6年度下呂市水道事業会計への繰出について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第39号",
+     "title": "令和6年度下呂市下水道事業会計への繰出について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第40号",
+     "title": "令和6年度下呂市一般会計予算",
+     "date": null,
+     "result_orig": "可決（賛成多数）",
+     "check": null
+    },
+    {
+     "no": "議第41号",
+     "title": "令和6年度下呂市国民健康保険事業特別会計（事業勘定）予算",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第42号",
+     "title": "令和6年度下呂市後期高齢者医療特別会計予算",
+     "date": null,
+     "result_orig": "可決（賛成多数）",
+     "check": null
+    },
+    {
+     "no": "議第43号",
+     "title": "令和6年度下呂市介護保険特別会計（介護サービス事業勘定）予算",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第44号",
+     "title": "令和6年度下呂市介護保険特別会計（保険事業勘定）予算",
+     "date": null,
+     "result_orig": "可決（賛成多数）",
+     "check": null
+    },
+    {
+     "no": "議第45号",
+     "title": "令和6年度下呂市国民健康保険事業特別会計（診療施設勘定）予算",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第46号",
+     "title": "令和6年度下呂市下呂財産区特別会計予算",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第47号",
+     "title": "令和6年度下呂市学校給食費特別会計予算",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第48号",
+     "title": "令和6年度下呂市水道事業会計予算",
+     "date": null,
+     "result_orig": "可決（賛成多数）",
+     "check": null
+    },
+    {
+     "no": "議第49号",
+     "title": "令和6年度下呂市下水道事業会計予算",
+     "date": null,
+     "result_orig": "可決（賛成多数）",
+     "check": null
+    },
+    {
+     "no": "議第50号",
+     "title": "令和6年度下呂市下呂温泉合掌村事業会計予算",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第51号",
+     "title": "令和6年度下呂市立金山病院事業会計予算",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第52号",
+     "title": "下呂市飛騨小坂ふれあいの森の指定管理者の指定について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第53号",
+     "title": "下呂市介護保険条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（賛成多数）",
+     "check": null
+    },
+    {
+     "no": "議第54号",
+     "title": "下呂市介護保険法に基づく指定居宅介護支援等の事業の人員及び運営に係る基準に関する条例等の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（賛成多数）",
+     "check": null
+    },
+    {
+     "no": "議第55号",
+     "title": "令和5年度下呂市一般会計補正予算（第13号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第56号",
+     "title": "令和5年度下呂市下呂温泉合掌村事業会計補正予算（第6号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "委員会提案第1号",
+     "title": "下呂市議会委員会条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "委員会提案第2号",
+     "title": "下呂市議会基本条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和6年第1回臨時会",
+   "year": 2024,
+   "source": {
+    "file": "016.html",
+    "format": "html-table",
+    "sha256": "e7bee9f1d3c34cbb3df724aee1e342c89270bb016082fdac67e8ac04b115dbde",
+    "kind": "市公表「議案詳細と審議結果」",
+    "fetched_at": "2026-11-27",
+    "url": "https://www.city.gero.lg.jp/site/gikai/27367.html"
+   },
+   "members": [],
+   "items": [
+    {
+     "no": "議第1号",
+     "title": "下呂市手数料条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（賛成多数）",
+     "check": null
+    },
+    {
+     "no": "議第2号",
+     "title": "令和5年度下呂市一般会計補正予算（第11号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和5年第6回定例会",
+   "year": 2023,
+   "source": {
+    "file": "017.html",
+    "format": "html-table",
+    "sha256": "3ccef561643aa6ae81096e5baf6465701f9c56637437efe86203ee0d049d2be3",
+    "kind": "市公表「議案詳細と審議結果」",
+    "fetched_at": "2026-11-27",
+    "url": "https://www.city.gero.lg.jp/site/gikai/26266.html"
+   },
+   "members": [],
+   "items": [
+    {
+     "no": "同第11号",
+     "title": "下呂市功労者表彰につき同意を求めることについて",
+     "date": null,
+     "result_orig": "同意（全会一致）",
+     "check": null
+    },
+    {
+     "no": "同第12号",
+     "title": "下呂市功労者表彰につき同意を求めることについて",
+     "date": null,
+     "result_orig": "同意（全会一致）",
+     "check": null
+    },
+    {
+     "no": "同第13号",
+     "title": "下呂市功労者表彰につき同意を求めることについて",
+     "date": null,
+     "result_orig": "同意（全会一致）",
+     "check": null
+    },
+    {
+     "no": "同第14号",
+     "title": "下呂市功労者表彰につき同意を求めることについて",
+     "date": null,
+     "result_orig": "同意（全会一致）",
+     "check": null
+    },
+    {
+     "no": "同第15号",
+     "title": "下呂市功労者表彰につき同意を求めることについて",
+     "date": null,
+     "result_orig": "同意（全会一致）",
+     "check": null
+    },
+    {
+     "no": "同第16号",
+     "title": "下呂市功労者表彰につき同意を求めることについて",
+     "date": null,
+     "result_orig": "同意（全会一致）",
+     "check": null
+    },
+    {
+     "no": "同第17号",
+     "title": "下呂市功労者表彰につき同意を求めることについて",
+     "date": null,
+     "result_orig": "同意（全会一致）",
+     "check": null
+    },
+    {
+     "no": "同第18号",
+     "title": "下呂市功労者表彰につき同意を求めることについて",
+     "date": null,
+     "result_orig": "同意（全会一致）",
+     "check": null
+    },
+    {
+     "no": "同第19号",
+     "title": "下呂市功労者表彰につき同意を求めることについて",
+     "date": null,
+     "result_orig": "同意（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第92号",
+     "title": "新子育て支援施設建設（建築）工事請負契約の変更契約の締結について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第93号",
+     "title": "下呂市職員の給与に関する条例及び下呂市一般職の任期付職員の採用等に関する条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第94号",
+     "title": "下呂市常勤の特別職職員の給与に関する条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第95号",
+     "title": "下呂市議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第96号",
+     "title": "令和5年度下呂市一般会計補正予算（第8号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第97号",
+     "title": "令和5年度下呂市国民健康保険事業特別会計（事業勘定）補正予算（第2号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第98号",
+     "title": "令和5年度下呂市介護保険特別会計（介護サービス事業勘定）補正予算（第2号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第99号",
+     "title": "令和5年度下呂市介護保険特別会計（保険事業勘定）補正予算（第2号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第100号",
+     "title": "令和5年度下呂市国民健康保険事業特別会計（診療施設勘定）補正予算（第2号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第101号",
+     "title": "令和5年度下呂市水道事業会計補正予算（第3号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第102号",
+     "title": "令和5年度下呂市下水道事業会計補正予算（第2号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第103号",
+     "title": "令和5年度下呂市下呂温泉合掌村事業会計補正予算（第2号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第104号",
+     "title": "令和5年度下呂市立金山病院事業会計補正予算（第2号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第105号",
+     "title": "財産の譲与について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第106号",
+     "title": "下呂市下呂交流会館の指定管理者の指定について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第107号",
+     "title": "下呂市体育施設等の指定管理者の指定について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第108号",
+     "title": "下呂市御嶽山五の池小屋の指定管理者の指定について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第109号",
+     "title": "下呂市立みなみこども園、下呂市立きたこども園及び下呂市わかあゆ子育て・保育ステーションの指定管理者の指定について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第110号",
+     "title": "下呂市立かなやまこども園の指定管理者の指定について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第111号",
+     "title": "下呂市複合型子ども・子育て支援拠点施設の指定管理者の指定について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第112号",
+     "title": "下呂市観光交流センターの指定管理者の指定について",
+     "date": null,
+     "result_orig": "可決（賛成多数）",
+     "check": null
+    },
+    {
+     "no": "議第113号",
+     "title": "下呂市議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（賛成多数）",
+     "check": null
+    },
+    {
+     "no": "議第114号",
+     "title": "下呂市国民健康保険税条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第115号",
+     "title": "下呂市市営駐車場条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第116号",
+     "title": "下呂市看護師等修学資金貸与条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第117号",
+     "title": "下呂市介護医療院設置管理条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第118号",
+     "title": "下呂市特定教育・保育施設及び特定地域型保育事業並びに特定子ども・子育て支援施設等の運営に関する基準を定める条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第119号",
+     "title": "下呂市湯けむり広場条例を廃止する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第120号",
+     "title": "下呂市ふるさと寄附条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第121号",
+     "title": "下呂市火葬場・斎場条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第122号",
+     "title": "下呂市廃棄物の処理及び清掃に関する条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（賛成多数）",
+     "check": null
+    },
+    {
+     "no": "議第123号",
+     "title": "下呂市水道事業、簡易水道事業及び下水道事業の設置等に関する条例等の一部を改正する等の条例について",
+     "date": null,
+     "result_orig": "可決（賛成多数）",
+     "check": null
+    },
+    {
+     "no": "議第124号",
+     "title": "下呂市消防関係手数料条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第125号",
+     "title": "令和5年度下呂市一般会計補正予算（第9号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第126号",
+     "title": "令和5年度下呂市国民健康保険事業特別会計（事業勘定）補正予算（第3号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第127号",
+     "title": "令和5年度下呂市介護保険特別会計（保険事業勘定）補正予算（第3号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第128号",
+     "title": "令和5年度下呂市国民健康保険事業特別会計（診療施設勘定）補正予算（第3号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第129号",
+     "title": "令和5年度下呂市水道事業会計補正予算（第4号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第130号",
+     "title": "令和5年度下呂市下水道事業会計補正予算（第3号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第131号",
+     "title": "令和5年度下呂市下呂温泉合掌村事業会計補正予算（第3号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第132号",
+     "title": "令和5年度下呂市立金山病院事業会計補正予算（第3号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第133号",
+     "title": "令和5年度下呂市水道事業会計への繰出について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第134号",
+     "title": "令和5年度下呂市一般会計補正予算（第10号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第135号",
+     "title": "令和5年度下呂市学校給食費特別会計補正予算（第3号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第136号",
+     "title": "令和5年度下呂市水道事業会計補正予算（第5号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第137号",
+     "title": "令和5年度下呂市下呂温泉合掌村事業会計補正予算（第4号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和5年第5回定例会",
+   "year": 2023,
+   "source": {
+    "file": "018.html",
+    "format": "html-table",
+    "sha256": "d4ea623167d79dcebf651061051d6a52a73cf4f99a246790efc093034e2c5714",
+    "kind": "市公表「議案詳細と審議結果」",
+    "fetched_at": "2026-11-27",
+    "url": "https://www.city.gero.lg.jp/site/gikai/25267.html"
+   },
+   "members": [],
+   "items": [
+    {
+     "no": "承第4号",
+     "title": "専決処分の承認について（令和5年度下呂市一般会計補正予算（第4号））",
+     "date": null,
+     "result_orig": "承認（全会一致）",
+     "check": null
+    },
+    {
+     "no": "承第5号",
+     "title": "専決処分の承認について（令和5年度下呂市一般会計補正予算（第5号））",
+     "date": null,
+     "result_orig": "承認（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第70号",
+     "title": "財産の譲与について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第71号",
+     "title": "下呂市功労者等表彰条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第72号",
+     "title": "下呂市体育施設条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第73号",
+     "title": "下呂市市営住宅条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第74号",
+     "title": "下呂市一般住宅の設置等に関する条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第75号",
+     "title": "下呂市子ども・子育て会議条例等の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第76号",
+     "title": "下呂市複合型子ども・子育て支援拠点施設設置条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第77号",
+     "title": "下呂市児童館条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第78号",
+     "title": "下呂市火災予防条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第79号",
+     "title": "令和5年度下呂市一般会計補正予算（第6号）",
+     "date": null,
+     "result_orig": "可決（賛成多数）",
+     "check": null
+    },
+    {
+     "no": "議第80号",
+     "title": "令和5年度下呂市国民健康保険事業特別会計（事業勘定）補正予算（第1号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第81号",
+     "title": "令和5年度下呂市後期高齢者医療特別会計補正予算（第1号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第82号",
+     "title": "令和5年度下呂市介護保険特別会計（介護サービス事業勘定）補正予算（第1号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第83号",
+     "title": "令和5年度下呂市介護保険特別会計（保険事業勘定）補正予算（第1号）",
+     "date": null,
+     "result_orig": "可決（賛成多数）",
+     "check": null
+    },
+    {
+     "no": "議第84号",
+     "title": "令和5年度下呂市国民健康保険事業特別会計（診療施設勘定）補正予算（第1号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第85号",
+     "title": "令和5年度下呂市下呂財産区特別会計補正予算（第1号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第86号",
+     "title": "令和5年度下呂市学校給食費特別会計補正予算（第2号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第87号",
+     "title": "令和5年度下呂市水道事業会計補正予算（第2号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第88号",
+     "title": "令和5年度下呂市下水道事業会計補正予算（第1号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第89号",
+     "title": "令和5年度下呂市下呂温泉合掌村事業会計補正予算（第1号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第90号",
+     "title": "令和5年度下呂市立金山病院事業会計補正予算（第1号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "認第1号",
+     "title": "令和4年度下呂市一般会計決算の認定について",
+     "date": null,
+     "result_orig": "認定（賛成多数）",
+     "check": null
+    },
+    {
+     "no": "認第2号",
+     "title": "令和4年度下呂市国民健康保険事業特別会計（事業勘定）決算の認定について",
+     "date": null,
+     "result_orig": "認定（全会一致）",
+     "check": null
+    },
+    {
+     "no": "認第3号",
+     "title": "令和4年度下呂市後期高齢者医療特別会計決算の認定について",
+     "date": null,
+     "result_orig": "認定（賛成多数）",
+     "check": null
+    },
+    {
+     "no": "認第4号",
+     "title": "令和4年度下呂市介護保険特別会計（介護サービス事業勘定）決算の認定について",
+     "date": null,
+     "result_orig": "認定（全会一致）",
+     "check": null
+    },
+    {
+     "no": "認第5号",
+     "title": "令和4年度下呂市介護保険特別会計（保険事業勘定）決算の認定について",
+     "date": null,
+     "result_orig": "認定（賛成多数）",
+     "check": null
+    },
+    {
+     "no": "認第6号",
+     "title": "令和4年度下呂市国民健康保険事業特別会計（診療施設勘定）決算の認定について",
+     "date": null,
+     "result_orig": "認定（全会一致）",
+     "check": null
+    },
+    {
+     "no": "認第7号",
+     "title": "令和4年度下呂市下呂財産区特別会計決算の認定について",
+     "date": null,
+     "result_orig": "認定（全会一致）",
+     "check": null
+    },
+    {
+     "no": "認第8号",
+     "title": "令和4年度下呂市学校給食費特別会計決算の認定について",
+     "date": null,
+     "result_orig": "認定（全会一致）",
+     "check": null
+    },
+    {
+     "no": "認第9号",
+     "title": "令和4年度下呂市水道事業会計決算の認定について",
+     "date": null,
+     "result_orig": "認定（全会一致）",
+     "check": null
+    },
+    {
+     "no": "認第10号",
+     "title": "令和4年度下呂市下水道事業会計決算の認定について",
+     "date": null,
+     "result_orig": "認定（賛成多数）",
+     "check": null
+    },
+    {
+     "no": "認第11号",
+     "title": "令和4年度下呂市下呂温泉合掌村事業会計決算の認定について",
+     "date": null,
+     "result_orig": "認定（全会一致）",
+     "check": null
+    },
+    {
+     "no": "認第12号",
+     "title": "令和4年度下呂市立金山病院事業会計決算の認定について",
+     "date": null,
+     "result_orig": "認定（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第91号",
+     "title": "令和5年度下呂市一般会計補正予算（第7号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和5年第4回定例会",
+   "year": 2023,
+   "source": {
+    "file": "019.html",
+    "format": "html-table",
+    "sha256": "dbaf5fdb4d671648fc22524865ec9f645629947df1dcc43a20a6bd1d8311415f",
+    "kind": "市公表「議案詳細と審議結果」",
+    "fetched_at": "2026-11-27",
+    "url": "https://www.city.gero.lg.jp/site/gikai/24036.html"
+   },
+   "members": [],
+   "items": [
+    {
+     "no": "同第4号",
+     "title": "下呂財産区管理会財産区管理委員の選任について",
+     "date": null,
+     "result_orig": "同意（全会一致）",
+     "check": null
+    },
+    {
+     "no": "同第5号",
+     "title": "下呂財産区管理会財産区管理委員の選任について",
+     "date": null,
+     "result_orig": "同意（全会一致）",
+     "check": null
+    },
+    {
+     "no": "同第6号",
+     "title": "下呂財産区管理会財産区管理委員の選任について",
+     "date": null,
+     "result_orig": "同意（全会一致）",
+     "check": null
+    },
+    {
+     "no": "同第7号",
+     "title": "下呂財産区管理会財産区管理委員の選任について",
+     "date": null,
+     "result_orig": "同意（全会一致）",
+     "check": null
+    },
+    {
+     "no": "同第8号",
+     "title": "下呂財産区管理会財産区管理委員の選任について",
+     "date": null,
+     "result_orig": "同意（全会一致）",
+     "check": null
+    },
+    {
+     "no": "同第9号",
+     "title": "下呂財産区管理会財産区管理委員の選任について",
+     "date": null,
+     "result_orig": "同意（全会一致）",
+     "check": null
+    },
+    {
+     "no": "同第10号",
+     "title": "下呂財産区管理会財産区管理委員の選任について",
+     "date": null,
+     "result_orig": "同意（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第61号",
+     "title": "益田橋長寿命化補修工事請負契約の締結について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第62号",
+     "title": "財産の取得について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第63号",
+     "title": "下呂市印鑑条例及び下呂市手数料条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（賛成多数）",
+     "check": null
+    },
+    {
+     "no": "議第64号",
+     "title": "下呂市分担金徴収条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第65号",
+     "title": "下呂市火災予防条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第66号",
+     "title": "令和5年度下呂市一般会計補正予算（第3号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第67号",
+     "title": "令和5年度下呂市学校給食費特別会計補正予算（第1号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第68号",
+     "title": "令和5年度下呂市水道事業会計補正予算（第1号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第69号",
+     "title": "新子育て支援施設建設（建築）工事請負契約の締結について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "請願第1号",
+     "title": "インボイス制度の実施延期を求める意見書を政府に送付することを求める請願",
+     "date": null,
+     "result_orig": "不採択（賛成少数）",
+     "check": null
+    },
+    {
+     "no": "委員会提出議案第3号",
+     "title": "新型コロナウイルス感染症対策特別委員会の廃止に関する決議について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和5年第3回臨時会",
+   "year": 2023,
+   "source": {
+    "file": "020.html",
+    "format": "html-table",
+    "sha256": "75aacd3b0f1b5071e2b7c587a32839e35e37501796c1adbb25c9e888312e5c26",
+    "kind": "市公表「議案詳細と審議結果」",
+    "fetched_at": "2026-11-27",
+    "url": "https://www.city.gero.lg.jp/site/gikai/24035.html"
+   },
+   "members": [],
+   "items": [
+    {
+     "no": "承第2号",
+     "title": "専決処分の承認について（下呂市国民健康保険税条例の一部を改正する条例）",
+     "date": null,
+     "result_orig": "承認（全会一致）",
+     "check": null
+    },
+    {
+     "no": "承第3号",
+     "title": "専決処分の承認について（下呂市税条例の一部を改正する条例）",
+     "date": null,
+     "result_orig": "承認（全会一致）",
+     "check": null
+    },
+    {
+     "no": "同第3号",
+     "title": "下呂市固定資産評価員の選任について",
+     "date": null,
+     "result_orig": "同意（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第59号",
+     "title": "下呂市家畜診療等手数料条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第60号",
+     "title": "令和5年度下呂市一般会計補正予算（第2号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和5年第2回定例会",
+   "year": 2023,
+   "source": {
+    "file": "021.html",
+    "format": "html-table",
+    "sha256": "f962d404d7726e9dc2b4ae1919c18a0b04e92119d17e897dfbbff3c139ab6200",
+    "kind": "市公表「議案詳細と審議結果」",
+    "fetched_at": "2026-11-27",
+    "url": "https://www.city.gero.lg.jp/site/gikai/22677.html"
+   },
+   "members": [],
+   "items": [
+    {
+     "no": "諮第1号",
+     "title": "人権擁護委員候補者の推薦について",
+     "date": null,
+     "result_orig": "適任（全会一致）",
+     "check": null
+    },
+    {
+     "no": "諮第2号",
+     "title": "人権擁護委員候補者の推薦について",
+     "date": null,
+     "result_orig": "適任（全会一致）",
+     "check": null
+    },
+    {
+     "no": "同第1号",
+     "title": "下呂市教育委員会委員の任命について",
+     "date": null,
+     "result_orig": "同意（全会一致）",
+     "check": null
+    },
+    {
+     "no": "同第2号",
+     "title": "下呂市教育委員会教育長の任命について",
+     "date": null,
+     "result_orig": "同意（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第2号",
+     "title": "森8号線道路改良（2－1）工事請負契約の変更契約の締結について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第3号",
+     "title": "森8号線道路改良（2－2）工事請負契約の締結について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第4号",
+     "title": "下呂市行政組織条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第5号",
+     "title": "下呂市基金条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第6号",
+     "title": "令和4年度下呂市一般会計補正予算（第15号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第17号",
+     "title": "財産の譲与について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第18号",
+     "title": "財産の譲与について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第19号",
+     "title": "財産の譲与について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第20号",
+     "title": "下呂市金山リバーサイドスポーツセンター等の指定管理者の指定について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第21号",
+     "title": "下呂市道の温泉駅「かれん」の指定管理者の指定について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第22号",
+     "title": "下呂市飛騨小坂ふれあいの森の指定管理者の指定について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第23号",
+     "title": "下呂市第2号会計年度任用職員の給与に関する条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第24号",
+     "title": "下呂市定年前に退職する意思を有する職員の募集等に関する条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第25号",
+     "title": "下呂市職員の退職管理に関する条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第26号",
+     "title": "下呂市職員等の旅費に関する条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第27号",
+     "title": "下呂市非常勤の特別職職員の報酬及び費用弁償に関する条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第28号",
+     "title": "下呂市議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第29号",
+     "title": "下呂市個人情報の保護に関する法律施行条例について",
+     "date": null,
+     "result_orig": "可決（賛成多数）",
+     "check": null
+    },
+    {
+     "no": "議第30号",
+     "title": "下呂市個人情報保護審査会条例について",
+     "date": null,
+     "result_orig": "可決（賛成多数）",
+     "check": null
+    },
+    {
+     "no": "議第31号",
+     "title": "下呂市税条例等の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第32号",
+     "title": "下呂市有線テレビ施設の設置及び管理に関する条例を廃止する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第33号",
+     "title": "下呂市金山温泉スタンド条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第34号",
+     "title": "下呂市道の温泉駅かれん条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第35号",
+     "title": "下呂市国民健康保険税条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第36号",
+     "title": "下呂市国民健康保険条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第37号",
+     "title": "下呂市附属機関設置条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第38号",
+     "title": "下呂市特定教育・保育施設及び特定地域型保育事業並びに特定子ども・子育て支援施設等の運営に関する基準を定める条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第39号",
+     "title": "下呂市放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第40号",
+     "title": "下呂市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第41号",
+     "title": "下呂市放課後児童クラブ条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第42号",
+     "title": "下呂市ふれあい広場条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第43号",
+     "title": "下呂市文化財保護条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第44号",
+     "title": "令和5年度下呂市水道事業会計への繰出について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第45号",
+     "title": "令和5年度下呂市下水道事業会計への繰出について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第46号",
+     "title": "令和5年度下呂市一般会計予算",
+     "date": null,
+     "result_orig": "可決（賛成多数）",
+     "check": null
+    },
+    {
+     "no": "議第47号",
+     "title": "令和5年度下呂市国民健康保険事業特別会計（事業勘定）予算",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第48号",
+     "title": "令和5年度下呂市後期高齢者医療特別会計予算",
+     "date": null,
+     "result_orig": "可決（賛成多数）",
+     "check": null
+    },
+    {
+     "no": "議第49号",
+     "title": "令和5年度下呂市介護保険特別会計（介護サービス事業勘定）予算",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第50号",
+     "title": "令和5年度下呂市介護保険特別会計（保険事業勘定）予算",
+     "date": null,
+     "result_orig": "可決（賛成多数）",
+     "check": null
+    },
+    {
+     "no": "議第51号",
+     "title": "令和5年度下呂市国民健康保険事業特別会計（診療施設勘定）予算",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第52号",
+     "title": "令和5年度下呂市下呂財産区特別会計予算",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第53号",
+     "title": "令和5年度下呂市学校給食費特別会計予算",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第54号",
+     "title": "令和5年度下呂市水道事業会計予算",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第55号",
+     "title": "令和5年度下呂市下水道事業会計予算",
+     "date": null,
+     "result_orig": "可決（賛成多数）",
+     "check": null
+    },
+    {
+     "no": "議第56号",
+     "title": "令和5年度下呂市下呂温泉合掌村事業会計予算",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第57号",
+     "title": "令和5年度下呂市立金山病院事業会計予算",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第58号",
+     "title": "令和5年度下呂市一般会計補正予算（第1号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "委員会提出議案第1号",
+     "title": "下呂市議会委員会条例の一部を改正する条例について",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    },
+    {
+     "no": "委員会提出議案第2号",
+     "title": "下呂市議会の個人情報の保護に関する条例について",
+     "date": null,
+     "result_orig": "可決（賛成多数）",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和5年第1回臨時会",
+   "year": 2023,
+   "source": {
+    "file": "022.html",
+    "format": "html-table",
+    "sha256": "4ffea35b21945192933cf4b69f512f8f4298db8f3085ae0419b6d0d56a125e40",
+    "kind": "市公表「議案詳細と審議結果」",
+    "fetched_at": "2026-11-27",
+    "url": "https://www.city.gero.lg.jp/site/gikai/22676.html"
+   },
+   "members": [],
+   "items": [
+    {
+     "no": "承第1号",
+     "title": "専決処分の承認について（令和4年度下呂市一般会計補正予算（第13号））",
+     "date": null,
+     "result_orig": "承認（全会一致）",
+     "check": null
+    },
+    {
+     "no": "議第1号",
+     "title": "令和4年度下呂市一般会計補正予算（第14号）",
+     "date": null,
+     "result_orig": "可決（全会一致）",
+     "check": null
+    }
+   ]
+  }
+ ]
+}

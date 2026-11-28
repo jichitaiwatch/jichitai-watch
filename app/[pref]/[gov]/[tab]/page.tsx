@@ -8,6 +8,7 @@ import { prefCardsForTab, resolvePrefSourceLabel } from "@/lib/pref-card-registr
 import { MUNICIPALITIES, WARDS, getMunicipalityBySlug, getWardParent } from "@/lib/municipalities";
 import { PREFECTURES, getPrefectureByGovSlug } from "@/lib/prefectures";
 import { PREF_TAB_TREND_KEYS, buildPrefTabTrend, type PrefTabTrendKey } from "@/lib/pref-tab-trends";
+import { giketsuNotice, hasGiketsu } from "@/lib/giketsu";
 import { SITE_NAME, govPath, pageMeta, pageTitleIn, tabDescription } from "@/lib/site";
 
 type PageParams = { pref: string; gov: string; tab: string };
@@ -86,6 +87,8 @@ export default async function GovTabPage({
         // 従来は地域ページ /{pref} へ飛び、G-2 で新設した県庁入口を飛ばしていた）。
         backHref={`/${prefecture.prefSlug}/${prefecture.govSlug}`}
         identityColor="#073f91"
+        extraLinkHref={tabDef.tab === "gikai" && prefecture.areaCode && hasGiketsu(prefecture.areaCode) ? `/${prefecture.prefSlug}/${prefecture.govSlug}/gikai/giketsu` : undefined}
+        extraLinkLabel={tabDef.tab === "gikai" && prefecture.areaCode && hasGiketsu(prefecture.areaCode) ? t("gk-card-link") : undefined}
         trendHref={(PREF_TAB_TREND_KEYS as readonly string[]).includes(tabDef.tab) && buildPrefTabTrend(tabDef.tab as PrefTabTrendKey, prefecture.prefCode) ? `/${prefecture.prefSlug}/${prefecture.govSlug}/trends/${tabDef.tab}` : undefined}
         breadcrumb={[
           { label: t("crumb-japan"), href: "/" },
@@ -109,6 +112,14 @@ export default async function GovTabPage({
       municipality={municipality}
       tab={tabDef.tab}
       tabLabel={tabDef.label}
+      extraLinkHref={tabDef.tab === "gikai" && !parent && hasGiketsu(municipality.areaCode) ? `/${municipality.prefSlug}/${municipality.slug}/gikai/giketsu` : undefined}
+      extraLinkLabel={
+        tabDef.tab !== "gikai" || parent ? undefined
+          : hasGiketsu(municipality.areaCode) ? t("gk-card-link")
+          : giketsuNotice(municipality.areaCode) === "none-published" ? t("gk-btn-none")
+          : giketsuNotice(municipality.areaCode) === "unconfirmed" ? t("gk-btn-unconfirmed")
+          : undefined
+      }
       breadcrumb={[
         { label: t("crumb-japan"), href: "/" },
         { label: municipality.prefectureLabel, href: `/${municipality.prefSlug}` },

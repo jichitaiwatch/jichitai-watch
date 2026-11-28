@@ -43,6 +43,8 @@ export interface PrefectureConfig {
   prefCode: string;
   /** 検索の入力例に出す市（先頭から2つまで。例「岐阜市」「大垣市」）。 */
   exampleCities: string[];
+  /** 県自身の団体コード6桁（議案と議決のデータ data/giketsu/<県コード>/<団体コード>.json の照合キー。データのある県だけ） */
+  areaCode?: string;
 }
 
 /**
@@ -62,6 +64,7 @@ const ALL_PREFECTURES: PrefectureConfig[] = [
     prefectureName: "岐阜県",
     prefCode: "21",
     exampleCities: ["岐阜市", "大垣市"],
+    areaCode: "210005",
   },
   // 試作県（D-24）。JICHITAI_TRIAL_PREFS に県コードがあるときだけ有効（lib/trial.ts）。
   { prefSlug: "aichi-pref", govSlug: "aichi-ken", prefectureName: "愛知県", prefCode: "23", exampleCities: ["名古屋市", "豊橋市"] },

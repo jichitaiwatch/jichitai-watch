@@ -17,6 +17,8 @@ import { manYenAmount, yenAmountMan } from "@/lib/format-units";
 import { msgsFor, t, tf } from "@/lib/i18n";
 import { EXPENDITURE_CHART_MSG_IDS, FINANCE_SCALE_CHART_MSG_IDS, KENZENKA_CHART_MSG_IDS } from "@/lib/i18n-ids";
 import type { ReactNode } from "react";
+import { GiketsuCard, type GiketsuCardRow } from "@/components/GiketsuCard";
+import { giketsuLatest, giketsuNotice } from "@/lib/giketsu";
 import type { MunicipalityConfig } from "@/lib/municipalities";
 import type {
   DataMeta,
@@ -869,6 +871,29 @@ export const CARD_REGISTRY: CardDefinition<unknown>[] = [
         note={data.row.会派.参考メモ ? dataTextString("kaiha_memo", data.row.会派.参考メモ) : data.row.会派.参考メモ}
       />
     ),
+  }),
+  // 議案と議決（2026-11-28 運営者指示）：議会費の位置に置き、議会費・議事録Web公開を後ろへ。最新の年の会期と一覧ページへの導線
+  defineCard<GiketsuCardRow>({
+    id: "gikai-giketsu",
+    iconId: "gikai-bills",
+    tab: "gikai",
+    order: 35,
+    title: t("card-bills-votes"),
+    updateFrequency: t("freq-each-session"),
+    sourceLabel: t("src-assembly-websites"),
+    resolve: (m) => {
+      const latest = giketsuLatest(m.areaCode);
+      if (latest) {
+        return {
+          row: { kind: "data", basePath: `/${m.prefSlug}/${m.slug}/gikai/giketsu`, year: latest.year, sessions: latest.sessions },
+          meta: { updated: latest.fetchedAt ?? "-", fetchedAt: latest.fetchedAt ?? undefined, sourceUrl: latest.sourceUrl ?? undefined, periodLabel: tf("gk-year-label", { year: String(latest.year) }) },
+        };
+      }
+      const notice = giketsuNotice(m.areaCode);
+      if (!notice) return null; // 未整備（試作の県など）
+      return { row: { kind: "notice", text: t(notice === "none-published" ? "gk-none-published" : "gk-none-unconfirmed") }, meta: { updated: "-" } };
+    },
+    renderVisualization: (data) => <GiketsuCard row={data.row} />,
   }),
   defineCard<GikaihiRow>({
     id: "gikai-hi",

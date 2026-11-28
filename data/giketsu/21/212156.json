@@ -1,0 +1,144 @@
+{
+ "area_code": "212156",
+ "council": "山県市議会",
+ "schema": "giketsu-v0-draft",
+ "granularity": "賛否が分かれた議案のみ議員別",
+ "roster_verified": false,
+ "legend_note": "議会だよりやまがた第93号の「賛否が分かれた議案」表を文字層・画像で読み取り。○賛成/●反対/－議長（採決に加わらない）。全会一致の議案は結果のみ（議員別なし）。",
+ "sessions": [
+  {
+   "label": "令和8年第2回定例会",
+   "issue": "議会だよりやまがた第93号（2026年8月1日発行）",
+   "source": {
+    "file": "known_21078.pdf",
+    "format": "text-pdf-table",
+    "sha256": "405405112c86acb34cbb3ce4d212f39efbf181ad4b42241d2b9a78bb7ab2c8c3",
+    "kind": "url",
+    "page_url": "https://www.city.yamagata.gifu.jp/uploaded/attachment/21078.pdf",
+    "page": 4,
+    "fetched_at": "2026-11-23"
+   },
+   "members": [
+    {
+     "seat": 1,
+     "name": "河合雅俊"
+    },
+    {
+     "seat": 2,
+     "name": "川島亜也"
+    },
+    {
+     "seat": 3,
+     "name": "吉田昌樹"
+    },
+    {
+     "seat": 4,
+     "name": "武藤行儀"
+    },
+    {
+     "seat": 5,
+     "name": "田中辰典"
+    },
+    {
+     "seat": 6,
+     "name": "奥田真也"
+    },
+    {
+     "seat": 7,
+     "name": "寺町祥江"
+    },
+    {
+     "seat": 8,
+     "name": "古川雅一"
+    },
+    {
+     "seat": 9,
+     "name": "加藤義信"
+    },
+    {
+     "seat": 10,
+     "name": "操知子"
+    },
+    {
+     "seat": 11,
+     "name": "山崎通"
+    },
+    {
+     "seat": 12,
+     "name": "吉田茂広"
+    },
+    {
+     "seat": 13,
+     "name": "武藤孝成"
+    }
+   ],
+   "items": [
+    {
+     "no": "発議第3号",
+     "title": "山県市ピッコロ療育センターの今後のあり方に関する決議",
+     "result_orig": "可決（賛成多数）",
+     "counts": {
+      "賛成": 10,
+      "反対": 2,
+      "議長": 1
+     },
+     "votes": {
+      "1": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "●",
+       "std": "反対"
+      },
+      "4": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "－",
+       "std": "議長"
+      },
+      "9": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "●",
+       "std": "反対"
+      },
+      "11": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "○",
+       "std": "賛成"
+      }
+     },
+     "check": null
+    }
+   ]
+  }
+ ]
+}

@@ -17,7 +17,7 @@ export function TaxableIncomeCard({
 }) {
   return (
     <div className="text-center">
-      <p className="text-[36px] font-bold leading-none text-[#3f7d68] sm:text-[38px]">
+      <p className="text-[36px] font-bold leading-none text-[var(--current)] sm:text-[38px]">
         {tf("p-man-yen", { amount: manYenAmount(toFixedHalfUp(perCapitaTaxableIncomeManYen, 1)) })}
       </p>
       <p className="mt-1 fs-label text-stone-600">{t("ti-label")}</p>

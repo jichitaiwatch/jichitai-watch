@@ -70,7 +70,7 @@ export default async function GovEntrancePage({
   const prefecture = getPrefectureByGovSlug(gov);
   if (prefecture) {
     return (
-      <main id="main" tabIndex={-1} className="focus:outline-none min-h-screen bg-stone-100 px-3 py-6 sm:px-8 sm:py-10 type-large">
+      <main id="main" tabIndex={-1} className="gov-pref focus:outline-none min-h-screen bg-stone-100 px-3 py-6 sm:px-8 sm:py-10 type-large">
         <div className="mx-auto max-w-6xl">
           {/* パンくず＋戻る（ui-vi §2.5・C-2 N-1）。1つ上＝地域ページ（県内市町村の一覧） */}
           <Breadcrumb

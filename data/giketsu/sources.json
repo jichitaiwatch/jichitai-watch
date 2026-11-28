@@ -1,0 +1,712 @@
+{
+ "schema": "giketsu-sources-v0-draft",
+ "generated": "2026-11-22",
+ "from": "docs/giketsu-sanpi-survey-20261118.md §4・§6",
+ "note": "format は資料の実物を開いて確認できたものだけ入れる（D-25）。取得対象外（無・会議録のみ）は status=out-of-scope-pending で運営者の確認待ち。",
+ "councils": [
+  {
+   "area_code": "210005",
+   "council": "岐阜県議会",
+   "giketsu_result": "有",
+   "member_votes": "会派別のみ",
+   "source_url": "https://www.pref.gifu.lg.jp/site/gikai/517222.html",
+   "format": "html（議決内容のページ）＋text-pdf-table（賛否内訳PDF）",
+   "earliest": {
+    "election": null,
+    "result": null,
+    "votes": null
+   },
+   "evidence": "両系統一致（第1回調査。賛成多数案件のみ会派単位＋無所属個人）",
+   "status": "extracted",
+   "coverage": "50会期（平成29年第1回定例会〜令和8年第4回定例会）・1,897議案。会派等ごとの賛否は287議案（会派と無所属の1人1列。議員別は資料に無く、議員ごとの切り替えは出さない）",
+   "format_note": "議決内容のページ（年ごと・会期ごと）に議案・議決結果。賛成多数・否決の議案は賛否内訳PDF（会派等ごとの○×。無所属は1人1列）。全会一致の議案は区分「全会一致」のみ",
+   "format_verified": "2026-11-28 実物を開いて確認"
+  },
+  {
+   "area_code": "212016",
+   "council": "岐阜市議会",
+   "giketsu_result": "有",
+   "member_votes": "有",
+   "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/009/433/r809sanpi.pdf",
+   "format": "pdf (text/image 未判定)",
+   "earliest": {
+    "election": null,
+    "result": null,
+    "votes": null
+   },
+   "evidence": "両系統一致（第1回調査）",
+   "status": "extracted"
+  },
+  {
+   "area_code": "212024",
+   "council": "大垣市議会",
+   "giketsu_result": "G:有／C:一部有",
+   "member_votes": "一部有",
+   "source_url": "https://www.city.ogaki.lg.jp/gikai/cmsfiles/contents/0000069/69282/No108_2026.08.15.pdf",
+   "format": "image-pdf-table",
+   "earliest": {
+    "election": null,
+    "result": null,
+    "votes": null
+   },
+   "evidence": "Grok採用（再調査。議会だより第105〜108号・画像PDFを紙面で判読。Composerは無）",
+   "status": "extracted",
+   "coverage": "第54〜108号取込（第65・72・76・78・90・96号は表を確認できず）。第53号以前は議員別賛否の表なし（第1・10・21・22・41号ほか数号を確認、全号の確認ではない）"
+  },
+  {
+   "area_code": "212032",
+   "council": "高山市議会",
+   "giketsu_result": "有",
+   "member_votes": "一部有",
+   "source_url": "https://www.city.takayama.lg.jp/_res/projects/default_project/_page_/001/024/015/65-11.pdf",
+   "format": "text-pdf（○●の文字表）",
+   "earliest": {
+    "election": null,
+    "result": null,
+    "votes": null
+   },
+   "evidence": "両系統一致（再調査・試験。請願のみ。凡例が委員長報告基準）",
+   "status": "extracted-partial",
+   "coverage": "ぎかいだより 65・62・61・58・57・56・55・54・52・47・43・39・36・35・26・25・24号（17号分）。第36・35号は文字層が無い／文字化けのため表を画像で読んだ。第64・60号は「全員一致（欠席・議長のみ記載）」の文言のみで議員別の表なし。第50号は委員会活動記事で賛否表なし。件名・議決結果は第35号以外は未付与。未取込: 上記以外の号（取得できたPDFに賛否表なし）"
+  },
+  {
+   "area_code": "212041",
+   "council": "多治見市議会",
+   "giketsu_result": "有",
+   "member_votes": "一部有",
+   "source_url": "https://www.city.tajimi.lg.jp/_res/projects/default_project/_page_/001/008/184/229/229_05_9anken_giketsukekka.pdf",
+   "format": "pdf (text/image 未判定)",
+   "earliest": {
+    "election": null,
+    "result": null,
+    "votes": null
+   },
+   "evidence": "Grok採用（再調査・試験で確認済み。議会だより229号。Composerは無）",
+   "status": "extracted-partial",
+   "coverage": "議会だより229号（令和8年9月定例会）の賛否が分かれた議案のみ。過去号は2026-11-26 Web検索（議会名＋議会だより＋賛否・議員別）でも過去号の議員別賛否資料が見つからず、公開資料に議員別の賛否が無いものとして扱う。 ／市公表「議決結果一覧」令和3年第1回〜令和8年第3回(28会期・872議案)を結果のみで取込。議員別は議会だより229号の賛否分かれ分のみ。"
+  },
+  {
+   "area_code": "212059",
+   "council": "関市議会",
+   "giketsu_result": "有",
+   "member_votes": "一部有",
+   "source_url": "https://www.city.seki.lg.jp/cmsfiles/contents/0000016/16117/r8-2.pdf",
+   "format": "text-pdf（○×の文字表）",
+   "earliest": {
+    "election": "2023年4月",
+    "result": "C:令和2年第3回定例会／G:平成28年以前もあり",
+    "votes": "令和2年第3回定例会"
+   },
+   "evidence": "両系統一致（再調査。賛否の公表ページ。2026-08調査とも一致）",
+   "status": "extracted-partial",
+   "coverage": "議会だより準備号（令和5年第4回）〜第11号（令和8年第3回）の「賛否が分かれた議案」を取込（15会期。会期名は発行月と見出しで確定）。賛否が分かれた議案のみ議員別。準備号より前は議会だより自体が無い（令和6年創刊）"
+  },
+  {
+   "area_code": "212067",
+   "council": "中津川市議会",
+   "giketsu_result": "有",
+   "member_votes": "一部有",
+   "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/gikai_singikekka_R0809.pdf",
+   "format": "pdf (text/image 未判定)",
+   "earliest": {
+    "election": null,
+    "result": null,
+    "votes": null
+   },
+   "evidence": "両系統一致（第1回調査）",
+   "status": "extracted-partial",
+   "coverage": "令和8年9月定例会の「賛否の分かれた議案」のみ。過去会期は2026-11-26 Web検索（議会名＋議会だより＋賛否・議員別）でも過去号の議員別賛否資料が見つからず、公開資料に議員別の賛否が無いものとして扱う。"
+  },
+  {
+   "area_code": "212075",
+   "council": "美濃市議会",
+   "giketsu_result": "有",
+   "member_votes": "無",
+   "source_url": null,
+   "format": null,
+   "earliest": {
+    "election": null,
+    "result": null,
+    "votes": null
+   },
+   "evidence": "両系統一致（再調査。議会だよりNo.22は文字層なしで未読）",
+   "status": "extracted-partial",
+   "coverage": "市公表「議案一覧」令和3年第2回臨時会〜令和8年第5回定例会（29会期・538議案。議案番号・議決日・結果のみ。議員別の賛否は資料に無い）。令和2年以前は未取込。令和8年第6回（12月）定例会の一覧は結果が空のため（開会前）除外。"
+  },
+  {
+   "area_code": "212083",
+   "council": "瑞浪市議会",
+   "giketsu_result": "有",
+   "member_votes": "無",
+   "source_url": null,
+   "format": null,
+   "earliest": {
+    "election": null,
+    "result": null,
+    "votes": null
+   },
+   "evidence": "両系統一致（再調査）",
+   "status": "extracted-partial",
+   "coverage": "市公表「議決結果一覧表」を取込（14会期・409議案。議案番号・議決日・結果のみ。議員別の賛否は資料に無い）。取得できた会期のみで、令和4年第1回・第4回、令和6年（1月臨時会を除く）・令和7年の会期は取得できず未取込（市の公開ページから辿れなかったため）。"
+  },
+  {
+   "area_code": "212091",
+   "council": "羽島市議会",
+   "giketsu_result": "有",
+   "member_votes": "有",
+   "source_url": "https://www.city.hashima.lg.jp/item/2673.html",
+   "format": "text-pdf-table（令和3年5月〜。文字層あり）",
+   "earliest": {
+    "election": null,
+    "result": null,
+    "votes": null
+   },
+   "evidence": "両系統一致（第1回調査）",
+   "status": "extracted",
+   "coverage": "令和3年5月臨時会〜令和8年9月定例会の28会議（審議結果一覧と議案の賛否一覧の2表）。取得済み資料の最古は令和3年5月臨時会で、それ以前は未確認",
+   "format_note": "審議結果一覧と「議案の賛否一覧」の2表。〇賛成 ●反対 議=議長 欠 棄 除、審議結果は◎可決 ×否決（R8.9で確認）",
+   "format_verified": "2026-11-22 実物を開いて確認",
+   "adapter": "scripts/giketsu/adapters/hashima.py"
+  },
+  {
+   "area_code": "212105",
+   "council": "恵那市議会",
+   "giketsu_result": "有",
+   "member_votes": "一部有",
+   "source_url": "https://www.city.ena.lg.jp/material/files/group/36/929gianichiran.pdf",
+   "format": "pdf (text/image 未判定)",
+   "earliest": {
+    "election": null,
+    "result": null,
+    "votes": null
+   },
+   "evidence": "両系統一致（第1回調査）",
+   "status": "extracted-partial",
+   "coverage": "議会だより第87〜61号の「議決結果（採決が分かれたもの）」を取込（第83・63号は該当表なし。第75・71・64・62・61号は画像で読み取り、議案名を文字情報から読めなかった行は画像で読んで補った）。第60号以前は未確認"
+  },
+  {
+   "area_code": "212113",
+   "council": "美濃加茂市議会",
+   "giketsu_result": "有",
+   "member_votes": "有",
+   "source_url": "https://www.city.minokamo.lg.jp/site/gikai/list32.html",
+   "format": "text-pdf-table",
+   "earliest": {
+    "election": null,
+    "result": null,
+    "votes": null
+   },
+   "evidence": "両系統一致（第1回調査・試験）",
+   "status": "extracted",
+   "format_note": "議決結果1枚(A3級)。○賛成 ×反対 ―議長、議決年月日・結果（原案可決等）あり（R8.3定例会で確認）",
+   "format_verified": "2026-11-22 実物を開いて確認",
+   "adapter": "scripts/giketsu/adapters/minokamo.py",
+   "coverage": "令和2年第1回臨時会〜令和8年第2回臨時会（36会期）。令和元年以前は未取得"
+  },
+  {
+   "area_code": "212121",
+   "council": "土岐市議会",
+   "giketsu_result": "有",
+   "member_votes": "有（全議案）",
+   "source_url": "https://www.city.toki.lg.jp/shisei/gikai/1004938/1004939/1011060/1011528.html",
+   "format": "text-pdf-table",
+   "earliest": {
+    "election": null,
+    "result": null,
+    "votes": null
+   },
+   "evidence": "両系統一致（第1回調査）",
+   "status": "extracted",
+   "coverage": "「定例会賛否状況」PDF 57会期（平成27年第3回〜令和8年第4回、議案×議員・全議案、1176件）。平成27年第1回以前は未公開/未取得。注記のない空白・記号はstd null。"
+  },
+  {
+   "area_code": "212130",
+   "council": "各務原市議会",
+   "giketsu_result": "有",
+   "member_votes": "一部有",
+   "source_url": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005834/1028503/1028505.html",
+   "format": "text-pdf-table",
+   "earliest": {
+    "election": null,
+    "result": null,
+    "votes": null
+   },
+   "evidence": "両系統一致（第1回調査）",
+   "status": "extracted-partial",
+   "coverage": "「賛否が分かれた議案一覧」30件（令和3年12月〜令和8年9月、計187議案）。それ以前（令和3年9月以前）は未確認。"
+  },
+  {
+   "area_code": "212148",
+   "council": "可児市議会",
+   "giketsu_result": "有",
+   "member_votes": "有（全会一致以外の議案）",
+   "source_url": "https://gikai-kani.lg.jp/archives/result/result-803-2-5-2-3-2-3-2-2-3",
+   "format": "html-table",
+   "earliest": {
+    "election": null,
+    "result": null,
+    "votes": null
+   },
+   "evidence": "第1回調査でGrok一部有・Composer有（範囲は未確定）",
+   "status": "extracted",
+   "coverage": "議案議決結果ページ75会期（平成25年第1回〜令和8年第4回、1486件）。議員別賛否は全会一致以外の議案のみ（全会一致は結果記号◎のみ）。ページに議員別行が無い議案・空白セルはstd null。 議員名の表記：2番の議員は、平成27年第5回・第6回の資料では「田原里香」、平成28年第1回以降は「田原理香」と記載（資料の表記のまま掲載。2026-11-28 運営者確認）。"
+  },
+  {
+   "area_code": "212156",
+   "council": "山県市議会",
+   "giketsu_result": "有",
+   "member_votes": "一部有",
+   "source_url": "https://www.city.yamagata.gifu.jp/uploaded/attachment/21078.pdf",
+   "format": "text-pdf-table",
+   "earliest": {
+    "election": null,
+    "result": null,
+    "votes": null
+   },
+   "evidence": "Grok採用（再調査。議会だより第92・93号の賛否が分かれた議案。Composerは無）",
+   "status": "extracted-partial",
+   "coverage": "議会だより第93号（令和8年第2回定例会）の賛否が分かれた議案1件のみ。第92号以前は2026-11-26 Web検索（議会名＋議会だより＋賛否・議員別）でも過去号の議員別賛否資料が見つからず、公開資料に議員別の賛否が無いものとして扱う。"
+  },
+  {
+   "area_code": "212164",
+   "council": "瑞穂市議会",
+   "giketsu_result": "有",
+   "member_votes": "有",
+   "source_url": "https://www.city.mizuho.lg.jp/3417.htm",
+   "format": "text-pdf-table",
+   "earliest": {
+    "election": null,
+    "result": null,
+    "votes": null
+   },
+   "evidence": "両系統一致（第1回調査）",
+   "status": "extracted",
+   "format_note": "会派別に列を並べた表。可・否 ○ × 欠 棄 除、議長は「－」、議決日は月日のみ（R8.3で確認）",
+   "format_verified": "2026-11-22 実物を開いて確認",
+   "adapter": "scripts/giketsu/adapters/mizuho.py",
+   "coverage": "令和3年第1回臨時会〜令和8年第3回定例会（33会期）。令和2年以前は未取得"
+  },
+  {
+   "area_code": "212172",
+   "council": "飛騨市議会",
+   "giketsu_result": "有",
+   "member_votes": "一部有",
+   "source_url": "https://www.city.hida.gifu.jp/soshiki/25/86746.html",
+   "format": "html-table",
+   "earliest": {
+    "election": null,
+    "result": null,
+    "votes": null
+   },
+   "evidence": "両系統一致（再調査。議決結果HTMLに分かれた議案の表）",
+   "status": "extracted-partial",
+   "coverage": "令和8年第2回・第4回定例会の「賛否が分かれた議案」表（8議案・議員別）。第1回臨時会・第3回は分かれた議案の表なし。それ以前の会期はクロール範囲外（未取込）。"
+  },
+  {
+   "area_code": "212181",
+   "council": "本巣市議会",
+   "giketsu_result": "有",
+   "member_votes": "一部有",
+   "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3113/gikaidayori92.pdf",
+   "format": "text-pdf（賛否表の○×は図形描画）",
+   "earliest": {
+    "election": null,
+    "result": null,
+    "votes": null
+   },
+   "evidence": "Grok採用（再調査。議会だより第92号。Composerは無）",
+   "status": "extracted-partial",
+   "coverage": "議会だより第66〜92号の賛否表を取込（30会期）。文字がアウトライン化された号（第66〜72・74・76・77・83・84・86・91号）は表を画像で読んで取り込んだ。表に載るのは賛否が分かれた議案のみ議員別（他は全会一致の一覧）。第65号以前は取得していない（クロールで取得できた最古は第66号）"
+  },
+  {
+   "area_code": "212199",
+   "council": "郡上市議会",
+   "giketsu_result": "有",
+   "member_votes": "有",
+   "source_url": "https://www.city.gujo.gifu.jp/admin/docs/0733f6585a0b43d8c40067364798026edb630c49.pdf",
+   "format": "text-pdf-table",
+   "earliest": {
+    "election": null,
+    "result": null,
+    "votes": null
+   },
+   "evidence": "両系統一致（再調査。会議録ページの「議員別採決結果一覧表」）",
+   "status": "extracted-ocr-partial",
+   "format_note": "議員別採決結果一覧表。○ × 欠 棄 除 －(議長)、賛成数・反対数の列あり（R8.2で確認）",
+   "format_verified": "2026-11-22 実物を開いて確認",
+   "coverage": "38会議（平成31年第1回臨時会〜令和8年第3回臨時会、令和4年第5回臨時会含む）。平成31年・令和元年・令和4年第4回・令和5年第4/5回は画像PDFを罫線読み取り（記号は機械分類＋印字の賛成/反対数で検算、件名・議決日は目視で転記または読み取れたもののみ）。令和4年第1・2・3・6回、令和6年第1〜6回、令和7年第1〜4回、令和8年第1回臨時会の画像PDF15会期は、件名・番号・議決日・結果を目視で転記（2026-11-28。機械が読み落とした6件を加えた）。取得済みの最古は平成31年第1回臨時会。それ以前は未確認"
+  },
+  {
+   "area_code": "212202",
+   "council": "下呂市議会",
+   "giketsu_result": "有",
+   "member_votes": "無",
+   "source_url": null,
+   "format": null,
+   "earliest": {
+    "election": null,
+    "result": null,
+    "votes": null
+   },
+   "evidence": "両系統一致（再調査）",
+   "status": "extracted-partial",
+   "coverage": "市公表「議案詳細と審議結果」を取込（23会期・640議案。令和5年第1回臨時会〜令和8年第5回臨時会。議員別の賛否・議決日は資料に無く、結果は「全会一致」「賛成多数」の記載のみ）。令和4年第6回定例会は表の形が異なり未取込、令和4年以前は市の公開ページに議案詳細と審議結果の表が無い。"
+  },
+  {
+   "area_code": "212211",
+   "council": "海津市議会",
+   "giketsu_result": "有",
+   "member_votes": "一部有",
+   "source_url": "https://www.city.kaizu.lg.jp/shisei/cmsfiles/contents/0000000/666/gikaidayori83.pdf",
+   "format": "pdf (text/image 未判定)",
+   "earliest": {
+    "election": null,
+    "result": null,
+    "votes": null
+   },
+   "evidence": "Grok採用（再調査。議会だより第83・84号。Composerは無）",
+   "status": "extracted-partial",
+   "coverage": "議会だより83号（令和7年第3回定例会）の賛否が分かれた議案のみ。過去号は2026-11-26 Web検索（議会名＋議会だより＋賛否・議員別）でも過去号の議員別賛否資料が見つからず、公開資料に議員別の賛否が無いものとして扱う。"
+  },
+  {
+   "area_code": "213021",
+   "council": "岐南町議会",
+   "giketsu_result": "有",
+   "member_votes": "有",
+   "source_url": "https://www.town.ginan.lg.jp/secure/1716/gikaidayori_63_web.pdf",
+   "format": "pdf-newsletter-table",
+   "earliest": {
+    "election": null,
+    "result": null,
+    "votes": null
+   },
+   "evidence": "Grok採用（再調査。議会だより第63号に議員名つき表。Composerは無）",
+   "status": "extracted-partial",
+   "format_note": "議会だより第63号（A3・文字層あり）。賛成＝〇 反対＝●、議長は採決に加わらない。表の座標抽出は未検証",
+   "format_verified": "2026-11-22 実物を開いて確認",
+   "coverage": "議会だより63・62・61・60・59・57・56・55・54・53・52・51・50号の定例会結果（13号分、令和5年第1回〜令和8年第2回）。58号は反対議員名のみ掲載（形式相違のため未取込）。49号以前（37〜49号）は表が「反対した議員名のみ記載」で全議員の賛否表ではなく（58号と同じ形式相違）、未取込（2026-11-26確認）"
+  },
+  {
+   "area_code": "213039",
+   "council": "笠松町議会",
+   "giketsu_result": "有",
+   "member_votes": "無",
+   "source_url": null,
+   "format": null,
+   "earliest": {
+    "election": null,
+    "result": null,
+    "votes": null
+   },
+   "evidence": "再調査でComposer無・Grok確認できず（サイト内検索のみ不可。議決結果・会議録に賛否なし、議会だよりの掲載なし）",
+   "status": "extracted-partial",
+   "coverage": "町公表「議決結果一覧表」を取込（7会期・80議案。令和7年第4回臨時会〜令和8年第3回定例会。議案番号・議員別の賛否は資料に無い）。それ以前の会期は、議決結果の一覧が町の公開ページに無く（会議録・議案本文のPDFのみ）、未取込。"
+  },
+  {
+   "area_code": "213411",
+   "council": "養老町議会",
+   "giketsu_result": "有",
+   "member_votes": "無",
+   "source_url": null,
+   "format": null,
+   "earliest": {
+    "election": null,
+    "result": null,
+    "votes": null
+   },
+   "evidence": "再調査でComposer無・Grok確認できず（サイト内検索のみ不可。議決結果・議会だより・会議録に賛否なし）",
+   "status": "extracted-partial",
+   "coverage": "町公表「会議結果」を取込（38会期・808議案。議案番号・議決日・結果のみ。議員別の賛否は資料に無い）。取得できた会期のみで、令和5年第1回〜令和8年（令和6・7年を除く）等の欠けあり（町の公開ページから辿れなかったため）。"
+  },
+  {
+   "area_code": "213616",
+   "council": "垂井町議会",
+   "giketsu_result": "有",
+   "member_votes": "有",
+   "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/14676.pdf",
+   "format": "image-pdf-table",
+   "earliest": {
+    "election": null,
+    "result": null,
+    "votes": null
+   },
+   "evidence": "Grok採用（再調査。議会だよりNo.222 13頁・画像PDFを紙面で判読。Composerは文字抽出不可のまま無）",
+   "status": "extracted-partial",
+   "coverage": "会議結果PDF 67会期（平成27年第1回〜令和8年第3回）の議案×議決結果。令和元年第5回の撤回2件（議第82・83号）は未取込。議会だよりNo.211〜222（令和5年12月〜令和8年9月）の議員別賛否表16表・232議案を取込（議案番号なし）。No.203〜210号は画像PDFで、文字が描画されず紙面を目視できない上、議員別の賛否表の所在も確認できなかったため打ち切り（2026-11-26）、それ以前の号は未取得"
+  },
+  {
+   "area_code": "213624",
+   "council": "関ケ原町議会",
+   "giketsu_result": "有",
+   "member_votes": "無",
+   "source_url": null,
+   "format": null,
+   "earliest": {
+    "election": null,
+    "result": null,
+    "votes": null
+   },
+   "evidence": "再調査でComposer無・Grok確認できず（サイト内検索のみ不可。議決結果・議会だより・会議録に賛否なし）",
+   "status": "extracted-partial",
+   "coverage": "町公表「会議結果」を取込（2会期・83議案。令和8年第5回（資料の表題は「臨時会」）と平成29年第1回定例会のみ。議員別の賛否は資料に無い）。他の会期は、会議結果の表が町の公開ページから見つからず（会議録のPDFのみ）、未取込。"
+  },
+  {
+   "area_code": "213811",
+   "council": "神戸町議会",
+   "giketsu_result": "有",
+   "member_votes": "無",
+   "source_url": null,
+   "format": null,
+   "earliest": {
+    "election": null,
+    "result": null,
+    "votes": null
+   },
+   "evidence": "再調査でComposer無・Grok確認できず（サイト内検索のみ不可。議会だより・会議録に賛否なし）",
+   "status": "no-public-data",
+   "coverage": "2026-11-23 運営者裁定により、両系統調査＋Web検索で議員別の賛否が見つからないため「公開資料に議員別の賛否が無い」として扱う（議会だより・会議録の取込は対象外）。 2026-11-28 議案ごとの議決結果の一覧表は町の公開ページに無い（会議録・議会だよりのみ。会議録の目次に付議議案名はあるが結果の記載は本文）。結果のみの取込は未実施。"
+  },
+  {
+   "area_code": "213829",
+   "council": "輪之内町議会",
+   "giketsu_result": "有",
+   "member_votes": "無",
+   "source_url": null,
+   "format": "image-pdf-table",
+   "earliest": {
+    "election": null,
+    "result": null,
+    "votes": null
+   },
+   "evidence": "再調査でComposer無・Grok確認できず（サイト内検索のみ不可。議決結果・議会だより・会議録に賛否なし）",
+   "status": "extracted-partial",
+   "coverage": "町公表「議決結果」を取込（3会期・34議案。令和8年第1回定例会・第2回臨時会・第2回定例会。議員別の賛否は資料に無い）。令和8年第1回臨時会以前は、議決結果の表が町の公開ページに無く（会議録のPDFのみ）、未取込。"
+  },
+  {
+   "area_code": "213837",
+   "council": "安八町議会",
+   "giketsu_result": "有",
+   "member_votes": "無",
+   "source_url": null,
+   "format": null,
+   "earliest": {
+    "election": null,
+    "result": null,
+    "votes": null
+   },
+   "evidence": "再調査でComposer無・Grok確認できず（サイト内検索のみ不可。議会だより・会議録に賛否なし）",
+   "status": "no-public-data",
+   "coverage": "2026-11-23 運営者裁定により、両系統調査＋Web検索で議員別の賛否が見つからないため「公開資料に議員別の賛否が無い」として扱う（議会だより・会議録の取込は対象外）。 2026-11-28 議案ごとの議決結果の一覧表は町の公開ページに無い（会議録・議会だよりのみ）。結果のみの取込は未実施。"
+  },
+  {
+   "area_code": "214019",
+   "council": "揖斐川町議会",
+   "giketsu_result": "有",
+   "member_votes": "無",
+   "source_url": null,
+   "format": null,
+   "earliest": {
+    "election": null,
+    "result": null,
+    "votes": null
+   },
+   "evidence": "会議録検索の証明書期限切れで本文を開けず",
+   "status": "no-public-data",
+   "coverage": "2026-11-23 運営者裁定により、両系統調査＋Web検索で議員別の賛否が見つからないため「公開資料に議員別の賛否が無い」として扱う（議会だより・会議録の取込は対象外）。 2026-11-28 議案ごとの議決結果の一覧表は町の公開ページに無い（会期ごとの概要文に可決件数の記載のみ。会議録検索は証明書期限切れで開けず）。結果のみの取込は未実施。"
+  },
+  {
+   "area_code": "214035",
+   "council": "大野町議会",
+   "giketsu_result": "G:有／C:確認できず",
+   "member_votes": "無",
+   "source_url": null,
+   "format": null,
+   "earliest": {
+    "election": null,
+    "result": null,
+    "votes": null
+   },
+   "evidence": "Composerは到達不可。Grokは議決結果・広報で賛否なし、本会議録は開けず",
+   "status": "extracted-partial",
+   "coverage": "町公表「会議の結果」を取込（52会期・567議案。平成31年・令和元年〜令和8年。議員別の賛否は資料に無い）。平成30年以前は町の公開ページに結果の一覧が無く未取込。"
+  },
+  {
+   "area_code": "214043",
+   "council": "池田町議会",
+   "giketsu_result": "G:有／C:確認できず",
+   "member_votes": "無",
+   "source_url": null,
+   "format": null,
+   "earliest": {
+    "election": null,
+    "result": null,
+    "votes": null
+   },
+   "evidence": "Composerは到達不可。Grokは議決結果・議会だよりで賛否なし、本会議録は公開されず録画のみ",
+   "status": "extracted-partial",
+   "coverage": "町公表「会議結果」を取込（12会期・205議案。令和6年第4回〜令和8年第3回臨時会。議員別の賛否は資料に無い）。令和6年第3回以前は町の公開ページに結果の一覧が無く未取込。"
+  },
+  {
+   "area_code": "214213",
+   "council": "北方町議会",
+   "giketsu_result": "有",
+   "member_votes": "一部有",
+   "source_url": "https://www.town.kitagata.gifu.jp/material/files/group/12/202605Kita_Gikai.pdf",
+   "format": "pdf (text/image 未判定)",
+   "earliest": {
+    "election": null,
+    "result": null,
+    "votes": null
+   },
+   "evidence": "Grok採用（再調査。議会だよりVol.202の修正案1件。Composerは無）",
+   "status": "extracted-partial",
+   "coverage": "町公表「全議案と議決結果」令和7年第5回〜令和8年第4回(4会期)を結果のみで取込。議会だよりに議員別賛否表なし。令和7年第1・2・4回分は画像で未取込。"
+  },
+  {
+   "area_code": "215015",
+   "council": "坂祝町議会",
+   "giketsu_result": "有",
+   "member_votes": "有（令和6年〜令和7年の議案×議員表）",
+   "source_url": "https://www.town.sakahogi.gifu.jp/gikai/g193/19305.pdf",
+   "format": "text-pdf-table",
+   "earliest": {
+    "election": null,
+    "result": null,
+    "votes": null
+   },
+   "evidence": "再調査でGrok一部有（第192・193号）・Composer有（第199号）。少なくとも一部有。第199号の扱いは割れたまま",
+   "status": "extracted-partial",
+   "coverage": "議会だより185〜199号から13会期。令和6年第2回定例会〜令和7年第4回定例会は議案×議員表、令和8年は結果のみ（賛否が分かれた議案は別表の旨）。令和8年第2回定例会は未取得。令和6年第1回以前（184号以前）は、取得手順が探した号185〜205の範囲外で、2026-11-26 Web検索でも過去号の議員別賛否資料が見つからず、公開資料に議員別の賛否が無いものとして扱う。令和8年第3回発議第2号（否決）の議員別は広報12月号掲載予定で未取得。"
+  },
+  {
+   "area_code": "215023",
+   "council": "富加町議会",
+   "giketsu_result": "有",
+   "member_votes": "一部有",
+   "source_url": "https://www.town.tomika.gifu.jp/fs/3/4/2/2/9/8/_/_____2026.5___No.201_.pdf",
+   "format": "pdf (text/image 未判定)",
+   "earliest": {
+    "election": null,
+    "result": null,
+    "votes": null
+   },
+   "evidence": "両系統一致（再調査。議会だより）",
+   "status": "extracted-partial",
+   "coverage": "令和3年第1回臨時会〜令和8年第1回定例会（議会だより No.181〜202）。令和2年以前（No.180以前）は未取込（レイアウトが異なり新規アダプタが必要なため工数増で打ち切り・2026-11-26）。新規取込分の議員名は未検証"
+  },
+  {
+   "area_code": "215031",
+   "council": "川辺町議会",
+   "giketsu_result": "有",
+   "member_votes": "一部有以上",
+   "source_url": "https://kawabe-gifu.jp/wp-content/uploads/2026/11/kawabegikai2611_189_web.pdf",
+   "format": "pdf (text/image 未判定)",
+   "earliest": {
+    "election": null,
+    "result": null,
+    "votes": null
+   },
+   "evidence": "第1回調査でGrok一部有・Composer有（範囲は未確定）",
+   "status": "extracted-partial",
+   "coverage": "かわべ議会報175・174・172・170・167・152・151号の「賛否が分かれた議案」表（7号分）。157号（平成30年9月定例会）は議員別でなく賛成・反対の件数のみ掲載のため議員別は取込なし。120〜150号台の他の号は表なし（賛否が分かれた議案なし、または別形式）"
+  },
+  {
+   "area_code": "215040",
+   "council": "七宗町議会",
+   "giketsu_result": "有",
+   "member_votes": "無",
+   "source_url": "https://www.hichiso.jp/wp-content/uploads/giziroku/令和8年七宗町議会第3回定例会.pdf",
+   "format": "pdf (text/image 未判定)",
+   "earliest": {
+    "election": null,
+    "result": null,
+    "votes": null
+   },
+   "evidence": "両系統一致（第1回調査）",
+   "status": "no-public-data",
+   "coverage": "2026-11-23 運営者裁定により、両系統調査＋Web検索で議員別の賛否が見つからないため「公開資料に議員別の賛否が無い」として扱う（議会だより・会議録の取込は対象外）。 2026-11-28 議案ごとの議決結果の一覧表は町の公開ページに無い（会議録PDFのみ）。結果のみの取込は未実施。"
+  },
+  {
+   "area_code": "215058",
+   "council": "八百津町議会",
+   "giketsu_result": "有",
+   "member_votes": "有",
+   "source_url": "https://www.town.yaotsu.lg.jp/secure/12816/web_YaotsuGikai203.pdf",
+   "format": "pdf-newsletter-table",
+   "earliest": {
+    "election": null,
+    "result": null,
+    "votes": null
+   },
+   "evidence": "両系統一致（第1回調査）",
+   "status": "extracted-partial",
+   "format_note": "議会だより第203号（文字層あり・フォント警告あり）。○賛成 ✕反対 ー議長。表の座標抽出は未検証",
+   "format_verified": "2026-11-22 実物を開いて確認",
+   "coverage": "議会だより 204・203・202・201・200・199・198・197・196・195・194・193・192・191・190・189・188・187・186号掲載分（19号分）。190号は画像PDFのため表を目視で読んだ。180・181・183号掲載分も取込（181・183号は画像PDFを目視）。182・184・185号は全会一致議案の一覧のみで議員別の賛否が無い（公開資料に議員別の賛否が無い）。178・179号と177号以前は未取込"
+  },
+  {
+   "area_code": "215066",
+   "council": "白川町議会",
+   "giketsu_result": "G:有／C:確認できず",
+   "member_votes": "無",
+   "source_url": null,
+   "format": null,
+   "earliest": {
+    "election": null,
+    "result": null,
+    "votes": null
+   },
+   "evidence": "両系統一致（再調査。A〜Dを確認）",
+   "status": "extracted-partial",
+   "coverage": "町公表「議案（議決）書」を取込（40会期・332議案。令和2年〜令和7年の6年分。議員別の賛否は資料に無い）。令和7年は議案番号の末尾に内容の記載が無い番号があり除外。令和8年分は未掲載のため未取込。令和2年に会期名の記載が無い2議案は会期名なしで収録。"
+  },
+  {
+   "area_code": "215074",
+   "council": "東白川村議会",
+   "giketsu_result": "有",
+   "member_votes": "確認できず",
+   "source_url": null,
+   "format": null,
+   "earliest": {
+    "election": null,
+    "result": null,
+    "votes": null
+   },
+   "evidence": "公式サイトがメンテナンス中（2026-11-18）",
+   "status": "out-of-scope-pending",
+   "coverage": "2026-11-23 Web検索でも議員別賛否資料は見つからず。ただし公式サイトがセキュリティ対応で停止中（復旧未定）のため「確認できず」のまま。復旧後に再確認。 2026-11-28 公式サイト停止中のため一覧表の有無を確認できず。復旧後に再確認。"
+  },
+  {
+   "area_code": "215210",
+   "council": "御嵩町議会",
+   "giketsu_result": "有",
+   "member_votes": "有（平成23〜27年前半）",
+   "source_url": "https://www.town.mitake.lg.jp/wp-content/uploads/af549b132079a564f00e7fdb033403e6.pdf",
+   "format": "text-pdf-table",
+   "earliest": {
+    "election": null,
+    "result": null,
+    "votes": null
+   },
+   "evidence": "Grok採用（再調査。議会のたよりNo.160の臨時会1件。Composerは無）",
+   "status": "extracted-partial",
+   "coverage": "みたけ議会だより2015年9月号(118)〜2011年11月号(103)の「賛否一覧」28会期・132行（議案番号のまとまり単位、議案名なし）。2015年11月号(119)以降（取得済み2号分）は本文で「賛成全員／賛成多数で可決」とあるのみで議員別の表なし（全ページ確認済み）。2011年以前の号（平成20年等）は議員別表なし。"
+  },
+  {
+   "area_code": "216046",
+   "council": "白川村議会",
+   "giketsu_result": "G:有／C:無",
+   "member_votes": "無",
+   "source_url": null,
+   "format": null,
+   "earliest": {
+    "election": null,
+    "result": null,
+    "votes": null
+   },
+   "evidence": "本会議録を両系統とも開けていない",
+   "status": "extracted-partial",
+   "coverage": "村公表「上程議案一覧」を取込（22会期・181議案。令和6年第1回〜令和8年第4回。議員別の賛否は資料に無い）。令和5年以前は村の公開ページに一覧が無く未取込。"
+  }
+ ]
+}

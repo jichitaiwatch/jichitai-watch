@@ -48,7 +48,18 @@ const unexpected = [];
 const counts = { tree: 0, full: 0, page: 0, segment: 0 };
 for (const f of files) {
   if (f.startsWith("_next/")) continue; // 共通の JS・CSS・フォントには触れない
-  const name = f.split("/").pop();
+  const parts = f.split("/");
+  const name = parts.pop();
+  // Windows のビルドでは、先読み用の中身が __next.$d$pref/$d$gov/…/__PAGE__.txt のように「__next. で始まるフォルダ」の下に入る
+  // （Linux では同じものが __next.$d$pref.$d$gov.….__PAGE__.txt の1ファイル）。2026-11-28 試験環境の配信で、消えずに残っていたのを確認。
+  const nested = parts.findIndex((d) => d.startsWith("__next."));
+  if (nested >= 0) {
+    const kindName = name.endsWith("__PAGE__.txt") ? "page" : name.endsWith(".txt") ? "segment" : null;
+    if (!kindName) { unexpected.push(f); continue; }
+    counts[kindName]++;
+    targets.push(f);
+    continue;
+  }
   if (!name.startsWith("__next.")) continue;
   const kind = KINDS.find(([, re]) => re.test(name));
   if (!kind) {

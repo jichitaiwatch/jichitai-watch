@@ -21,7 +21,8 @@ export type CardIconId =
   | "gikai-seats"
   | "gikai-kaiha"
   | "gikai-cost"
-  | "gikai-minutes";
+  | "gikai-minutes"
+  | "gikai-bills";
 
 /** 既定 viewBox は 0 0 24 24。gikai系のみ 0 0 40 40（原本 title-icon の実測に合わせる） */
 const VIEWBOX: Partial<Record<CardIconId, string>> = {
@@ -30,6 +31,7 @@ const VIEWBOX: Partial<Record<CardIconId, string>> = {
   "gikai-kaiha": "0 0 40 40",
   "gikai-cost": "0 0 40 40",
   "gikai-minutes": "0 0 40 40",
+  "gikai-bills": "0 0 40 40",
 };
 
 const STROKE = {
@@ -134,6 +136,14 @@ const PATHS: Record<CardIconId, ReactNode> = {
     <>
       <rect x="6" y="4" width="20" height="31" rx="3" {...STROKE} />
       <path d="M10 12h12m-12 6h12m-12 6h8M6 9H3m3 7H3m3 7H3M26 30 36 10m0 0-1 7m1-7-7 1" {...STROKE} />
+    </>
+  ),
+  // 議案と議決（2026-11-28 追加）：議案の書類と、採決の箱。評価を表す形（○×・色）は使わない
+  "gikai-bills": (
+    <>
+      <path d="M8 4h14l6 6v12M8 4v26h10M22 4v6h6M12 12h8m-8 5h12m-12 5h6" {...STROKE} />
+      <rect x="21" y="25" width="15" height="11" rx="1.5" {...STROKE} />
+      <path d="M25 25v-4h7v4M25 30h7" {...STROKE} />
     </>
   ),
 };

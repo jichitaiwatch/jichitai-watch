@@ -1,0 +1,816 @@
+{
+ "7589_議員別採決結果一覧平成31年第2回定例会_283df117.pdf": {
+  "label": "平成31年第2回定例会",
+  "names": [
+   "三島一貴",
+   "森藤文男",
+   "原喜与美",
+   "野田勝彦",
+   "山川直保",
+   "田中康久",
+   "森喜人",
+   "田代はつ江",
+   "兼山悌孝",
+   "山田忠平",
+   "古川文雄",
+   "清水正照",
+   "上田謙市",
+   "武藤忠樹",
+   "尾村忠雄",
+   "渡辺友三",
+   "清水敏夫",
+   "美谷添生"
+  ],
+  "seeds": {},
+  "patch": {
+   "0": {
+    "no": "議案2号",
+    "title": "郡上市公平委員会委員の選任同意について",
+    "date": "2月26日",
+    "result_orig": "原案同意",
+    "printed_yes": "17",
+    "printed_no": "0",
+    "check": null
+   },
+   "1": {
+    "no": "議案3号",
+    "title": "郡上市固定資産評価審査委員会委員の選任同意について",
+    "date": "2月26日",
+    "result_orig": "原案同意",
+    "printed_yes": "17",
+    "printed_no": "0",
+    "check": null
+   },
+   "2": {
+    "no": "議案4号",
+    "title": "郡上市自主運行バス設置条例の一部を改正する条例について",
+    "date": "3月22日",
+    "result_orig": "原案可決",
+    "printed_yes": "17",
+    "printed_no": "0",
+    "check": null
+   },
+   "3": {
+    "no": "議案5号",
+    "title": "郡上市職員の勤務時間、休暇等に関する条例の一部を改正する条例について",
+    "date": "3月22日",
+    "result_orig": "原案可決",
+    "printed_yes": "17",
+    "printed_no": "0",
+    "check": null
+   },
+   "4": {
+    "no": "議案6号",
+    "title": "郡上市職員の自己啓発等休業に関する条例の一部を改正する条例について",
+    "date": "3月22日",
+    "result_orig": "原案可決",
+    "printed_yes": "17",
+    "printed_no": "0",
+    "check": null
+   },
+   "5": {
+    "no": "議案7号",
+    "title": "教育長の給料の月額の特例に関する条例の一部を改正する条例について",
+    "date": "3月22日",
+    "result_orig": "原案可決",
+    "printed_yes": "17",
+    "printed_no": "0",
+    "check": null
+   },
+   "6": {
+    "no": "議案8号",
+    "title": "郡上市移動通信用鉄塔施設設置条例の一部を改正する条例について",
+    "date": "3月22日",
+    "result_orig": "原案可決",
+    "printed_yes": "17",
+    "printed_no": "0",
+    "check": null
+   },
+   "7": {
+    "no": "議案9号",
+    "title": "郡上市公の施設使用料徴収条例等の一部を改正する条例について",
+    "date": "3月22日",
+    "result_orig": "原案可決",
+    "printed_yes": "17",
+    "printed_no": "0",
+    "check": null
+   },
+   "8": {
+    "no": "議案10号",
+    "title": "郡上市八幡市島美しいむらづくり多目的管理棟の設置及び管理に関する条例等の一部を改正する条例について",
+    "date": "3月22日",
+    "result_orig": "原案可決",
+    "printed_yes": "17",
+    "printed_no": "0",
+    "check": null
+   },
+   "9": {
+    "no": "議案11号",
+    "title": "郡上市基金条例の一部を改正する条例について",
+    "date": "3月22日",
+    "result_orig": "原案可決",
+    "printed_yes": "17",
+    "printed_no": "0",
+    "check": null
+   },
+   "10": {
+    "no": "議案12号",
+    "title": "郡上市産業プラザの設置及び管理に関する条例等の一部を改正する条例について",
+    "date": "3月22日",
+    "result_orig": "原案可決",
+    "printed_yes": "17",
+    "printed_no": "0",
+    "check": null
+   },
+   "11": {
+    "no": "議案13号",
+    "title": "郡上市土地改良事業分担金賦課徴収条例の一部を改正する条例について",
+    "date": "3月22日",
+    "result_orig": "原案可決",
+    "printed_yes": "17",
+    "printed_no": "0",
+    "check": null
+   },
+   "12": {
+    "no": "議案14号",
+    "title": "郡上市林道事業分担金等に関する徴収条例の一部を改正する条例について",
+    "date": "3月22日",
+    "result_orig": "原案可決",
+    "printed_yes": "17",
+    "printed_no": "0",
+    "check": null
+   },
+   "13": {
+    "no": "議案15号",
+    "title": "郡上市廃棄物の処理及び清掃に関する条例の一部を改正する条例について",
+    "date": "3月22日",
+    "result_orig": "原案可決",
+    "printed_yes": "17",
+    "printed_no": "0",
+    "check": null
+   },
+   "14": {
+    "no": "議案16号",
+    "title": "郡上市布設工事監督者の配置及び資格並びに水道技術管理者の資格に関する条例の一部を改正する条例について",
+    "date": "3月22日",
+    "result_orig": "原案可決",
+    "printed_yes": "17",
+    "printed_no": "0",
+    "check": null
+   },
+   "15": {
+    "no": "議案17号",
+    "title": "郡上市一般廃棄物処理施設の技術管理者の資格に関する条例の一部を改正する条例について",
+    "date": "3月22日",
+    "result_orig": "原案可決",
+    "printed_yes": "17",
+    "printed_no": "0",
+    "check": null
+   },
+   "16": {
+    "no": "議案18号",
+    "title": "郡上市高齢福祉センターの設置及び管理に関する条例等の一部を改正する条例について",
+    "date": "3月22日",
+    "result_orig": "原案可決",
+    "printed_yes": "17",
+    "printed_no": "0",
+    "check": null
+   },
+   "17": {
+    "no": "議案19号",
+    "title": "郡上市国民健康保険税条例の一部を改正する条例について",
+    "date": "3月22日",
+    "result_orig": "原案可決",
+    "printed_yes": "17",
+    "printed_no": "0",
+    "check": null
+   },
+   "18": {
+    "no": "議案20号",
+    "title": "郡上市立幼稚園の設置及び管理に関する条例等の一部を改正する条例について",
+    "date": "3月22日",
+    "result_orig": "原案可決",
+    "printed_yes": "17",
+    "printed_no": "0",
+    "check": null
+   },
+   "19": {
+    "no": "議案21号",
+    "title": "郡上市立学校体育施設等開放条例の一部を改正する条例について",
+    "date": "3月22日",
+    "result_orig": "原案可決",
+    "printed_yes": "17",
+    "printed_no": "0",
+    "check": null
+   },
+   "20": {
+    "no": "議案22号",
+    "title": "郡上市体育施設条例の一部を改正する条例について",
+    "date": "3月22日",
+    "result_orig": "原案可決",
+    "printed_yes": "17",
+    "printed_no": "0",
+    "check": null
+   },
+   "21": {
+    "no": "議案23号",
+    "title": "平成30年度郡上市一般会計補正予算(第4号)について",
+    "date": "2月27日",
+    "result_orig": "原案可決",
+    "printed_yes": "17",
+    "printed_no": "0",
+    "check": null
+   },
+   "22": {
+    "no": "議案24号",
+    "title": "平成30年度郡上市国民健康保険特別会計補正予算(第3号)について",
+    "date": "2月27日",
+    "result_orig": "原案可決",
+    "printed_yes": "17",
+    "printed_no": "0",
+    "check": null
+   },
+   "23": {
+    "no": "議案25号",
+    "title": "平成30年度郡上市下水道事業特別会計補正予算(第2号)について",
+    "date": "2月27日",
+    "result_orig": "原案可決",
+    "printed_yes": "17",
+    "printed_no": "0",
+    "check": null
+   },
+   "24": {
+    "no": "議案26号",
+    "title": "平成30年度郡上市介護保険特別会計補正予算(第3号)について",
+    "date": "2月27日",
+    "result_orig": "原案可決",
+    "printed_yes": "17",
+    "printed_no": "0",
+    "check": null
+   },
+   "25": {
+    "no": "議案27号",
+    "title": "平成30年度郡上市介護サービス事業特別会計補正予算(第2号)について",
+    "date": "2月27日",
+    "result_orig": "原案可決",
+    "printed_yes": "17",
+    "printed_no": "0",
+    "check": null
+   },
+   "26": {
+    "no": "議案28号",
+    "title": "平成30年度郡上市宅地開発特別会計補正予算(第1号)について",
+    "date": "2月27日",
+    "result_orig": "原案可決",
+    "printed_yes": "17",
+    "printed_no": "0",
+    "check": null
+   },
+   "27": {
+    "no": "議案29号",
+    "title": "平成30年度郡上市後期高齢者医療特別会計補正予算(第2号)について",
+    "date": "2月27日",
+    "result_orig": "原案可決",
+    "printed_yes": "17",
+    "printed_no": "0",
+    "check": null
+   },
+   "28": {
+    "no": "議案30号",
+    "title": "平成30年度郡上市小水力発電事業特別会計補正予算(第2号)について",
+    "date": "2月27日",
+    "result_orig": "原案可決",
+    "printed_yes": "17",
+    "printed_no": "0",
+    "check": null
+   },
+   "29": {
+    "no": "議案31号",
+    "title": "平成30年度郡上市工業団地事業特別会計補正予算(第2号)について",
+    "date": "2月27日",
+    "result_orig": "原案可決",
+    "printed_yes": "17",
+    "printed_no": "0",
+    "check": null
+   },
+   "30": {
+    "no": "議案32号",
+    "title": "平成30年度郡上市大和財産区特別会計補正予算(第2号)について",
+    "date": "2月27日",
+    "result_orig": "原案可決",
+    "printed_yes": "17",
+    "printed_no": "0",
+    "check": null
+   },
+   "31": {
+    "no": "議案33号",
+    "title": "平成30年度郡上市白鳥財産区特別会計補正予算(第1号)について",
+    "date": "2月27日",
+    "result_orig": "原案可決",
+    "printed_yes": "17",
+    "printed_no": "0",
+    "check": null
+   },
+   "32": {
+    "no": "議案34号",
+    "title": "平成30年度郡上市牛道財産区特別会計補正予算(第2号)について",
+    "date": "2月27日",
+    "result_orig": "原案可決",
+    "printed_yes": "17",
+    "printed_no": "0",
+    "check": null
+   },
+   "33": {
+    "no": "議案35号",
+    "title": "平成30年度郡上市石徹白財産区特別会計補正予算(第1号)について",
+    "date": "2月27日",
+    "result_orig": "原案可決",
+    "printed_yes": "17",
+    "printed_no": "0",
+    "check": null
+   },
+   "34": {
+    "no": "議案36号",
+    "title": "平成30年度郡上市明宝財産区特別会計補正予算(第1号)について",
+    "date": "2月27日",
+    "result_orig": "原案可決",
+    "printed_yes": "17",
+    "printed_no": "0",
+    "check": null
+   },
+   "35": {
+    "no": "議案37号",
+    "title": "平成30年度郡上市病院事業会計補正予算(第2号)について",
+    "date": "2月27日",
+    "result_orig": "原案可決",
+    "printed_yes": "17",
+    "printed_no": "0",
+    "check": null
+   },
+   "36": {
+    "no": "議案38号",
+    "title": "平成31年度郡上市一般会計予算について",
+    "date": "3月22日",
+    "result_orig": "原案可決",
+    "printed_yes": "16",
+    "printed_no": "0",
+    "check": "印字は賛成16・反対0だが4番に×（原本のまま記録）",
+    "votes": {
+     "0": {
+      "orig": "○",
+      "std": "賛成"
+     },
+     "1": {
+      "orig": "○",
+      "std": "賛成"
+     },
+     "2": {
+      "orig": "○",
+      "std": "賛成"
+     },
+     "3": {
+      "orig": "×",
+      "std": "反対"
+     },
+     "4": {
+      "orig": "○",
+      "std": "賛成"
+     },
+     "5": {
+      "orig": "○",
+      "std": "賛成"
+     },
+     "6": {
+      "orig": "○",
+      "std": "賛成"
+     },
+     "7": {
+      "orig": "○",
+      "std": "賛成"
+     },
+     "8": {
+      "orig": "－",
+      "std": "議長"
+     },
+     "9": {
+      "orig": "○",
+      "std": "賛成"
+     },
+     "10": {
+      "orig": "○",
+      "std": "賛成"
+     },
+     "11": {
+      "orig": "○",
+      "std": "賛成"
+     },
+     "12": {
+      "orig": "○",
+      "std": "賛成"
+     },
+     "13": {
+      "orig": "○",
+      "std": "賛成"
+     },
+     "14": {
+      "orig": "○",
+      "std": "賛成"
+     },
+     "15": {
+      "orig": "○",
+      "std": "賛成"
+     },
+     "16": {
+      "orig": "○",
+      "std": "賛成"
+     },
+     "17": {
+      "orig": "○",
+      "std": "賛成"
+     }
+    },
+    "counts": {
+     "賛成": 16,
+     "反対": 1,
+     "議長": 1
+    }
+   },
+   "37": {
+    "no": "議案39号",
+    "title": "平成31年度郡上市国民健康保険特別会計予算について",
+    "date": "3月22日",
+    "result_orig": "原案可決",
+    "printed_yes": "17",
+    "printed_no": "0",
+    "check": null
+   },
+   "38": {
+    "no": "議案40号",
+    "title": "平成31年度郡上市下水道事業特別会計予算について",
+    "date": "3月22日",
+    "result_orig": "原案可決",
+    "printed_yes": "17",
+    "printed_no": "0",
+    "check": null
+   },
+   "39": {
+    "no": "議案41号",
+    "title": "平成31年度郡上市介護保険特別会計予算について",
+    "date": "3月22日",
+    "result_orig": "原案可決",
+    "printed_yes": "17",
+    "printed_no": "0",
+    "check": null
+   },
+   "40": {
+    "no": "議案42号",
+    "title": "平成31年度郡上市介護サービス事業特別会計予算について",
+    "date": "3月22日",
+    "result_orig": "原案可決",
+    "printed_yes": "17",
+    "printed_no": "0",
+    "check": null
+   },
+   "41": {
+    "no": "議案43号",
+    "title": "平成31年度郡上市駐車場事業特別会計予算について",
+    "date": "3月22日",
+    "result_orig": "原案可決",
+    "printed_yes": "17",
+    "printed_no": "0",
+    "check": null
+   },
+   "42": {
+    "no": "議案44号",
+    "title": "平成31年度郡上市宅地開発特別会計予算について",
+    "date": "3月22日",
+    "result_orig": "原案可決",
+    "printed_yes": "17",
+    "printed_no": "0",
+    "check": null
+   },
+   "43": {
+    "no": "議案45号",
+    "title": "平成31年度郡上市青少年育英奨学資金貸付特別会計予算について",
+    "date": "3月22日",
+    "result_orig": "原案可決",
+    "printed_yes": "17",
+    "printed_no": "0",
+    "check": null
+   },
+   "44": {
+    "no": "議案46号",
+    "title": "平成31年度郡上市鉄道経営対策事業基金特別会計予算について",
+    "date": "3月22日",
+    "result_orig": "原案可決",
+    "printed_yes": "17",
+    "printed_no": "0",
+    "check": null
+   },
+   "45": {
+    "no": "議案47号",
+    "title": "平成31年度郡上市後期高齢者医療特別会計予算について",
+    "date": "3月22日",
+    "result_orig": "原案可決",
+    "printed_yes": "17",
+    "printed_no": "0",
+    "check": null
+   },
+   "46": {
+    "no": "議案48号",
+    "title": "平成31年度郡上市小水力発電事業特別会計予算について",
+    "date": "3月22日",
+    "result_orig": "原案可決",
+    "printed_yes": "17",
+    "printed_no": "0",
+    "check": null
+   },
+   "47": {
+    "no": "議案49号",
+    "title": "平成31年度郡上市工業団地事業特別会計予算について",
+    "date": "3月22日",
+    "result_orig": "原案可決",
+    "printed_yes": "17",
+    "printed_no": "0",
+    "check": null
+   },
+   "48": {
+    "no": "議案50号",
+    "title": "平成31年度郡上市大和財産区特別会計予算について",
+    "date": "3月22日",
+    "result_orig": "原案可決",
+    "printed_yes": "17",
+    "printed_no": "0",
+    "check": null
+   },
+   "49": {
+    "no": "議案51号",
+    "title": "平成31年度郡上市白鳥財産区特別会計予算について",
+    "date": "3月22日",
+    "result_orig": "原案可決",
+    "printed_yes": "17",
+    "printed_no": "0",
+    "check": null
+   },
+   "50": {
+    "no": "議案52号",
+    "title": "平成31年度郡上市牛道財産区特別会計予算について",
+    "date": "3月22日",
+    "result_orig": "原案可決",
+    "printed_yes": "17",
+    "printed_no": "0",
+    "check": null
+   },
+   "51": {
+    "no": "議案53号",
+    "title": "平成31年度郡上市石徹白財産区特別会計予算について",
+    "date": "3月22日",
+    "result_orig": "原案可決",
+    "printed_yes": "17",
+    "printed_no": "0",
+    "check": null
+   },
+   "52": {
+    "no": "議案54号",
+    "title": "平成31年度郡上市高鷲財産区特別会計予算について",
+    "date": "3月22日",
+    "result_orig": "原案可決",
+    "printed_yes": "17",
+    "printed_no": "0",
+    "check": null
+   },
+   "53": {
+    "no": "議案55号",
+    "title": "平成31年度郡上市下川財産区特別会計予算について",
+    "date": "3月22日",
+    "result_orig": "原案可決",
+    "printed_yes": "17",
+    "printed_no": "0",
+    "check": null
+   },
+   "54": {
+    "no": "議案56号",
+    "title": "平成31年度郡上市明宝財産区特別会計予算について",
+    "date": "3月22日",
+    "result_orig": "原案可決",
+    "printed_yes": "17",
+    "printed_no": "0",
+    "check": null
+   },
+   "55": {
+    "no": "議案57号",
+    "title": "平成31年度郡上市和良財産区特別会計予算について",
+    "date": "3月22日",
+    "result_orig": "原案可決",
+    "printed_yes": "17",
+    "printed_no": "0",
+    "check": null
+   },
+   "56": {
+    "no": "議案58号",
+    "title": "平成31年度郡上市水道事業会計予算について",
+    "date": "3月22日",
+    "result_orig": "原案可決",
+    "printed_yes": "17",
+    "printed_no": "0",
+    "check": null
+   },
+   "57": {
+    "no": "議案59号",
+    "title": "平成31年度郡上市病院事業会計予算について",
+    "date": "3月22日",
+    "result_orig": "原案可決",
+    "printed_yes": "17",
+    "printed_no": "0",
+    "check": null
+   },
+   "58": {
+    "no": "議案60号",
+    "title": "辺地総合整備計画の変更について",
+    "date": "2月26日",
+    "result_orig": "原案同意",
+    "printed_yes": "17",
+    "printed_no": "0",
+    "check": null
+   },
+   "59": {
+    "no": "議案61号",
+    "title": "財産の無償譲渡について(上沢集会所敷地及び倉庫)",
+    "date": "3月22日",
+    "result_orig": "原案可決",
+    "printed_yes": "17",
+    "printed_no": "0",
+    "check": null
+   },
+   "60": {
+    "no": "議案62号",
+    "title": "市道路線の廃止について",
+    "date": "3月22日",
+    "result_orig": "原案可決",
+    "printed_yes": "17",
+    "printed_no": "0",
+    "check": null
+   },
+   "61": {
+    "no": "議案63号",
+    "title": "市道路線の認定について",
+    "date": "3月22日",
+    "result_orig": "原案可決",
+    "printed_yes": "17",
+    "printed_no": "0",
+    "check": null
+   },
+   "62": {
+    "no": "議案64号",
+    "title": "郡上市教育委員会委員の任命同意について",
+    "date": "3月22日",
+    "result_orig": "原案同意",
+    "printed_yes": "17",
+    "printed_no": "0",
+    "check": null
+   },
+   "63": {
+    "no": "議案65号",
+    "title": "郡上市教育長の任命同意について",
+    "date": "3月22日",
+    "result_orig": "原案同意",
+    "printed_yes": "17",
+    "printed_no": "0",
+    "check": null
+   },
+   "64": {
+    "no": "議案66号",
+    "title": "工事請負契約の締結について(大島工業団地造成工事)",
+    "date": "3月22日",
+    "result_orig": "原案可決",
+    "printed_yes": "17",
+    "printed_no": "0",
+    "check": null
+   },
+   "65": {
+    "no": "請願1号",
+    "title": "後期高齢者医療の窓口負担の原則一割の継続を求める意見書採択に関する請願",
+    "date": "3月22日",
+    "result_orig": "原案不採択",
+    "printed_yes": "1",
+    "printed_no": "16",
+    "check": null,
+    "votes": {
+     "0": {
+      "orig": "×",
+      "std": "反対"
+     },
+     "1": {
+      "orig": "×",
+      "std": "反対"
+     },
+     "2": {
+      "orig": "×",
+      "std": "反対"
+     },
+     "3": {
+      "orig": "○",
+      "std": "賛成"
+     },
+     "4": {
+      "orig": "×",
+      "std": "反対"
+     },
+     "5": {
+      "orig": "×",
+      "std": "反対"
+     },
+     "6": {
+      "orig": "×",
+      "std": "反対"
+     },
+     "7": {
+      "orig": "×",
+      "std": "反対"
+     },
+     "8": {
+      "orig": "－",
+      "std": "議長"
+     },
+     "9": {
+      "orig": "×",
+      "std": "反対"
+     },
+     "10": {
+      "orig": "×",
+      "std": "反対"
+     },
+     "11": {
+      "orig": "×",
+      "std": "反対"
+     },
+     "12": {
+      "orig": "×",
+      "std": "反対"
+     },
+     "13": {
+      "orig": "×",
+      "std": "反対"
+     },
+     "14": {
+      "orig": "×",
+      "std": "反対"
+     },
+     "15": {
+      "orig": "×",
+      "std": "反対"
+     },
+     "16": {
+      "orig": "×",
+      "std": "反対"
+     },
+     "17": {
+      "orig": "×",
+      "std": "反対"
+     }
+    },
+    "counts": {
+     "賛成": 1,
+     "反対": 16,
+     "議長": 1
+    }
+   },
+   "66": {
+    "no": "請願2号",
+    "title": "国に対し消費税10%引き上げ中止を求める意見書の提出を求める請願書",
+    "date": "3月22日",
+    "result_orig": "原案不採択",
+    "printed_yes": "1",
+    "printed_no": "16",
+    "check": null
+   },
+   "67": {
+    "no": "報告2号",
+    "title": "専決処分の報告について",
+    "date": "3月22日",
+    "result_orig": "報告",
+    "printed_yes": null,
+    "printed_no": null,
+    "check": null
+   },
+   "68": {
+    "no": "議報告2号",
+    "title": "諸般の報告について(例月出納検査の結果)",
+    "date": "2月26日",
+    "result_orig": "報告",
+    "printed_yes": null,
+    "printed_no": null,
+    "check": null
+   },
+   "69": {
+    "no": "議報告3号",
+    "title": "諸般の報告について(定期監査の結果)",
+    "date": "2月26日",
+    "result_orig": "報告",
+    "printed_yes": null,
+    "printed_no": null,
+    "check": null
+   }
+  }
+ }
+}

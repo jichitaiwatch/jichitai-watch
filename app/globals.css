@@ -66,6 +66,36 @@
   --card-head-border: #dce6e1;
 }
 
+/*
+ * 県のページ（県庁の入口・4タブ・推移・議案と議決）の配色。県＝青、市町村＝緑（既定の :root）。
+ * 一目で県か市町村かを見分けるための識別色（評価色ではない）。県のページの <main> に .gov-pref を付けて、
+ * 緑のトークンを青に差し替える。市町村のページは変えない（2026-11-28 運営者指示）。
+ * 人口・産業などの分類色（--male 等）と、全国／県内平均／類団の比較マーカー色は、そのまま。
+ */
+.gov-pref {
+  --identity: #073f91;
+  --identity-dark: #052b66;
+  --identity-soft: #e4eefb;
+  --current: #3566b0;
+  --baseline: #4f5f78;
+  --baseline-soft: #7b8696;
+  --line: #cbd8ec;
+  --line-soft: #dfe7f3;
+  --green-deep: #052b66;
+  --track: #e8eef8;
+  --panel: #f5f8fd;
+  --card-shadow: 0 5px 16px rgb(30 53 100 / 7%);
+  --card-head-bg: linear-gradient(90deg, #f7f9fd 0%, #ecf2fb 62%, #f9fbfe 100%);
+  --card-head-border: #d5e0f1;
+  --color-teal-50: #eef4fd;
+  --color-teal-100: #dce8fa;
+  --color-teal-200: #c3d6f2;
+  --color-teal-700: #0b4aa3;
+  --color-teal-800: #073f91;
+  --color-teal-900: #052f6e;
+  --color-teal-950: #04255a;
+}
+
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
@@ -227,3 +257,9 @@ body {
 /* 大きい字サイズ領域ではカード見出しを省略せず折り返す（「産業別就業者…」の途切れ防止） */
 .type-large .metric-head { flex-wrap: wrap; }
 .type-large .metric-title { white-space: normal; overflow: visible; text-overflow: clip; }
+
+/* 議案と議決：賛否の区分の色（2026-11-28 運営者裁定：色を付けてよい。賛成・反対に同じ強さの色、その他は控えめ） */
+.gk-t-yes { color: #1f5f4a; }
+.gk-t-no { color: #a23a2c; }
+.gk-t-other { color: #7a6a2a; }
+.gk-t-chair, .gk-t-unread { color: var(--muted); }
