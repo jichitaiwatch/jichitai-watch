@@ -1,0 +1,32 @@
+{
+ "pref_dir": "24",
+ "fetched_at": "2026-11-29",
+ "area_code": "242080",
+ "council": "名張市議会",
+ "manifest": "_ai-out/giketsu-batch/mie/242080/manifest.tsv",
+ "pdf_dir": "_ai-out/giketsu-batch/mie/242080/pdf",
+ "out": "data/giketsu/24/242080.json",
+ "report": "_ai-out/giketsu-batch/mie/242080/report.txt",
+ "flex": true,
+ "kind": "会議結果（議員別賛否つき）",
+ "head_markers": [
+  "議案番号"
+ ],
+ "member_start": 4,
+ "result_col": 3,
+ "date_col": 2,
+ "legend": {
+  "×": "反対",
+  "-": null,
+  "－": null,
+  "―": null
+ },
+ "legend_note": "議会会議結果PDFの記号（資料の文字）：〇は賛成した議員、×は賛成しなかった議員、議長は採決に加わらない。「×」は運営者裁定（2026-11-29・松阪市）と同じく「反対」として扱う（名張市の資料では「賛成しなかった議員」か「反対」かの説明を未確認。取り込み後に凡例を確認する）。",
+ "granularity": "全議案の議員別賛否（会期ごと）",
+ "label_sub": [
+  [
+   "^[^ ]+ ([^ ]+?)会議結果.*$",
+   "\\1"
+  ]
+ ]
+}

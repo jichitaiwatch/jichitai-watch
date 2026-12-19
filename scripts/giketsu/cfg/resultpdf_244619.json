@@ -1,0 +1,6 @@
+{"area_code": "244619", "council": "玉城町議会", "base": "_ai-out/giketsu-batch/mie/244619", "out": "24/244619.json",
+ "kind": "町公表の会期ごとの「会議結果」「議決結果」PDF（議案番号・件名・議決年月日・議決の結果）",
+ "fetched_at": "2026-12-04",
+ "legend_note": "町公表の議決結果のページ（https://kizuna.town.tamaki.mie.jp/chosei/senkyogikai/gikai/shingi/giketsu.html）の会期ごとの PDF（議案番号・件名・議決年月日・議決の結果）。議員別・会派別の賛否は資料に無い。会期名は一覧のページのリンクの文字（例「2026年9月定例会」）。画像の PDF（10会期）は目で読んで書き写した（data/giketsu/transcribe/244619/）。資料に刷られた議決件数と行の数が合うことを確かめた。",
+ "manifest_cols": ["label", "page_url", "url", "file", "sha256"],
+ "label_re": "^(.+?)（[0-9,.]+KB）"}

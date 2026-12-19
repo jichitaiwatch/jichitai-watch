@@ -30,6 +30,8 @@ export interface ForestTaxRow {
   kikin_tsumitate_yen: number | null;
   main_uses: ForestTaxUse[];
   source_url: string;
+  /** source_url がファイルのとき、それを載せている公式ページ（scripts/fix_forest_source_pages_20261216.py） */
+  source_page_url?: string;
   /** 整合 / 不一致（資料の値のまま） / 確定できない / 未取得 */
   check: string;
   note: string;
@@ -69,7 +71,7 @@ export function getForestTax(areaCode: string): { row: ForestTaxRow; meta: DataM
   return {
     row,
     meta: {
-      sourceUrl: row.source_url,
+      sourceUrl: row.source_page_url ?? row.source_url,
       updated: updatedByArea.get(row.area_code) ?? "2026-10-17",
       periodLabel: formatPeriodLabel("令和6年度"),
       fetchedAt: updatedByArea.get(row.area_code) ?? "2026-10-17",
@@ -91,7 +93,7 @@ export function getForestTaxPref(prefCode: string): { row: ForestTaxRow; meta: D
   return {
     row,
     meta: {
-      sourceUrl: row.source_url,
+      sourceUrl: row.source_page_url ?? row.source_url,
       updated: updatedByArea.get(row.area_code) ?? "2026-10-17",
       periodLabel: formatPeriodLabel("令和6年度"),
       fetchedAt: updatedByArea.get(row.area_code) ?? "2026-10-17",

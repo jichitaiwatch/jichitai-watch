@@ -1,15 +1,19 @@
 import { t, tf } from "@/lib/i18n";
-import type { ReactNode } from "react";
 import Link from "@/components/SiteLink";
+import { Arrow } from "@/components/ui/Parts";
 import { MetricCard } from "./MetricCard";
-import { Breadcrumb, type BreadcrumbItem } from "./Breadcrumb";
+import type { BreadcrumbItem } from "./Breadcrumb";
+import { GovPageHead, type GovTabLink } from "./GovPageHead";
 import type { MunicipalityConfig } from "@/lib/municipalities";
 import { isStale, shouldSuppressComparison } from "@/lib/staleness";
+import { pickSourceUrl } from "@/lib/metrics";
 import { findUnderReview } from "@/lib/under-review";
 import { TAB_TREND_KEYS, type TabTrendKey } from "@/lib/tab-trends";
+import { groupBySection } from "@/lib/tab-sections";
 import { hasTabTrend } from "@/lib/gyosei-trend";
 import {
   cardsForTab,
+  entranceTabsFor,
   resolveSourceLabel as defaultResolveSourceLabel,
   type IaTab,
   type CardDefinition,
@@ -26,26 +30,20 @@ interface MunicipalityDashboardProps<E = MunicipalityConfig> {
   identityColor?: string;
   /** パンくず（ui-vi §2.5）。呼び出し側が団体種別（県庁／市区町村）に応じて組み立てて渡す。 */
   breadcrumb?: BreadcrumbItem[];
+  /** 4つのタブの列（県のページで渡す。未指定＝市区町村の入口の下のタブ） */
+  tabs?: GovTabLink[];
+  /** 名前の横のボタンの行き先と文言（未指定＝県のページ・「市町村を変更」） */
+  changeHref?: string;
+  changeLabel?: string;
   /** 推移ページへの導線（県庁ページ用。市区町村は系列の有無から自動で決める） */
   trendHref?: string;
-  /** タブ上部に出す導線（議会タブの「議案と議決結果を見る」）。無ければ出さない */
-  extraLinkHref?: string;
-  extraLinkLabel?: string;
 }
 
 function DataPlaceholder({ label }: { label: string }) {
   return (
-    <div className="flex h-full min-h-[88px] flex-col items-center justify-center gap-1 rounded-lg border border-dashed border-[var(--line)] bg-[var(--identity-soft)]/40 px-3 py-6 text-center sm:min-h-[120px] sm:gap-1.5">
-      <span className="fs-label font-semibold text-[var(--muted)]">{t("val-data-not-available")}</span>
-      <span className="fs-note text-[var(--muted-light)]">{tf("p-db-preparing", { label })}</span>
-    </div>
-  );
-}
-
-function EmptyTabPlaceholder() {
-  return (
-    <div className="mt-6 rounded-lg border border-dashed border-[var(--line)] bg-[var(--surface)] px-4 py-10 text-center fs-label text-[var(--muted)] sm:mt-8">
-      {t("db-tab-empty")}
+    <div className="ui-empty">
+      <b>{t("val-data-not-available")}</b>
+      <span>{tf("p-db-preparing", { label })}</span>
     </div>
   );
 }
@@ -67,8 +65,9 @@ export function MunicipalityDashboard<E = MunicipalityConfig>({
   identityColor,
   breadcrumb,
   trendHref,
-  extraLinkHref,
-  extraLinkLabel,
+  tabs,
+  changeHref,
+  changeLabel,
 }: MunicipalityDashboardProps<E>) {
   const resolveCards =
     cardsForTabFn ?? (cardsForTab as unknown as (tab: IaTab) => CardDefinition<unknown, E>[]);
@@ -90,9 +89,6 @@ export function MunicipalityDashboard<E = MunicipalityConfig>({
   const muni = municipality as unknown as MunicipalityConfig;
   const resolvedDisplayName = displayName ?? muni.label;
   const resolvedBackHref = backHref ?? `/${muni.prefSlug}/${muni.slug}`;
-  // identityColor 明示時（都道府県）はその色を、未指定時（市区町村）は VI トークン --identity を使う。
-  const identity = identityColor ?? "var(--identity)";
-  const identityStyle = { color: identity };
 
   // 区の注記（運営者裁定 2026-10-17）。順位＝区の値を全国の市区町村の値と並べたときの位置、類似団体平均＝親の市の区分
   const wardParent = isWard ? (muni.parentLabel ?? "") : "";
@@ -105,127 +101,89 @@ export function MunicipalityDashboard<E = MunicipalityConfig>({
       ? `/${muni.prefSlug}/${muni.slug}/trends/${tab}`
       : null);
 
-  const renderCard = (def: CardDefinition<unknown, E>) => {
+  const renderCard = (def: CardDefinition<unknown, E>, wide: boolean) => {
     const data = def.resolve(municipality);
+    // 値の無い比較のカードは出さない（もとのカードが「データ未整備」を出している）
+    if (!data && def.hideWhenEmpty) return null;
     const source = resolveLabel(def, municipality);
     // A-5：比較値・経年集計の表示停止判定（A-4のisStaleより厳しい閾値）。
     const suppressComparison = data ? shouldSuppressComparison(data.meta.fetchedAt, def.updateFrequency) : false;
-    const chart: ReactNode = data ? (
-      def.renderVisualization(data, municipality, suppressComparison)
-    ) : (
-      <DataPlaceholder label={def.title} />
-    );
-    const visualization: ReactNode =
-      data && def.trendsCategory && !isWard ? (
-        <div className="flex h-full flex-col">
-          <div className="flex-1">{chart}</div>
-          <Link
-            href={`/${muni.prefSlug}/${muni.slug}/trends/${def.trendsCategory}`}
-            className="mt-3 inline-flex w-fit items-center gap-1 rounded-full border px-2.5 py-1 fs-sub font-medium hover:bg-[var(--identity-soft)]"
-            style={{ color: identity, borderColor: `color-mix(in srgb, ${identity} 30%, transparent)` }}
-          >
-            {t("db-see-trends")}
-          </Link>
-        </div>
-      ) : (
-        chart
-      );
+    const trendKey = def.trendsCategory ?? def.trendsLink;
     return (
-      <div key={def.id} className="min-w-0">
-        <MetricCard
-          title={def.title}
-          updateFrequency={def.updateFrequency}
-          iconId={def.iconId}
-          source={source}
-          sourceUrl={data?.meta.sourceUrl}
-          updatedDate={data ? data.meta.updated : "-"}
-          periodLabel={data?.meta.periodLabel}
-          fetchedDate={data?.meta.fetchedAt}
-          stale={data ? isStale(data.meta.fetchedAt, def.updateFrequency) : false}
-          underReview={findUnderReview(def.id, areaCodeOf(municipality))}
-          note={data ? (isWard ? [def.note, wardNote].filter(Boolean).join(" ") : def.note) : undefined}
-        >
-          {visualization}
-        </MetricCard>
-      </div>
+      <MetricCard
+        key={def.id}
+        title={def.titleOf ? def.titleOf(municipality) : def.title}
+        mark={def.mark}
+        wide={wide}
+        pick={Boolean(data && def.pick)}
+        trendHref={data && trendKey && !isWard && displayName === undefined ? `/${muni.prefSlug}/${muni.slug}/trends/${trendKey}` : undefined}
+        updateFrequency={def.updateFrequency}
+        source={source}
+        // 出典はリンクにする（運営者裁定⑧）。getter が URL を入れていないときは系譜の最後の出典（最新年）から取る
+        sourceUrl={data ? (data.meta.sourceUrl ?? pickSourceUrl(data.meta.sources?.[data.meta.sources.length - 1])) : undefined}
+        sourceLinks={data?.meta.links}
+        updatedDate={data ? data.meta.updated : "-"}
+        periodLabel={data ? (def.periodOf ? def.periodOf(data) : data.meta.periodLabel) : undefined}
+        fetchedDate={data?.meta.fetchedAt}
+        stale={data ? isStale(data.meta.fetchedAt, def.updateFrequency) : false}
+        underReview={findUnderReview(def.id, areaCodeOf(municipality))}
+        // 加工した旨（I3）：注記が自治体Watchによる整理・算出を述べているカードだけ
+        processed={Boolean(data && def.note && /自治体Watch|Jichitai Watch/.test(def.note))}
+        note={data ? (isWard ? [def.note, wardNote].filter(Boolean).join(" ") : def.note) : undefined}
+        details={data && def.renderDetails ? def.renderDetails(data, municipality, suppressComparison) : undefined}
+      >
+        {data ? def.renderVisualization(data, municipality, suppressComparison) : <DataPlaceholder label={def.title} />}
+      </MetricCard>
     );
   };
-  const compactCards = cards.filter((d) => d.gridSize === "compact");
-  const standardCards = cards.filter((d) => d.gridSize !== "compact");
+  const sections = groupBySection(tab, cards.filter((d) => !d.hideWhenEmpty || d.resolve(municipality) !== null));
 
   return (
-    <main id="main" tabIndex={-1} className={`focus:outline-none min-h-screen bg-[var(--page)] px-3 py-6 sm:px-8 sm:py-10 type-large${identityColor ? " gov-pref" : ""}`}>
-      {/* レイアウト（2026-09-14）: スマホ=1列／PC(lg≥1024px)=2列。compact指定のカード（人口/世帯/
-          単身高齢のトリオ）のみ別グリッドで3列。実績のある grid-cols-1/2/3 のみ使用（旧実装の
-          lg:grid-cols-6 + col-span は生成されず1列化したため撤去）。 */}
-      <div className="mx-auto max-w-6xl">
-        {breadcrumb && <Breadcrumb items={breadcrumb} />}
-        <Link
-          href={resolvedBackHref}
-          className={`inline-block py-1.5 fs-back hover:underline ${breadcrumb ? "mt-1" : ""}`}
-          style={identityStyle}
-        >
-          {tf("p-db-back", { name: resolvedDisplayName })}
-        </Link>
-
-        <p className="mt-3 text-sm font-medium" style={identityStyle}>
-          {resolvedDisplayName}
-        </p>
-        {/* 見出しの横に導線を並べる（2026-11-28 運営者指示）：主＝「議案と議決結果を見る」（地の色に白文字）、
-            従＝「このタブの推移をまとめて見る」（淡い地に色文字）の順。スマホでは縦に並べる。「→」は付けない。
-            議決結果の一覧が無い議会は、押せない形で短い文を出す（理由の文はカードに出す） */}
-        <div className="mt-1 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center sm:gap-x-5">
-          <h1 className="text-2xl font-bold sm:text-3xl" style={identityStyle}>
-            {tabLabel}
-          </h1>
-          {(extraLinkLabel || tabTrendHref) && (
-            <div className="flex flex-col gap-2 sm:flex-row sm:flex-wrap sm:items-center">
-              {extraLinkHref && extraLinkLabel && (
-                <Link
-                  href={extraLinkHref}
-                  className="inline-flex w-full items-center justify-center rounded-full border px-5 py-2 fs-label font-semibold text-white shadow-sm hover:opacity-90 sm:w-fit"
-                  style={{ backgroundColor: identity, borderColor: identity }}
-                >
-                  {extraLinkLabel}
-                </Link>
-              )}
-              {!extraLinkHref && extraLinkLabel && (
-                <span
-                  aria-disabled="true"
-                  className="inline-flex w-full items-center justify-center rounded-full border border-dashed border-[var(--line)] px-5 py-2 fs-label font-medium text-[var(--muted)] sm:w-fit"
-                >
-                  {extraLinkLabel}
-                </span>
-              )}
-              {tabTrendHref && (
-                <Link
-                  href={tabTrendHref}
-                  className="inline-flex w-full items-center justify-center rounded-full border px-5 py-2 fs-label font-semibold hover:opacity-80 sm:w-fit"
-                  style={{ color: identity, backgroundColor: `color-mix(in srgb, ${identity} 10%, white)`, borderColor: `color-mix(in srgb, ${identity} 25%, transparent)` }}
-                >
-                  {t("db-see-tab-trends")}
-                </Link>
+    <main id="main" tabIndex={-1} className={`ui focus:outline-none${identityColor ? " gov-pref" : ""}`}>
+      <div className="ui-wrap">
+        <GovPageHead
+          breadcrumb={breadcrumb ?? []}
+          name={resolvedDisplayName}
+          nameSuffix={tabLabel}
+          changeHref={changeHref ?? `/${muni.prefSlug}/`}
+          changeLabel={changeLabel ?? t("gv-change-muni")}
+          tabs={tabs ?? entranceTabsFor(muni).map((x) => ({ tab: x.tab, label: x.label, href: `${resolvedBackHref}/${x.tab}` }))}
+          currentTab={tab}
+        />
+        {/* スマホだけ：節へ移るボタン（UIプロトタイプ） */}
+        {sections.filter((s) => s.id).length > 1 && (
+          <nav className="ui-jump" aria-label={t("ui-aria-sections")}>
+            {sections.map((sec, i) => sec.id && <a key={sec.id} href={`#sec-${i}`}>{t(sec.id)} ↓</a>)}
+          </nav>
+        )}
+        {cards.length === 0 && <p className="ui-empty" style={{ marginTop: 30 }}>{t("db-tab-empty")}</p>}
+        {sections.map((sec, i) => (
+          <section key={sec.id ?? "rest"} aria-labelledby={sec.id ? `sec-${i}` : undefined}>
+            {sec.id && (
+              <div className="ui-sub">
+                <h2 id={`sec-${i}`}>
+                  <span className="ui-no">{String(i + 1).padStart(2, "0")}</span>{" "}
+                  {t(sec.id)}
+                </h2>
+                {i === 0 && tabTrendHref && (
+                  <Link href={tabTrendHref} className="ui-more">
+                    {t("db-trend-all")}
+                    <Arrow />
+                  </Link>
+                )}
+              </div>
+            )}
+            <div className="ui-cards">
+              {sec.cells.map((cell) =>
+                cell.cards.length > 1 ? (
+                  <div key={cell.cards[0].id} className={`ui-stack${cell.wide ? " ui-wide" : ""}`}>{cell.cards.map((d) => renderCard(d, false))}</div>
+                ) : (
+                  renderCard(cell.cards[0], cell.wide)
+                ),
               )}
             </div>
-          )}
-        </div>
-
-        {cards.length === 0 ? (
-          <EmptyTabPlaceholder />
-        ) : (
-          <div className="mt-6 flex flex-col gap-4 sm:mt-8">
-            {compactCards.length > 0 && (
-              <div className="grid grid-cols-1 gap-4 lg:grid-cols-3">
-                {compactCards.map(renderCard)}
-              </div>
-            )}
-            {standardCards.length > 0 && (
-              <div className="grid grid-cols-1 gap-4 lg:grid-cols-2">
-                {standardCards.map(renderCard)}
-              </div>
-            )}
-          </div>
-        )}
+          </section>
+        ))}
       </div>
     </main>
   );

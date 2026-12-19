@@ -1,9 +1,10 @@
 "use client";
 
-import { useEffect, useRef } from "react";
+import { useRef } from "react";
 import { LineChart, Line, XAxis, YAxis, CartesianGrid, Tooltip, Legend, ReferenceLine } from "recharts";
 import { SrOnlyDataTable } from "./SrOnlyDataTable";
 import { useScrollRegion, SCROLL_REGION_FOCUS } from "./useScrollRegion";
+import { useBoxWidth } from "./useBoxWidth";
 
 /**
  * タブ単位の推移ページ（/{県}/{市}/trends/{machi|gikai|kurashi}）の折れ線グラフ1枚。
@@ -14,6 +15,8 @@ import { useScrollRegion, SCROLL_REGION_FOCUS } from "./useScrollRegion";
 export interface TrendLine {
   label: string;
   points: [number, number | null][];
+  /** 線の色（男女など識別色が決まっている系列だけ。無ければ順番の中立色） */
+  color?: string;
 }
 export interface TrendChartProps {
   title: string;
@@ -31,8 +34,8 @@ export interface TrendChartProps {
   yearHeader: string;
 }
 
-const COLORS = ["#0f766e", "#57534e", "#b45309", "#1d4ed8"];
-const PITCH = 64;
+const COLORS = ["#087569", "#426994", "#d79336", "#90668d"]; // 線は細いので、円の色（app/ui.css の --c1〜--c4）より濃くする
+const PITCH = 14; // 1年あたりの最小の幅。カードの幅に収まるときは、カードの幅いっぱいに描く
 
 function fmtNum(v: number, decimals: number) {
   return v.toLocaleString("ja-JP", { minimumFractionDigits: decimals, maximumFractionDigits: decimals });
@@ -41,10 +44,7 @@ function fmtNum(v: number, decimals: number) {
 export function TabTrendChart(p: TrendChartProps) {
   const ref = useRef<HTMLDivElement>(null);
   const region = useScrollRegion(ref, p.scrollLabel);
-  useEffect(() => {
-    const el = ref.current;
-    if (el) el.scrollLeft = el.scrollWidth;
-  }, []);
+  const box = useBoxWidth(ref);
 
   const years = [...new Set(p.lines.flatMap((l) => l.points.map((q) => q[0])))].sort((a, b) => a - b);
   const data = years.map((y) => {
@@ -57,17 +57,16 @@ export function TabTrendChart(p: TrendChartProps) {
   });
   const nums = data.flatMap((r) => p.lines.map((_, i) => r[`s${i}`]).filter((v): v is number => v !== null));
   const min = nums.length ? Math.min(...nums) : 0;
-  const max = nums.length ? Math.max(...nums) : 1;
   // 全部が0以上なら0から（傾きを誇張しない）。負が含まれるときはその範囲＋0の基準線
   const domain: [number | string, number | string] = min >= 0 ? [0, "auto"] : ["auto", "auto"];
   const yearText = (y: unknown) => p.yearPattern.replace("{y}", String(y));
   const fmt = (v: unknown) => (typeof v === "number" ? `${fmtNum(v, p.decimals)}${p.unit}` : p.noData);
-  const width = Math.max(years.length * PITCH + 110, 420);
+  const width = Math.max(years.length * PITCH + 110, 280, box);
 
   return (
     <div className="flex flex-col gap-1">
       <div className="flex flex-wrap items-baseline gap-x-3">
-        <span className="fs-label font-semibold text-teal-950">{p.title}</span>
+        <h2>{p.title}</h2>
         <span className="fs-note text-stone-600">{p.unitNote}</span>
       </div>
       <div ref={ref} className={`overflow-x-auto ${SCROLL_REGION_FOCUS}`} {...region}>
@@ -84,7 +83,7 @@ export function TabTrendChart(p: TrendChartProps) {
               type="linear" // 実測点を直線で結ぶ（曲線補間は根拠のない値を描くため使わない）
               dataKey={`s${i}`}
               name={l.label}
-              stroke={COLORS[i % COLORS.length]}
+              stroke={l.color ?? COLORS[i % COLORS.length]}
               strokeWidth={2}
               connectNulls={false}
               dot={{ r: 2.5 }}

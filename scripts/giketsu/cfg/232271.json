@@ -1,0 +1,23 @@
+{
+ "pref_dir": "23",
+ "fetched_at": "2026-12-01",
+ "type": "dayori",
+ "area_code": "232271",
+ "council": "高浜市議会",
+ "manifest": "_ai-out/giketsu-batch/aichi/232271/manifest_dayori.tsv",
+ "pdf_dir": "_ai-out/giketsu-batch/aichi/232271/pdf",
+ "out": "data/giketsu/23/232271.json",
+ "report": "_ai-out/giketsu-batch/aichi/232271/report.txt",
+ "kind": "議会だより（議案ごとの議員別賛否の表）",
+ "merge_same_label": true,
+ "merge_down": [
+  "議長",
+  "※"
+ ],
+ "legend": {
+  "●": "反対",
+  "×": "反対"
+ },
+ "legend_note": "高浜市議会の議会だより「ぴいぷる」の表：「○＝同意、賛成…、認定　●＝不同意、反対、不認定」（誌面の凡例）。議員名は表の見出しのとおり。直近4号（No.122〜125）のみ。",
+ "granularity": "全議案の議員別賛否（議会だより・直近4号）"
+}

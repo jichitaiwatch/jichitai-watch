@@ -199,6 +199,7 @@ def main(d):
     sessions.sort(key=lambda s: (ERA[s["label"][:2]] + (1 if s["label"][2] == "元" else int(re.match(r"\d+", s["label"][2:]).group(0))), int(re.search(r"第(\d+)回", s["label"]).group(1))))
     data = {"area_code": "210005", "council": "岐阜県議会", "schema": "giketsu-v0-draft", "granularity": "議案×会派（会派ごとの賛否。議員ごとの記録なし）",
             "roster_verified": False, "ocr": False,
+            "vote_object": "議決結果（資料の凡例：○＝議決結果に賛成、×＝議決結果に反対）",
             "legend_note": "県議会の「議案等の議決内容」ページと、賛成多数の議案の賛否内訳（PDF）から。○：議決結果に賛成、×：議決結果に反対。全会一致の議案（区分「全一」）は会派ごとの記録なし。賛否内訳は会派ごと（無所属は1人ごと）で、会派内の議員ごとの賛否は資料に無い。",
             "sessions": sessions}
     OUT.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")

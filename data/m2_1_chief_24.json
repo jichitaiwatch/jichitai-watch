@@ -1,0 +1,641 @@
+{
+  "record_keys": [
+    "area_code",
+    "市区町村名",
+    "氏名",
+    "当選年月日",
+    "回",
+    "投票率",
+    "得票数",
+    "当日有権者数",
+    "絶対得票率",
+    "無投票",
+    "党派"
+  ],
+  "unit": {
+    "投票率": "％（無投票の場合null）",
+    "絶対得票率": "％（得票数÷当日有権者数×100。無投票の場合null）",
+    "得票数": "人",
+    "当日有権者数": "人"
+  },
+  "definition": {
+    "絶対得票率": "得票数÷当日有権者数×100",
+    "無投票": "Excel「無投票」列に値がある場合。投票率・絶対得票率はnullとしtoken='無投票'を立てる（0埋めしない）",
+    "回": "自治総研定義どおり当選回数。期数と当選回数がずれる団体は_noteに併記",
+    "得票数nullの区別": "無投票(is_mutou=true,token='無投票')と、投票実施だが一部の値が一次未確認のものを区別する。当日有権者数が未確認の場合は絶対得票率もnull"
+  },
+  "coverage": {
+    "target": 29,
+    "matched": 29,
+    "missing_municipalities": []
+  },
+  "sources": {
+    "provider": "地方自治総合研究所（自治体選挙結果調査）",
+    "dataset": "全国首長名簿",
+    "sheet": "首長",
+    "download_page": "https://jichisoken.jp/jichitaisenkyo/",
+    "years_stacked": [
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "files": [
+      {
+        "year": "2018",
+        "source_url": "https://jichisoken.jp/file/jichitaisenkyo/2018_shikucyouson_20230111.xlsx",
+        "source_page": "https://jichisoken.jp/jichitaisenkyo/2018/",
+        "download_page": "https://jichisoken.jp/jichitaisenkyo/",
+        "file_name": "2018_shikucyouson_20230111.xlsx",
+        "sheet": "首長",
+        "sha256": "dac6541e53c0190d8caba52599dbf4205ee69d5bf930906d7040999089a71a50",
+        "bytes": 1264222
+      },
+      {
+        "year": "2019",
+        "source_url": "https://jichisoken.jp/file/jichitaisenkyo/2019_shikucyouson_20230206.xlsx",
+        "source_page": "https://jichisoken.jp/jichitaisenkyo/2019/",
+        "download_page": "https://jichisoken.jp/jichitaisenkyo/",
+        "file_name": "2019_shikucyouson_20230206.xlsx",
+        "sheet": "首長",
+        "sha256": "ac0055cc59bb8983fb4b4b62645a1edcb3efb761877ee5670cd9c6522f783c6d",
+        "bytes": 560852
+      },
+      {
+        "year": "2020",
+        "source_url": "https://jichisoken.jp/file/jichitaisenkyo/2020%E5%B9%B4%E5%BA%A6%E5%B8%82%E5%8C%BA%E7%94%BA%E6%9D%91_02.xlsx",
+        "source_page": "https://jichisoken.jp/jichitaisenkyo/2020/",
+        "download_page": "https://jichisoken.jp/jichitaisenkyo/",
+        "file_name": "2020年度市区町村_02.xlsx",
+        "sheet": "C首長",
+        "sha256": "4af8bba22a6fbc7727710eb6a32a9b2644081797d311e2e651d01b55c2755fae",
+        "bytes": 239045
+      },
+      {
+        "year": "2021",
+        "source_url": "https://jichisoken.jp/file/jichitaisenkyo/2021_shikucyouson_20221220.xlsx",
+        "source_page": "https://jichisoken.jp/jichitaisenkyo/2021/",
+        "download_page": "https://jichisoken.jp/jichitaisenkyo/",
+        "file_name": "2021_shikucyouson_20221220.xlsx",
+        "sheet": "首長 ",
+        "sha256": "0ca7db2b07dec4d4bab6a6ef9b0cf29958a749c7ebf20e6721656f5524e063e5",
+        "bytes": 1057566
+      },
+      {
+        "year": "2022",
+        "source_url": "https://jichisoken.jp/file/jichitaisenkyo/2022_shikucyouson_20260514.xlsx",
+        "source_page": "https://jichisoken.jp/jichitaisenkyo/2022/",
+        "download_page": "https://jichisoken.jp/jichitaisenkyo/",
+        "file_name": "2022_shikucyouson_20260514.xlsx",
+        "sheet": "首長 ",
+        "sha256": "09d97a2a24585445cd89056f10ffc036a9e893b9924c63429841b2921cd19144",
+        "bytes": 1006065
+      },
+      {
+        "year": "2023",
+        "source_url": "https://jichisoken.jp/file/jichitaisenkyo/2023_shikucyouson_20240422.xlsx",
+        "source_page": "https://jichisoken.jp/jichitaisenkyo/2023/",
+        "download_page": "https://jichisoken.jp/jichitaisenkyo/",
+        "file_name": "2023_shikucyouson_20240422.xlsx",
+        "sheet": "首長",
+        "sha256": "e20783c50c472884223f30f31ce222160debe5c4935a0f33cec8ed98b54f80df",
+        "bytes": 1312693
+      },
+      {
+        "year": "2024",
+        "source_url": "https://jichisoken.jp/file/jichitaisenkyo/2024_shikucyouson_20250219.xlsx",
+        "source_page": "https://jichisoken.jp/jichitaisenkyo/2024/",
+        "download_page": "https://jichisoken.jp/jichitaisenkyo/",
+        "file_name": "2024_shikucyouson_20250219.xlsx",
+        "sheet": "首長",
+        "sha256": "5eea32bef338d0845b63256917c7c2c7867e054cab34121c110043975257379a",
+        "bytes": 317316
+      },
+      {
+        "year": "2025",
+        "source_url": "https://jichisoken.jp/file/jichitaisenkyo/2025_shikucyouson_20260106.xlsx",
+        "source_page": "https://jichisoken.jp/jichitaisenkyo/2025/",
+        "download_page": "https://jichisoken.jp/jichitaisenkyo/",
+        "file_name": "2025_shikucyouson_20260106.xlsx",
+        "sheet": "首長",
+        "sha256": "910c3691961651a575e1d3aafe817c44622e1945024b26aacd4d35a71a3e241e",
+        "bytes": 390638
+      }
+    ],
+    "usage_note_url": "https://jichisoken.jp/using-data-note/",
+    "usage_note": "利用申込・承認は不要。ただし成果物に実施機関名（地方自治総合研究所）と「自治体選挙結果調査」に基づく旨の明記が必須。",
+    "fetched_at": "2026-10-17T23:19:13+09:00",
+    "coverage_cutoff_note": "現職は原則2025年版までの自治総研データ。任期満了が2026-10-17より前だった11団体は個別確認で差し替え済み。それ以外の団体の任期途中の辞職・死去による選挙は機械では検出できない（未確認）"
+  },
+  "data": [
+    {
+      "area_code": "242012",
+      "市区町村名": "津市",
+      "氏名": "前葉　泰幸",
+      "当選年月日": "2023-04-23",
+      "回": 4,
+      "投票率": 31.69,
+      "得票数": 57505,
+      "当日有権者数": 220952,
+      "絶対得票率": 26.03,
+      "無投票": {
+        "is_mutou": false,
+        "token": null
+      },
+      "党派": "無所属",
+      "_source_year_file": "2023"
+    },
+    {
+      "area_code": "242021",
+      "市区町村名": "四日市市",
+      "氏名": "森　智広",
+      "当選年月日": "2024-11-24",
+      "回": 3,
+      "投票率": 34.98,
+      "得票数": 55664,
+      "当日有権者数": 249708,
+      "絶対得票率": 22.29,
+      "無投票": {
+        "is_mutou": false,
+        "token": null
+      },
+      "党派": "無所属",
+      "_source_year_file": "2025"
+    },
+    {
+      "area_code": "242039",
+      "市区町村名": "伊勢市",
+      "氏名": "鈴木　健一",
+      "当選年月日": "2025-10-26",
+      "回": 5,
+      "投票率": 51.05,
+      "得票数": 38506,
+      "当日有権者数": 100007,
+      "絶対得票率": 38.5,
+      "無投票": {
+        "is_mutou": false,
+        "token": null
+      },
+      "党派": "無所属",
+      "_source_year_file": "個別確認(2026-10-17・Grok×Composer独立突合)",
+      "_note": null
+    },
+    {
+      "area_code": "242047",
+      "市区町村名": "松阪市",
+      "氏名": "竹上　真人",
+      "当選年月日": "2023-09-03",
+      "回": 3,
+      "投票率": 32.27,
+      "得票数": 34184,
+      "当日有権者数": 129890,
+      "絶対得票率": 26.32,
+      "無投票": {
+        "is_mutou": false,
+        "token": null
+      },
+      "党派": "無所属",
+      "_source_year_file": "2024"
+    },
+    {
+      "area_code": "242055",
+      "市区町村名": "桑名市",
+      "氏名": "伊藤　徳宇",
+      "当選年月日": "2024-11-24",
+      "回": 4,
+      "投票率": 34.94,
+      "得票数": 30206,
+      "当日有権者数": 111625,
+      "絶対得票率": 27.06,
+      "無投票": {
+        "is_mutou": false,
+        "token": null
+      },
+      "党派": "無所属",
+      "_source_year_file": "2025"
+    },
+    {
+      "area_code": "242071",
+      "市区町村名": "鈴鹿市",
+      "氏名": "末松　則子",
+      "当選年月日": "2023-04-23",
+      "回": 4,
+      "投票率": 45.99,
+      "得票数": 46940,
+      "当日有権者数": 156576,
+      "絶対得票率": 29.98,
+      "無投票": {
+        "is_mutou": false,
+        "token": null
+      },
+      "党派": "無所属",
+      "_source_year_file": "2023"
+    },
+    {
+      "area_code": "242080",
+      "市区町村名": "名張市",
+      "氏名": "北川　裕之",
+      "当選年月日": "2026-04-12",
+      "回": 2,
+      "投票率": 51.89,
+      "得票数": 20596,
+      "当日有権者数": 61195,
+      "絶対得票率": 33.66,
+      "無投票": {
+        "is_mutou": false,
+        "token": null
+      },
+      "党派": "無所属",
+      "_source_year_file": "個別確認(2026-10-17・Grok×Composer独立突合)",
+      "_note": null
+    },
+    {
+      "area_code": "242098",
+      "市区町村名": "尾鷲市",
+      "氏名": "加藤　千速",
+      "当選年月日": "2025-06-08",
+      "回": 3,
+      "投票率": 71.38,
+      "得票数": 5087,
+      "当日有権者数": 13346,
+      "絶対得票率": 38.12,
+      "無投票": {
+        "is_mutou": false,
+        "token": null
+      },
+      "党派": "無所属",
+      "_source_year_file": "個別確認(2026-10-17・Grok×Composer独立突合)",
+      "_note": "得票数は報道（朝日・中日・日経）による。投票率・当日有権者数は市公式"
+    },
+    {
+      "area_code": "242101",
+      "市区町村名": "亀山市",
+      "氏名": "櫻井　義之",
+      "当選年月日": "2025-01-26",
+      "回": 5,
+      "投票率": 37.6,
+      "得票数": 11158,
+      "当日有権者数": 38679,
+      "絶対得票率": 28.85,
+      "無投票": {
+        "is_mutou": false,
+        "token": null
+      },
+      "党派": "無所属",
+      "_source_year_file": "2025"
+    },
+    {
+      "area_code": "242110",
+      "市区町村名": "鳥羽市",
+      "氏名": "小竹　篤",
+      "当選年月日": "2025-04-13",
+      "回": 1,
+      "投票率": 68.36,
+      "得票数": 4169,
+      "当日有権者数": 14005,
+      "絶対得票率": 29.77,
+      "無投票": {
+        "is_mutou": false,
+        "token": null
+      },
+      "党派": "無所属",
+      "_source_year_file": "2025"
+    },
+    {
+      "area_code": "242128",
+      "市区町村名": "熊野市",
+      "氏名": "河上　敢二",
+      "当選年月日": "2025-10-19",
+      "回": 8,
+      "投票率": 59.99,
+      "得票数": 4837,
+      "当日有権者数": null,
+      "絶対得票率": null,
+      "無投票": {
+        "is_mutou": false,
+        "token": null
+      },
+      "党派": "無所属",
+      "_source_year_file": "個別確認(2026-10-17・Grok×Composer独立突合)",
+      "_note": "回は自治総研定義の当選回数（現データ7回に1回を加算）。市の「第6回熊野市長選挙」は選挙の回次で当選回数ではない。当日有権者数が市の結果ページに記載がなく確認できなかったため、絶対得票率は算出していません"
+    },
+    {
+      "area_code": "242144",
+      "市区町村名": "いなべ市",
+      "氏名": "日沖　靖",
+      "当選年月日": "2023-11-26",
+      "回": 6,
+      "投票率": 37.66,
+      "得票数": 10933,
+      "当日有権者数": 35794,
+      "絶対得票率": 30.54,
+      "無投票": {
+        "is_mutou": false,
+        "token": null
+      },
+      "党派": "無所属",
+      "_source_year_file": "2024"
+    },
+    {
+      "area_code": "242152",
+      "市区町村名": "志摩市",
+      "氏名": "橋爪　政吉",
+      "当選年月日": "2024-10-20",
+      "回": 2,
+      "投票率": null,
+      "得票数": null,
+      "当日有権者数": null,
+      "絶対得票率": null,
+      "無投票": {
+        "is_mutou": true,
+        "token": "無投票"
+      },
+      "党派": "無所属",
+      "_source_year_file": "2025"
+    },
+    {
+      "area_code": "242161",
+      "市区町村名": "伊賀市",
+      "氏名": "稲森　稔尚",
+      "当選年月日": "2024-11-10",
+      "回": 1,
+      "投票率": 61.93,
+      "得票数": 15184,
+      "当日有権者数": 68339,
+      "絶対得票率": 22.22,
+      "無投票": {
+        "is_mutou": false,
+        "token": null
+      },
+      "党派": "諸派",
+      "_source_year_file": "2025"
+    },
+    {
+      "area_code": "243035",
+      "市区町村名": "木曽岬町",
+      "氏名": "三輪　一雅",
+      "当選年月日": "2025-04-20",
+      "回": 1,
+      "投票率": 52.29,
+      "得票数": 1828,
+      "当日有権者数": 4565,
+      "絶対得票率": 40.04,
+      "無投票": {
+        "is_mutou": false,
+        "token": null
+      },
+      "党派": "無所属",
+      "_source_year_file": "2025"
+    },
+    {
+      "area_code": "243248",
+      "市区町村名": "東員町",
+      "氏名": "水谷　俊郎",
+      "当選年月日": "2023-04-23",
+      "回": 4,
+      "投票率": null,
+      "得票数": null,
+      "当日有権者数": null,
+      "絶対得票率": null,
+      "無投票": {
+        "is_mutou": true,
+        "token": "無投票"
+      },
+      "党派": "無所属",
+      "_source_year_file": "2023"
+    },
+    {
+      "area_code": "243418",
+      "市区町村名": "菰野町",
+      "氏名": "諸岡　高幸",
+      "当選年月日": "2023-02-05",
+      "回": 1,
+      "投票率": 51.27,
+      "得票数": 9567.192,
+      "当日有権者数": 33275,
+      "絶対得票率": 28.75,
+      "無投票": {
+        "is_mutou": false,
+        "token": null
+      },
+      "党派": "無所属",
+      "_source_year_file": "2023"
+    },
+    {
+      "area_code": "243434",
+      "市区町村名": "朝日町",
+      "氏名": "矢野　純男",
+      "当選年月日": "2023-04-23",
+      "回": 2,
+      "投票率": null,
+      "得票数": null,
+      "当日有権者数": null,
+      "絶対得票率": null,
+      "無投票": {
+        "is_mutou": true,
+        "token": "無投票"
+      },
+      "党派": "無所属",
+      "_source_year_file": "2023"
+    },
+    {
+      "area_code": "243442",
+      "市区町村名": "川越町",
+      "氏名": "城田　政幸",
+      "当選年月日": "2024-01-28",
+      "回": 3,
+      "投票率": 34.97,
+      "得票数": 3459,
+      "当日有権者数": 12186,
+      "絶対得票率": 28.39,
+      "無投票": {
+        "is_mutou": false,
+        "token": null
+      },
+      "党派": "無所属",
+      "_source_year_file": "2024"
+    },
+    {
+      "area_code": "244414",
+      "市区町村名": "多気町",
+      "氏名": "筒井　尚之",
+      "当選年月日": "2026-01-25",
+      "回": 1,
+      "投票率": null,
+      "得票数": null,
+      "当日有権者数": null,
+      "絶対得票率": null,
+      "無投票": {
+        "is_mutou": true,
+        "token": "無投票"
+      },
+      "党派": "無所属",
+      "_source_year_file": "個別確認(2026-10-17・Grok×Composer独立突合)",
+      "_note": "無投票は報道（NHK）による。町公式の結果ページは未確認"
+    },
+    {
+      "area_code": "244422",
+      "市区町村名": "明和町",
+      "氏名": "下村　由美子",
+      "当選年月日": "2024-03-24",
+      "回": 1,
+      "投票率": 46.52,
+      "得票数": 8070,
+      "当日有権者数": 18844,
+      "絶対得票率": 42.83,
+      "無投票": {
+        "is_mutou": false,
+        "token": null
+      },
+      "党派": "無所属",
+      "_source_year_file": "2024"
+    },
+    {
+      "area_code": "244431",
+      "市区町村名": "大台町",
+      "氏名": "上瀬　裕美",
+      "当選年月日": "2026-02-01",
+      "回": 1,
+      "投票率": 75.63,
+      "得票数": 1887,
+      "当日有権者数": 6952,
+      "絶対得票率": 27.14,
+      "無投票": {
+        "is_mutou": false,
+        "token": null
+      },
+      "党派": "無所属",
+      "_source_year_file": "個別確認(2026-10-17・Grok×Composer独立突合)",
+      "_note": "投票率・当日有権者数は報道（中日）による。得票数は町公式"
+    },
+    {
+      "area_code": "244619",
+      "市区町村名": "玉城町",
+      "氏名": "中川　泰成",
+      "当選年月日": "2026-03-29",
+      "回": 1,
+      "投票率": 57.63,
+      "得票数": 3533,
+      "当日有権者数": 12223,
+      "絶対得票率": 28.9,
+      "無投票": {
+        "is_mutou": false,
+        "token": null
+      },
+      "党派": "無所属",
+      "_source_year_file": "個別確認(2026-10-17・Grok×Composer独立突合)",
+      "_note": "党派は開票確定PDFに記載がなく、報道（NHK・中日）による"
+    },
+    {
+      "area_code": "244708",
+      "市区町村名": "度会町",
+      "氏名": "中村　忠彦",
+      "当選年月日": "2023-06-11",
+      "回": 2,
+      "投票率": null,
+      "得票数": null,
+      "当日有権者数": null,
+      "絶対得票率": null,
+      "無投票": {
+        "is_mutou": true,
+        "token": "無投票"
+      },
+      "党派": "無所属",
+      "_source_year_file": "2024"
+    },
+    {
+      "area_code": "244716",
+      "市区町村名": "大紀町",
+      "氏名": "服部　吉人",
+      "当選年月日": "2025-02-16",
+      "回": 2,
+      "投票率": null,
+      "得票数": null,
+      "当日有権者数": null,
+      "絶対得票率": null,
+      "無投票": {
+        "is_mutou": true,
+        "token": "無投票"
+      },
+      "党派": "無所属",
+      "_source_year_file": "2025"
+    },
+    {
+      "area_code": "244724",
+      "市区町村名": "南伊勢町",
+      "氏名": "上村　久仁",
+      "当選年月日": "2025-10-19",
+      "回": 2,
+      "投票率": null,
+      "得票数": null,
+      "当日有権者数": null,
+      "絶対得票率": null,
+      "無投票": {
+        "is_mutou": true,
+        "token": "無投票"
+      },
+      "党派": "無所属",
+      "_source_year_file": "個別確認(2026-10-17・Grok×Composer独立突合)",
+      "_note": "当選年月日は選挙期日（三重県選管）"
+    },
+    {
+      "area_code": "245437",
+      "市区町村名": "紀北町",
+      "氏名": "尾上　壽一",
+      "当選年月日": "2025-10-26",
+      "回": 5,
+      "投票率": 66.89,
+      "得票数": 3857,
+      "当日有権者数": 11797,
+      "絶対得票率": 32.69,
+      "無投票": {
+        "is_mutou": false,
+        "token": null
+      },
+      "党派": "無所属",
+      "_source_year_file": "個別確認(2026-10-17・Grok×Composer独立突合)",
+      "_note": "当日有権者数は報道（中日・NHK）による。町公式の開票PDFは未確認"
+    },
+    {
+      "area_code": "245615",
+      "市区町村名": "御浜町",
+      "氏名": "東地　正登",
+      "当選年月日": "2026-09-27",
+      "回": 1,
+      "投票率": null,
+      "得票数": null,
+      "当日有権者数": null,
+      "絶対得票率": null,
+      "無投票": {
+        "is_mutou": true,
+        "token": "無投票"
+      },
+      "党派": "無所属",
+      "_source_year_file": "個別確認(2026-10-17・Grok×Composer独立突合)",
+      "_note": "無投票は報道（NHK・中日）による。町公式の結果ページは未確認。当選年月日は選挙期日（三重県選管）"
+    },
+    {
+      "area_code": "245623",
+      "市区町村名": "紀宝町",
+      "氏名": "向井　美樹也",
+      "当選年月日": "2026-01-25",
+      "回": 1,
+      "投票率": 71.84,
+      "得票数": 4076,
+      "当日有権者数": 8465,
+      "絶対得票率": 48.15,
+      "無投票": {
+        "is_mutou": false,
+        "token": null
+      },
+      "党派": "無所属",
+      "_source_year_file": "個別確認(2026-10-17・Grok×Composer独立突合)",
+      "_note": null
+    }
+  ],
+  "trial_note": "D-24 の試作（公開しない）。対象は自治体マスタ data/municipality_master_24.json の三重県内29団体。"
+}

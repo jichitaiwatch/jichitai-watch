@@ -6,8 +6,8 @@
 // サーバー側（ビルド時）専用。文言は辞書（tt-/tl-/tu-/tn-/ts-）から引いた文字列にして TrendChartProps へ渡す。
 import { getExpSeries, type ExpPoint } from "@/lib/expansion-series";
 import { t } from "@/lib/i18n";
-import { getKaigoPremium } from "@/lib/metrics";
-import { getKaigoPremiumTrial } from "@/lib/trial-datasets";
+import { getKaigoPremium, getPopulationTimeseries, type PopulationTimeseriesRow } from "@/lib/metrics";
+import { getKaigoPremiumTrial, getPopulationTimeseriesTrial } from "@/lib/trial-datasets";
 import type { TrendChartProps } from "@/components/TabTrendChart";
 
 export const TAB_TREND_KEYS = ["machi", "gikai", "kurashi", "gyosei"] as const;
@@ -54,16 +54,44 @@ function industryShares(s: Record<string, ExpPoint[]>) {
 type ExpSeriesResult = { series: Record<string, ExpPoint[]>; updated: string } | null;
 
 /** 「まち」の推移ページ（市町村・県で共通）。住民基本台帳系（juki）と国勢調査・課税系（census）の系列から、あるものだけ節にする（D-25） */
-export function buildMachiPage(juki: ExpSeriesResult, census: ExpSeriesResult): TabTrendPage | null {
+// 男女別の人口（住基・令和2〜8年。2026-12-14 運営者裁定：人口カードは総人口の線だけにし、男女は推移ページの別の図）
+const SEX_YEARS = [
+  ["r2_2020", 2020], ["r3_2021", 2021], ["r4_2022", 2022], ["r5_2023", 2023],
+  ["r6_2024", 2024], ["r7_2025", 2025], ["r8_2026", 2026],
+] as const;
+export function sexSeries(row: PopulationTimeseriesRow | undefined | null): { male: ExpPoint[]; female: ExpPoint[] } | null {
+  if (!row) return null;
+  const male: ExpPoint[] = [];
+  const female: ExpPoint[] = [];
+  for (const [k, y] of SEX_YEARS) {
+    const s = row[k];
+    male.push([y, typeof s?.人口_男 === "number" ? s.人口_男 : null]);
+    female.push([y, typeof s?.人口_女 === "number" ? s.人口_女 : null]);
+  }
+  return male.some((p) => p[1] !== null) || female.some((p) => p[1] !== null) ? { male, female } : null;
+}
+
+export function buildMachiPage(
+  juki: ExpSeriesResult,
+  census: ExpSeriesResult,
+  sex?: { male: ExpPoint[]; female: ExpPoint[] } | null,
+): TabTrendPage | null {
   if (!juki && !census) return null;
   const sections: TabTrendSection[] = [];
-  const add = (id: string, titleId: string, unitId: string, decimals: number, lines: { label: string; points: ExpPoint[] }[], noteIds: string[]) => {
+  const add = (id: string, titleId: string, unitId: string, decimals: number, lines: { label: string; points: ExpPoint[]; color?: string }[], noteIds: string[]) => {
     if (lines.length === 0) return;
     sections.push({ id, chart: { title: t(titleId), unit: t(unitId), decimals, lines }, noteIds });
   };
   const j = juki?.series ?? {};
   const c = census?.series ?? {};
   add("population", "tt-population", "tu-persons", 0, line("tt-population", only(j.population)), ["tn-juki"]);
+  // 男女の線は識別色（男＝青・女＝赤紫。人口カードの帯と同じ）。評価の色ではない（D-4/D-18）
+  if (sex) {
+    add("sex", "tt-sex", "tu-persons", 0, [
+      ...(only(sex.male) ? [{ label: t("tl-male"), points: sex.male, color: "var(--male-text)" }] : []),
+      ...(only(sex.female) ? [{ label: t("tl-female"), points: sex.female, color: "var(--female-text)" }] : []),
+    ], ["tn-juki"]);
+  }
   add("natural", "tt-natural", "tu-persons", 0, [...line("tl-births", only(j.births)), ...line("tl-deaths", only(j.deaths))], ["tn-juki"]);
   add("social", "tt-social", "tu-persons", 0, [...line("tl-in", only(j.in_migration)), ...line("tl-out", only(j.out_migration))], ["tn-juki"]);
   add("households", "tt-households", "tu-households", 0, line("tt-households", only(j.households)), ["tn-juki"]);
@@ -93,7 +121,8 @@ export function buildTabTrend(tab: TabTrendKey, muni: TrendMunicipality): TabTre
   if (tab === "gyosei") return null; // 行政は lib/gyosei-trend.ts（カード別の経年を節として並べる）
   const areaCode = muni.areaCode;
   if (tab === "machi") {
-    return buildMachiPage(getExpSeries("exp_juki", areaCode), getExpSeries("exp_machi_census", areaCode));
+    const pop = getPopulationTimeseries(areaCode) ?? getPopulationTimeseriesTrial(areaCode);
+    return buildMachiPage(getExpSeries("exp_juki", areaCode), getExpSeries("exp_machi_census", areaCode), sexSeries(pop?.row));
   }
   if (tab === "gikai") {
     const cost = getExpSeries("exp_council_cost", areaCode);

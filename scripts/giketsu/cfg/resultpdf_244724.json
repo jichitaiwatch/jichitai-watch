@@ -1,0 +1,23 @@
+{
+ "area_code": "244724",
+ "council": "南伊勢町議会",
+ "base": "_ai-out/giketsu-batch/mie/244724",
+ "out": "24/244724.json",
+ "kind": "町公表の年ごとの「審議結果」のページにある会期ごとの審議結果・議決結果 PDF",
+ "fetched_at": "2026-12-04",
+ "legend_note": "町公表の「審議結果」のページ（https://www.town.minamiise.lg.jp/admin/shoshiki/gikaijimu/shingikekka/index.html から年ごとのページ）にある会期ごとの PDF（議案番号・件名・議決日・結果）。議員別・会派別の賛否は資料に無い。会期名は年のページの題とリンクの文字。画像の PDF（9会期）は目で読んで書き写した（data/giketsu/transcribe/244724/）。議案番号の無い行（選挙・委員の選任・中間報告）は取り込んでいない。",
+ "manifest_cols": [
+  "ytitle",
+  "label",
+  "page_url",
+  "url",
+  "file",
+  "sha256"
+ ],
+ "label_cols": [
+  "ytitle",
+  "label"
+ ],
+ "label_re": "^(\\S+?年)\\S*\\s.*?(第[0-9０-９]+回)(?:南伊勢町議会)?(定例会|臨時会)",
+ "label_fmt": "{0}{1}{2}"
+}

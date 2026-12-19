@@ -1,0 +1,24 @@
+{
+ "pref_dir": "23",
+ "fetched_at": "2026-12-01",
+ "type": "dayori",
+ "area_code": "232084",
+ "council": "津島市議会",
+ "manifest": "_ai-out/giketsu-batch/aichi/232084/manifest_dayori.tsv",
+ "pdf_dir": "_ai-out/giketsu-batch/aichi/232084/pdf",
+ "out": "data/giketsu/23/232084.json",
+ "report": "_ai-out/giketsu-batch/aichi/232084/report.txt",
+ "kind": "議会だより（議案ごとの議員別賛否の表）",
+ "merge_same_label": true,
+ "merge_down": [
+  "議長",
+  "※"
+ ],
+ "legend": {
+  "×": "反対",
+  "-": null,
+  "－": null
+ },
+ "legend_note": "津島市議会の議会だよりの「各議員の賛否の結果」：「○」賛成、「×」反対。議案番号あり。「-」は議長か欠席かが誌面に無く、統一語を付けていない。会期名は誌面の「第N回定例会（臨時会）」と「会期：○月○日から…」から、年は PDF の作成日より後の月の会期を前の年として決めた（誌面に発行日の文字が無いため）。議員名は表の見出しのとおり。直近4号（第63〜66号）のみ。",
+ "granularity": "全議案の議員別賛否（議会だより・直近4号）"
+}

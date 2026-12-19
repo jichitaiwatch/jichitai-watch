@@ -1,5 +1,5 @@
 {
-  "updated": "2026-10-23",
+  "updated": "2026-12-16",
   "data": [
     {
       "area_code": "212016",
@@ -12,16 +12,17 @@
         "議長就任日_出典": "https://www.city.gifu.lg.jp/info/shigikai/1009362/1009366.html",
         "副議長就任日": "2026-03-05",
         "副議長就任日_出典": "https://www.city.gifu.lg.jp/info/shigikai/1009362/1009366.html",
-        "就任日_基準日": "2026-10-20"
+        "就任日_基準日": "2026-10-20",
+        "出典": "https://www.city.gifu.lg.jp/info/shigikai/1009362/1009366.html"
       },
       "議員定数": 38,
-      "現員数": 38,
+      "現員数": 36,
       "会派": {
         "status": "有",
         "会派一覧": [
           {
             "会派名": "自民岐阜",
-            "人数": 17
+            "人数": 16
           },
           {
             "会派名": "岐阜市議会公明党",
@@ -51,15 +52,23 @@
             "会派名": "会派に属さない議員",
             "人数": 4
           }
-        ]
+        ],
+        "時点": {
+          "日付": "2026-09-24",
+          "種別": "時点",
+          "出典": "https://www.city.gifu.lg.jp/info/shigikai/1009372/1015351.html"
+        }
       },
       "議事録公開": {
         "status": "有",
         "公開形式": "会議録検索システム",
-        "url": "https://www.city.gifu.gifu.dbsr.jp/"
+        "url": "https://www.city.gifu.gifu.dbsr.jp/",
+        "出典": "https://www.city.gifu.gifu.dbsr.jp/"
       },
       "status": "data",
-      "data_correction_log": [],
+      "data_correction_log": [
+        "2026-12-16 現員・会派を公式の名簿（または総務省の令和7年4月1日現在）に合わせて直した。直す前の現員は38人。詳細＝scripts/refresh_giin_kaiha_20261216.py"
+      ],
       "comparison": {
         "value": 38,
         "national_average": 16.9,
@@ -70,6 +79,11 @@
         "percentile": 97.0,
         "average_method": "unweighted_mean",
         "source_note": "全国1741市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、総務省『議員定数に関する調』令和7年4月1日現在で条例定数を確認できた団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。比較対象は条例定数のみ（現員・会派・党派は対象外）。"
+      },
+      "現員_時点": {
+        "日付": "2026-09-24",
+        "種別": "時点",
+        "出典": "https://www.city.gifu.lg.jp/info/shigikai/1009372/1015351.html"
       }
     },
     {
@@ -83,7 +97,8 @@
         "議長就任日_出典": "https://www.city.ogaki.lg.jp/gikai/0000070263.html",
         "副議長就任日": "2026-05-07",
         "副議長就任日_出典": "https://www.city.ogaki.lg.jp/gikai/0000070263.html",
-        "就任日_基準日": "2026-10-20"
+        "就任日_基準日": "2026-10-20",
+        "出典": "https://www.city.ogaki.lg.jp/gikai/0000070263.html"
       },
       "議員定数": 22,
       "現員数": 21,
@@ -99,10 +114,6 @@
             "人数": 2
           },
           {
-            "会派名": "民主クラブ",
-            "人数": 2
-          },
-          {
             "会派名": "市議会公明党",
             "人数": 2
           },
@@ -115,18 +126,34 @@
             "人数": 1
           },
           {
-            "会派名": "維新の会",
+            "会派名": "民主クラブ",
+            "人数": 1
+          },
+          {
+            "会派名": "無所属の会",
+            "人数": 1
+          },
+          {
+            "会派名": "大垣の風",
             "人数": 1
           }
-        ]
+        ],
+        "時点": {
+          "日付": "2026-09-11",
+          "種別": "時点",
+          "出典": "https://www.city.ogaki.lg.jp/gikai/0000070969.html"
+        }
       },
       "議事録公開": {
         "status": "有",
         "公開形式": "会議録検索システム",
-        "url": "https://www.city.ogaki.gifu.dbsr.jp/"
+        "url": "https://www.city.ogaki.gifu.dbsr.jp/",
+        "出典": "https://www.city.ogaki.gifu.dbsr.jp/"
       },
       "status": "data",
-      "data_correction_log": [],
+      "data_correction_log": [
+        "2026-12-16 現員・会派を公式の名簿（または総務省の令和7年4月1日現在）に合わせて直した。直す前の現員は21人。詳細＝scripts/refresh_giin_kaiha_20261216.py"
+      ],
       "comparison": {
         "value": 22,
         "national_average": 16.9,
@@ -137,6 +164,11 @@
         "percentile": 83.7,
         "average_method": "unweighted_mean",
         "source_note": "全国1741市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、総務省『議員定数に関する調』令和7年4月1日現在で条例定数を確認できた団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。比較対象は条例定数のみ（現員・会派・党派は対象外）。"
+      },
+      "現員_時点": {
+        "日付": "2026-09-11",
+        "種別": "時点",
+        "出典": "https://www.city.ogaki.lg.jp/gikai/0000070969.html"
       }
     },
     {
@@ -150,7 +182,8 @@
         "議長就任日_出典": "https://www.city.takayama.lg.jp/_res/projects/default_project/_page_/001/023/881/64-1.pdf",
         "副議長就任日": "2026-05-11",
         "副議長就任日_出典": "https://www.city.takayama.lg.jp/_res/projects/default_project/_page_/001/023/881/64-1.pdf",
-        "就任日_基準日": "2026-10-20"
+        "就任日_基準日": "2026-10-20",
+        "出典": "https://www.city.takayama.lg.jp/_res/projects/default_project/_page_/001/023/881/64-1.pdf"
       },
       "議員定数": 24,
       "現員数": 23,
@@ -158,15 +191,19 @@
         "status": "有",
         "会派一覧": [
           {
-            "会派名": "新政たかやま",
-            "人数": 6
-          },
-          {
             "会派名": "あかつき",
             "人数": 5
           },
           {
+            "会派名": "新政たかやま",
+            "人数": 3
+          },
+          {
             "会派名": "創政クラブ",
+            "人数": 3
+          },
+          {
+            "会派名": "市政クラブ",
             "人数": 3
           },
           {
@@ -174,26 +211,34 @@
             "人数": 2
           },
           {
-            "会派名": "公明党",
+            "会派名": "高山市議会公明党",
             "人数": 2
           },
           {
-            "会派名": "共産党",
+            "会派名": "日本共産党高山市議団",
             "人数": 2
           },
           {
             "会派名": "無会派",
             "人数": 3
           }
-        ]
+        ],
+        "時点": {
+          "日付": "2026-10-14",
+          "種別": "時点",
+          "出典": "https://www.city.takayama.lg.jp/_res/projects/default_project/_page_/001/004/700/081014kaihameibo.pdf"
+        }
       },
       "議事録公開": {
         "status": "有",
         "公開形式": "会議録検索システム",
-        "url": "https://ssp.kaigiroku.net/tenant/takayama/SpMinuteSearch.html"
+        "url": "https://ssp.kaigiroku.net/tenant/takayama/SpMinuteSearch.html",
+        "出典": "https://ssp.kaigiroku.net/tenant/takayama/SpMinuteSearch.html"
       },
       "status": "data",
-      "data_correction_log": [],
+      "data_correction_log": [
+        "2026-12-16 現員・会派を公式の名簿（または総務省の令和7年4月1日現在）に合わせて直した。直す前の現員は23人。詳細＝scripts/refresh_giin_kaiha_20261216.py"
+      ],
       "comparison": {
         "value": 24,
         "national_average": 16.9,
@@ -204,6 +249,11 @@
         "percentile": 86.8,
         "average_method": "unweighted_mean",
         "source_note": "全国1741市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、総務省『議員定数に関する調』令和7年4月1日現在で条例定数を確認できた団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。比較対象は条例定数のみ（現員・会派・党派は対象外）。"
+      },
+      "現員_時点": {
+        "日付": "2026-10-14",
+        "種別": "時点",
+        "出典": "https://www.city.takayama.lg.jp/_res/projects/default_project/_page_/001/004/700/081014kaihameibo.pdf"
       }
     },
     {
@@ -217,16 +267,17 @@
         "議長就任日_出典": "https://www.city.tajimi.lg.jp/shisei/gikai/1008213/1008214/1008217.html",
         "副議長就任日": "2026-05-11",
         "副議長就任日_出典": "https://www.city.tajimi.lg.jp/shisei/gikai/1008213/1010544/1010731.html",
-        "就任日_基準日": "2026-10-20"
+        "就任日_基準日": "2026-10-20",
+        "出典": "https://www.city.tajimi.lg.jp/shisei/gikai/1008213/1008214/1008217.html"
       },
       "議員定数": 21,
-      "現員数": 21,
+      "現員数": 19,
       "会派": {
         "status": "有",
         "会派一覧": [
           {
-            "会派名": "自民クラブ",
-            "人数": 5
+            "会派名": "市民の会",
+            "人数": 1
           },
           {
             "会派名": "新生自民",
@@ -234,15 +285,15 @@
           },
           {
             "会派名": "オールたじみ",
-            "人数": 3
+            "人数": 4
+          },
+          {
+            "会派名": "自民クラブ",
+            "人数": 5
           },
           {
             "会派名": "公明党",
             "人数": 2
-          },
-          {
-            "会派名": "市民の会",
-            "人数": 1
           },
           {
             "会派名": "市民クラブ",
@@ -260,15 +311,23 @@
             "会派名": "市民ネットワーク",
             "人数": 1
           }
-        ]
+        ],
+        "時点": {
+          "日付": "2026-05-29",
+          "種別": "時点",
+          "出典": "https://www.city.tajimi.lg.jp/shisei/gikai/1008158/1008160.html"
+        }
       },
       "議事録公開": {
         "status": "有",
         "公開形式": "会議録検索システム",
-        "url": "https://ssp.kaigiroku.net/tenant/tajimi/SpMinuteSearch.html"
+        "url": "https://ssp.kaigiroku.net/tenant/tajimi/SpMinuteSearch.html",
+        "出典": "https://ssp.kaigiroku.net/tenant/tajimi/SpMinuteSearch.html"
       },
       "status": "data",
-      "data_correction_log": [],
+      "data_correction_log": [
+        "2026-12-16 現員・会派を公式の名簿（または総務省の令和7年4月1日現在）に合わせて直した。直す前の現員は21人。詳細＝scripts/refresh_giin_kaiha_20261216.py"
+      ],
       "comparison": {
         "value": 21,
         "national_average": 16.9,
@@ -279,6 +338,11 @@
         "percentile": 79.6,
         "average_method": "unweighted_mean",
         "source_note": "全国1741市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、総務省『議員定数に関する調』令和7年4月1日現在で条例定数を確認できた団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。比較対象は条例定数のみ（現員・会派・党派は対象外）。"
+      },
+      "現員_時点": {
+        "日付": "2026-05-29",
+        "種別": "時点",
+        "出典": "https://www.city.tajimi.lg.jp/shisei/gikai/1008158/1008160.html"
       }
     },
     {
@@ -292,7 +356,8 @@
         "議長就任日_出典": "https://www.city.seki.lg.jp/0000001555.html",
         "副議長就任日": "2026-05-08",
         "副議長就任日_出典": "https://www.city.seki.lg.jp/0000001555.html",
-        "就任日_基準日": "2026-10-21"
+        "就任日_基準日": "2026-10-21",
+        "出典": "https://www.city.seki.lg.jp/0000001555.html"
       },
       "議員定数": 22,
       "現員数": 22,
@@ -323,12 +388,18 @@
             "会派名": "無会派",
             "人数": 2
           }
-        ]
+        ],
+        "時点": {
+          "日付": "2026-05-08",
+          "種別": "時点",
+          "出典": "https://www.city.seki.lg.jp/0000001565.html"
+        }
       },
       "議事録公開": {
         "status": "有",
         "公開形式": "会議録検索システム",
-        "url": "https://ssp.kaigiroku.net/tenant/seki/SpMinuteSearch.html"
+        "url": "https://ssp.kaigiroku.net/tenant/seki/SpMinuteSearch.html",
+        "出典": "https://ssp.kaigiroku.net/tenant/seki/SpMinuteSearch.html"
       },
       "status": "data",
       "data_correction_log": [
@@ -346,6 +417,11 @@
         "percentile": 83.7,
         "average_method": "unweighted_mean",
         "source_note": "全国1741市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、総務省『議員定数に関する調』令和7年4月1日現在で条例定数を確認できた団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。比較対象は条例定数のみ（現員・会派・党派は対象外）。"
+      },
+      "現員_時点": {
+        "日付": "2026-05-08",
+        "種別": "時点",
+        "出典": "https://www.city.seki.lg.jp/0000001565.html"
       }
     },
     {
@@ -359,7 +435,8 @@
         "議長就任日_出典": "https://www.city.nakatsugawa.lg.jp/material/files/group/1/20260518_gikai_seifuku.pdf",
         "副議長就任日": "2026-05-18",
         "副議長就任日_出典": "https://www.city.nakatsugawa.lg.jp/material/files/group/1/20260518_gikai_seifuku.pdf",
-        "就任日_基準日": "2026-10-20"
+        "就任日_基準日": "2026-10-20",
+        "出典": "https://www.city.nakatsugawa.lg.jp/material/files/group/1/20260518_gikai_seifuku.pdf"
       },
       "議員定数": 21,
       "現員数": 20,
@@ -371,11 +448,11 @@
             "人数": 10
           },
           {
-            "会派名": "市民クラブ",
+            "会派名": "市議会公明党",
             "人数": 2
           },
           {
-            "会派名": "市議会公明党",
+            "会派名": "市民クラブ",
             "人数": 2
           },
           {
@@ -383,7 +460,7 @@
             "人数": 2
           },
           {
-            "会派名": "中津川9の会",
+            "会派名": "中津川９の会",
             "人数": 1
           },
           {
@@ -398,15 +475,23 @@
             "会派名": "なかつがわ無派閥の会",
             "人数": 1
           }
-        ]
+        ],
+        "時点": {
+          "日付": "2026-05-18",
+          "種別": "時点",
+          "出典": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/20260518gikiyakusyokumeibo.pdf"
+        }
       },
       "議事録公開": {
         "status": "有",
         "公開形式": "会議録検索システム",
-        "url": "https://ssp.kaigiroku.net/tenant/nakatsugawa/SpMinuteSearch.html"
+        "url": "https://ssp.kaigiroku.net/tenant/nakatsugawa/SpMinuteSearch.html",
+        "出典": "https://ssp.kaigiroku.net/tenant/nakatsugawa/SpMinuteSearch.html"
       },
       "status": "data",
-      "data_correction_log": [],
+      "data_correction_log": [
+        "2026-12-16 現員・会派を公式の名簿（または総務省の令和7年4月1日現在）に合わせて直した。直す前の現員は20人。詳細＝scripts/refresh_giin_kaiha_20261216.py"
+      ],
       "comparison": {
         "value": 21,
         "national_average": 16.9,
@@ -417,6 +502,11 @@
         "percentile": 79.6,
         "average_method": "unweighted_mean",
         "source_note": "全国1741市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、総務省『議員定数に関する調』令和7年4月1日現在で条例定数を確認できた団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。比較対象は条例定数のみ（現員・会派・党派は対象外）。"
+      },
+      "現員_時点": {
+        "日付": "2026-05-18",
+        "種別": "時点",
+        "出典": "https://www.city.nakatsugawa.lg.jp/material/files/group/64/20260518gikiyakusyokumeibo.pdf"
       }
     },
     {
@@ -430,7 +520,8 @@
         "議長就任日_出典": null,
         "副議長就任日": null,
         "副議長就任日_出典": null,
-        "就任日_基準日": "2026-10-21"
+        "就任日_基準日": "2026-10-21",
+        "出典": "https://www.city.mino.gifu.jp/docs/1715.html"
       },
       "議員定数": 13,
       "現員数": 13,
@@ -461,12 +552,18 @@
             "会派名": "無会派",
             "人数": 1
           }
-        ]
+        ],
+        "時点": {
+          "日付": "2026-05-01",
+          "種別": "時点",
+          "出典": "https://www.city.mino.gifu.jp/docs/1715.html"
+        }
       },
       "議事録公開": {
         "status": "有",
         "公開形式": "PDF",
-        "url": "https://www.city.mino.gifu.jp/docs/2720.html"
+        "url": "https://www.city.mino.gifu.jp/docs/2720.html",
+        "出典": "https://www.city.mino.gifu.jp/docs/2720.html"
       },
       "status": "data",
       "data_correction_log": [],
@@ -480,6 +577,11 @@
         "percentile": 40.2,
         "average_method": "unweighted_mean",
         "source_note": "全国1741市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、総務省『議員定数に関する調』令和7年4月1日現在で条例定数を確認できた団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。比較対象は条例定数のみ（現員・会派・党派は対象外）。"
+      },
+      "現員_時点": {
+        "日付": "2026-05-01",
+        "種別": "時点",
+        "出典": "https://www.city.mino.gifu.jp/docs/1715.html"
       }
     },
     {
@@ -493,7 +595,8 @@
         "議長就任日_出典": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/418/r8.2.24.pdf",
         "副議長就任日": "2026-02-24",
         "副議長就任日_出典": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/418/r8.2.24.pdf",
-        "就任日_基準日": "2026-10-20"
+        "就任日_基準日": "2026-10-20",
+        "出典": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/003/418/r8.2.24.pdf"
       },
       "議員定数": 16,
       "現員数": 16,
@@ -512,12 +615,18 @@
             "会派名": "日本共産党",
             "人数": 1
           }
-        ]
+        ],
+        "時点": {
+          "日付": "2026-04-01",
+          "種別": "時点",
+          "出典": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/008/377/r8kaiha.pdf"
+        }
       },
       "議事録公開": {
         "status": "有",
         "公開形式": "会議録検索システム",
-        "url": "http://www.kensakusystem.jp/mizunami/index.html"
+        "url": "http://www.kensakusystem.jp/mizunami/index.html",
+        "出典": "http://www.kensakusystem.jp/mizunami/index.html"
       },
       "status": "data",
       "data_correction_log": [
@@ -533,6 +642,11 @@
         "percentile": 61.9,
         "average_method": "unweighted_mean",
         "source_note": "全国1741市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、総務省『議員定数に関する調』令和7年4月1日現在で条例定数を確認できた団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。比較対象は条例定数のみ（現員・会派・党派は対象外）。"
+      },
+      "現員_時点": {
+        "日付": "2026-04-01",
+        "種別": "時点",
+        "出典": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/008/377/r8kaiha.pdf"
       }
     },
     {
@@ -546,7 +660,8 @@
         "議長就任日_出典": null,
         "副議長就任日": null,
         "副議長就任日_出典": null,
-        "就任日_基準日": "2026-10-21"
+        "就任日_基準日": "2026-10-21",
+        "出典": "https://www.city.hashima.lg.jp/2642.html"
       },
       "議員定数": 18,
       "現員数": 18,
@@ -566,7 +681,7 @@
             "人数": 2
           },
           {
-            "会派名": "正統派・無所属の会",
+            "会派名": "正統派・減税日本",
             "人数": 2
           },
           {
@@ -589,15 +704,23 @@
             "会派名": "新伸会",
             "人数": 1
           }
-        ]
+        ],
+        "時点": {
+          "日付": "2026-10-19",
+          "種別": "時点",
+          "出典": "https://www.city.hashima.lg.jp/2642.html"
+        }
       },
       "議事録公開": {
         "status": "有",
         "公開形式": "会議録検索システム",
-        "url": "https://ssp.kaigiroku.net/tenant/hashima/SpMinuteSearch.html"
+        "url": "https://ssp.kaigiroku.net/tenant/hashima/SpMinuteSearch.html",
+        "出典": "https://ssp.kaigiroku.net/tenant/hashima/SpMinuteSearch.html"
       },
       "status": "data",
-      "data_correction_log": [],
+      "data_correction_log": [
+        "2026-12-16 現員・会派を公式の名簿（または総務省の令和7年4月1日現在）に合わせて直した。直す前の現員は18人。詳細＝scripts/refresh_giin_kaiha_20261216.py"
+      ],
       "comparison": {
         "value": 18,
         "national_average": 16.9,
@@ -608,6 +731,11 @@
         "percentile": 71.2,
         "average_method": "unweighted_mean",
         "source_note": "全国1741市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、総務省『議員定数に関する調』令和7年4月1日現在で条例定数を確認できた団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。比較対象は条例定数のみ（現員・会派・党派は対象外）。"
+      },
+      "現員_時点": {
+        "日付": "2026-10-19",
+        "種別": "時点",
+        "出典": "https://www.city.hashima.lg.jp/2642.html"
       }
     },
     {
@@ -621,7 +749,8 @@
         "議長就任日_出典": null,
         "副議長就任日": null,
         "副議長就任日_出典": null,
-        "就任日_基準日": "2026-10-21"
+        "就任日_基準日": "2026-10-21",
+        "出典": "https://www.city.ena.lg.jp/gikai/kosei/index.html"
       },
       "議員定数": 18,
       "現員数": 18,
@@ -648,12 +777,18 @@
             "会派名": "無所属（公明党）",
             "人数": 1
           }
-        ]
+        ],
+        "時点": {
+          "日付": "2025-11-26",
+          "種別": "時点",
+          "出典": "https://www.city.ena.lg.jp/gikai/kosei/13415.html"
+        }
       },
       "議事録公開": {
         "status": "有",
         "公開形式": "会議録検索システム",
-        "url": "http://www.kensakusystem.jp/ena/index.html"
+        "url": "http://www.kensakusystem.jp/ena/index.html",
+        "出典": "http://www.kensakusystem.jp/ena/index.html"
       },
       "status": "data",
       "data_correction_log": [],
@@ -667,49 +802,63 @@
         "percentile": 71.2,
         "average_method": "unweighted_mean",
         "source_note": "全国1741市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、総務省『議員定数に関する調』令和7年4月1日現在で条例定数を確認できた団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。比較対象は条例定数のみ（現員・会派・党派は対象外）。"
+      },
+      "現員_時点": {
+        "日付": "2025-11-26",
+        "種別": "時点",
+        "出典": "https://www.city.ena.lg.jp/gikai/kosei/13415.html"
       }
     },
     {
       "area_code": "212113",
       "市区町村名": "美濃加茂市",
       "正副議長": {
-        "議長氏名": null,
-        "副議長氏名": null,
-        "status": "未発見",
-        "議長就任日": null,
-        "副議長就任日": null,
-        "議長就任日_出典": null,
-        "副議長就任日_出典": null,
-        "就任日_基準日": "2026-10-20",
-        "直前": {
-          "議長氏名": "村瀬 正樹",
-          "副議長氏名": "坂井 文好",
-          "就任日": "2025-10-21",
-          "退任日": "2026-10-12",
-          "退任の理由": "議員の任期満了",
-          "出典": [
-            "https://www.city.minokamo.lg.jp/uploaded/attachment/18600.pdf",
-            "https://www.city.minokamo.lg.jp/uploaded/attachment/22513.pdf"
-          ],
-          "基準日": "2026-10-20",
-          "注記": "改選後の議長・副議長は、2026年10月20日時点で未公表"
-        }
+        "議長氏名": "山田 栄",
+        "副議長氏名": "田口 智子",
+        "status": "有",
+        "議長就任日": "2026-10-23",
+        "議長就任日_出典": "https://www.city.minokamo.lg.jp/uploaded/attachment/22565.pdf",
+        "副議長就任日": "2026-10-23",
+        "副議長就任日_出典": "https://www.city.minokamo.lg.jp/uploaded/attachment/22565.pdf",
+        "就任日_基準日": "2026-12-16",
+        "出典": "https://www.city.minokamo.lg.jp/site/gikai/8695.html"
       },
       "議員定数": 16,
       "現員数": 16,
       "会派": {
-        "status": "確認できず",
-        "会派一覧": null
+        "status": "有",
+        "会派一覧": [
+          {
+            "会派名": "結いの会",
+            "人数": 5
+          },
+          {
+            "会派名": "会派に属さない議員",
+            "人数": 9
+          },
+          {
+            "会派名": "共創みのかも",
+            "人数": 2
+          }
+        ],
+        "時点": {
+          "日付": "2026-11-29",
+          "種別": "確認",
+          "出典": "https://www.city.minokamo.lg.jp/uploaded/attachment/22913.pdf"
+        }
       },
       "議事録公開": {
         "status": "有",
         "公開形式": "会議録検索システム",
-        "url": "https://ssp.kaigiroku.net/tenant/minokamo/SpMinuteSearch.html"
+        "url": "https://ssp.kaigiroku.net/tenant/minokamo/SpMinuteSearch.html",
+        "出典": "https://ssp.kaigiroku.net/tenant/minokamo/SpMinuteSearch.html"
       },
       "status": "data",
       "data_correction_log": [
         "2026-10-20 改選（2026-10-04執行・定数16・立候補22人）に伴い更新。改選前の議長（村瀬正樹）は落選、副議長（坂井文好）は新議員名簿にない。改選後の議員名簿（市の attachment/22513.pdf・2026-10-13現在・任期2026-10-13〜2030-10-12）に正副議長の記載はなく、市の本会議日程（2026-09-18更新）にも臨時会・議長選挙の掲載がないため、正副議長は未発見とした。会派は名簿の会派欄に『結いの会』5名（尾関雅宣・髙井実枝・田口智子・森弓子・山田栄）・『共創みのかも』2名（出口峻佑・渡辺孝男）と記載があり、残り9名は欄が空白。空白の意味（会派に属さない／記載なし）が公式に示されていないため、推定せず確認できずとした（D-25）。議員定数16・現員16は名簿の人数と一致し変更なし。",
-        "2026-10-21 改選後の正副議長が未公表の間、直前の議長・副議長（村瀬正樹・坂井文好）を任期つきで掲示するため『直前』を追加。就任＝令和7年第1回臨時会（2025-10-21）で正副議長がそれぞれ辞職・選挙（市の議決結果 attachment/18600.pdf）。退任＝議員の任期満了日 2026-10-12（議長・副議長の任期は議員の任期による＝地方自治法103条2項）。外部AI Composer が両氏を現職として記載していたが、改選後の名簿（attachment/22513.pdf）に記載がなく採用しなかった。"
+        "2026-10-21 改選後の正副議長が未公表の間、直前の議長・副議長（村瀬正樹・坂井文好）を任期つきで掲示するため『直前』を追加。就任＝令和7年第1回臨時会（2025-10-21）で正副議長がそれぞれ辞職・選挙（市の議決結果 attachment/18600.pdf）。退任＝議員の任期満了日 2026-10-12（議長・副議長の任期は議員の任期による＝地方自治法103条2項）。外部AI Composer が両氏を現職として記載していたが、改選後の名簿（attachment/22513.pdf）に記載がなく採用しなかった。",
+        "2026-12-16 現員・会派を公式の名簿（または総務省の令和7年4月1日現在）に合わせて直した。直す前の現員は16人。詳細＝scripts/refresh_giin_kaiha_20261216.py",
+        "2026-12-16 改選後の正副議長を反映。令和8年第2回臨時会（2026-10-23）の議決結果（市の attachment/22565.pdf）で議長 山田栄・副議長 田口智子が当選、委員会別名簿（attachment/22568.pdf・R8.10.23〜）でも同じ。公表されたため『直前』（村瀬正樹・坂井文好）の掲示を終えた。"
       ],
       "comparison": {
         "value": 16,
@@ -721,6 +870,11 @@
         "percentile": 61.9,
         "average_method": "unweighted_mean",
         "source_note": "全国1741市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、総務省『議員定数に関する調』令和7年4月1日現在で条例定数を確認できた団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。比較対象は条例定数のみ（現員・会派・党派は対象外）。"
+      },
+      "現員_時点": {
+        "日付": "2026-11-29",
+        "種別": "確認",
+        "出典": "https://www.city.minokamo.lg.jp/uploaded/attachment/22913.pdf"
       }
     },
     {
@@ -734,7 +888,8 @@
         "議長就任日_出典": "https://www.city.toki.lg.jp/_res/projects/default_project/_page_/001/009/936/10-16shikaranooshirase.pdf",
         "副議長就任日": "2025-05-08",
         "副議長就任日_出典": "https://www.city.toki.lg.jp/_res/projects/default_project/_page_/001/009/936/10-16shikaranooshirase.pdf",
-        "就任日_基準日": "2026-10-20"
+        "就任日_基準日": "2026-10-20",
+        "出典": "https://www.city.toki.lg.jp/_res/projects/default_project/_page_/001/009/936/10-16shikaranooshirase.pdf"
       },
       "議員定数": 18,
       "現員数": 18,
@@ -743,26 +898,22 @@
         "会派一覧": [
           {
             "会派名": "新世クラブ",
-            "人数": 9
-          },
-          {
-            "会派名": "飛鳥",
-            "人数": 2
+            "人数": 8
           },
           {
             "会派名": "公明党",
             "人数": 2
           },
           {
-            "会派名": "かけはしみんなの声",
+            "会派名": "新生織部",
             "人数": 1
           },
           {
-            "会派名": "市民ライフ",
-            "人数": 1
+            "会派名": "飛鳥",
+            "人数": 2
           },
           {
-            "会派名": "ききょうクラブ",
+            "会派名": "無所属",
             "人数": 1
           },
           {
@@ -770,18 +921,34 @@
             "人数": 1
           },
           {
-            "会派名": "新生織部",
+            "会派名": "ききょうクラブ",
+            "人数": 1
+          },
+          {
+            "会派名": "市民ライフ",
+            "人数": 1
+          },
+          {
+            "会派名": "かけはしみんなの声",
             "人数": 1
           }
-        ]
+        ],
+        "時点": {
+          "日付": "2026-11-25",
+          "種別": "時点",
+          "出典": "https://www.city.toki.lg.jp/shisei/gikai/1004937/1002195.html"
+        }
       },
       "議事録公開": {
         "status": "有",
         "公開形式": "会議録検索システム",
-        "url": "https://ssp.kaigiroku.net/tenant/toki/MinuteSearch.html"
+        "url": "https://ssp.kaigiroku.net/tenant/toki/MinuteSearch.html",
+        "出典": "https://ssp.kaigiroku.net/tenant/toki/MinuteSearch.html"
       },
       "status": "data",
-      "data_correction_log": [],
+      "data_correction_log": [
+        "2026-12-16 現員・会派を公式の名簿（または総務省の令和7年4月1日現在）に合わせて直した。直す前の現員は18人。詳細＝scripts/refresh_giin_kaiha_20261216.py"
+      ],
       "comparison": {
         "value": 18,
         "national_average": 16.9,
@@ -792,6 +959,11 @@
         "percentile": 71.2,
         "average_method": "unweighted_mean",
         "source_note": "全国1741市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、総務省『議員定数に関する調』令和7年4月1日現在で条例定数を確認できた団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。比較対象は条例定数のみ（現員・会派・党派は対象外）。"
+      },
+      "現員_時点": {
+        "日付": "2026-11-25",
+        "種別": "時点",
+        "出典": "https://www.city.toki.lg.jp/shisei/gikai/1004937/1002195.html"
       }
     },
     {
@@ -805,7 +977,8 @@
         "議長就任日_出典": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005977/1005978.html",
         "副議長就任日": "2026-02-25",
         "副議長就任日_出典": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005977/1005978.html",
-        "就任日_基準日": "2026-10-20"
+        "就任日_基準日": "2026-10-20",
+        "出典": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005977/1005978.html"
       },
       "議員定数": 24,
       "現員数": 24,
@@ -832,12 +1005,18 @@
             "会派名": "無会派",
             "人数": 6
           }
-        ]
+        ],
+        "時点": {
+          "日付": "2026-09-18",
+          "種別": "時点",
+          "出典": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005977/1005979.html"
+        }
       },
       "議事録公開": {
         "status": "有",
         "公開形式": "会議録検索システム",
-        "url": "http://kakamigahara.gijiroku.com/voices/index.html"
+        "url": "http://kakamigahara.gijiroku.com/voices/index.html",
+        "出典": "http://kakamigahara.gijiroku.com/voices/index.html"
       },
       "status": "data",
       "data_correction_log": [],
@@ -851,6 +1030,11 @@
         "percentile": 86.8,
         "average_method": "unweighted_mean",
         "source_note": "全国1741市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、総務省『議員定数に関する調』令和7年4月1日現在で条例定数を確認できた団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。比較対象は条例定数のみ（現員・会派・党派は対象外）。"
+      },
+      "現員_時点": {
+        "日付": "2026-09-18",
+        "種別": "時点",
+        "出典": "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005977/1005979.html"
       }
     },
     {
@@ -864,7 +1048,8 @@
         "議長就任日_出典": "https://gikai-kani.lg.jp/",
         "副議長就任日": "2026-08-06",
         "副議長就任日_出典": "https://gikai-kani.lg.jp/",
-        "就任日_基準日": "2026-10-20"
+        "就任日_基準日": "2026-10-20",
+        "出典": "https://gikai-kani.lg.jp/"
       },
       "議員定数": 22,
       "現員数": 22,
@@ -884,6 +1069,14 @@
             "人数": 3
           },
           {
+            "会派名": "日本共産党可児市議団",
+            "人数": 2
+          },
+          {
+            "会派名": "可児市議会公明党",
+            "人数": 2
+          },
+          {
             "会派名": "白い会派",
             "人数": 2
           },
@@ -892,26 +1085,26 @@
             "人数": 2
           },
           {
-            "会派名": "可児市議会公明党",
-            "人数": 2
-          },
-          {
-            "会派名": "日本共産党可児市議団",
-            "人数": 2
-          },
-          {
-            "会派名": "無所属",
+            "会派名": "会派に属さない議員",
             "人数": 1
           }
-        ]
+        ],
+        "時点": {
+          "日付": "2026-07-15",
+          "種別": "時点",
+          "出典": "https://gikai-kani.lg.jp/gikaiwp/wp-content/uploads/2023/07/kaihakousei%EF%BC%88R8.7.15-.pdf"
+        }
       },
       "議事録公開": {
         "status": "有",
         "公開形式": "会議録検索システム",
-        "url": "http://www.city.kani.gifu.dbsr.jp/index.php/"
+        "url": "http://www.city.kani.gifu.dbsr.jp/index.php/",
+        "出典": "http://www.city.kani.gifu.dbsr.jp/index.php/"
       },
       "status": "data",
-      "data_correction_log": [],
+      "data_correction_log": [
+        "2026-12-16 現員・会派を公式の名簿（または総務省の令和7年4月1日現在）に合わせて直した。直す前の現員は22人。詳細＝scripts/refresh_giin_kaiha_20261216.py"
+      ],
       "comparison": {
         "value": 22,
         "national_average": 16.9,
@@ -922,6 +1115,11 @@
         "percentile": 83.7,
         "average_method": "unweighted_mean",
         "source_note": "全国1741市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、総務省『議員定数に関する調』令和7年4月1日現在で条例定数を確認できた団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。比較対象は条例定数のみ（現員・会派・党派は対象外）。"
+      },
+      "現員_時点": {
+        "日付": "2026-07-15",
+        "種別": "時点",
+        "出典": "https://gikai-kani.lg.jp/gikaiwp/wp-content/uploads/2023/07/kaihakousei%EF%BC%88R8.7.15-.pdf"
       }
     },
     {
@@ -935,18 +1133,25 @@
         "議長就任日_出典": null,
         "副議長就任日": null,
         "副議長就任日_出典": null,
-        "就任日_基準日": "2026-10-21"
+        "就任日_基準日": "2026-10-21",
+        "出典": "https://www.city.yamagata.gifu.jp/site/gikai/4003.html"
       },
       "議員定数": 13,
       "現員数": 13,
       "会派": {
         "status": "確認できず",
-        "会派一覧": null
+        "会派一覧": null,
+        "時点": {
+          "日付": "2026-08-29",
+          "種別": "確認",
+          "出典": "https://www.city.yamagata.gifu.jp/site/gikai/1804.html"
+        }
       },
       "議事録公開": {
         "status": "有",
         "公開形式": "その他（HTML等）",
-        "url": "https://www.city.yamagata.gifu.jp/site/gikai/list59.html"
+        "url": "https://www.city.yamagata.gifu.jp/site/gikai/list59.html",
+        "出典": "https://www.city.yamagata.gifu.jp/site/gikai/list59.html"
       },
       "status": "data",
       "data_correction_log": [],
@@ -960,6 +1165,11 @@
         "percentile": 40.2,
         "average_method": "unweighted_mean",
         "source_note": "全国1741市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、総務省『議員定数に関する調』令和7年4月1日現在で条例定数を確認できた団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。比較対象は条例定数のみ（現員・会派・党派は対象外）。"
+      },
+      "現員_時点": {
+        "日付": "2025-04-01",
+        "種別": "時点",
+        "出典": "https://www.soumu.go.jp/senkyo/senkyo_s/data/syozoku/index.html"
       }
     },
     {
@@ -973,7 +1183,8 @@
         "議長就任日_出典": "https://www.city.mizuho.lg.jp/1909.htm",
         "副議長就任日": "2026-06-04",
         "副議長就任日_出典": "https://www.city.mizuho.lg.jp/1909.htm",
-        "就任日_基準日": "2026-10-21"
+        "就任日_基準日": "2026-10-21",
+        "出典": "https://www.city.mizuho.lg.jp/1909.htm"
       },
       "議員定数": 18,
       "現員数": 18,
@@ -1012,12 +1223,18 @@
             "会派名": "新生クラブ",
             "人数": 1
           }
-        ]
+        ],
+        "時点": {
+          "日付": "2026-04-03",
+          "種別": "時点",
+          "出典": "https://www.city.mizuho.lg.jp/1913.htm"
+        }
       },
       "議事録公開": {
         "status": "有",
         "公開形式": "PDF",
-        "url": "https://www.city.mizuho.lg.jp/10142.htm"
+        "url": "https://www.city.mizuho.lg.jp/10142.htm",
+        "出典": "https://www.city.mizuho.lg.jp/10142.htm"
       },
       "status": "data",
       "data_correction_log": [
@@ -1033,6 +1250,11 @@
         "percentile": 71.2,
         "average_method": "unweighted_mean",
         "source_note": "全国1741市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、総務省『議員定数に関する調』令和7年4月1日現在で条例定数を確認できた団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。比較対象は条例定数のみ（現員・会派・党派は対象外）。"
+      },
+      "現員_時点": {
+        "日付": "2026-04-03",
+        "種別": "時点",
+        "出典": "https://www.city.mizuho.lg.jp/1913.htm"
       }
     },
     {
@@ -1046,18 +1268,25 @@
         "議長就任日_出典": null,
         "副議長就任日": null,
         "副議長就任日_出典": null,
-        "就任日_基準日": "2026-10-21"
+        "就任日_基準日": "2026-10-21",
+        "出典": "https://www.city.hida.gifu.jp/site/gikai/"
       },
       "議員定数": 14,
       "現員数": 13,
       "会派": {
         "status": "無",
-        "会派一覧": null
+        "会派一覧": null,
+        "時点": {
+          "日付": "2026-08-29",
+          "種別": "確認",
+          "出典": "https://www.city.hida.gifu.jp/site/gikai/kaihameibo.html"
+        }
       },
       "議事録公開": {
         "status": "有",
         "公開形式": "PDF",
-        "url": "https://www.city.hida.gifu.jp/site/gikai/82270.html"
+        "url": "https://www.city.hida.gifu.jp/site/gikai/82270.html",
+        "出典": "https://www.city.hida.gifu.jp/site/gikai/82270.html"
       },
       "status": "data",
       "data_correction_log": [],
@@ -1071,6 +1300,11 @@
         "percentile": 49.9,
         "average_method": "unweighted_mean",
         "source_note": "全国1741市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、総務省『議員定数に関する調』令和7年4月1日現在で条例定数を確認できた団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。比較対象は条例定数のみ（現員・会派・党派は対象外）。"
+      },
+      "現員_時点": {
+        "日付": "2025-04-01",
+        "種別": "時点",
+        "出典": "https://www.soumu.go.jp/senkyo/senkyo_s/data/syozoku/index.html"
       }
     },
     {
@@ -1084,31 +1318,39 @@
         "議長就任日_出典": "https://www.city.motosu.lg.jp/0000000379.html",
         "副議長就任日": "2026-09-25",
         "副議長就任日_出典": "https://www.city.motosu.lg.jp/0000000379.html",
-        "就任日_基準日": "2026-10-21"
+        "就任日_基準日": "2026-10-21",
+        "出典": "https://www.city.motosu.lg.jp/0000000379.html"
       },
       "議員定数": 16,
-      "現員数": 16,
+      "現員数": 15,
       "会派": {
         "status": "有",
         "会派一覧": [
           {
-            "会派名": "本巣自由の会",
-            "人数": 3
+            "会派名": "無所属",
+            "人数": 12
           },
           {
-            "会派名": "会派・無所属",
-            "人数": 13
+            "会派名": "本巣自由の会",
+            "人数": 3
           }
-        ]
+        ],
+        "時点": {
+          "日付": "2026-09-28",
+          "種別": "時点",
+          "出典": "https://www.city.motosu.lg.jp/0000000363.html"
+        }
       },
       "議事録公開": {
         "status": "有",
         "公開形式": "PDF",
-        "url": "https://www.city.motosu.lg.jp/category/6-3-0-0-0-0-0-0-0-0.html"
+        "url": "https://www.city.motosu.lg.jp/category/6-3-0-0-0-0-0-0-0-0.html",
+        "出典": "https://www.city.motosu.lg.jp/category/6-3-0-0-0-0-0-0-0-0.html"
       },
       "status": "data",
       "data_correction_log": [
-        "2026-10-21 市の『議会構成（令和8年9月25日現在）』（更新日2026-09-28）に『正副議長（令和8年9月25日就任）』議長 臼井悦子・副議長 髙橋時男とあり、旧体制（今枝和子・髙橋勇樹）から更新。"
+        "2026-10-21 市の『議会構成（令和8年9月25日現在）』（更新日2026-09-28）に『正副議長（令和8年9月25日就任）』議長 臼井悦子・副議長 髙橋時男とあり、旧体制（今枝和子・髙橋勇樹）から更新。",
+        "2026-12-16 現員・会派を公式の名簿（または総務省の令和7年4月1日現在）に合わせて直した。直す前の現員は16人。詳細＝scripts/refresh_giin_kaiha_20261216.py"
       ],
       "comparison": {
         "value": 16,
@@ -1120,6 +1362,11 @@
         "percentile": 61.9,
         "average_method": "unweighted_mean",
         "source_note": "全国1741市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、総務省『議員定数に関する調』令和7年4月1日現在で条例定数を確認できた団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。比較対象は条例定数のみ（現員・会派・党派は対象外）。"
+      },
+      "現員_時点": {
+        "日付": "2026-09-28",
+        "種別": "時点",
+        "出典": "https://www.city.motosu.lg.jp/0000000363.html"
       }
     },
     {
@@ -1133,18 +1380,25 @@
         "議長就任日_出典": null,
         "副議長就任日": null,
         "副議長就任日_出典": null,
-        "就任日_基準日": "2026-10-21"
+        "就任日_基準日": "2026-10-21",
+        "出典": "https://www.city.gujo.gifu.jp/admin/detail/11328.html"
       },
       "議員定数": 18,
       "現員数": 18,
       "会派": {
         "status": "確認できず",
-        "会派一覧": null
+        "会派一覧": null,
+        "時点": {
+          "日付": "2026-08-29",
+          "種別": "確認",
+          "出典": "https://www.city.gujo.gifu.jp/admin/detail/11324.html"
+        }
       },
       "議事録公開": {
         "status": "有",
         "公開形式": "その他（HTML等）",
-        "url": "https://www.city.gujo.gifu.jp/admin/gikai_kaigiroku/"
+        "url": "https://www.city.gujo.gifu.jp/admin/gikai_kaigiroku/",
+        "出典": "https://www.city.gujo.gifu.jp/admin/gikai_kaigiroku/"
       },
       "status": "data",
       "data_correction_log": [],
@@ -1158,6 +1412,11 @@
         "percentile": 71.2,
         "average_method": "unweighted_mean",
         "source_note": "全国1741市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、総務省『議員定数に関する調』令和7年4月1日現在で条例定数を確認できた団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。比較対象は条例定数のみ（現員・会派・党派は対象外）。"
+      },
+      "現員_時点": {
+        "日付": "2025-04-01",
+        "種別": "時点",
+        "出典": "https://www.soumu.go.jp/senkyo/senkyo_s/data/syozoku/index.html"
       }
     },
     {
@@ -1171,18 +1430,25 @@
         "議長就任日_出典": "https://www.city.gero.lg.jp/site/gikai/1842.html",
         "副議長就任日": "2026-04-30",
         "副議長就任日_出典": "https://www.city.gero.lg.jp/site/gikai/1842.html",
-        "就任日_基準日": "2026-10-21"
+        "就任日_基準日": "2026-10-21",
+        "出典": "https://www.city.gero.lg.jp/site/gikai/1842.html"
       },
       "議員定数": 14,
       "現員数": 14,
       "会派": {
         "status": "無",
-        "会派一覧": null
+        "会派一覧": null,
+        "時点": {
+          "日付": "2026-08-29",
+          "種別": "確認",
+          "出典": "https://www.city.gero.lg.jp/site/gikai/1950.html"
+        }
       },
       "議事録公開": {
         "status": "有",
         "公開形式": "その他（HTML等）",
-        "url": "https://www.city.gero.lg.jp/site/gikai/list69.html"
+        "url": "https://www.city.gero.lg.jp/site/gikai/list69.html",
+        "出典": "https://www.city.gero.lg.jp/site/gikai/list69.html"
       },
       "status": "data",
       "data_correction_log": [
@@ -1198,6 +1464,11 @@
         "percentile": 49.9,
         "average_method": "unweighted_mean",
         "source_note": "全国1741市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、総務省『議員定数に関する調』令和7年4月1日現在で条例定数を確認できた団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。比較対象は条例定数のみ（現員・会派・党派は対象外）。"
+      },
+      "現員_時点": {
+        "日付": "2025-04-01",
+        "種別": "時点",
+        "出典": "https://www.soumu.go.jp/senkyo/senkyo_s/data/syozoku/index.html"
       }
     },
     {
@@ -1211,13 +1482,22 @@
         "議長就任日_出典": null,
         "副議長就任日": null,
         "副議長就任日_出典": null,
-        "就任日_基準日": "2026-10-21"
+        "就任日_基準日": "2026-10-21",
+        "出典": "https://www.city.kaizu.lg.jp/shisei/category/2-13-7-0-0-0-0-0-0-0.html"
       },
       "議員定数": 15,
       "現員数": 15,
       "会派": {
         "status": "有",
         "会派一覧": [
+          {
+            "会派名": "日本保守党",
+            "人数": 1
+          },
+          {
+            "会派名": "会派に属さない議員",
+            "人数": 7
+          },
           {
             "会派名": "政和会・清流くらぶ",
             "人数": 3
@@ -1237,20 +1517,24 @@
           {
             "会派名": "民ノ風",
             "人数": 1
-          },
-          {
-            "会派名": "無",
-            "人数": 8
           }
-        ]
+        ],
+        "時点": {
+          "日付": "2026-11-29",
+          "種別": "確認",
+          "出典": "https://www.city.kaizu.lg.jp/shisei/cmsfiles/contents/0000000/707/giinmeiboR8.5.15.pdf"
+        }
       },
       "議事録公開": {
         "status": "有",
         "公開形式": "PDF",
-        "url": "https://www.city.kaizu.lg.jp/shisei/category/2-13-6-0-0-0-0-0-0-0.html"
+        "url": "https://www.city.kaizu.lg.jp/shisei/category/2-13-6-0-0-0-0-0-0-0.html",
+        "出典": "https://www.city.kaizu.lg.jp/shisei/category/2-13-6-0-0-0-0-0-0-0.html"
       },
       "status": "data",
-      "data_correction_log": [],
+      "data_correction_log": [
+        "2026-12-16 現員・会派を公式の名簿（または総務省の令和7年4月1日現在）に合わせて直した。直す前の現員は15人。詳細＝scripts/refresh_giin_kaiha_20261216.py"
+      ],
       "comparison": {
         "value": 15,
         "national_average": 16.9,
@@ -1261,6 +1545,11 @@
         "percentile": 52.6,
         "average_method": "unweighted_mean",
         "source_note": "全国1741市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、総務省『議員定数に関する調』令和7年4月1日現在で条例定数を確認できた団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。比較対象は条例定数のみ（現員・会派・党派は対象外）。"
+      },
+      "現員_時点": {
+        "日付": "2026-11-29",
+        "種別": "確認",
+        "出典": "https://www.city.kaizu.lg.jp/shisei/cmsfiles/contents/0000000/707/giinmeiboR8.5.15.pdf"
       }
     },
     {
@@ -1274,18 +1563,25 @@
         "議長就任日_出典": null,
         "副議長就任日": null,
         "副議長就任日_出典": null,
-        "就任日_基準日": "2026-10-23"
+        "就任日_基準日": "2026-10-23",
+        "出典": "https://www.town.ginan.lg.jp/1335.htm"
       },
       "議員定数": 10,
       "現員数": 10,
       "会派": {
         "status": "確認できず",
-        "会派一覧": null
+        "会派一覧": null,
+        "時点": {
+          "日付": "2026-08-29",
+          "種別": "確認",
+          "出典": "https://www.town.ginan.lg.jp/1335.htm"
+        }
       },
       "議事録公開": {
         "status": "有",
         "公開形式": "その他（HTML等）",
-        "url": "https://www.town.ginan.lg.jp/3638.htm"
+        "url": "https://www.town.ginan.lg.jp/3638.htm",
+        "出典": "https://www.town.ginan.lg.jp/3638.htm"
       },
       "status": "data",
       "data_correction_log": [
@@ -1301,6 +1597,11 @@
         "percentile": 22.3,
         "average_method": "unweighted_mean",
         "source_note": "全国1741市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、総務省『議員定数に関する調』令和7年4月1日現在で条例定数を確認できた団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。比較対象は条例定数のみ（現員・会派・党派は対象外）。"
+      },
+      "現員_時点": {
+        "日付": "2025-04-01",
+        "種別": "時点",
+        "出典": "https://www.soumu.go.jp/senkyo/senkyo_s/data/syozoku/index.html"
       }
     },
     {
@@ -1314,18 +1615,25 @@
         "議長就任日_出典": null,
         "副議長就任日": null,
         "副議長就任日_出典": null,
-        "就任日_基準日": "2026-10-21"
+        "就任日_基準日": "2026-10-21",
+        "出典": "https://www.town.kasamatsu.gifu.jp/docs/2013011100032/"
       },
       "議員定数": 10,
       "現員数": 10,
       "会派": {
         "status": "無",
-        "会派一覧": null
+        "会派一覧": null,
+        "時点": {
+          "日付": "2026-08-29",
+          "種別": "確認",
+          "出典": "https://www.town.kasamatsu.gifu.jp/docs/2013011100032/"
+        }
       },
       "議事録公開": {
         "status": "有",
         "公開形式": "その他（HTML等）",
-        "url": "https://www.town.kasamatsu.gifu.jp/docs/2017033000042/"
+        "url": "https://www.town.kasamatsu.gifu.jp/docs/2017033000042/",
+        "出典": "https://www.town.kasamatsu.gifu.jp/docs/2017033000042/"
       },
       "status": "data",
       "data_correction_log": [],
@@ -1339,6 +1647,11 @@
         "percentile": 22.3,
         "average_method": "unweighted_mean",
         "source_note": "全国1741市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、総務省『議員定数に関する調』令和7年4月1日現在で条例定数を確認できた団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。比較対象は条例定数のみ（現員・会派・党派は対象外）。"
+      },
+      "現員_時点": {
+        "日付": "2025-04-01",
+        "種別": "時点",
+        "出典": "https://www.soumu.go.jp/senkyo/senkyo_s/data/syozoku/index.html"
       }
     },
     {
@@ -1352,18 +1665,25 @@
         "議長就任日_出典": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/003/489/r080513kaigiroku.pdf",
         "副議長就任日": "2026-05-13",
         "副議長就任日_出典": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/003/489/r080513kaigiroku.pdf",
-        "就任日_基準日": "2026-10-20"
+        "就任日_基準日": "2026-10-20",
+        "出典": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/003/489/r080513kaigiroku.pdf"
       },
       "議員定数": 11,
       "現員数": 11,
       "会派": {
         "status": "確認できず",
-        "会派一覧": null
+        "会派一覧": null,
+        "時点": {
+          "日付": "2026-08-29",
+          "種別": "確認",
+          "出典": "https://www.town.yoro.gifu.jp/government/assembly/1002268/1002269.html"
+        }
       },
       "議事録公開": {
         "status": "有",
         "公開形式": "PDF",
-        "url": "https://www.town.yoro.gifu.jp/government/assembly/1002278/1002284/index.html"
+        "url": "https://www.town.yoro.gifu.jp/government/assembly/1002278/1002284/index.html",
+        "出典": "https://www.town.yoro.gifu.jp/government/assembly/1002278/1002284/index.html"
       },
       "status": "data",
       "data_correction_log": [
@@ -1379,6 +1699,11 @@
         "percentile": 25.1,
         "average_method": "unweighted_mean",
         "source_note": "全国1741市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、総務省『議員定数に関する調』令和7年4月1日現在で条例定数を確認できた団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。比較対象は条例定数のみ（現員・会派・党派は対象外）。"
+      },
+      "現員_時点": {
+        "日付": "2025-04-01",
+        "種別": "時点",
+        "出典": "https://www.soumu.go.jp/senkyo/senkyo_s/data/syozoku/index.html"
       }
     },
     {
@@ -1392,21 +1717,30 @@
         "議長就任日_出典": null,
         "副議長就任日": null,
         "副議長就任日_出典": null,
-        "就任日_基準日": "2026-10-21"
+        "就任日_基準日": "2026-10-21",
+        "出典": "https://www.town.tarui.lg.jp/site/gikai/6491.html"
       },
       "議員定数": 13,
-      "現員数": 13,
+      "現員数": 12,
       "会派": {
         "status": "確認できず",
-        "会派一覧": null
+        "会派一覧": null,
+        "時点": {
+          "日付": "2026-08-29",
+          "種別": "確認",
+          "出典": "https://www.town.tarui.lg.jp/site/gikai/1206.html"
+        }
       },
       "議事録公開": {
         "status": "有",
         "公開形式": "その他（HTML等）",
-        "url": "https://www.town.tarui.lg.jp/site/gikai/list32.html"
+        "url": "https://www.town.tarui.lg.jp/site/gikai/list32.html",
+        "出典": "https://www.town.tarui.lg.jp/site/gikai/list32.html"
       },
       "status": "data",
-      "data_correction_log": [],
+      "data_correction_log": [
+        "2026-12-16 現員・会派を公式の名簿（または総務省の令和7年4月1日現在）に合わせて直した。直す前の現員は13人。詳細＝scripts/refresh_giin_kaiha_20261216.py"
+      ],
       "comparison": {
         "value": 13,
         "national_average": 16.9,
@@ -1417,6 +1751,11 @@
         "percentile": 40.2,
         "average_method": "unweighted_mean",
         "source_note": "全国1741市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、総務省『議員定数に関する調』令和7年4月1日現在で条例定数を確認できた団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。比較対象は条例定数のみ（現員・会派・党派は対象外）。"
+      },
+      "現員_時点": {
+        "日付": "2025-04-01",
+        "種別": "時点",
+        "出典": "https://www.soumu.go.jp/senkyo/senkyo_s/data/syozoku/index.html"
       }
     },
     {
@@ -1430,18 +1769,25 @@
         "議長就任日_出典": null,
         "副議長就任日": null,
         "副議長就任日_出典": null,
-        "就任日_基準日": "2026-10-21"
+        "就任日_基準日": "2026-10-21",
+        "出典": "https://www.town.sekigahara.gifu.jp/2678.htm"
       },
       "議員定数": 8,
       "現員数": 8,
       "会派": {
         "status": "確認できず",
-        "会派一覧": null
+        "会派一覧": null,
+        "時点": {
+          "日付": "2026-08-29",
+          "種別": "確認",
+          "出典": "https://www.town.sekigahara.gifu.jp/2912.htm"
+        }
       },
       "議事録公開": {
         "status": "有",
         "公開形式": "その他（HTML等）",
-        "url": "https://www.town.sekigahara.gifu.jp/2679.htm"
+        "url": "https://www.town.sekigahara.gifu.jp/2679.htm",
+        "出典": "https://www.town.sekigahara.gifu.jp/2679.htm"
       },
       "status": "data",
       "data_correction_log": [],
@@ -1455,6 +1801,11 @@
         "percentile": 8.2,
         "average_method": "unweighted_mean",
         "source_note": "全国1741市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、総務省『議員定数に関する調』令和7年4月1日現在で条例定数を確認できた団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。比較対象は条例定数のみ（現員・会派・党派は対象外）。"
+      },
+      "現員_時点": {
+        "日付": "2025-04-01",
+        "種別": "時点",
+        "出典": "https://www.soumu.go.jp/senkyo/senkyo_s/data/syozoku/index.html"
       }
     },
     {
@@ -1468,18 +1819,25 @@
         "議長就任日_出典": null,
         "副議長就任日": null,
         "副議長就任日_出典": null,
-        "就任日_基準日": "2026-10-21"
+        "就任日_基準日": "2026-10-21",
+        "出典": "https://www.town.godo.gifu.jp/contents/gikai/gikai03.html"
       },
       "議員定数": 10,
       "現員数": 10,
       "会派": {
         "status": "確認できず",
-        "会派一覧": null
+        "会派一覧": null,
+        "時点": {
+          "日付": "2026-08-29",
+          "種別": "確認",
+          "出典": "https://www.town.godo.gifu.jp/contents/gikai/gikai03.html"
+        }
       },
       "議事録公開": {
         "status": "有",
         "公開形式": "PDF",
-        "url": "https://www.town.godo.gifu.jp/contents/gikai/gikai01.html"
+        "url": "https://www.town.godo.gifu.jp/contents/gikai/gikai01.html",
+        "出典": "https://www.town.godo.gifu.jp/contents/gikai/gikai01.html"
       },
       "status": "data",
       "data_correction_log": [],
@@ -1493,6 +1851,11 @@
         "percentile": 22.3,
         "average_method": "unweighted_mean",
         "source_note": "全国1741市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、総務省『議員定数に関する調』令和7年4月1日現在で条例定数を確認できた団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。比較対象は条例定数のみ（現員・会派・党派は対象外）。"
+      },
+      "現員_時点": {
+        "日付": "2025-04-01",
+        "種別": "時点",
+        "出典": "https://www.soumu.go.jp/senkyo/senkyo_s/data/syozoku/index.html"
       }
     },
     {
@@ -1506,23 +1869,31 @@
         "議長就任日_出典": "https://town.wanouchi.gifu.jp/portal/town/parliament/aisatsu/post0069121/",
         "副議長就任日": "2026-05-08",
         "副議長就任日_出典": "https://town.wanouchi.gifu.jp/wp-content/uploads/gikai260508.pdf",
-        "就任日_基準日": "2026-10-23"
+        "就任日_基準日": "2026-10-23",
+        "出典": "https://town.wanouchi.gifu.jp/portal/town/parliament/aisatsu/post0069121/"
       },
       "議員定数": 9,
-      "現員数": 9,
+      "現員数": 8,
       "会派": {
         "status": "確認できず",
-        "会派一覧": null
+        "会派一覧": null,
+        "時点": {
+          "日付": "2026-08-29",
+          "種別": "確認",
+          "出典": "https://town.wanouchi.gifu.jp/portal/town/parliament/aisatsu/post0046898/"
+        }
       },
       "議事録公開": {
         "status": "有",
         "公開形式": "PDF",
-        "url": "https://town.wanouchi.gifu.jp/portal/town/parliament/kaigiroku-parliament/"
+        "url": "https://town.wanouchi.gifu.jp/portal/town/parliament/kaigiroku-parliament/",
+        "出典": "https://town.wanouchi.gifu.jp/portal/town/parliament/kaigiroku-parliament/"
       },
       "status": "data",
       "data_correction_log": [
         "副議長氏名は公式ページに記載なし（置かない旨の記載も確認できず）。議長氏名のみ確認（poc/recon-20260828-b2/ledger-batch2.csv）。",
-        "2026-10-23 副議長（空欄だった）を浅野重行と確認。令和8年5月8日の第2回臨時会の会議録（https://town.wanouchi.gifu.jp/wp-content/uploads/gikai260508.pdf）で上野賢二が議長、浅野重行が副議長に当選（2系統が一致）。就任日 2026-05-08 を追加。"
+        "2026-10-23 副議長（空欄だった）を浅野重行と確認。令和8年5月8日の第2回臨時会の会議録（https://town.wanouchi.gifu.jp/wp-content/uploads/gikai260508.pdf）で上野賢二が議長、浅野重行が副議長に当選（2系統が一致）。就任日 2026-05-08 を追加。",
+        "2026-12-16 現員・会派を公式の名簿（または総務省の令和7年4月1日現在）に合わせて直した。直す前の現員は9人。詳細＝scripts/refresh_giin_kaiha_20261216.py"
       ],
       "comparison": {
         "value": 9,
@@ -1534,6 +1905,11 @@
         "percentile": 11.0,
         "average_method": "unweighted_mean",
         "source_note": "全国1741市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、総務省『議員定数に関する調』令和7年4月1日現在で条例定数を確認できた団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。比較対象は条例定数のみ（現員・会派・党派は対象外）。"
+      },
+      "現員_時点": {
+        "日付": "2025-04-01",
+        "種別": "時点",
+        "出典": "https://www.soumu.go.jp/senkyo/senkyo_s/data/syozoku/index.html"
       }
     },
     {
@@ -1547,18 +1923,25 @@
         "議長就任日_出典": null,
         "副議長就任日": null,
         "副議長就任日_出典": null,
-        "就任日_基準日": "2026-10-21"
+        "就任日_基準日": "2026-10-21",
+        "出典": "https://www.town.anpachi.lg.jp/0000002407.html"
       },
       "議員定数": 10,
       "現員数": 10,
       "会派": {
         "status": "確認できず",
-        "会派一覧": null
+        "会派一覧": null,
+        "時点": {
+          "日付": "2026-08-29",
+          "種別": "確認",
+          "出典": "https://www.town.anpachi.lg.jp/0000000222.html"
+        }
       },
       "議事録公開": {
         "status": "有",
         "公開形式": "PDF",
-        "url": "https://www.town.anpachi.lg.jp/0000002654.html"
+        "url": "https://www.town.anpachi.lg.jp/0000002654.html",
+        "出典": "https://www.town.anpachi.lg.jp/0000002654.html"
       },
       "status": "data",
       "data_correction_log": [],
@@ -1572,6 +1955,11 @@
         "percentile": 22.3,
         "average_method": "unweighted_mean",
         "source_note": "全国1741市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、総務省『議員定数に関する調』令和7年4月1日現在で条例定数を確認できた団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。比較対象は条例定数のみ（現員・会派・党派は対象外）。"
+      },
+      "現員_時点": {
+        "日付": "2025-04-01",
+        "種別": "時点",
+        "出典": "https://www.soumu.go.jp/senkyo/senkyo_s/data/syozoku/index.html"
       }
     },
     {
@@ -1585,18 +1973,25 @@
         "議長就任日_出典": null,
         "副議長就任日": null,
         "副議長就任日_出典": null,
-        "就任日_基準日": "2026-10-23"
+        "就任日_基準日": "2026-10-23",
+        "出典": "https://www.town.ibigawa.lg.jp/site/gikai/list8-22.html"
       },
       "議員定数": 13,
       "現員数": 13,
       "会派": {
         "status": "無",
-        "会派一覧": null
+        "会派一覧": null,
+        "時点": {
+          "日付": "2026-08-29",
+          "種別": "確認",
+          "出典": "https://www.town.ibigawa.lg.jp/site/gikai/1930.html"
+        }
       },
       "議事録公開": {
         "status": "有",
         "公開形式": "会議録検索システム",
-        "url": "http://www.town.ibigawa.gifu.dbsr.jp/"
+        "url": "http://www.town.ibigawa.gifu.dbsr.jp/",
+        "出典": "http://www.town.ibigawa.gifu.dbsr.jp/"
       },
       "status": "data",
       "data_correction_log": [
@@ -1613,6 +2008,11 @@
         "percentile": 40.2,
         "average_method": "unweighted_mean",
         "source_note": "全国1741市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、総務省『議員定数に関する調』令和7年4月1日現在で条例定数を確認できた団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。比較対象は条例定数のみ（現員・会派・党派は対象外）。"
+      },
+      "現員_時点": {
+        "日付": "2025-04-01",
+        "種別": "時点",
+        "出典": "https://www.soumu.go.jp/senkyo/senkyo_s/data/syozoku/index.html"
       }
     },
     {
@@ -1626,21 +2026,30 @@
         "議長就任日_出典": null,
         "副議長就任日": null,
         "副議長就任日_出典": null,
-        "就任日_基準日": "2026-10-21"
+        "就任日_基準日": "2026-10-21",
+        "出典": "https://www.town-ono.jp/0000000006.html"
       },
       "議員定数": 10,
-      "現員数": 9,
+      "現員数": 10,
       "会派": {
         "status": "確認できず",
-        "会派一覧": null
+        "会派一覧": null,
+        "時点": {
+          "日付": "2026-08-29",
+          "種別": "確認",
+          "出典": "https://www.town-ono.jp/0000000151.html"
+        }
       },
       "議事録公開": {
         "status": "無",
         "公開形式": null,
-        "url": null
+        "url": null,
+        "出典": "https://www.town-ono.jp/category/2-0-0-0-0-0-0-0-0-0.html"
       },
       "status": "data",
-      "data_correction_log": [],
+      "data_correction_log": [
+        "2026-12-16 現員・会派を公式の名簿（または総務省の令和7年4月1日現在）に合わせて直した。直す前の現員は9人。詳細＝scripts/refresh_giin_kaiha_20261216.py"
+      ],
       "comparison": {
         "value": 10,
         "national_average": 16.9,
@@ -1651,6 +2060,11 @@
         "percentile": 22.3,
         "average_method": "unweighted_mean",
         "source_note": "全国1741市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、総務省『議員定数に関する調』令和7年4月1日現在で条例定数を確認できた団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。比較対象は条例定数のみ（現員・会派・党派は対象外）。"
+      },
+      "現員_時点": {
+        "日付": "2025-04-01",
+        "種別": "時点",
+        "出典": "https://www.soumu.go.jp/senkyo/senkyo_s/data/syozoku/index.html"
       }
     },
     {
@@ -1664,23 +2078,31 @@
         "議長就任日_出典": null,
         "副議長就任日": null,
         "副議長就任日_出典": null,
-        "就任日_基準日": "2026-10-23"
+        "就任日_基準日": "2026-10-23",
+        "出典": "https://www.town.gifu-ikeda.lg.jp/0000001121.html"
       },
       "議員定数": 10,
-      "現員数": 9,
+      "現員数": 10,
       "会派": {
         "status": "確認できず",
-        "会派一覧": null
+        "会派一覧": null,
+        "時点": {
+          "日付": "2026-08-29",
+          "種別": "確認",
+          "出典": "https://www.town.gifu-ikeda.lg.jp/0000000131.html"
+        }
       },
       "議事録公開": {
         "status": "無",
         "公開形式": null,
-        "url": null
+        "url": null,
+        "出典": "https://www.town.gifu-ikeda.lg.jp/category/1-0-0-0-0-0-0-0-0-0.html"
       },
       "status": "data",
       "data_correction_log": [
         "副議長氏名は公式ページに記載なし（置かない旨の記載も確認できず）。議長氏名のみ確認（poc/recon-20260828-b2/ledger-batch2.csv）。",
-        "2026-10-23 副議長（空欄だった）を臼井幹夫と確認。町の議会のページ（https://www.town.gifu-ikeda.lg.jp/0000000009.html、更新日2026年4月1日）で2系統が一致。就任日は2系統で揃わず確認できず。"
+        "2026-10-23 副議長（空欄だった）を臼井幹夫と確認。町の議会のページ（https://www.town.gifu-ikeda.lg.jp/0000000009.html、更新日2026年4月1日）で2系統が一致。就任日は2系統で揃わず確認できず。",
+        "2026-12-16 現員・会派を公式の名簿（または総務省の令和7年4月1日現在）に合わせて直した。直す前の現員は9人。詳細＝scripts/refresh_giin_kaiha_20261216.py"
       ],
       "comparison": {
         "value": 10,
@@ -1692,6 +2114,11 @@
         "percentile": 22.3,
         "average_method": "unweighted_mean",
         "source_note": "全国1741市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、総務省『議員定数に関する調』令和7年4月1日現在で条例定数を確認できた団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。比較対象は条例定数のみ（現員・会派・党派は対象外）。"
+      },
+      "現員_時点": {
+        "日付": "2025-04-01",
+        "種別": "時点",
+        "出典": "https://www.soumu.go.jp/senkyo/senkyo_s/data/syozoku/index.html"
       }
     },
     {
@@ -1705,21 +2132,30 @@
         "議長就任日_出典": "https://www.town.kitagata.gifu.jp/material/files/group/12/r70912gijiroku.pdf",
         "副議長就任日": "2025-09-12",
         "副議長就任日_出典": "https://www.town.kitagata.gifu.jp/material/files/group/12/r70912gijiroku.pdf",
-        "就任日_基準日": "2026-10-20"
+        "就任日_基準日": "2026-10-20",
+        "出典": "https://www.town.kitagata.gifu.jp/material/files/group/12/r70912gijiroku.pdf"
       },
       "議員定数": 10,
-      "現員数": 10,
+      "現員数": 9,
       "会派": {
         "status": "確認できず",
-        "会派一覧": null
+        "会派一覧": null,
+        "時点": {
+          "日付": "2026-08-29",
+          "種別": "確認",
+          "出典": "https://www.town.kitagata.gifu.jp/soshiki/gikai/1/2/401.html"
+        }
       },
       "議事録公開": {
         "status": "有",
         "公開形式": "PDF",
-        "url": "https://www.town.kitagata.gifu.jp/gyoseijoho/gikai/2/index.html"
+        "url": "https://www.town.kitagata.gifu.jp/gyoseijoho/gikai/2/index.html",
+        "出典": "https://www.town.kitagata.gifu.jp/gyoseijoho/gikai/2/index.html"
       },
       "status": "data",
-      "data_correction_log": [],
+      "data_correction_log": [
+        "2026-12-16 現員・会派を公式の名簿（または総務省の令和7年4月1日現在）に合わせて直した。直す前の現員は10人。詳細＝scripts/refresh_giin_kaiha_20261216.py"
+      ],
       "comparison": {
         "value": 10,
         "national_average": 16.9,
@@ -1730,6 +2166,11 @@
         "percentile": 22.3,
         "average_method": "unweighted_mean",
         "source_note": "全国1741市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、総務省『議員定数に関する調』令和7年4月1日現在で条例定数を確認できた団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。比較対象は条例定数のみ（現員・会派・党派は対象外）。"
+      },
+      "現員_時点": {
+        "日付": "2025-04-01",
+        "種別": "時点",
+        "出典": "https://www.soumu.go.jp/senkyo/senkyo_s/data/syozoku/index.html"
       }
     },
     {
@@ -1743,24 +2184,32 @@
         "議長就任日_出典": "https://www.town.sakahogi.gifu.jp/gikai/g195/19500.pdf",
         "副議長就任日": null,
         "副議長就任日_出典": null,
-        "就任日_基準日": "2026-10-20"
+        "就任日_基準日": "2026-10-20",
+        "出典": "https://www.town.sakahogi.gifu.jp/gikai/g195/19500.pdf"
       },
       "議員定数": 10,
-      "現員数": 9,
+      "現員数": 10,
       "会派": {
         "status": "確認できず",
         "会派一覧": null,
-        "参考メモ": "党派別内訳（公明1・共産1・無所属8）を確認したが、会派結成の有無自体は未確認（content-spec-v1.md §7.6）。党派≠会派の原則（§7.13）により会派としては算入せず、参考情報としてのみ保持する。"
+        "参考メモ": "党派別内訳（公明1・共産1・無所属8）を確認したが、会派結成の有無自体は未確認（content-spec-v1.md §7.6）。党派≠会派の原則（§7.13）により会派としては算入せず、参考情報としてのみ保持する。",
+        "時点": {
+          "日付": "2026-08-29",
+          "種別": "確認",
+          "出典": "https://www.town.sakahogi.gifu.jp/gikai/"
+        }
       },
       "議事録公開": {
         "status": "無",
         "公開形式": null,
-        "url": null
+        "url": null,
+        "出典": "https://www.town.sakahogi.gifu.jp/gikai/backnumber/"
       },
       "status": "data",
       "data_correction_log": [
         "会派名の記載なし・党派別内訳（公明1・日本共産党1・無所属8）のみ判明。会派結成の有無自体は本資料で未確認（content-spec-v1.md §7.6「有（留保）」）。",
-        "投入時は正本§7.6の記載に従いstatus=有（党派内訳）で算入したが、党派別人数はV1見送り（§7.13・党派≠会派）の原則と矛盾するため、運営者の判断でstatus=確認できずへ是正（参考メモに党派内訳を保持）。2026-09-10。"
+        "投入時は正本§7.6の記載に従いstatus=有（党派内訳）で算入したが、党派別人数はV1見送り（§7.13・党派≠会派）の原則と矛盾するため、運営者の判断でstatus=確認できずへ是正（参考メモに党派内訳を保持）。2026-09-10。",
+        "2026-12-16 現員・会派を公式の名簿（または総務省の令和7年4月1日現在）に合わせて直した。直す前の現員は9人。詳細＝scripts/refresh_giin_kaiha_20261216.py"
       ],
       "comparison": {
         "value": 10,
@@ -1772,6 +2221,11 @@
         "percentile": 22.3,
         "average_method": "unweighted_mean",
         "source_note": "全国1741市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、総務省『議員定数に関する調』令和7年4月1日現在で条例定数を確認できた団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。比較対象は条例定数のみ（現員・会派・党派は対象外）。"
+      },
+      "現員_時点": {
+        "日付": "2025-04-01",
+        "種別": "時点",
+        "出典": "https://www.soumu.go.jp/senkyo/senkyo_s/data/syozoku/index.html"
       }
     },
     {
@@ -1785,18 +2239,25 @@
         "議長就任日_出典": "https://www.town.tomika.gifu.jp/docs/1488951.html",
         "副議長就任日": "2025-05-08",
         "副議長就任日_出典": "https://www.town.tomika.gifu.jp/docs/1488951.html",
-        "就任日_基準日": "2026-10-23"
+        "就任日_基準日": "2026-10-23",
+        "出典": "https://www.town.tomika.gifu.jp/docs/1488951.html"
       },
       "議員定数": 8,
       "現員数": 8,
       "会派": {
         "status": "無",
-        "会派一覧": null
+        "会派一覧": null,
+        "時点": {
+          "日付": "2026-08-29",
+          "種別": "確認",
+          "出典": "https://www.town.tomika.gifu.jp/docs/1488944.html"
+        }
       },
       "議事録公開": {
         "status": "無",
         "公開形式": null,
-        "url": null
+        "url": null,
+        "出典": "https://www.town.tomika.gifu.jp/chosei/gikai/"
       },
       "status": "data",
       "data_correction_log": [
@@ -1814,6 +2275,11 @@
         "percentile": 8.2,
         "average_method": "unweighted_mean",
         "source_note": "全国1741市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、総務省『議員定数に関する調』令和7年4月1日現在で条例定数を確認できた団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。比較対象は条例定数のみ（現員・会派・党派は対象外）。"
+      },
+      "現員_時点": {
+        "日付": "2025-04-01",
+        "種別": "時点",
+        "出典": "https://www.soumu.go.jp/senkyo/senkyo_s/data/syozoku/index.html"
       }
     },
     {
@@ -1827,24 +2293,32 @@
         "議長就任日_出典": "https://www.kawabe-gifu.jp/wp-content/uploads/2026/08/%E7%AC%AC%EF%BC%92%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%886.3-12%EF%BC%89HP%E7%94%A8.pdf",
         "副議長就任日": "2025-09-09",
         "副議長就任日_出典": "https://www.kawabe-gifu.jp/wp-content/uploads/2026/08/%E7%AC%AC%EF%BC%92%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%886.3-12%EF%BC%89HP%E7%94%A8.pdf",
-        "就任日_基準日": "2026-10-23"
+        "就任日_基準日": "2026-10-23",
+        "出典": "https://www.kawabe-gifu.jp/wp-content/uploads/2026/08/%E7%AC%AC%EF%BC%92%E5%9B%9E%E5%AE%9A%E4%BE%8B%E4%BC%9A%EF%BC%886.3-12%EF%BC%89HP%E7%94%A8.pdf"
       },
       "議員定数": 9,
-      "現員数": 9,
+      "現員数": 8,
       "会派": {
         "status": "無",
-        "会派一覧": null
+        "会派一覧": null,
+        "時点": {
+          "日付": "2026-08-29",
+          "種別": "確認",
+          "出典": "https://www.kawabe-gifu.jp/wp-content/uploads/2025/05/%E8%AD%B0%E5%93%A1%E5%90%8D%E7%B0%BF%EF%BC%88R7.4.28%EF%BC%89.pdf"
+        }
       },
       "議事録公開": {
         "status": "有",
         "公開形式": "その他（HTML等）",
-        "url": "https://www.kawabe-gifu.jp/?page_id=48191"
+        "url": "https://www.kawabe-gifu.jp/?page_id=48191",
+        "出典": "https://www.kawabe-gifu.jp/?page_id=48191"
       },
       "status": "data",
       "data_correction_log": [
         "議長・副議長氏名は公式サイト上に構造化された形で見つからず未発見（content-spec-v1.md §7.5、poc/recon-20260828-b2/notes-batch2.mdで記録。他40自治体は42/42確定としてcontent-spec本文にあるが、本自治体は未解消のまま）。",
         "正副議長は未発見だったが、令和8年第2回定例会会議録（PDF・https://www.kawabe-gifu.jp/wp-content/uploads/2026/08/第2回定例会（6.3-12）HP用.pdf、令和8年6月3日開会・出席議員欄）で議長 佐伯雄幸・副議長 石原利春を確認し、status=有へ是正。従来未発見だったのは議員名簿PDFがCIDフォントで機械抽出不可だったため（議事録PDFで解消）。2026-09-10。",
-        "2026-10-23 正副議長（佐伯雄幸・石原利春）は町の会議録（令和7年9月9日に選出、令和8年6月3日の会議録でも同じ）で2系統が一致したため変えず、就任日 2025-09-09 を追加。県の市町村長等名簿（令和8年10月1日現在）は議長を櫻井芳男と書いているが、町のサイトがメンテナンス中で6月より後の町の資料（議会報188号）を確かめられず、決められなかった。"
+        "2026-10-23 正副議長（佐伯雄幸・石原利春）は町の会議録（令和7年9月9日に選出、令和8年6月3日の会議録でも同じ）で2系統が一致したため変えず、就任日 2025-09-09 を追加。県の市町村長等名簿（令和8年10月1日現在）は議長を櫻井芳男と書いているが、町のサイトがメンテナンス中で6月より後の町の資料（議会報188号）を確かめられず、決められなかった。",
+        "2026-12-16 現員・会派を公式の名簿（または総務省の令和7年4月1日現在）に合わせて直した。直す前の現員は9人。詳細＝scripts/refresh_giin_kaiha_20261216.py"
       ],
       "comparison": {
         "value": 9,
@@ -1856,6 +2330,11 @@
         "percentile": 11.0,
         "average_method": "unweighted_mean",
         "source_note": "全国1741市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、総務省『議員定数に関する調』令和7年4月1日現在で条例定数を確認できた団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。比較対象は条例定数のみ（現員・会派・党派は対象外）。"
+      },
+      "現員_時点": {
+        "日付": "2025-04-01",
+        "種別": "時点",
+        "出典": "https://www.soumu.go.jp/senkyo/senkyo_s/data/syozoku/index.html"
       }
     },
     {
@@ -1869,21 +2348,30 @@
         "議長就任日_出典": null,
         "副議長就任日": null,
         "副議長就任日_出典": null,
-        "就任日_基準日": "2026-10-21"
+        "就任日_基準日": "2026-10-21",
+        "出典": "https://www.hichiso.jp/top/gyosei/parlament/"
       },
       "議員定数": 8,
-      "現員数": 8,
+      "現員数": 7,
       "会派": {
         "status": "確認できず",
-        "会派一覧": null
+        "会派一覧": null,
+        "時点": {
+          "日付": "2026-08-29",
+          "種別": "確認",
+          "出典": "https://www.hichiso.jp/top/gyosei/parlament/member/"
+        }
       },
       "議事録公開": {
         "status": "有",
         "公開形式": "その他（HTML等）",
-        "url": "https://www.hichiso.jp/top/gyosei/parlament/record/"
+        "url": "https://www.hichiso.jp/top/gyosei/parlament/record/",
+        "出典": "https://www.hichiso.jp/top/gyosei/parlament/record/"
       },
       "status": "data",
-      "data_correction_log": [],
+      "data_correction_log": [
+        "2026-12-16 現員・会派を公式の名簿（または総務省の令和7年4月1日現在）に合わせて直した。直す前の現員は8人。詳細＝scripts/refresh_giin_kaiha_20261216.py"
+      ],
       "comparison": {
         "value": 8,
         "national_average": 16.9,
@@ -1894,6 +2382,11 @@
         "percentile": 8.2,
         "average_method": "unweighted_mean",
         "source_note": "全国1741市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、総務省『議員定数に関する調』令和7年4月1日現在で条例定数を確認できた団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。比較対象は条例定数のみ（現員・会派・党派は対象外）。"
+      },
+      "現員_時点": {
+        "日付": "2025-04-01",
+        "種別": "時点",
+        "出典": "https://www.soumu.go.jp/senkyo/senkyo_s/data/syozoku/index.html"
       }
     },
     {
@@ -1907,18 +2400,25 @@
         "議長就任日_出典": null,
         "副議長就任日": null,
         "副議長就任日_出典": null,
-        "就任日_基準日": "2026-10-21"
+        "就任日_基準日": "2026-10-21",
+        "出典": "https://www.town.yaotsu.lg.jp/4058.htm"
       },
       "議員定数": 10,
       "現員数": 10,
       "会派": {
         "status": "無",
-        "会派一覧": null
+        "会派一覧": null,
+        "時点": {
+          "日付": "2026-08-29",
+          "種別": "確認",
+          "出典": "https://www.town.yaotsu.lg.jp/1547.htm"
+        }
       },
       "議事録公開": {
         "status": "有",
         "公開形式": "その他（HTML等）",
-        "url": "https://www.town.yaotsu.lg.jp/6699.htm"
+        "url": "https://www.town.yaotsu.lg.jp/6699.htm",
+        "出典": "https://www.town.yaotsu.lg.jp/6699.htm"
       },
       "status": "data",
       "data_correction_log": [],
@@ -1932,6 +2432,11 @@
         "percentile": 22.3,
         "average_method": "unweighted_mean",
         "source_note": "全国1741市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、総務省『議員定数に関する調』令和7年4月1日現在で条例定数を確認できた団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。比較対象は条例定数のみ（現員・会派・党派は対象外）。"
+      },
+      "現員_時点": {
+        "日付": "2025-04-01",
+        "種別": "時点",
+        "出典": "https://www.soumu.go.jp/senkyo/senkyo_s/data/syozoku/index.html"
       }
     },
     {
@@ -1945,18 +2450,25 @@
         "議長就任日_出典": "https://www.town.shirakawa.lg.jp/chousei/gikai/1002054.html",
         "副議長就任日": "2026-09-18",
         "副議長就任日_出典": "https://www.town.shirakawa.lg.jp/chousei/gikai/1002054.html",
-        "就任日_基準日": "2026-10-23"
+        "就任日_基準日": "2026-10-23",
+        "出典": "https://www.town.shirakawa.lg.jp/chousei/gikai/1002054.html"
       },
       "議員定数": 9,
       "現員数": 9,
       "会派": {
         "status": "確認できず",
-        "会派一覧": null
+        "会派一覧": null,
+        "時点": {
+          "日付": "2026-08-29",
+          "種別": "確認",
+          "出典": "https://www.town.shirakawa.lg.jp/chousei/gikai/1002055.html"
+        }
       },
       "議事録公開": {
         "status": "有",
         "公開形式": "PDF",
-        "url": "https://www.town.shirakawa.lg.jp/chousei/gikai/1002058/1003304.html"
+        "url": "https://www.town.shirakawa.lg.jp/chousei/gikai/1002058/1003304.html",
+        "出典": "https://www.town.shirakawa.lg.jp/chousei/gikai/1002058/1003304.html"
       },
       "status": "data",
       "data_correction_log": [
@@ -1972,6 +2484,11 @@
         "percentile": 11.0,
         "average_method": "unweighted_mean",
         "source_note": "全国1741市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、総務省『議員定数に関する調』令和7年4月1日現在で条例定数を確認できた団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。比較対象は条例定数のみ（現員・会派・党派は対象外）。"
+      },
+      "現員_時点": {
+        "日付": "2025-04-01",
+        "種別": "時点",
+        "出典": "https://www.soumu.go.jp/senkyo/senkyo_s/data/syozoku/index.html"
       }
     },
     {
@@ -1985,18 +2502,25 @@
         "議長就任日_出典": null,
         "副議長就任日": null,
         "副議長就任日_出典": null,
-        "就任日_基準日": "2026-10-21"
+        "就任日_基準日": "2026-10-21",
+        "出典": "https://www.vill.higashishirakawa.gifu.jp/sonsei/gikai/"
       },
       "議員定数": 7,
       "現員数": 7,
       "会派": {
         "status": "無",
-        "会派一覧": null
+        "会派一覧": null,
+        "時点": {
+          "日付": "2026-08-29",
+          "種別": "確認",
+          "出典": "https://www.vill.higashishirakawa.gifu.jp/sonsei/gikai/"
+        }
       },
       "議事録公開": {
         "status": "有",
         "公開形式": "PDF",
-        "url": "https://www.vill.higashishirakawa.gifu.jp/sonsei/gikai/kaigiroku/"
+        "url": "https://www.vill.higashishirakawa.gifu.jp/sonsei/gikai/kaigiroku/",
+        "出典": "https://www.vill.higashishirakawa.gifu.jp/sonsei/gikai/kaigiroku/"
       },
       "status": "data",
       "data_correction_log": [],
@@ -2010,6 +2534,11 @@
         "percentile": 1.9,
         "average_method": "unweighted_mean",
         "source_note": "全国1741市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、総務省『議員定数に関する調』令和7年4月1日現在で条例定数を確認できた団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。比較対象は条例定数のみ（現員・会派・党派は対象外）。"
+      },
+      "現員_時点": {
+        "日付": "2025-04-01",
+        "種別": "時点",
+        "出典": "https://www.soumu.go.jp/senkyo/senkyo_s/data/syozoku/index.html"
       }
     },
     {
@@ -2023,21 +2552,30 @@
         "議長就任日_出典": null,
         "副議長就任日": null,
         "副議長就任日_出典": null,
-        "就任日_基準日": "2026-10-21"
+        "就任日_基準日": "2026-10-21",
+        "出典": "https://mitake-gikai.com/side/council-member"
       },
       "議員定数": 12,
-      "現員数": 11,
+      "現員数": 12,
       "会派": {
         "status": "確認できず",
-        "会派一覧": null
+        "会派一覧": null,
+        "時点": {
+          "日付": "2026-08-29",
+          "種別": "確認",
+          "出典": "https://www.town.mitake.lg.jp/portal/town/parliament/post0092440/"
+        }
       },
       "議事録公開": {
         "status": "有",
         "公開形式": "その他（HTML等）",
-        "url": "https://mitake-gikai.com/"
+        "url": "https://mitake-gikai.com/",
+        "出典": "https://mitake-gikai.com/"
       },
       "status": "data",
-      "data_correction_log": [],
+      "data_correction_log": [
+        "2026-12-16 現員・会派を公式の名簿（または総務省の令和7年4月1日現在）に合わせて直した。直す前の現員は11人。詳細＝scripts/refresh_giin_kaiha_20261216.py"
+      ],
       "comparison": {
         "value": 12,
         "national_average": 16.9,
@@ -2048,6 +2586,11 @@
         "percentile": 36.9,
         "average_method": "unweighted_mean",
         "source_note": "全国1741市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、総務省『議員定数に関する調』令和7年4月1日現在で条例定数を確認できた団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。比較対象は条例定数のみ（現員・会派・党派は対象外）。"
+      },
+      "現員_時点": {
+        "日付": "2025-04-01",
+        "種別": "時点",
+        "出典": "https://www.soumu.go.jp/senkyo/senkyo_s/data/syozoku/index.html"
       }
     },
     {
@@ -2061,18 +2604,25 @@
         "議長就任日_出典": null,
         "副議長就任日": null,
         "副議長就任日_出典": null,
-        "就任日_基準日": "2026-10-21"
+        "就任日_基準日": "2026-10-21",
+        "出典": "https://www.vill.shirakawa.lg.jp/1098.htm"
       },
       "議員定数": 7,
       "現員数": 7,
       "会派": {
         "status": "無",
-        "会派一覧": null
+        "会派一覧": null,
+        "時点": {
+          "日付": "2026-08-29",
+          "種別": "確認",
+          "出典": "https://www.vill.shirakawa.lg.jp/1098.htm"
+        }
       },
       "議事録公開": {
         "status": "無",
         "公開形式": null,
-        "url": null
+        "url": null,
+        "出典": "https://www.vill.shirakawa.lg.jp/1098.htm"
       },
       "status": "data",
       "data_correction_log": [],
@@ -2086,6 +2636,11 @@
         "percentile": 1.9,
         "average_method": "unweighted_mean",
         "source_note": "全国1741市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、総務省『議員定数に関する調』令和7年4月1日現在で条例定数を確認できた団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。比較対象は条例定数のみ（現員・会派・党派は対象外）。"
+      },
+      "現員_時点": {
+        "日付": "2025-04-01",
+        "種別": "時点",
+        "出典": "https://www.soumu.go.jp/senkyo/senkyo_s/data/syozoku/index.html"
       }
     }
   ],

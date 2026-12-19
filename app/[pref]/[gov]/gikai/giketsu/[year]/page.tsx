@@ -3,10 +3,12 @@ import { Breadcrumb } from "@/components/Breadcrumb";
 import Link from "@/components/SiteLink";
 import { notFound } from "next/navigation";
 import { giketsuYear, giketsuYears, giketsuMeta } from "@/lib/giketsu";
+import { GiketsuYearSelect } from "@/components/GiketsuYearSelect";
 import { giketsuGov, giketsuGovs } from "@/lib/giketsu-gov";
 import { GiketsuYearView } from "@/components/GiketsuView";
 import { govPath, pageMeta, pageTitleIn } from "@/lib/site";
 import { t, tf } from "@/lib/i18n";
+import { LOCALE } from "@/lib/locale";
 import { ENTRANCE_TABS } from "@/lib/card-registry";
 
 type PageParams = { pref: string; gov: string; year: string };
@@ -32,33 +34,37 @@ export default async function GiketsuYearPage({ params }: { params: Promise<Page
   const m = giketsuGov(pref, gov);
   const y = m ? giketsuYear(m.areaCode, Number(year)) : null;
   if (!m || !y) notFound();
+  const years = giketsuYears(m.areaCode);
   const gikai = ENTRANCE_TABS.find((et) => et.tab === "gikai")?.label ?? "";
   const base = `/${m.prefSlug}/${m.slug}`;
+  const meta = giketsuMeta(m.areaCode);
+  const notes = [
+    ...(meta?.resultOnly ? [] : [t(meta?.groupLevel ? "gk-note-legend-group" : "gk-note-legend")]),
+    ...(meta?.voteObject ? [t(meta.voteObject === "result" ? "gk-note-vote-object-result" : "gk-note-vote-object-unspecified")] : []),
+    ...(LOCALE === "en" ? [t("gk-note-en")] : []),
+    t("gk-note-neutral"),
+  ];
   return (
-    <main id="main" tabIndex={-1} className={`focus:outline-none min-h-screen bg-[var(--page)] px-3 py-6 sm:px-8 sm:py-10 type-large${m.isPref ? " gov-pref" : ""}`}>
-      <div className="mx-auto max-w-6xl">
-        <Breadcrumb items={[
-          ...m.crumbs,
-          { label: gikai, href: `${base}/gikai` },
-          { label: t("gk-card-link"), href: `${base}/gikai/giketsu` },
-          { label: tf("gk-year-label", { year }) },
-        ]} />
-        <Link href={`${base}/gikai/giketsu`} className="mt-1 inline-block py-1.5 fs-back hover:underline">{t("gk-back-index")}</Link>
-        <h1 className="mt-2 text-xl font-bold text-[var(--identity)] sm:text-2xl">{tf("gk-year-h1", { name: m.label, year })}</h1>
-        <p className="mt-2 fs-note text-[var(--muted)]">{t(giketsuMeta(m.areaCode)?.groupLevel ? "gk-note-legend-group" : "gk-note-legend")}</p>
-        <p className="mt-1 fs-note text-[var(--muted)]">{t("gk-note-en")}</p>
-        <p className="mt-1 fs-note text-[var(--muted)]">{t("gk-note-neutral")}</p>
-
-        <nav aria-label={t("gk-sessions-nav")} className="mt-4">
-          <p className="fs-sub font-medium">{t("gk-sessions-nav")}</p>
-          <ul className="mt-1 flex flex-wrap gap-x-4 gap-y-1">
-            {y.sessions.map((s) => (
-              <li key={s.anchor}><a href={`#${s.anchor}`} className="fs-sub underline decoration-dotted underline-offset-2"><span lang="ja">{s.label}</span></a></li>
-            ))}
-          </ul>
-        </nav>
-
-        <GiketsuYearView areaCode={m.areaCode} sessions={y.sessions} groupLevel={Boolean(giketsuMeta(m.areaCode)?.groupLevel)} />
+    <main id="main" tabIndex={-1} className={`ui focus:outline-none min-h-screen${m.isPref ? " gov-pref" : ""}`}>
+      <div className="ui-wrap">
+        {/* 2026-12-15 UIプロトタイプ（records.js の annual）の形。注記は下の「資料と表記について」に畳む */}
+        <Breadcrumb
+          items={[
+            ...m.crumbs,
+            { label: gikai, href: `${base}/gikai` },
+            { label: t("gk-card-h1"), href: `${base}/gikai/giketsu` },
+            { label: tf("gk-year-label", { year }) },
+          ]}
+        />
+        <div className="ui-ytitle">
+          <h1>{tf("gk-index-h1", { name: m.label })}</h1>
+          <GiketsuYearSelect years={years.map((x) => x.year)} current={Number(year)} base={`${base}/gikai/giketsu`} label={t("gk-choose-year")} yearLabels={years.map((x) => tf("gk-year-label", { year: String(x.year) }))} />
+          <Link href={`${base}/gikai/giketsu`}>{t("gk-to-index")}</Link>
+        </div>
+        <GiketsuYearView areaCode={m.areaCode} year={Number(year)} sessions={y.sessions} groupLevel={Boolean(meta?.groupLevel)} notes={notes} />
+        <div className="ui-under">
+          <Link href={`${base}/gikai/giketsu`}>← {t("gk-back-index")}</Link>
+        </div>
       </div>
     </main>
   );

@@ -1,0 +1,3599 @@
+{
+  "schema_version": "1.0",
+  "title": "財政規模（決算）— 歳入決算額・歳出決算額（多年度）",
+  "provider": "総務省 市区町村別決算状況調",
+  "period": "FY2015〜FY2024",
+  "updated": "2026-10-18",
+  "unit_amount": "千円",
+  "notes": [
+    "歳入総額・歳出総額は総額（実数）であり一人あたり額ではない。市町村規模がまちまちのため、totals_by_year配下は「平均」ではなく単純合計（歳入総額_合計_千円/歳出総額_合計_千円）として持たせている（このJSONを使う側で平均・一人あたり換算をする場合は人口_人と組み合わせて算出すること）。",
+    "列位置は年度により変わるため、m3_expenditure_multiyear.jsonと同じ見出しテキスト検出方式で抽出している。",
+    "欠損はnullで保持し missing_codes_by_year に一覧する。"
+  ],
+  "sources": [
+    {
+      "fy": 2015,
+      "role": "shi_gaikyo",
+      "source_url": "https://www.soumu.go.jp/main_content/000473891.xls",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "ec8ef39eac154b1a7194791384ea92bce570ea91081740283bcc0b1c0121d706",
+      "cache_file": "kessan_fy2015_shi_gaikyo.xls"
+    },
+    {
+      "fy": 2015,
+      "role": "shi_mokuteki",
+      "source_url": "https://www.soumu.go.jp/main_content/000473893.xls",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "6bc7d86c246b473c2bb2ff68e95cc3281c66b8bf1a5fbf64b04329cf2a4ca1a1",
+      "cache_file": "kessan_fy2015_shi_mokuteki.xls"
+    },
+    {
+      "fy": 2015,
+      "role": "shi_seishitsu",
+      "source_url": "https://www.soumu.go.jp/main_content/000473894.xls",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "261ad48e82c3844f1a8e40b1a01273b92a370996be5fdb0d942aff5bc844672c",
+      "cache_file": "kessan_fy2015_shi_seishitsu.xls"
+    },
+    {
+      "fy": 2015,
+      "role": "machi_gaikyo",
+      "source_url": "https://www.soumu.go.jp/main_content/000473896.xls",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "bb3a1cf2e47e7860d3a4694b39f798e9686b7a89981b575e5c73a1dbfb314cbf",
+      "cache_file": "kessan_fy2015_machi_gaikyo.xls"
+    },
+    {
+      "fy": 2015,
+      "role": "machi_mokuteki",
+      "source_url": "https://www.soumu.go.jp/main_content/000473898.xls",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "3d0d164c0a1f2ccd06c0e12fc1f242f6f1459ba3dc9dafcf912ac192915928bf",
+      "cache_file": "kessan_fy2015_machi_mokuteki.xls"
+    },
+    {
+      "fy": 2015,
+      "role": "machi_seishitsu",
+      "source_url": "https://www.soumu.go.jp/main_content/000473899.xls",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "d14c136e8b8f6aaafbc2c5e4b3ca2273e83af74552d26a7e3a23b0d6604abb56",
+      "cache_file": "kessan_fy2015_machi_seishitsu.xls"
+    },
+    {
+      "fy": 2016,
+      "role": "shi_gaikyo",
+      "source_url": "https://www.soumu.go.jp/main_content/000539364.xls",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "44574ba3edf76f71a15727ffdc9af602960962ca3385f401a806186600d03a2e",
+      "cache_file": "kessan_fy2016_shi_gaikyo.xls"
+    },
+    {
+      "fy": 2016,
+      "role": "shi_mokuteki",
+      "source_url": "https://www.soumu.go.jp/main_content/000539366.xls",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "49ecab6e717251125858e20b637ee8a418022790c7bb633b3c315c3e611b28e8",
+      "cache_file": "kessan_fy2016_shi_mokuteki.xls"
+    },
+    {
+      "fy": 2016,
+      "role": "shi_seishitsu",
+      "source_url": "https://www.soumu.go.jp/main_content/000539367.xls",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "ed5cb5df0a06e9469931f2760535299bae3d1065a18e25c9fd748afb36b2f727",
+      "cache_file": "kessan_fy2016_shi_seishitsu.xls"
+    },
+    {
+      "fy": 2016,
+      "role": "machi_gaikyo",
+      "source_url": "https://www.soumu.go.jp/main_content/000539369.xls",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "f478a1eb9cff3db01501f25e361f5b607fa0355d86cab6d2bead82638fd7623b",
+      "cache_file": "kessan_fy2016_machi_gaikyo.xls"
+    },
+    {
+      "fy": 2016,
+      "role": "machi_mokuteki",
+      "source_url": "https://www.soumu.go.jp/main_content/000539371.xls",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "f4d32e03b9a4848b849ad7f74317bae00d1843b5a92e003d0252885a259eb8be",
+      "cache_file": "kessan_fy2016_machi_mokuteki.xls"
+    },
+    {
+      "fy": 2016,
+      "role": "machi_seishitsu",
+      "source_url": "https://www.soumu.go.jp/main_content/000539372.xls",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "97db1e1dfa1439b6540922567165d583d485d02a6613fd43225f800a84665855",
+      "cache_file": "kessan_fy2016_machi_seishitsu.xls"
+    },
+    {
+      "fy": 2017,
+      "role": "shi_gaikyo",
+      "source_url": "https://www.soumu.go.jp/main_content/000607403.xlsx",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "c1d3c455c608fb51fd02c419a600eadcacde4c9f11ef6dca0b1154e0b71df899",
+      "cache_file": "kessan_fy2017_shi_gaikyo.xlsx"
+    },
+    {
+      "fy": 2017,
+      "role": "shi_mokuteki",
+      "source_url": "https://www.soumu.go.jp/main_content/000607405.xlsx",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "ce9b5b15041243b640ab80784a956efa610004dee2f12b461642062ffc366bab",
+      "cache_file": "kessan_fy2017_shi_mokuteki.xlsx"
+    },
+    {
+      "fy": 2017,
+      "role": "shi_seishitsu",
+      "source_url": "https://www.soumu.go.jp/main_content/000607406.xlsx",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "c186361b2200b01e11af02ad2a91b65b2cebc08c5677307fe72d89d95ebbb627",
+      "cache_file": "kessan_fy2017_shi_seishitsu.xlsx"
+    },
+    {
+      "fy": 2017,
+      "role": "machi_gaikyo",
+      "source_url": "https://www.soumu.go.jp/main_content/000607408.xlsx",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "a5c42ce02e13ab174f21fdcb318ab63e18cfb4f6759b8912ddd2f5fa35ae4d63",
+      "cache_file": "kessan_fy2017_machi_gaikyo.xlsx"
+    },
+    {
+      "fy": 2017,
+      "role": "machi_mokuteki",
+      "source_url": "https://www.soumu.go.jp/main_content/000607410.xlsx",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "1a15c5a5a3f92707fa962d357b633cf01d9733b85ee50513d01f24b6bfe0ebe1",
+      "cache_file": "kessan_fy2017_machi_mokuteki.xlsx"
+    },
+    {
+      "fy": 2017,
+      "role": "machi_seishitsu",
+      "source_url": "https://www.soumu.go.jp/main_content/000607411.xlsx",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "ae685b097930a390cbc068168e528695bdf372d4779a55c6a12e0e6b36b1060b",
+      "cache_file": "kessan_fy2017_machi_seishitsu.xlsx"
+    },
+    {
+      "fy": 2018,
+      "role": "shi_gaikyo",
+      "source_url": "https://www.soumu.go.jp/main_content/000676020.xlsx",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "488d76d47232ab378fe15698a55364cf31a6061347fb65d95fcdc4255105bce5",
+      "cache_file": "kessan_fy2018_shi_gaikyo.xlsx"
+    },
+    {
+      "fy": 2018,
+      "role": "shi_mokuteki",
+      "source_url": "https://www.soumu.go.jp/main_content/000676022.xlsx",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "b977e61e9ca44d8bbfb9015ab254ae7425c6a8022b5ac8ca61d6ccf11999901d",
+      "cache_file": "kessan_fy2018_shi_mokuteki.xlsx"
+    },
+    {
+      "fy": 2018,
+      "role": "shi_seishitsu",
+      "source_url": "https://www.soumu.go.jp/main_content/000676023.xlsx",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "9a4638a3cd2dffb1cb8ad342106cb4cda37fca8307c6b4f564de3ecedd00d448",
+      "cache_file": "kessan_fy2018_shi_seishitsu.xlsx"
+    },
+    {
+      "fy": 2018,
+      "role": "machi_gaikyo",
+      "source_url": "https://www.soumu.go.jp/main_content/000676025.xlsx",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "690cc64c26d0bafb3c64a26a19a3445bace3d45d8904b62127dd41903e9183e8",
+      "cache_file": "kessan_fy2018_machi_gaikyo.xlsx"
+    },
+    {
+      "fy": 2018,
+      "role": "machi_mokuteki",
+      "source_url": "https://www.soumu.go.jp/main_content/000676027.xlsx",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "4cd607168824997d5daf41ae8ff4c504e1474d6e2ea4be8b3d9e8d7711631c24",
+      "cache_file": "kessan_fy2018_machi_mokuteki.xlsx"
+    },
+    {
+      "fy": 2018,
+      "role": "machi_seishitsu",
+      "source_url": "https://www.soumu.go.jp/main_content/000676028.xlsx",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "672346376b32658825159cfa960ca221777783f8e60161c16a710b6f15246949",
+      "cache_file": "kessan_fy2018_machi_seishitsu.xlsx"
+    },
+    {
+      "fy": 2019,
+      "role": "shi_gaikyo",
+      "source_url": "https://www.soumu.go.jp/main_content/000738076.xlsx",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "ae479e9f12efaf909ce1dc88d9d7df8f44e3498206d91436c66ef10be84f57ce",
+      "cache_file": "kessan_fy2019_shi_gaikyo.xlsx"
+    },
+    {
+      "fy": 2019,
+      "role": "shi_mokuteki",
+      "source_url": "https://www.soumu.go.jp/main_content/000738078.xlsx",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "8a74352facd032dade8b9ae153d22daaf19c615f9c4bdb1c4547605bb6fd137c",
+      "cache_file": "kessan_fy2019_shi_mokuteki.xlsx"
+    },
+    {
+      "fy": 2019,
+      "role": "shi_seishitsu",
+      "source_url": "https://www.soumu.go.jp/main_content/000738079.xlsx",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "93a1783b151231e60e48c84e12ab2a94b11e0dbaaa5a1b50fd8ed944485fe56d",
+      "cache_file": "kessan_fy2019_shi_seishitsu.xlsx"
+    },
+    {
+      "fy": 2019,
+      "role": "machi_gaikyo",
+      "source_url": "https://www.soumu.go.jp/main_content/000738081.xlsx",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "536ef812740e726692e7dc4b6748f8fbf654d14a58023774ae61480d7ccc393a",
+      "cache_file": "kessan_fy2019_machi_gaikyo.xlsx"
+    },
+    {
+      "fy": 2019,
+      "role": "machi_mokuteki",
+      "source_url": "https://www.soumu.go.jp/main_content/000738083.xlsx",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "15621b169168872fe1fc7f4886e398a2bc9bc5cbd73e6951ca7bee7a93c63549",
+      "cache_file": "kessan_fy2019_machi_mokuteki.xlsx"
+    },
+    {
+      "fy": 2019,
+      "role": "machi_seishitsu",
+      "source_url": "https://www.soumu.go.jp/main_content/000738084.xlsx",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "c7729e721e17f2579f98f000a7adb30c05fdeb57cc97d25396753f1d26c0023a",
+      "cache_file": "kessan_fy2019_machi_seishitsu.xlsx"
+    },
+    {
+      "fy": 2020,
+      "role": "shi_gaikyo",
+      "source_url": "https://www.soumu.go.jp/main_content/000800819.xlsx",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "b2a9dc2dc3f4995df97c6cc42d0078a8b903987aa8f0d9ab1eb6af84c002a9e9",
+      "cache_file": "kessan_fy2020_shi_gaikyo.xlsx"
+    },
+    {
+      "fy": 2020,
+      "role": "shi_mokuteki",
+      "source_url": "https://www.soumu.go.jp/main_content/000800822.xlsx",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "711f1c576b9b7a4b1ff3824eb0f303f602fe070ba4646318ac809ded78c869d4",
+      "cache_file": "kessan_fy2020_shi_mokuteki.xlsx"
+    },
+    {
+      "fy": 2020,
+      "role": "shi_seishitsu",
+      "source_url": "https://www.soumu.go.jp/main_content/000800823.xlsx",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "c74d7ddc9fafc6f2358868e6cfc7ad3ac2369541cb6850bac20b6e8b3200024d",
+      "cache_file": "kessan_fy2020_shi_seishitsu.xlsx"
+    },
+    {
+      "fy": 2020,
+      "role": "machi_gaikyo",
+      "source_url": "https://www.soumu.go.jp/main_content/000800826.xlsx",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "426064dae1358c3fbaabddf6969c52223babec735f91b88f675f1934586240d6",
+      "cache_file": "kessan_fy2020_machi_gaikyo.xlsx"
+    },
+    {
+      "fy": 2020,
+      "role": "machi_mokuteki",
+      "source_url": "https://www.soumu.go.jp/main_content/000800830.xlsx",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "fd4fcf11c7eb7ff13a8e0ae6181654651be3b51fe8b094da7f7dd73e29072485",
+      "cache_file": "kessan_fy2020_machi_mokuteki.xlsx"
+    },
+    {
+      "fy": 2020,
+      "role": "machi_seishitsu",
+      "source_url": "https://www.soumu.go.jp/main_content/000800832.xlsx",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "e98c7271446ee82f6cb3509f11ccd183af2ab838a156a47cd667d792d3147ff1",
+      "cache_file": "kessan_fy2020_machi_seishitsu.xlsx"
+    },
+    {
+      "fy": 2021,
+      "role": "shi_gaikyo",
+      "source_url": "https://www.soumu.go.jp/main_content/000871018.xlsx",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "bb03a28b1aac66337f8d51d34b8593165d618af35ef5f341dca8f25a973c0acb",
+      "cache_file": "kessan_fy2021_shi_gaikyo.xlsx"
+    },
+    {
+      "fy": 2021,
+      "role": "shi_mokuteki",
+      "source_url": "https://www.soumu.go.jp/main_content/000871020.xlsx",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "75fb9b341570ec8928b26688aa24d23ea0a329b4c69de596da10710e9bc61c6b",
+      "cache_file": "kessan_fy2021_shi_mokuteki.xlsx"
+    },
+    {
+      "fy": 2021,
+      "role": "shi_seishitsu",
+      "source_url": "https://www.soumu.go.jp/main_content/000871021.xlsx",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "abeb333a42c923758b96a9b729ede75bc6365598d60ea07dd40fcadf3d36ea39",
+      "cache_file": "kessan_fy2021_shi_seishitsu.xlsx"
+    },
+    {
+      "fy": 2021,
+      "role": "machi_gaikyo",
+      "source_url": "https://www.soumu.go.jp/main_content/000871023.xlsx",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "8cc35c1e946769e00e1dc6bf0ca08e31f73bb9e1acdd1e718c54afebb18e6e7c",
+      "cache_file": "kessan_fy2021_machi_gaikyo.xlsx"
+    },
+    {
+      "fy": 2021,
+      "role": "machi_mokuteki",
+      "source_url": "https://www.soumu.go.jp/main_content/000871025.xlsx",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "18246ccfb29afc45bda162d04211f4a84094a6c9a168fbcaeb284e75ceae196f",
+      "cache_file": "kessan_fy2021_machi_mokuteki.xlsx"
+    },
+    {
+      "fy": 2021,
+      "role": "machi_seishitsu",
+      "source_url": "https://www.soumu.go.jp/main_content/000871026.xlsx",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "fe53ff9550c177bd05b44ccb1feeb8ea4e98991382cd45079e99dcceb7c224e9",
+      "cache_file": "kessan_fy2021_machi_seishitsu.xlsx"
+    },
+    {
+      "fy": 2022,
+      "role": "shi_gaikyo",
+      "source_url": "https://www.soumu.go.jp/main_content/000937287.xlsx",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "ef99b54fe09564e0fe9dccdf502c2814b47281000a2cd82661a872ac857f5fbe",
+      "cache_file": "kessan_fy2022_shi_gaikyo.xlsx"
+    },
+    {
+      "fy": 2022,
+      "role": "shi_mokuteki",
+      "source_url": "https://www.soumu.go.jp/main_content/000937289.xlsx",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "1258b17653882dae594fa2fe72b4a79638969587eb4924e307b3cb01e6ba7c8e",
+      "cache_file": "kessan_fy2022_shi_mokuteki.xlsx"
+    },
+    {
+      "fy": 2022,
+      "role": "shi_seishitsu",
+      "source_url": "https://www.soumu.go.jp/main_content/000937290.xlsx",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "7945df31289cd69781a78dfbc738edda74d5fd84741c3c81691df994d2e78b62",
+      "cache_file": "kessan_fy2022_shi_seishitsu.xlsx"
+    },
+    {
+      "fy": 2022,
+      "role": "machi_gaikyo",
+      "source_url": "https://www.soumu.go.jp/main_content/000937292.xlsx",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "35efd29b58ef8d56c01944e27b51a88c722a28ccb27c1311e2332921ec4f2d8f",
+      "cache_file": "kessan_fy2022_machi_gaikyo.xlsx"
+    },
+    {
+      "fy": 2022,
+      "role": "machi_mokuteki",
+      "source_url": "https://www.soumu.go.jp/main_content/000937294.xlsx",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "0e27938eead1becc77ff3caab18ccd991a9746e791ee873080ff3496808f50d9",
+      "cache_file": "kessan_fy2022_machi_mokuteki.xlsx"
+    },
+    {
+      "fy": 2022,
+      "role": "machi_seishitsu",
+      "source_url": "https://www.soumu.go.jp/main_content/000937295.xlsx",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "948c52309eafa417496498c1137223a217eb90018f49af36a1e181b49fb6902c",
+      "cache_file": "kessan_fy2022_machi_seishitsu.xlsx"
+    },
+    {
+      "fy": 2023,
+      "role": "shi_gaikyo",
+      "source_url": "https://www.soumu.go.jp/main_content/000999900.xlsx",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "fa95397dba35425c8ba7ef6ab71041ebc3ac77578b226be9ac092c5de7bcc240",
+      "cache_file": "kessan_fy2023_shi_gaikyo.xlsx"
+    },
+    {
+      "fy": 2023,
+      "role": "shi_mokuteki",
+      "source_url": "https://www.soumu.go.jp/main_content/000999902.xlsx",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "4961e05a6f8436daa89f96e090f6c1d57abe0fd35469413118c9a960e6bcf3bf",
+      "cache_file": "kessan_fy2023_shi_mokuteki.xlsx"
+    },
+    {
+      "fy": 2023,
+      "role": "shi_seishitsu",
+      "source_url": "https://www.soumu.go.jp/main_content/000999903.xlsx",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "9991c459ca1cf93550b72e4ebf9366a17ebd8fff42d4cce57be2ee69139a9454",
+      "cache_file": "kessan_fy2023_shi_seishitsu.xlsx"
+    },
+    {
+      "fy": 2023,
+      "role": "machi_gaikyo",
+      "source_url": "https://www.soumu.go.jp/main_content/000999905.xlsx",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "e59baacdc93b14c5e262d55405b0e6d1e79826e0746e50343cf5c830fbe9293c",
+      "cache_file": "kessan_fy2023_machi_gaikyo.xlsx"
+    },
+    {
+      "fy": 2023,
+      "role": "machi_mokuteki",
+      "source_url": "https://www.soumu.go.jp/main_content/000999908.xlsx",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "f3dfe992968fb1583261b75f8ff6b05cdd30224162badef6370bf6ebf1c02007",
+      "cache_file": "kessan_fy2023_machi_mokuteki.xlsx"
+    },
+    {
+      "fy": 2023,
+      "role": "machi_seishitsu",
+      "source_url": "https://www.soumu.go.jp/main_content/000999910.xlsx",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "1c41856dc39b9729f93fcc23489966e5aabb66590e40fae3820a5fa9cac77219",
+      "cache_file": "kessan_fy2023_machi_seishitsu.xlsx"
+    },
+    {
+      "fy": 2024,
+      "role": "shi_gaikyo",
+      "source_url": "https://www.soumu.go.jp/main_content/001061669.xlsx",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "700fc73e7547cc7b0afafd597004489f7d9b1472667b7b576188350052eef96f",
+      "cache_file": "kessan_fy2024_shi_gaikyo.xlsx"
+    },
+    {
+      "fy": 2024,
+      "role": "shi_mokuteki",
+      "source_url": "https://www.soumu.go.jp/main_content/001061671.xlsx",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "a5928ea0f8134d93f19273c263ee5baab525caa7db1ef5d1dd7db28327249778",
+      "cache_file": "kessan_fy2024_shi_mokuteki.xlsx"
+    },
+    {
+      "fy": 2024,
+      "role": "shi_seishitsu",
+      "source_url": "https://www.soumu.go.jp/main_content/001061672.xlsx",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "05e6da4e1d2608915c4804fe24e24a6ea49f535247499bf1e85cd093b5d322fc",
+      "cache_file": "kessan_fy2024_shi_seishitsu.xlsx"
+    },
+    {
+      "fy": 2024,
+      "role": "machi_gaikyo",
+      "source_url": "https://www.soumu.go.jp/main_content/001061674.xlsx",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "dbd2306e0814524e3127137001853403e210920aa7446e21db57283b541226dd",
+      "cache_file": "kessan_fy2024_machi_gaikyo.xlsx"
+    },
+    {
+      "fy": 2024,
+      "role": "machi_mokuteki",
+      "source_url": "https://www.soumu.go.jp/main_content/001061676.xlsx",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "b1ecb4af94638244d51b920f37d0d4e4f8312386309d78d0a3f3a8801a44f49a",
+      "cache_file": "kessan_fy2024_machi_mokuteki.xlsx"
+    },
+    {
+      "fy": 2024,
+      "role": "machi_seishitsu",
+      "source_url": "https://www.soumu.go.jp/main_content/001061677.xlsx",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "f46ffed96050722a92ae37ff7fc8fd51b206a8bbbae09a48aab4c8645d8cd8a8",
+      "cache_file": "kessan_fy2024_machi_seishitsu.xlsx"
+    }
+  ],
+  "data": [
+    {
+      "area_code": "231002",
+      "市区町村名": "名古屋市",
+      "fy2015": {
+        "人口_人": 2269444,
+        "歳入総額_千円": 1058507737,
+        "歳出総額_千円": 1046937269
+      },
+      "fy2016": {
+        "人口_人": 2279194,
+        "歳入総額_千円": 1071979165,
+        "歳出総額_千円": 1059912891
+      },
+      "fy2017": {
+        "人口_人": 2288240,
+        "歳入総額_千円": 1164857708,
+        "歳出総額_千円": 1158445781
+      },
+      "fy2018": {
+        "人口_人": 2294362,
+        "歳入総額_千円": 1203621066,
+        "歳出総額_千円": 1195202179
+      },
+      "fy2019": {
+        "人口_人": 2301639,
+        "歳入総額_千円": 1229419968,
+        "歳出総額_千円": 1217190222
+      },
+      "fy2020": {
+        "人口_人": 2300949,
+        "歳入総額_千円": 1513930676,
+        "歳出総額_千円": 1496380572
+      },
+      "fy2021": {
+        "人口_人": 2293437,
+        "歳入総額_千円": 1396138350,
+        "歳出総額_千円": 1378101394
+      },
+      "fy2022": {
+        "人口_人": 2294854,
+        "歳入総額_千円": 1435285544,
+        "歳出総額_千円": 1419455934
+      },
+      "fy2023": {
+        "人口_人": 2297745,
+        "歳入総額_千円": 1412510019,
+        "歳出総額_千円": 1394832519
+      },
+      "fy2024": {
+        "人口_人": 2303004,
+        "歳入総額_千円": 1488889175,
+        "歳出総額_千円": 1468251421
+      }
+    },
+    {
+      "area_code": "232017",
+      "市区町村名": "豊橋市",
+      "fy2015": {
+        "人口_人": 378485,
+        "歳入総額_千円": 122543337,
+        "歳出総額_千円": 118074888
+      },
+      "fy2016": {
+        "人口_人": 378018,
+        "歳入総額_千円": 122554519,
+        "歳出総額_千円": 118640632
+      },
+      "fy2017": {
+        "人口_人": 377561,
+        "歳入総額_千円": 126088369,
+        "歳出総額_千円": 121913449
+      },
+      "fy2018": {
+        "人口_人": 377303,
+        "歳入総額_千円": 130755946,
+        "歳出総額_千円": 127557619
+      },
+      "fy2019": {
+        "人口_人": 377429,
+        "歳入総額_千円": 132246178,
+        "歳出総額_千円": 128320336
+      },
+      "fy2020": {
+        "人口_人": 375329,
+        "歳入総額_千円": 179939648,
+        "歳出総額_千円": 174728401
+      },
+      "fy2021": {
+        "人口_人": 372604,
+        "歳入総額_千円": 149342014,
+        "歳出総額_千円": 143308125
+      },
+      "fy2022": {
+        "人口_人": 370761,
+        "歳入総額_千円": 143690763,
+        "歳出総額_千円": 138054233
+      },
+      "fy2023": {
+        "人口_人": 368686,
+        "歳入総額_千円": 147602140,
+        "歳出総額_千円": 144248485
+      },
+      "fy2024": {
+        "人口_人": 366089,
+        "歳入総額_千円": 153045496,
+        "歳出総額_千円": 150964681
+      }
+    },
+    {
+      "area_code": "232025",
+      "市区町村名": "岡崎市",
+      "fy2015": {
+        "人口_人": 382784,
+        "歳入総額_千円": 123761912,
+        "歳出総額_千円": 118432634
+      },
+      "fy2016": {
+        "人口_人": 384659,
+        "歳入総額_千円": 125536842,
+        "歳出総額_千円": 120630062
+      },
+      "fy2017": {
+        "人口_人": 386763,
+        "歳入総額_千円": 127200742,
+        "歳出総額_千円": 121447254
+      },
+      "fy2018": {
+        "人口_人": 387842,
+        "歳入総額_千円": 127072963,
+        "歳出総額_千円": 121332885
+      },
+      "fy2019": {
+        "人口_人": 387791,
+        "歳入総額_千円": 137759349,
+        "歳出総額_千円": 131444936
+      },
+      "fy2020": {
+        "人口_人": 386252,
+        "歳入総額_千円": 178369123,
+        "歳出総額_千円": 171145370
+      },
+      "fy2021": {
+        "人口_人": 385355,
+        "歳入総額_千円": 149478844,
+        "歳出総額_千円": 140818347
+      },
+      "fy2022": {
+        "人口_人": 384422,
+        "歳入総額_千円": 152576812,
+        "歳出総額_千円": 143135806
+      },
+      "fy2023": {
+        "人口_人": 383915,
+        "歳入総額_千円": 151859262,
+        "歳出総額_千円": 143415246
+      },
+      "fy2024": {
+        "人口_人": 382656,
+        "歳入総額_千円": 157661100,
+        "歳出総額_千円": 148384455
+      }
+    },
+    {
+      "area_code": "232033",
+      "市区町村名": "一宮市",
+      "fy2015": {
+        "人口_人": 386343,
+        "歳入総額_千円": 117568712,
+        "歳出総額_千円": 114494731
+      },
+      "fy2016": {
+        "人口_人": 386208,
+        "歳入総額_千円": 115715600,
+        "歳出総額_千円": 113521210
+      },
+      "fy2017": {
+        "人口_人": 386161,
+        "歳入総額_千円": 116261588,
+        "歳出総額_千円": 113679172
+      },
+      "fy2018": {
+        "人口_人": 385609,
+        "歳入総額_千円": 117945410,
+        "歳出総額_千円": 115202350
+      },
+      "fy2019": {
+        "人口_人": 385228,
+        "歳入総額_千円": 117918694,
+        "歳出総額_千円": 115213501
+      },
+      "fy2020": {
+        "人口_人": 384233,
+        "歳入総額_千円": 162815170,
+        "歳出総額_千円": 158320264
+      },
+      "fy2021": {
+        "人口_人": 382349,
+        "歳入総額_千円": 148589155,
+        "歳出総額_千円": 141473946
+      },
+      "fy2022": {
+        "人口_人": 380201,
+        "歳入総額_千円": 145599914,
+        "歳出総額_千円": 139126187
+      },
+      "fy2023": {
+        "人口_人": 378496,
+        "歳入総額_千円": 139361266,
+        "歳出総額_千円": 134032131
+      },
+      "fy2024": {
+        "人口_人": 376861,
+        "歳入総額_千円": 150101737,
+        "歳出総額_千円": 143635209
+      }
+    },
+    {
+      "area_code": "232041",
+      "市区町村名": "瀬戸市",
+      "fy2015": {
+        "人口_人": 130908,
+        "歳入総額_千円": 38605089,
+        "歳出総額_千円": 36415548
+      },
+      "fy2016": {
+        "人口_人": 130403,
+        "歳入総額_千円": 36358155,
+        "歳出総額_千円": 34934646
+      },
+      "fy2017": {
+        "人口_人": 130046,
+        "歳入総額_千円": 36903516,
+        "歳出総額_千円": 35187198
+      },
+      "fy2018": {
+        "人口_人": 129754,
+        "歳入総額_千円": 38889503,
+        "歳出総額_千円": 37194510
+      },
+      "fy2019": {
+        "人口_人": 129527,
+        "歳入総額_千円": 44979780,
+        "歳出総額_千円": 43380377
+      },
+      "fy2020": {
+        "人口_人": 129166,
+        "歳入総額_千円": 57985230,
+        "歳出総額_千円": 55005552
+      },
+      "fy2021": {
+        "人口_人": 128753,
+        "歳入総額_千円": 49027186,
+        "歳出総額_千円": 46130830
+      },
+      "fy2022": {
+        "人口_人": 128122,
+        "歳入総額_千円": 46941841,
+        "歳出総額_千円": 44344699
+      },
+      "fy2023": {
+        "人口_人": 127411,
+        "歳入総額_千円": 47595839,
+        "歳出総額_千円": 44716108
+      },
+      "fy2024": {
+        "人口_人": 126274,
+        "歳入総額_千円": 52272499,
+        "歳出総額_千円": 49453210
+      }
+    },
+    {
+      "area_code": "232050",
+      "市区町村名": "半田市",
+      "fy2015": {
+        "人口_人": 118733,
+        "歳入総額_千円": 39777531,
+        "歳出総額_千円": 38267188
+      },
+      "fy2016": {
+        "人口_人": 118919,
+        "歳入総額_千円": 39226985,
+        "歳出総額_千円": 38018710
+      },
+      "fy2017": {
+        "人口_人": 119325,
+        "歳入総額_千円": 38232195,
+        "歳出総額_千円": 37133654
+      },
+      "fy2018": {
+        "人口_人": 119897,
+        "歳入総額_千円": 39051647,
+        "歳出総額_千円": 37133860
+      },
+      "fy2019": {
+        "人口_人": 120078,
+        "歳入総額_千円": 41995885,
+        "歳出総額_千円": 40289900
+      },
+      "fy2020": {
+        "人口_人": 119418,
+        "歳入総額_千円": 55149397,
+        "歳出総額_千円": 52871903
+      },
+      "fy2021": {
+        "人口_人": 118535,
+        "歳入総額_千円": 50558405,
+        "歳出総額_千円": 46674303
+      },
+      "fy2022": {
+        "人口_人": 117747,
+        "歳入総額_千円": 49856753,
+        "歳出総額_千円": 47202119
+      },
+      "fy2023": {
+        "人口_人": 117207,
+        "歳入総額_千円": 48543582,
+        "歳出総額_千円": 45880470
+      },
+      "fy2024": {
+        "人口_人": 116209,
+        "歳入総額_千円": 54224869,
+        "歳出総額_千円": 50258399
+      }
+    },
+    {
+      "area_code": "232068",
+      "市区町村名": "春日井市",
+      "fy2015": {
+        "人口_人": 311327,
+        "歳入総額_千円": 98551416,
+        "歳出総額_千円": 94992106
+      },
+      "fy2016": {
+        "人口_人": 311708,
+        "歳入総額_千円": 101780740,
+        "歳出総額_千円": 99286291
+      },
+      "fy2017": {
+        "人口_人": 311608,
+        "歳入総額_千円": 97973165,
+        "歳出総額_千円": 95595893
+      },
+      "fy2018": {
+        "人口_人": 312007,
+        "歳入総額_千円": 98007733,
+        "歳出総額_千円": 95855707
+      },
+      "fy2019": {
+        "人口_人": 311338,
+        "歳入総額_千円": 100432767,
+        "歳出総額_千円": 98238936
+      },
+      "fy2020": {
+        "人口_人": 310991,
+        "歳入総額_千円": 139996599,
+        "歳出総額_千円": 139447661
+      },
+      "fy2021": {
+        "人口_人": 309788,
+        "歳入総額_千円": 118769892,
+        "歳出総額_千円": 117530702
+      },
+      "fy2022": {
+        "人口_人": 308937,
+        "歳入総額_千円": 119422549,
+        "歳出総額_千円": 118925365
+      },
+      "fy2023": {
+        "人口_人": 307473,
+        "歳入総額_千円": 117524007,
+        "歳出総額_千円": 117135077
+      },
+      "fy2024": {
+        "人口_人": 305902,
+        "歳入総額_千円": 126613075,
+        "歳出総額_千円": 125697306
+      }
+    },
+    {
+      "area_code": "232076",
+      "市区町村名": "豊川市",
+      "fy2015": {
+        "人口_人": 185273,
+        "歳入総額_千円": 64485166,
+        "歳出総額_千円": 60510556
+      },
+      "fy2016": {
+        "人口_人": 185833,
+        "歳入総額_千円": 65377487,
+        "歳出総額_千円": 62317006
+      },
+      "fy2017": {
+        "人口_人": 186009,
+        "歳入総額_千円": 64985274,
+        "歳出総額_千円": 61351048
+      },
+      "fy2018": {
+        "人口_人": 186454,
+        "歳入総額_千円": 65755239,
+        "歳出総額_千円": 62705093
+      },
+      "fy2019": {
+        "人口_人": 186802,
+        "歳入総額_千円": 67616106,
+        "歳出総額_千円": 64116718
+      },
+      "fy2020": {
+        "人口_人": 186783,
+        "歳入総額_千円": 89649950,
+        "歳出総額_千円": 86530858
+      },
+      "fy2021": {
+        "人口_人": 186775,
+        "歳入総額_千円": 77681182,
+        "歳出総額_千円": 73643106
+      },
+      "fy2022": {
+        "人口_人": 186524,
+        "歳入総額_千円": 79999533,
+        "歳出総額_千円": 75619605
+      },
+      "fy2023": {
+        "人口_人": 186376,
+        "歳入総額_千円": 80243389,
+        "歳出総額_千円": 75547343
+      },
+      "fy2024": {
+        "人口_人": 185900,
+        "歳入総額_千円": 83428448,
+        "歳出総額_千円": 79562432
+      }
+    },
+    {
+      "area_code": "232084",
+      "市区町村名": "津島市",
+      "fy2015": {
+        "人口_人": 64074,
+        "歳入総額_千円": 20934197,
+        "歳出総額_千円": 19473347
+      },
+      "fy2016": {
+        "人口_人": 63702,
+        "歳入総額_千円": 21313025,
+        "歳出総額_千円": 20430195
+      },
+      "fy2017": {
+        "人口_人": 63233,
+        "歳入総額_千円": 21181212,
+        "歳出総額_千円": 20253468
+      },
+      "fy2018": {
+        "人口_人": 62734,
+        "歳入総額_千円": 20634609,
+        "歳出総額_千円": 19646937
+      },
+      "fy2019": {
+        "人口_人": 62346,
+        "歳入総額_千円": 22076426,
+        "歳出総額_千円": 21055465
+      },
+      "fy2020": {
+        "人口_人": 61724,
+        "歳入総額_千円": 29768322,
+        "歳出総額_千円": 28639635
+      },
+      "fy2021": {
+        "人口_人": 60977,
+        "歳入総額_千円": 25992314,
+        "歳出総額_千円": 24942098
+      },
+      "fy2022": {
+        "人口_人": 60623,
+        "歳入総額_千円": 25872868,
+        "歳出総額_千円": 24182354
+      },
+      "fy2023": {
+        "人口_人": 60129,
+        "歳入総額_千円": 25745787,
+        "歳出総額_千円": 24256787
+      },
+      "fy2024": {
+        "人口_人": 59566,
+        "歳入総額_千円": 27939984,
+        "歳出総額_千円": 26317924
+      }
+    },
+    {
+      "area_code": "232092",
+      "市区町村名": "碧南市",
+      "fy2015": {
+        "人口_人": 71673,
+        "歳入総額_千円": 30764181,
+        "歳出総額_千円": 29014895
+      },
+      "fy2016": {
+        "人口_人": 72082,
+        "歳入総額_千円": 29977981,
+        "歳出総額_千円": 28072404
+      },
+      "fy2017": {
+        "人口_人": 72530,
+        "歳入総額_千円": 29134056,
+        "歳出総額_千円": 27275731
+      },
+      "fy2018": {
+        "人口_人": 73083,
+        "歳入総額_千円": 30139280,
+        "歳出総額_千円": 27982634
+      },
+      "fy2019": {
+        "人口_人": 73277,
+        "歳入総額_千円": 31792445,
+        "歳出総額_千円": 29201283
+      },
+      "fy2020": {
+        "人口_人": 72822,
+        "歳入総額_千円": 41340465,
+        "歳出総額_千円": 38418006
+      },
+      "fy2021": {
+        "人口_人": 72727,
+        "歳入総額_千円": 36137253,
+        "歳出総額_千円": 33179167
+      },
+      "fy2022": {
+        "人口_人": 72645,
+        "歳入総額_千円": 37219711,
+        "歳出総額_千円": 34018310
+      },
+      "fy2023": {
+        "人口_人": 72534,
+        "歳入総額_千円": 35204146,
+        "歳出総額_千円": 33370490
+      },
+      "fy2024": {
+        "人口_人": 72242,
+        "歳入総額_千円": 36967571,
+        "歳出総額_千円": 34582790
+      }
+    },
+    {
+      "area_code": "232106",
+      "市区町村名": "刈谷市",
+      "fy2015": {
+        "人口_人": 149262,
+        "歳入総額_千円": 59798514,
+        "歳出総額_千円": 53449805
+      },
+      "fy2016": {
+        "人口_人": 150216,
+        "歳入総額_千円": 62534077,
+        "歳出総額_千円": 55505557
+      },
+      "fy2017": {
+        "人口_人": 150883,
+        "歳入総額_千円": 65701316,
+        "歳出総額_千円": 60051709
+      },
+      "fy2018": {
+        "人口_人": 151778,
+        "歳入総額_千円": 64101087,
+        "歳出総額_千円": 58975775
+      },
+      "fy2019": {
+        "人口_人": 152665,
+        "歳入総額_千円": 61509574,
+        "歳出総額_千円": 56047523
+      },
+      "fy2020": {
+        "人口_人": 152598,
+        "歳入総額_千円": 83237781,
+        "歳出総額_千円": 74832014
+      },
+      "fy2021": {
+        "人口_人": 152443,
+        "歳入総額_千円": 72042969,
+        "歳出総額_千円": 64441938
+      },
+      "fy2022": {
+        "人口_人": 152372,
+        "歳入総額_千円": 69293393,
+        "歳出総額_千円": 62607011
+      },
+      "fy2023": {
+        "人口_人": 152948,
+        "歳入総額_千円": 70111996,
+        "歳出総額_千円": 63598597
+      },
+      "fy2024": {
+        "人口_人": 152984,
+        "歳入総額_千円": 76524575,
+        "歳出総額_千円": 69947279
+      }
+    },
+    {
+      "area_code": "232114",
+      "市区町村名": "豊田市",
+      "fy2015": {
+        "人口_人": 422571,
+        "歳入総額_千円": 193979299,
+        "歳出総額_千円": 186664575
+      },
+      "fy2016": {
+        "人口_人": 424095,
+        "歳入総額_千円": 195401696,
+        "歳出総額_千円": 186529705
+      },
+      "fy2017": {
+        "人口_人": 425172,
+        "歳入総額_千円": 193134440,
+        "歳出総額_千円": 184475537
+      },
+      "fy2018": {
+        "人口_人": 425755,
+        "歳入総額_千円": 191595669,
+        "歳出総額_千円": 178004460
+      },
+      "fy2019": {
+        "人口_人": 425145,
+        "歳入総額_千円": 202379593,
+        "歳出総額_千円": 187267580
+      },
+      "fy2020": {
+        "人口_人": 422225,
+        "歳入総額_千円": 253256587,
+        "歳出総額_千円": 239387199
+      },
+      "fy2021": {
+        "人口_人": 419249,
+        "歳入総額_千円": 209036181,
+        "歳出総額_千円": 194779488
+      },
+      "fy2022": {
+        "人口_人": 417432,
+        "歳入総額_千円": 216652764,
+        "歳出総額_千円": 199882435
+      },
+      "fy2023": {
+        "人口_人": 416383,
+        "歳入総額_千円": 216937940,
+        "歳出総額_千円": 199838970
+      },
+      "fy2024": {
+        "人口_人": 414750,
+        "歳入総額_千円": 246518164,
+        "歳出総額_千円": 229444912
+      }
+    },
+    {
+      "area_code": "232122",
+      "市区町村名": "安城市",
+      "fy2015": {
+        "人口_人": 185818,
+        "歳入総額_千円": 65168795,
+        "歳出総額_千円": 61878743
+      },
+      "fy2016": {
+        "人口_人": 186837,
+        "歳入総額_千円": 74461160,
+        "歳出総額_千円": 70016207
+      },
+      "fy2017": {
+        "人口_人": 188071,
+        "歳入総額_千円": 71201045,
+        "歳出総額_千円": 66314662
+      },
+      "fy2018": {
+        "人口_人": 189157,
+        "歳入総額_千円": 73747526,
+        "歳出総額_千円": 66363892
+      },
+      "fy2019": {
+        "人口_人": 190228,
+        "歳入総額_千円": 76943200,
+        "歳出総額_千円": 71511861
+      },
+      "fy2020": {
+        "人口_人": 190143,
+        "歳入総額_千円": 105479358,
+        "歳出総額_千円": 100022118
+      },
+      "fy2021": {
+        "人口_人": 189334,
+        "歳入総額_千円": 79558012,
+        "歳出総額_千円": 74125257
+      },
+      "fy2022": {
+        "人口_人": 188843,
+        "歳入総額_千円": 77077128,
+        "歳出総額_千円": 72155007
+      },
+      "fy2023": {
+        "人口_人": 188418,
+        "歳入総額_千円": 75094380,
+        "歳出総額_千円": 69427942
+      },
+      "fy2024": {
+        "人口_人": 187665,
+        "歳入総額_千円": 85010890,
+        "歳出総額_千円": 79670117
+      }
+    },
+    {
+      "area_code": "232131",
+      "市区町村名": "西尾市",
+      "fy2015": {
+        "人口_人": 170734,
+        "歳入総額_千円": 54762060,
+        "歳出総額_千円": 52548727
+      },
+      "fy2016": {
+        "人口_人": 171212,
+        "歳入総額_千円": 55436515,
+        "歳出総額_千円": 53366289
+      },
+      "fy2017": {
+        "人口_人": 171899,
+        "歳入総額_千円": 55929547,
+        "歳出総額_千円": 53637558
+      },
+      "fy2018": {
+        "人口_人": 172278,
+        "歳入総額_千円": 56663707,
+        "歳出総額_千円": 53907421
+      },
+      "fy2019": {
+        "人口_人": 172350,
+        "歳入総額_千円": 58358640,
+        "歳出総額_千円": 55257074
+      },
+      "fy2020": {
+        "人口_人": 171423,
+        "歳入総額_千円": 80307199,
+        "歳出総額_千円": 76669313
+      },
+      "fy2021": {
+        "人口_人": 170868,
+        "歳入総額_千円": 70780573,
+        "歳出総額_千円": 66626590
+      },
+      "fy2022": {
+        "人口_人": 170332,
+        "歳入総額_千円": 67334621,
+        "歳出総額_千円": 64095376
+      },
+      "fy2023": {
+        "人口_人": 170258,
+        "歳入総額_千円": 69110187,
+        "歳出総額_千円": 65473883
+      },
+      "fy2024": {
+        "人口_人": 169528,
+        "歳入総額_千円": 78495852,
+        "歳出総額_千円": 75445933
+      }
+    },
+    {
+      "area_code": "232149",
+      "市区町村名": "蒲郡市",
+      "fy2015": {
+        "人口_人": 81291,
+        "歳入総額_千円": 29708099,
+        "歳出総額_千円": 27139137
+      },
+      "fy2016": {
+        "人口_人": 80856,
+        "歳入総額_千円": 28974971,
+        "歳出総額_千円": 26651531
+      },
+      "fy2017": {
+        "人口_人": 80483,
+        "歳入総額_千円": 29514652,
+        "歳出総額_千円": 27705011
+      },
+      "fy2018": {
+        "人口_人": 80531,
+        "歳入総額_千円": 30615349,
+        "歳出総額_千円": 28255695
+      },
+      "fy2019": {
+        "人口_人": 80239,
+        "歳入総額_千円": 34209979,
+        "歳出総額_千円": 31788149
+      },
+      "fy2020": {
+        "人口_人": 79621,
+        "歳入総額_千円": 46290516,
+        "歳出総額_千円": 42543387
+      },
+      "fy2021": {
+        "人口_人": 79261,
+        "歳入総額_千円": 41711261,
+        "歳出総額_千円": 38165807
+      },
+      "fy2022": {
+        "人口_人": 78666,
+        "歳入総額_千円": 40895500,
+        "歳出総額_千円": 38971797
+      },
+      "fy2023": {
+        "人口_人": 78140,
+        "歳入総額_千円": 48280353,
+        "歳出総額_千円": 46060219
+      },
+      "fy2024": {
+        "人口_人": 77535,
+        "歳入総額_千円": 48723554,
+        "歳出総額_千円": 46583808
+      }
+    },
+    {
+      "area_code": "232157",
+      "市区町村名": "犬山市",
+      "fy2015": {
+        "人口_人": 74790,
+        "歳入総額_千円": 26844338,
+        "歳出総額_千円": 25608974
+      },
+      "fy2016": {
+        "人口_人": 74642,
+        "歳入総額_千円": 24755573,
+        "歳出総額_千円": 23468682
+      },
+      "fy2017": {
+        "人口_人": 74493,
+        "歳入総額_千円": 25163596,
+        "歳出総額_千円": 24193818
+      },
+      "fy2018": {
+        "人口_人": 74175,
+        "歳入総額_千円": 25711005,
+        "歳出総額_千円": 24351478
+      },
+      "fy2019": {
+        "人口_人": 73884,
+        "歳入総額_千円": 27846761,
+        "歳出総額_千円": 26853517
+      },
+      "fy2020": {
+        "人口_人": 73398,
+        "歳入総額_千円": 36370387,
+        "歳出総額_千円": 35225452
+      },
+      "fy2021": {
+        "人口_人": 73030,
+        "歳入総額_千円": 30556129,
+        "歳出総額_千円": 29208294
+      },
+      "fy2022": {
+        "人口_人": 72733,
+        "歳入総額_千円": 30146439,
+        "歳出総額_千円": 28468991
+      },
+      "fy2023": {
+        "人口_人": 72005,
+        "歳入総額_千円": 30965683,
+        "歳出総額_千円": 29121889
+      },
+      "fy2024": {
+        "人口_人": 71334,
+        "歳入総額_千円": 32445432,
+        "歳出総額_千円": 31118119
+      }
+    },
+    {
+      "area_code": "232165",
+      "市区町村名": "常滑市",
+      "fy2015": {
+        "人口_人": 58240,
+        "歳入総額_千円": 21601617,
+        "歳出総額_千円": 20751063
+      },
+      "fy2016": {
+        "人口_人": 58498,
+        "歳入総額_千円": 21576291,
+        "歳出総額_千円": 20780627
+      },
+      "fy2017": {
+        "人口_人": 58943,
+        "歳入総額_千円": 23282488,
+        "歳出総額_千円": 22352419
+      },
+      "fy2018": {
+        "人口_人": 59037,
+        "歳入総額_千円": 24116630,
+        "歳出総額_千円": 23140360
+      },
+      "fy2019": {
+        "人口_人": 59313,
+        "歳入総額_千円": 24311330,
+        "歳出総額_千円": 23327931
+      },
+      "fy2020": {
+        "人口_人": 59010,
+        "歳入総額_千円": 39225976,
+        "歳出総額_千円": 37923488
+      },
+      "fy2021": {
+        "人口_人": 58499,
+        "歳入総額_千円": 29926562,
+        "歳出総額_千円": 28087796
+      },
+      "fy2022": {
+        "人口_人": 58452,
+        "歳入総額_千円": 28446004,
+        "歳出総額_千円": 27216226
+      },
+      "fy2023": {
+        "人口_人": 58621,
+        "歳入総額_千円": 28875968,
+        "歳出総額_千円": 27889644
+      },
+      "fy2024": {
+        "人口_人": 58662,
+        "歳入総額_千円": 34423231,
+        "歳出総額_千円": 33231683
+      }
+    },
+    {
+      "area_code": "232173",
+      "市区町村名": "江南市",
+      "fy2015": {
+        "人口_人": 101053,
+        "歳入総額_千円": 28390521,
+        "歳出総額_千円": 27278322
+      },
+      "fy2016": {
+        "人口_人": 101058,
+        "歳入総額_千円": 28659658,
+        "歳出総額_千円": 27743831
+      },
+      "fy2017": {
+        "人口_人": 100881,
+        "歳入総額_千円": 30936536,
+        "歳出総額_千円": 29883298
+      },
+      "fy2018": {
+        "人口_人": 100639,
+        "歳入総額_千円": 29910822,
+        "歳出総額_千円": 27894505
+      },
+      "fy2019": {
+        "人口_人": 100615,
+        "歳入総額_千円": 30851783,
+        "歳出総額_千円": 29525828
+      },
+      "fy2020": {
+        "人口_人": 100239,
+        "歳入総額_千円": 42440308,
+        "歳出総額_千円": 41559076
+      },
+      "fy2021": {
+        "人口_人": 99696,
+        "歳入総額_千円": 36540488,
+        "歳出総額_千円": 34479102
+      },
+      "fy2022": {
+        "人口_人": 99039,
+        "歳入総額_千円": 37740769,
+        "歳出総額_千円": 36201965
+      },
+      "fy2023": {
+        "人口_人": 98729,
+        "歳入総額_千円": 33523160,
+        "歳出総額_千円": 32371306
+      },
+      "fy2024": {
+        "人口_人": 98124,
+        "歳入総額_千円": 35333818,
+        "歳出総額_千円": 33721029
+      }
+    },
+    {
+      "area_code": "232190",
+      "市区町村名": "小牧市",
+      "fy2015": {
+        "人口_人": 153655,
+        "歳入総額_千円": 52907045,
+        "歳出総額_千円": 50971835
+      },
+      "fy2016": {
+        "人口_人": 153471,
+        "歳入総額_千円": 52168891,
+        "歳出総額_千円": 49353049
+      },
+      "fy2017": {
+        "人口_人": 153096,
+        "歳入総額_千円": 53130177,
+        "歳出総額_千円": 49800574
+      },
+      "fy2018": {
+        "人口_人": 152971,
+        "歳入総額_千円": 58447235,
+        "歳出総額_千円": 56036123
+      },
+      "fy2019": {
+        "人口_人": 153026,
+        "歳入総額_千円": 58701504,
+        "歳出総額_千円": 55314343
+      },
+      "fy2020": {
+        "人口_人": 152249,
+        "歳入総額_千円": 79275308,
+        "歳出総額_千円": 76583801
+      },
+      "fy2021": {
+        "人口_人": 150982,
+        "歳入総額_千円": 65066222,
+        "歳出総額_千円": 61779726
+      },
+      "fy2022": {
+        "人口_人": 150434,
+        "歳入総額_千円": 63817183,
+        "歳出総額_千円": 60909833
+      },
+      "fy2023": {
+        "人口_人": 149715,
+        "歳入総額_千円": 62988383,
+        "歳出総額_千円": 59446785
+      },
+      "fy2024": {
+        "人口_人": 149025,
+        "歳入総額_千円": 66749111,
+        "歳出総額_千円": 64313596
+      }
+    },
+    {
+      "area_code": "232203",
+      "市区町村名": "稲沢市",
+      "fy2015": {
+        "人口_人": 138089,
+        "歳入総額_千円": 49727101,
+        "歳出総額_千円": 47302302
+      },
+      "fy2016": {
+        "人口_人": 137904,
+        "歳入総額_千円": 47101941,
+        "歳出総額_千円": 44924542
+      },
+      "fy2017": {
+        "人口_人": 137432,
+        "歳入総額_千円": 45220712,
+        "歳出総額_千円": 42901734
+      },
+      "fy2018": {
+        "人口_人": 137069,
+        "歳入総額_千円": 49831146,
+        "歳出総額_千円": 47046149
+      },
+      "fy2019": {
+        "人口_人": 136702,
+        "歳入総額_千円": 49156097,
+        "歳出総額_千円": 46794843
+      },
+      "fy2020": {
+        "人口_人": 136237,
+        "歳入総額_千円": 67329542,
+        "歳出総額_千円": 65353923
+      },
+      "fy2021": {
+        "人口_人": 135271,
+        "歳入総額_千円": 53701616,
+        "歳出総額_千円": 49400906
+      },
+      "fy2022": {
+        "人口_人": 134281,
+        "歳入総額_千円": 55137938,
+        "歳出総額_千円": 51315890
+      },
+      "fy2023": {
+        "人口_人": 133592,
+        "歳入総額_千円": 53508911,
+        "歳出総額_千円": 50545223
+      },
+      "fy2024": {
+        "人口_人": 132879,
+        "歳入総額_千円": 60461224,
+        "歳出総額_千円": 58031347
+      }
+    },
+    {
+      "area_code": "232211",
+      "市区町村名": "新城市",
+      "fy2015": {
+        "人口_人": 48553,
+        "歳入総額_千円": 24147885,
+        "歳出総額_千円": 22858543
+      },
+      "fy2016": {
+        "人口_人": 47954,
+        "歳入総額_千円": 24806674,
+        "歳出総額_千円": 23885511
+      },
+      "fy2017": {
+        "人口_人": 47354,
+        "歳入総額_千円": 24263619,
+        "歳出総額_千円": 23344309
+      },
+      "fy2018": {
+        "人口_人": 46761,
+        "歳入総額_千円": 26102463,
+        "歳出総額_千円": 25154265
+      },
+      "fy2019": {
+        "人口_人": 46029,
+        "歳入総額_千円": 24303495,
+        "歳出総額_千円": 23362711
+      },
+      "fy2020": {
+        "人口_人": 45245,
+        "歳入総額_千円": 30157596,
+        "歳出総額_千円": 29218593
+      },
+      "fy2021": {
+        "人口_人": 44501,
+        "歳入総額_千円": 26544628,
+        "歳出総額_千円": 25166129
+      },
+      "fy2022": {
+        "人口_人": 43812,
+        "歳入総額_千円": 26291373,
+        "歳出総額_千円": 24671617
+      },
+      "fy2023": {
+        "人口_人": 43122,
+        "歳入総額_千円": 27711392,
+        "歳出総額_千円": 25386500
+      },
+      "fy2024": {
+        "人口_人": 42375,
+        "歳入総額_千円": 29313088,
+        "歳出総額_千円": 27465611
+      }
+    },
+    {
+      "area_code": "232220",
+      "市区町村名": "東海市",
+      "fy2015": {
+        "人口_人": 113535,
+        "歳入総額_千円": 47929083,
+        "歳出総額_千円": 45405194
+      },
+      "fy2016": {
+        "人口_人": 114271,
+        "歳入総額_千円": 45287662,
+        "歳出総額_千円": 42969916
+      },
+      "fy2017": {
+        "人口_人": 114409,
+        "歳入総額_千円": 47174667,
+        "歳出総額_千円": 44699737
+      },
+      "fy2018": {
+        "人口_人": 114955,
+        "歳入総額_千円": 47058125,
+        "歳出総額_千円": 43788822
+      },
+      "fy2019": {
+        "人口_人": 115058,
+        "歳入総額_千円": 48608842,
+        "歳出総額_千円": 45952917
+      },
+      "fy2020": {
+        "人口_人": 114672,
+        "歳入総額_千円": 63565057,
+        "歳出総額_千円": 59544379
+      },
+      "fy2021": {
+        "人口_人": 114107,
+        "歳入総額_千円": 55888499,
+        "歳出総額_千円": 50729623
+      },
+      "fy2022": {
+        "人口_人": 113625,
+        "歳入総額_千円": 58209302,
+        "歳出総額_千円": 54020252
+      },
+      "fy2023": {
+        "人口_人": 113354,
+        "歳入総額_千円": 59874858,
+        "歳出総額_千円": 55244613
+      },
+      "fy2024": {
+        "人口_人": 113352,
+        "歳入総額_千円": 65914786,
+        "歳出総額_千円": 60690197
+      }
+    },
+    {
+      "area_code": "232238",
+      "市区町村名": "大府市",
+      "fy2015": {
+        "人口_人": 89788,
+        "歳入総額_千円": 27555812,
+        "歳出総額_千円": 26579648
+      },
+      "fy2016": {
+        "人口_人": 91040,
+        "歳入総額_千円": 29359155,
+        "歳出総額_千円": 27913295
+      },
+      "fy2017": {
+        "人口_人": 91913,
+        "歳入総額_千円": 29714575,
+        "歳出総額_千円": 28125929
+      },
+      "fy2018": {
+        "人口_人": 92356,
+        "歳入総額_千円": 33131101,
+        "歳出総額_千円": 31334947
+      },
+      "fy2019": {
+        "人口_人": 92761,
+        "歳入総額_千円": 32529570,
+        "歳出総額_千円": 30536491
+      },
+      "fy2020": {
+        "人口_人": 92986,
+        "歳入総額_千円": 48269421,
+        "歳出総額_千円": 46726889
+      },
+      "fy2021": {
+        "人口_人": 92698,
+        "歳入総額_千円": 39505754,
+        "歳出総額_千円": 36817539
+      },
+      "fy2022": {
+        "人口_人": 92828,
+        "歳入総額_千円": 39068634,
+        "歳出総額_千円": 37065662
+      },
+      "fy2023": {
+        "人口_人": 93016,
+        "歳入総額_千円": 40507649,
+        "歳出総額_千円": 37863548
+      },
+      "fy2024": {
+        "人口_人": 93014,
+        "歳入総額_千円": 46417861,
+        "歳出総額_千円": 43871479
+      }
+    },
+    {
+      "area_code": "232246",
+      "市区町村名": "知多市",
+      "fy2015": {
+        "人口_人": 86084,
+        "歳入総額_千円": 26315821,
+        "歳出総額_千円": 25048654
+      },
+      "fy2016": {
+        "人口_人": 86076,
+        "歳入総額_千円": 27321969,
+        "歳出総額_千円": 26306843
+      },
+      "fy2017": {
+        "人口_人": 85748,
+        "歳入総額_千円": 27374970,
+        "歳出総額_千円": 26151318
+      },
+      "fy2018": {
+        "人口_人": 85380,
+        "歳入総額_千円": 27697673,
+        "歳出総額_千円": 26614993
+      },
+      "fy2019": {
+        "人口_人": 85331,
+        "歳入総額_千円": 28663139,
+        "歳出総額_千円": 27439903
+      },
+      "fy2020": {
+        "人口_人": 85302,
+        "歳入総額_千円": 38159892,
+        "歳出総額_千円": 36678675
+      },
+      "fy2021": {
+        "人口_人": 84719,
+        "歳入総額_千円": 32825362,
+        "歳出総額_千円": 30761566
+      },
+      "fy2022": {
+        "人口_人": 84002,
+        "歳入総額_千円": 32390267,
+        "歳出総額_千円": 30791481
+      },
+      "fy2023": {
+        "人口_人": 83610,
+        "歳入総額_千円": 32453308,
+        "歳出総額_千円": 31151282
+      },
+      "fy2024": {
+        "人口_人": 83017,
+        "歳入総額_千円": 34360606,
+        "歳出総額_千円": 32825779
+      }
+    },
+    {
+      "area_code": "232254",
+      "市区町村名": "知立市",
+      "fy2015": {
+        "人口_人": 71010,
+        "歳入総額_千円": 23004495,
+        "歳出総額_千円": 22111235
+      },
+      "fy2016": {
+        "人口_人": 71323,
+        "歳入総額_千円": 23373034,
+        "歳出総額_千円": 22412871
+      },
+      "fy2017": {
+        "人口_人": 71823,
+        "歳入総額_千円": 22995653,
+        "歳出総額_千円": 22259704
+      },
+      "fy2018": {
+        "人口_人": 72459,
+        "歳入総額_千円": 23018033,
+        "歳出総額_千円": 22193097
+      },
+      "fy2019": {
+        "人口_人": 72363,
+        "歳入総額_千円": 24620724,
+        "歳出総額_千円": 23651226
+      },
+      "fy2020": {
+        "人口_人": 72322,
+        "歳入総額_千円": 32000163,
+        "歳出総額_千円": 30900539
+      },
+      "fy2021": {
+        "人口_人": 72087,
+        "歳入総額_千円": 26586326,
+        "歳出総額_千円": 24818751
+      },
+      "fy2022": {
+        "人口_人": 72030,
+        "歳入総額_千円": 26011070,
+        "歳出総額_千円": 24507757
+      },
+      "fy2023": {
+        "人口_人": 72214,
+        "歳入総額_千円": 26341372,
+        "歳出総額_千円": 24325888
+      },
+      "fy2024": {
+        "人口_人": 72646,
+        "歳入総額_千円": 28418662,
+        "歳出総額_千円": 26677189
+      }
+    },
+    {
+      "area_code": "232262",
+      "市区町村名": "尾張旭市",
+      "fy2015": {
+        "人口_人": 82605,
+        "歳入総額_千円": 23623837,
+        "歳出総額_千円": 22669089
+      },
+      "fy2016": {
+        "人口_人": 83033,
+        "歳入総額_千円": 23712668,
+        "歳出総額_千円": 22944050
+      },
+      "fy2017": {
+        "人口_人": 83437,
+        "歳入総額_千円": 24998798,
+        "歳出総額_千円": 24220714
+      },
+      "fy2018": {
+        "人口_人": 83504,
+        "歳入総額_千円": 25941052,
+        "歳出総額_千円": 25355286
+      },
+      "fy2019": {
+        "人口_人": 83822,
+        "歳入総額_千円": 25291413,
+        "歳出総額_千円": 24405111
+      },
+      "fy2020": {
+        "人口_人": 84054,
+        "歳入総額_千円": 35800042,
+        "歳出総額_千円": 34855790
+      },
+      "fy2021": {
+        "人口_人": 84034,
+        "歳入総額_千円": 30381271,
+        "歳出総額_千円": 28712813
+      },
+      "fy2022": {
+        "人口_人": 83986,
+        "歳入総額_千円": 30757054,
+        "歳出総額_千円": 28949520
+      },
+      "fy2023": {
+        "人口_人": 83947,
+        "歳入総額_千円": 30249810,
+        "歳出総額_千円": 28787962
+      },
+      "fy2024": {
+        "人口_人": 83782,
+        "歳入総額_千円": 31155795,
+        "歳出総額_千円": 29589340
+      }
+    },
+    {
+      "area_code": "232271",
+      "市区町村名": "高浜市",
+      "fy2015": {
+        "人口_人": 46756,
+        "歳入総額_千円": 14868174,
+        "歳出総額_千円": 14260479
+      },
+      "fy2016": {
+        "人口_人": 47472,
+        "歳入総額_千円": 15126869,
+        "歳出総額_千円": 14239080
+      },
+      "fy2017": {
+        "人口_人": 48154,
+        "歳入総額_千円": 14715516,
+        "歳出総額_千円": 14042214
+      },
+      "fy2018": {
+        "人口_人": 48579,
+        "歳入総額_千円": 17883002,
+        "歳出総額_千円": 16993991
+      },
+      "fy2019": {
+        "人口_人": 49155,
+        "歳入総額_千円": 17112818,
+        "歳出総額_千円": 16128778
+      },
+      "fy2020": {
+        "人口_人": 49088,
+        "歳入総額_千円": 23561107,
+        "歳出総額_千円": 22801476
+      },
+      "fy2021": {
+        "人口_人": 49280,
+        "歳入総額_千円": 18212802,
+        "歳出総額_千円": 17229402
+      },
+      "fy2022": {
+        "人口_人": 49154,
+        "歳入総額_千円": 18279002,
+        "歳出総額_千円": 17356300
+      },
+      "fy2023": {
+        "人口_人": 49249,
+        "歳入総額_千円": 19093502,
+        "歳出総額_千円": 18643733
+      },
+      "fy2024": {
+        "人口_人": 49041,
+        "歳入総額_千円": 21082912,
+        "歳出総額_千円": 20254020
+      }
+    },
+    {
+      "area_code": "232289",
+      "市区町村名": "岩倉市",
+      "fy2015": {
+        "人口_人": 47758,
+        "歳入総額_千円": 15879254,
+        "歳出総額_千円": 14727993
+      },
+      "fy2016": {
+        "人口_人": 47949,
+        "歳入総額_千円": 16607812,
+        "歳出総額_千円": 15642389
+      },
+      "fy2017": {
+        "人口_人": 48052,
+        "歳入総額_千円": 14883950,
+        "歳出総額_千円": 14188065
+      },
+      "fy2018": {
+        "人口_人": 48058,
+        "歳入総額_千円": 15802121,
+        "歳出総額_千円": 14777067
+      },
+      "fy2019": {
+        "人口_人": 48092,
+        "歳入総額_千円": 16720521,
+        "歳出総額_千円": 15802435
+      },
+      "fy2020": {
+        "人口_人": 48075,
+        "歳入総額_千円": 22968026,
+        "歳出総額_千円": 21638932
+      },
+      "fy2021": {
+        "人口_人": 47838,
+        "歳入総額_千円": 19677080,
+        "歳出総額_千円": 18561872
+      },
+      "fy2022": {
+        "人口_人": 47821,
+        "歳入総額_千円": 18710062,
+        "歳出総額_千円": 17704846
+      },
+      "fy2023": {
+        "人口_人": 47839,
+        "歳入総額_千円": 18563367,
+        "歳出総額_千円": 17776262
+      },
+      "fy2024": {
+        "人口_人": 47761,
+        "歳入総額_千円": 18844073,
+        "歳出総額_千円": 18190654
+      }
+    },
+    {
+      "area_code": "232297",
+      "市区町村名": "豊明市",
+      "fy2015": {
+        "人口_人": 68706,
+        "歳入総額_千円": 22233455,
+        "歳出総額_千円": 20677386
+      },
+      "fy2016": {
+        "人口_人": 68869,
+        "歳入総額_千円": 21730651,
+        "歳出総額_千円": 20407678
+      },
+      "fy2017": {
+        "人口_人": 68773,
+        "歳入総額_千円": 21812445,
+        "歳出総額_千円": 20414453
+      },
+      "fy2018": {
+        "人口_人": 68828,
+        "歳入総額_千円": 22593649,
+        "歳出総額_千円": 21198144
+      },
+      "fy2019": {
+        "人口_人": 69009,
+        "歳入総額_千円": 23281764,
+        "歳出総額_千円": 21755225
+      },
+      "fy2020": {
+        "人口_人": 68827,
+        "歳入総額_千円": 32565546,
+        "歳出総額_千円": 31292354
+      },
+      "fy2021": {
+        "人口_人": 68511,
+        "歳入総額_千円": 28751886,
+        "歳出総額_千円": 26735860
+      },
+      "fy2022": {
+        "人口_人": 68325,
+        "歳入総額_千円": 27819145,
+        "歳出総額_千円": 26640535
+      },
+      "fy2023": {
+        "人口_人": 68038,
+        "歳入総額_千円": 27316202,
+        "歳出総額_千円": 26141180
+      },
+      "fy2024": {
+        "人口_人": 67902,
+        "歳入総額_千円": 29197299,
+        "歳出総額_千円": 27648684
+      }
+    },
+    {
+      "area_code": "232301",
+      "市区町村名": "日進市",
+      "fy2015": {
+        "人口_人": 88024,
+        "歳入総額_千円": 24187036,
+        "歳出総額_千円": 22902116
+      },
+      "fy2016": {
+        "人口_人": 89009,
+        "歳入総額_千円": 24448904,
+        "歳出総額_千円": 23087643
+      },
+      "fy2017": {
+        "人口_人": 89850,
+        "歳入総額_千円": 25122014,
+        "歳出総額_千円": 24028252
+      },
+      "fy2018": {
+        "人口_人": 90772,
+        "歳入総額_千円": 25211377,
+        "歳出総額_千円": 23998170
+      },
+      "fy2019": {
+        "人口_人": 91539,
+        "歳入総額_千円": 27883981,
+        "歳出総額_千円": 26585559
+      },
+      "fy2020": {
+        "人口_人": 92390,
+        "歳入総額_千円": 37355742,
+        "歳出総額_千円": 35962305
+      },
+      "fy2021": {
+        "人口_人": 93017,
+        "歳入総額_千円": 31907085,
+        "歳出総額_千円": 29744259
+      },
+      "fy2022": {
+        "人口_人": 93774,
+        "歳入総額_千円": 32911929,
+        "歳出総額_千円": 30683923
+      },
+      "fy2023": {
+        "人口_人": 94033,
+        "歳入総額_千円": 32941082,
+        "歳出総額_千円": 31008633
+      },
+      "fy2024": {
+        "人口_人": 94207,
+        "歳入総額_千円": 36537253,
+        "歳出総額_千円": 34193324
+      }
+    },
+    {
+      "area_code": "232319",
+      "市区町村名": "田原市",
+      "fy2015": {
+        "人口_人": 64078,
+        "歳入総額_千円": 33020581,
+        "歳出総額_千円": 30564259
+      },
+      "fy2016": {
+        "人口_人": 63431,
+        "歳入総額_千円": 30695822,
+        "歳出総額_千円": 29423383
+      },
+      "fy2017": {
+        "人口_人": 63159,
+        "歳入総額_千円": 28455332,
+        "歳出総額_千円": 27751673
+      },
+      "fy2018": {
+        "人口_人": 62452,
+        "歳入総額_千円": 31274077,
+        "歳出総額_千円": 29021556
+      },
+      "fy2019": {
+        "人口_人": 61860,
+        "歳入総額_千円": 31397713,
+        "歳出総額_千円": 30203707
+      },
+      "fy2020": {
+        "人口_人": 60895,
+        "歳入総額_千円": 37758187,
+        "歳出総額_千円": 36683864
+      },
+      "fy2021": {
+        "人口_人": 60082,
+        "歳入総額_千円": 29447295,
+        "歳出総額_千円": 28465423
+      },
+      "fy2022": {
+        "人口_人": 59596,
+        "歳入総額_千円": 32014400,
+        "歳出総額_千円": 30681438
+      },
+      "fy2023": {
+        "人口_人": 58855,
+        "歳入総額_千円": 37298820,
+        "歳出総額_千円": 36162633
+      },
+      "fy2024": {
+        "人口_人": 58270,
+        "歳入総額_千円": 36854890,
+        "歳出総額_千円": 34863103
+      }
+    },
+    {
+      "area_code": "232327",
+      "市区町村名": "愛西市",
+      "fy2015": {
+        "人口_人": 64699,
+        "歳入総額_千円": 23538876,
+        "歳出総額_千円": 22467762
+      },
+      "fy2016": {
+        "人口_人": 64239,
+        "歳入総額_千円": 22329819,
+        "歳出総額_千円": 21379377
+      },
+      "fy2017": {
+        "人口_人": 63795,
+        "歳入総額_千円": 23128723,
+        "歳出総額_千円": 22285625
+      },
+      "fy2018": {
+        "人口_人": 63247,
+        "歳入総額_千円": 22175853,
+        "歳出総額_千円": 21478429
+      },
+      "fy2019": {
+        "人口_人": 63040,
+        "歳入総額_千円": 23140927,
+        "歳出総額_千円": 22234357
+      },
+      "fy2020": {
+        "人口_人": 62648,
+        "歳入総額_千円": 31375671,
+        "歳出総額_千円": 30187819
+      },
+      "fy2021": {
+        "人口_人": 62112,
+        "歳入総額_千円": 27262962,
+        "歳出総額_千円": 26205573
+      },
+      "fy2022": {
+        "人口_人": 61618,
+        "歳入総額_千円": 25920688,
+        "歳出総額_千円": 24780063
+      },
+      "fy2023": {
+        "人口_人": 61128,
+        "歳入総額_千円": 27228620,
+        "歳出総額_千円": 26100795
+      },
+      "fy2024": {
+        "人口_人": 60457,
+        "歳入総額_千円": 30023392,
+        "歳出総額_千円": 28848799
+      }
+    },
+    {
+      "area_code": "232335",
+      "市区町村名": "清須市",
+      "fy2015": {
+        "人口_人": 67118,
+        "歳入総額_千円": 24552229,
+        "歳出総額_千円": 23717779
+      },
+      "fy2016": {
+        "人口_人": 67538,
+        "歳入総額_千円": 25898697,
+        "歳出総額_千円": 25185762
+      },
+      "fy2017": {
+        "人口_人": 68842,
+        "歳入総額_千円": 25108178,
+        "歳出総額_千円": 24028858
+      },
+      "fy2018": {
+        "人口_人": 69064,
+        "歳入総額_千円": 26599009,
+        "歳出総額_千円": 25385021
+      },
+      "fy2019": {
+        "人口_人": 69453,
+        "歳入総額_千円": 28463806,
+        "歳出総額_千円": 26878298
+      },
+      "fy2020": {
+        "人口_人": 69422,
+        "歳入総額_千円": 37855420,
+        "歳出総額_千円": 36297033
+      },
+      "fy2021": {
+        "人口_人": 69300,
+        "歳入総額_千円": 33212460,
+        "歳出総額_千円": 31398993
+      },
+      "fy2022": {
+        "人口_人": 69194,
+        "歳入総額_千円": 32109392,
+        "歳出総額_千円": 30635591
+      },
+      "fy2023": {
+        "人口_人": 68891,
+        "歳入総額_千円": 31504281,
+        "歳出総額_千円": 30250141
+      },
+      "fy2024": {
+        "人口_人": 68707,
+        "歳入総額_千円": 33386205,
+        "歳出総額_千円": 32123540
+      }
+    },
+    {
+      "area_code": "232343",
+      "市区町村名": "北名古屋市",
+      "fy2015": {
+        "人口_人": 84433,
+        "歳入総額_千円": 30433305,
+        "歳出総額_千円": 29170347
+      },
+      "fy2016": {
+        "人口_人": 85251,
+        "歳入総額_千円": 28647204,
+        "歳出総額_千円": 27759661
+      },
+      "fy2017": {
+        "人口_人": 85673,
+        "歳入総額_千円": 28335973,
+        "歳出総額_千円": 27690860
+      },
+      "fy2018": {
+        "人口_人": 86142,
+        "歳入総額_千円": 28736071,
+        "歳出総額_千円": 27786137
+      },
+      "fy2019": {
+        "人口_人": 86297,
+        "歳入総額_千円": 29822173,
+        "歳出総額_千円": 28561324
+      },
+      "fy2020": {
+        "人口_人": 86295,
+        "歳入総額_千円": 41630627,
+        "歳出総額_千円": 40252333
+      },
+      "fy2021": {
+        "人口_人": 86213,
+        "歳入総額_千円": 33539327,
+        "歳出総額_千円": 31564319
+      },
+      "fy2022": {
+        "人口_人": 86271,
+        "歳入総額_千円": 31733815,
+        "歳出総額_千円": 30336441
+      },
+      "fy2023": {
+        "人口_人": 86168,
+        "歳入総額_千円": 32268550,
+        "歳出総額_千円": 31267222
+      },
+      "fy2024": {
+        "人口_人": 85843,
+        "歳入総額_千円": 33708273,
+        "歳出総額_千円": 32082721
+      }
+    },
+    {
+      "area_code": "232351",
+      "市区町村名": "弥富市",
+      "fy2015": {
+        "人口_人": 44399,
+        "歳入総額_千円": 14956965,
+        "歳出総額_千円": 14294077
+      },
+      "fy2016": {
+        "人口_人": 44277,
+        "歳入総額_千円": 14901123,
+        "歳出総額_千円": 14367499
+      },
+      "fy2017": {
+        "人口_人": 44433,
+        "歳入総額_千円": 14981911,
+        "歳出総額_千円": 14445325
+      },
+      "fy2018": {
+        "人口_人": 44449,
+        "歳入総額_千円": 16824297,
+        "歳出総額_千円": 16148466
+      },
+      "fy2019": {
+        "人口_人": 44616,
+        "歳入総額_千円": 19522206,
+        "歳出総額_千円": 18929724
+      },
+      "fy2020": {
+        "人口_人": 44300,
+        "歳入総額_千円": 20551176,
+        "歳出総額_千円": 19865092
+      },
+      "fy2021": {
+        "人口_人": 44060,
+        "歳入総額_千円": 18565493,
+        "歳出総額_千円": 17768644
+      },
+      "fy2022": {
+        "人口_人": 43861,
+        "歳入総額_千円": 18461820,
+        "歳出総額_千円": 17526275
+      },
+      "fy2023": {
+        "人口_人": 43722,
+        "歳入総額_千円": 17988577,
+        "歳出総額_千円": 17315023
+      },
+      "fy2024": {
+        "人口_人": 43534,
+        "歳入総額_千円": 18638321,
+        "歳出総額_千円": 17824666
+      }
+    },
+    {
+      "area_code": "232360",
+      "市区町村名": "みよし市",
+      "fy2015": {
+        "人口_人": 60383,
+        "歳入総額_千円": 29286459,
+        "歳出総額_千円": 27041574
+      },
+      "fy2016": {
+        "人口_人": 60761,
+        "歳入総額_千円": 27929274,
+        "歳出総額_千円": 25349169
+      },
+      "fy2017": {
+        "人口_人": 61081,
+        "歳入総額_千円": 26429093,
+        "歳出総額_千円": 24087498
+      },
+      "fy2018": {
+        "人口_人": 61272,
+        "歳入総額_千円": 27366211,
+        "歳出総額_千円": 24460096
+      },
+      "fy2019": {
+        "人口_人": 61145,
+        "歳入総額_千円": 29917390,
+        "歳出総額_千円": 27620031
+      },
+      "fy2020": {
+        "人口_人": 61277,
+        "歳入総額_千円": 35016982,
+        "歳出総額_千円": 31684958
+      },
+      "fy2021": {
+        "人口_人": 61245,
+        "歳入総額_千円": 33870574,
+        "歳出総額_千円": 30778705
+      },
+      "fy2022": {
+        "人口_人": 61485,
+        "歳入総額_千円": 31498484,
+        "歳出総額_千円": 28894956
+      },
+      "fy2023": {
+        "人口_人": 61427,
+        "歳入総額_千円": 30153966,
+        "歳出総額_千円": 27786678
+      },
+      "fy2024": {
+        "人口_人": 61408,
+        "歳入総額_千円": 35761760,
+        "歳出総額_千円": 32207335
+      }
+    },
+    {
+      "area_code": "232378",
+      "市区町村名": "あま市",
+      "fy2015": {
+        "人口_人": 88527,
+        "歳入総額_千円": 27907593,
+        "歳出総額_千円": 26783698
+      },
+      "fy2016": {
+        "人口_人": 88662,
+        "歳入総額_千円": 28736248,
+        "歳出総額_千円": 27748090
+      },
+      "fy2017": {
+        "人口_人": 88872,
+        "歳入総額_千円": 29123843,
+        "歳出総額_千円": 28309571
+      },
+      "fy2018": {
+        "人口_人": 88913,
+        "歳入総額_千円": 31074441,
+        "歳出総額_千円": 30152479
+      },
+      "fy2019": {
+        "人口_人": 89225,
+        "歳入総額_千円": 31943606,
+        "歳出総額_千円": 31233115
+      },
+      "fy2020": {
+        "人口_人": 89092,
+        "歳入総額_千円": 42498502,
+        "歳出総額_千円": 41739010
+      },
+      "fy2021": {
+        "人口_人": 88885,
+        "歳入総額_千円": 36954715,
+        "歳出総額_千円": 35153727
+      },
+      "fy2022": {
+        "人口_人": 88787,
+        "歳入総額_千円": 40854199,
+        "歳出総額_千円": 39018029
+      },
+      "fy2023": {
+        "人口_人": 88756,
+        "歳入総額_千円": 36439902,
+        "歳出総額_千円": 35398350
+      },
+      "fy2024": {
+        "人口_人": 88393,
+        "歳入総額_千円": 38711183,
+        "歳出総額_千円": 37205684
+      }
+    },
+    {
+      "area_code": "232386",
+      "市区町村名": "長久手市",
+      "fy2015": {
+        "人口_人": 55555,
+        "歳入総額_千円": 20670896,
+        "歳出総額_千円": 19249397
+      },
+      "fy2016": {
+        "人口_人": 56448,
+        "歳入総額_千円": 20689180,
+        "歳出総額_千円": 19723182
+      },
+      "fy2017": {
+        "人口_人": 57394,
+        "歳入総額_千円": 18847419,
+        "歳出総額_千円": 18302966
+      },
+      "fy2018": {
+        "人口_人": 58452,
+        "歳入総額_千円": 19375095,
+        "歳出総額_千円": 18713385
+      },
+      "fy2019": {
+        "人口_人": 59480,
+        "歳入総額_千円": 21163079,
+        "歳出総額_千円": 20482170
+      },
+      "fy2020": {
+        "人口_人": 60183,
+        "歳入総額_千円": 28244916,
+        "歳出総額_千円": 27695238
+      },
+      "fy2021": {
+        "人口_人": 60517,
+        "歳入総額_千円": 23582866,
+        "歳出総額_千円": 22275527
+      },
+      "fy2022": {
+        "人口_人": 60985,
+        "歳入総額_千円": 24767127,
+        "歳出総額_千円": 23867737
+      },
+      "fy2023": {
+        "人口_人": 61113,
+        "歳入総額_千円": 24219840,
+        "歳出総額_千円": 23302132
+      },
+      "fy2024": {
+        "人口_人": 61512,
+        "歳入総額_千円": 25568236,
+        "歳出総額_千円": 24455807
+      }
+    },
+    {
+      "area_code": "233021",
+      "市区町村名": "東郷町",
+      "fy2015": {
+        "人口_人": 42802,
+        "歳入総額_千円": 11874856,
+        "歳出総額_千円": 11365318
+      },
+      "fy2016": {
+        "人口_人": 43249,
+        "歳入総額_千円": 12011733,
+        "歳出総額_千円": 11537367
+      },
+      "fy2017": {
+        "人口_人": 43401,
+        "歳入総額_千円": 12279827,
+        "歳出総額_千円": 11925123
+      },
+      "fy2018": {
+        "人口_人": 43722,
+        "歳入総額_千円": 12584857,
+        "歳出総額_千円": 12074340
+      },
+      "fy2019": {
+        "人口_人": 44085,
+        "歳入総額_千円": 13346192,
+        "歳出総額_千円": 12798782
+      },
+      "fy2020": {
+        "人口_人": 44014,
+        "歳入総額_千円": 19009949,
+        "歳出総額_千円": 18073545
+      },
+      "fy2021": {
+        "人口_人": 43757,
+        "歳入総額_千円": 16420873,
+        "歳出総額_千円": 15402619
+      },
+      "fy2022": {
+        "人口_人": 43784,
+        "歳入総額_千円": 15136425,
+        "歳出総額_千円": 14302949
+      },
+      "fy2023": {
+        "人口_人": 43973,
+        "歳入総額_千円": 15811087,
+        "歳出総額_千円": 15085263
+      },
+      "fy2024": {
+        "人口_人": 43928,
+        "歳入総額_千円": 17241551,
+        "歳出総額_千円": 16352380
+      }
+    },
+    {
+      "area_code": "233421",
+      "市区町村名": "豊山町",
+      "fy2015": {
+        "人口_人": 15360,
+        "歳入総額_千円": 6087150,
+        "歳出総額_千円": 5822787
+      },
+      "fy2016": {
+        "人口_人": 15519,
+        "歳入総額_千円": 6414268,
+        "歳出総額_千円": 6134265
+      },
+      "fy2017": {
+        "人口_人": 15694,
+        "歳入総額_千円": 6785194,
+        "歳出総額_千円": 6586220
+      },
+      "fy2018": {
+        "人口_人": 15776,
+        "歳入総額_千円": 6671276,
+        "歳出総額_千円": 6416096
+      },
+      "fy2019": {
+        "人口_人": 15762,
+        "歳入総額_千円": 7266387,
+        "歳出総額_千円": 6744937
+      },
+      "fy2020": {
+        "人口_人": 15839,
+        "歳入総額_千円": 9924435,
+        "歳出総額_千円": 9577805
+      },
+      "fy2021": {
+        "人口_人": 15831,
+        "歳入総額_千円": 8438592,
+        "歳出総額_千円": 7987288
+      },
+      "fy2022": {
+        "人口_人": 15929,
+        "歳入総額_千円": 8163444,
+        "歳出総額_千円": 7856891
+      },
+      "fy2023": {
+        "人口_人": 15917,
+        "歳入総額_千円": 9453119,
+        "歳出総額_千円": 9174877
+      },
+      "fy2024": {
+        "人口_人": 15984,
+        "歳入総額_千円": 9247983,
+        "歳出総額_千円": 8855494
+      }
+    },
+    {
+      "area_code": "233617",
+      "市区町村名": "大口町",
+      "fy2015": {
+        "人口_人": 23422,
+        "歳入総額_千円": 9011177,
+        "歳出総額_千円": 8357600
+      },
+      "fy2016": {
+        "人口_人": 23725,
+        "歳入総額_千円": 8664582,
+        "歳出総額_千円": 8375504
+      },
+      "fy2017": {
+        "人口_人": 23966,
+        "歳入総額_千円": 8036744,
+        "歳出総額_千円": 7659429
+      },
+      "fy2018": {
+        "人口_人": 24120,
+        "歳入総額_千円": 9138183,
+        "歳出総額_千円": 8857492
+      },
+      "fy2019": {
+        "人口_人": 24217,
+        "歳入総額_千円": 9915207,
+        "歳出総額_千円": 9383504
+      },
+      "fy2020": {
+        "人口_人": 24322,
+        "歳入総額_千円": 12468245,
+        "歳出総額_千円": 12207771
+      },
+      "fy2021": {
+        "人口_人": 24282,
+        "歳入総額_千円": 10334816,
+        "歳出総額_千円": 9802021
+      },
+      "fy2022": {
+        "人口_人": 24234,
+        "歳入総額_千円": 11182694,
+        "歳出総額_千円": 10578528
+      },
+      "fy2023": {
+        "人口_人": 24212,
+        "歳入総額_千円": 12281030,
+        "歳出総額_千円": 11772382
+      },
+      "fy2024": {
+        "人口_人": 24004,
+        "歳入総額_千円": 11369636,
+        "歳出総額_千円": 10833452
+      }
+    },
+    {
+      "area_code": "233625",
+      "市区町村名": "扶桑町",
+      "fy2015": {
+        "人口_人": 34511,
+        "歳入総額_千円": 9514585,
+        "歳出総額_千円": 9102619
+      },
+      "fy2016": {
+        "人口_人": 34672,
+        "歳入総額_千円": 9950298,
+        "歳出総額_千円": 9635047
+      },
+      "fy2017": {
+        "人口_人": 34643,
+        "歳入総額_千円": 9794331,
+        "歳出総額_千円": 9492928
+      },
+      "fy2018": {
+        "人口_人": 34783,
+        "歳入総額_千円": 10797054,
+        "歳出総額_千円": 10500112
+      },
+      "fy2019": {
+        "人口_人": 34798,
+        "歳入総額_千円": 10415679,
+        "歳出総額_千円": 10018789
+      },
+      "fy2020": {
+        "人口_人": 34924,
+        "歳入総額_千円": 14322040,
+        "歳出総額_千円": 13953889
+      },
+      "fy2021": {
+        "人口_人": 34999,
+        "歳入総額_千円": 12380287,
+        "歳出総額_千円": 11953346
+      },
+      "fy2022": {
+        "人口_人": 35026,
+        "歳入総額_千円": 12600987,
+        "歳出総額_千円": 12206809
+      },
+      "fy2023": {
+        "人口_人": 35104,
+        "歳入総額_千円": 12127849,
+        "歳出総額_千円": 11779669
+      },
+      "fy2024": {
+        "人口_人": 35043,
+        "歳入総額_千円": 12873633,
+        "歳出総額_千円": 12462717
+      }
+    },
+    {
+      "area_code": "234249",
+      "市区町村名": "大治町",
+      "fy2015": {
+        "人口_人": 31536,
+        "歳入総額_千円": 8678563,
+        "歳出総額_千円": 8277368
+      },
+      "fy2016": {
+        "人口_人": 32032,
+        "歳入総額_千円": 8316597,
+        "歳出総額_千円": 7909241
+      },
+      "fy2017": {
+        "人口_人": 32447,
+        "歳入総額_千円": 9268459,
+        "歳出総額_千円": 8733710
+      },
+      "fy2018": {
+        "人口_人": 32636,
+        "歳入総額_千円": 9832318,
+        "歳出総額_千円": 9289110
+      },
+      "fy2019": {
+        "人口_人": 32768,
+        "歳入総額_千円": 10363570,
+        "歳出総額_千円": 9746962
+      },
+      "fy2020": {
+        "人口_人": 33024,
+        "歳入総額_千円": 13770592,
+        "歳出総額_千円": 13292644
+      },
+      "fy2021": {
+        "人口_人": 33167,
+        "歳入総額_千円": 11474924,
+        "歳出総額_千円": 10770013
+      },
+      "fy2022": {
+        "人口_人": 33356,
+        "歳入総額_千円": 11057749,
+        "歳出総額_千円": 10715977
+      },
+      "fy2023": {
+        "人口_人": 33567,
+        "歳入総額_千円": 11084987,
+        "歳出総額_千円": 10803817
+      },
+      "fy2024": {
+        "人口_人": 33566,
+        "歳入総額_千円": 13037726,
+        "歳出総額_千円": 12429950
+      }
+    },
+    {
+      "area_code": "234257",
+      "市区町村名": "蟹江町",
+      "fy2015": {
+        "人口_人": 37755,
+        "歳入総額_千円": 10561630,
+        "歳出総額_千円": 10127505
+      },
+      "fy2016": {
+        "人口_人": 37848,
+        "歳入総額_千円": 10460404,
+        "歳出総額_千円": 10093145
+      },
+      "fy2017": {
+        "人口_人": 37772,
+        "歳入総額_千円": 11333238,
+        "歳出総額_千円": 10968239
+      },
+      "fy2018": {
+        "人口_人": 37700,
+        "歳入総額_千円": 11798337,
+        "歳出総額_千円": 11394045
+      },
+      "fy2019": {
+        "人口_人": 37811,
+        "歳入総額_千円": 11629197,
+        "歳出総額_千円": 11088373
+      },
+      "fy2020": {
+        "人口_人": 37433,
+        "歳入総額_千円": 17098387,
+        "歳出総額_千円": 16438367
+      },
+      "fy2021": {
+        "人口_人": 37214,
+        "歳入総額_千円": 14200759,
+        "歳出総額_千円": 13570230
+      },
+      "fy2022": {
+        "人口_人": 37144,
+        "歳入総額_千円": 13345589,
+        "歳出総額_千円": 12853092
+      },
+      "fy2023": {
+        "人口_人": 37098,
+        "歳入総額_千円": 13226818,
+        "歳出総額_千円": 12651542
+      },
+      "fy2024": {
+        "人口_人": 36824,
+        "歳入総額_千円": 14613216,
+        "歳出総額_千円": 14195296
+      }
+    },
+    {
+      "area_code": "234273",
+      "市区町村名": "飛島村",
+      "fy2015": {
+        "人口_人": 4579,
+        "歳入総額_千円": 6408562,
+        "歳出総額_千円": 5857083
+      },
+      "fy2016": {
+        "人口_人": 4615,
+        "歳入総額_千円": 9811771,
+        "歳出総額_千円": 9198022
+      },
+      "fy2017": {
+        "人口_人": 4705,
+        "歳入総額_千円": 6846768,
+        "歳出総額_千円": 6341154
+      },
+      "fy2018": {
+        "人口_人": 4764,
+        "歳入総額_千円": 6231292,
+        "歳出総額_千円": 5661629
+      },
+      "fy2019": {
+        "人口_人": 4824,
+        "歳入総額_千円": 6312612,
+        "歳出総額_千円": 5345978
+      },
+      "fy2020": {
+        "人口_人": 4791,
+        "歳入総額_千円": 7071529,
+        "歳出総額_千円": 6568120
+      },
+      "fy2021": {
+        "人口_人": 4706,
+        "歳入総額_千円": 6462671,
+        "歳出総額_千円": 5814476
+      },
+      "fy2022": {
+        "人口_人": 4657,
+        "歳入総額_千円": 6828414,
+        "歳出総額_千円": 6433317
+      },
+      "fy2023": {
+        "人口_人": 4711,
+        "歳入総額_千円": 5853539,
+        "歳出総額_千円": 5534977
+      },
+      "fy2024": {
+        "人口_人": 4713,
+        "歳入総額_千円": 6435674,
+        "歳出総額_千円": 6072997
+      }
+    },
+    {
+      "area_code": "234419",
+      "市区町村名": "阿久比町",
+      "fy2015": {
+        "人口_人": 28231,
+        "歳入総額_千円": 10483691,
+        "歳出総額_千円": 9831682
+      },
+      "fy2016": {
+        "人口_人": 28596,
+        "歳入総額_千円": 11052103,
+        "歳出総額_千円": 10696923
+      },
+      "fy2017": {
+        "人口_人": 28733,
+        "歳入総額_千円": 9135021,
+        "歳出総額_千円": 8764556
+      },
+      "fy2018": {
+        "人口_人": 28767,
+        "歳入総額_千円": 9763083,
+        "歳出総額_千円": 9411283
+      },
+      "fy2019": {
+        "人口_人": 28698,
+        "歳入総額_千円": 9829398,
+        "歳出総額_千円": 9445108
+      },
+      "fy2020": {
+        "人口_人": 28597,
+        "歳入総額_千円": 14546755,
+        "歳出総額_千円": 14152212
+      },
+      "fy2021": {
+        "人口_人": 28556,
+        "歳入総額_千円": 11322797,
+        "歳出総額_千円": 10791433
+      },
+      "fy2022": {
+        "人口_人": 28438,
+        "歳入総額_千円": 12723639,
+        "歳出総額_千円": 12214397
+      },
+      "fy2023": {
+        "人口_人": 28318,
+        "歳入総額_千円": 10937738,
+        "歳出総額_千円": 10375589
+      },
+      "fy2024": {
+        "人口_人": 28083,
+        "歳入総額_千円": 11811002,
+        "歳出総額_千円": 11170584
+      }
+    },
+    {
+      "area_code": "234427",
+      "市区町村名": "東浦町",
+      "fy2015": {
+        "人口_人": 50234,
+        "歳入総額_千円": 14685507,
+        "歳出総額_千円": 13907850
+      },
+      "fy2016": {
+        "人口_人": 50321,
+        "歳入総額_千円": 15141581,
+        "歳出総額_千円": 14600476
+      },
+      "fy2017": {
+        "人口_人": 50403,
+        "歳入総額_千円": 14944220,
+        "歳出総額_千円": 14349238
+      },
+      "fy2018": {
+        "人口_人": 50075,
+        "歳入総額_千円": 16078641,
+        "歳出総額_千円": 15735051
+      },
+      "fy2019": {
+        "人口_人": 50168,
+        "歳入総額_千円": 15971656,
+        "歳出総額_千円": 15200856
+      },
+      "fy2020": {
+        "人口_人": 50342,
+        "歳入総額_千円": 21799000,
+        "歳出総額_千円": 20745869
+      },
+      "fy2021": {
+        "人口_人": 50415,
+        "歳入総額_千円": 18572003,
+        "歳出総額_千円": 17219279
+      },
+      "fy2022": {
+        "人口_人": 50283,
+        "歳入総額_千円": 18853433,
+        "歳出総額_千円": 18112058
+      },
+      "fy2023": {
+        "人口_人": 50204,
+        "歳入総額_千円": 18104044,
+        "歳出総額_千円": 17606440
+      },
+      "fy2024": {
+        "人口_人": 50029,
+        "歳入総額_千円": 19646855,
+        "歳出総額_千円": 18685339
+      }
+    },
+    {
+      "area_code": "234451",
+      "市区町村名": "南知多町",
+      "fy2015": {
+        "人口_人": 18997,
+        "歳入総額_千円": 8150307,
+        "歳出総額_千円": 7621201
+      },
+      "fy2016": {
+        "人口_人": 18726,
+        "歳入総額_千円": 7838794,
+        "歳出総額_千円": 7440357
+      },
+      "fy2017": {
+        "人口_人": 18338,
+        "歳入総額_千円": 7705719,
+        "歳出総額_千円": 7427168
+      },
+      "fy2018": {
+        "人口_人": 18126,
+        "歳入総額_千円": 7600967,
+        "歳出総額_千円": 7317698
+      },
+      "fy2019": {
+        "人口_人": 17693,
+        "歳入総額_千円": 7734792,
+        "歳出総額_千円": 7365673
+      },
+      "fy2020": {
+        "人口_人": 17126,
+        "歳入総額_千円": 10979828,
+        "歳出総額_千円": 10653304
+      },
+      "fy2021": {
+        "人口_人": 16660,
+        "歳入総額_千円": 9268208,
+        "歳出総額_千円": 8942977
+      },
+      "fy2022": {
+        "人口_人": 16322,
+        "歳入総額_千円": 8550978,
+        "歳出総額_千円": 8139202
+      },
+      "fy2023": {
+        "人口_人": 16017,
+        "歳入総額_千円": 9147470,
+        "歳出総額_千円": 8708012
+      },
+      "fy2024": {
+        "人口_人": 15506,
+        "歳入総額_千円": 9843181,
+        "歳出総額_千円": 9414501
+      }
+    },
+    {
+      "area_code": "234460",
+      "市区町村名": "美浜町",
+      "fy2015": {
+        "人口_人": 22757,
+        "歳入総額_千円": 7613514,
+        "歳出総額_千円": 7036371
+      },
+      "fy2016": {
+        "人口_人": 22512,
+        "歳入総額_千円": 7751780,
+        "歳出総額_千円": 7401925
+      },
+      "fy2017": {
+        "人口_人": 22310,
+        "歳入総額_千円": 8508090,
+        "歳出総額_千円": 8206025
+      },
+      "fy2018": {
+        "人口_人": 22114,
+        "歳入総額_千円": 8068927,
+        "歳出総額_千円": 7818866
+      },
+      "fy2019": {
+        "人口_人": 21841,
+        "歳入総額_千円": 8184227,
+        "歳出総額_千円": 7864797
+      },
+      "fy2020": {
+        "人口_人": 21681,
+        "歳入総額_千円": 10934386,
+        "歳出総額_千円": 10574647
+      },
+      "fy2021": {
+        "人口_人": 21367,
+        "歳入総額_千円": 9670542,
+        "歳出総額_千円": 9296793
+      },
+      "fy2022": {
+        "人口_人": 21131,
+        "歳入総額_千円": 9870118,
+        "歳出総額_千円": 9490717
+      },
+      "fy2023": {
+        "人口_人": 20903,
+        "歳入総額_千円": 9919738,
+        "歳出総額_千円": 9606264
+      },
+      "fy2024": {
+        "人口_人": 20560,
+        "歳入総額_千円": 9044710,
+        "歳出総額_千円": 8784837
+      }
+    },
+    {
+      "area_code": "234478",
+      "市区町村名": "武豊町",
+      "fy2015": {
+        "人口_人": 43042,
+        "歳入総額_千円": 13818164,
+        "歳出総額_千円": 13042339
+      },
+      "fy2016": {
+        "人口_人": 43053,
+        "歳入総額_千円": 12349502,
+        "歳出総額_千円": 12058391
+      },
+      "fy2017": {
+        "人口_人": 43261,
+        "歳入総額_千円": 13230023,
+        "歳出総額_千円": 12609918
+      },
+      "fy2018": {
+        "人口_人": 43530,
+        "歳入総額_千円": 13062925,
+        "歳出総額_千円": 12765350
+      },
+      "fy2019": {
+        "人口_人": 43639,
+        "歳入総額_千円": 14299915,
+        "歳出総額_千円": 13861599
+      },
+      "fy2020": {
+        "人口_人": 43588,
+        "歳入総額_千円": 19712450,
+        "歳出総額_千円": 18943093
+      },
+      "fy2021": {
+        "人口_人": 43401,
+        "歳入総額_千円": 18253846,
+        "歳出総額_千円": 17126836
+      },
+      "fy2022": {
+        "人口_人": 43363,
+        "歳入総額_千円": 14776787,
+        "歳出総額_千円": 14219024
+      },
+      "fy2023": {
+        "人口_人": 43374,
+        "歳入総額_千円": 18587690,
+        "歳出総額_千円": 17684882
+      },
+      "fy2024": {
+        "人口_人": 43399,
+        "歳入総額_千円": 19278303,
+        "歳出総額_千円": 18621464
+      }
+    },
+    {
+      "area_code": "235016",
+      "市区町村名": "幸田町",
+      "fy2015": {
+        "人口_人": 39852,
+        "歳入総額_千円": 14588100,
+        "歳出総額_千円": 13558231
+      },
+      "fy2016": {
+        "人口_人": 40545,
+        "歳入総額_千円": 15625794,
+        "歳出総額_千円": 14955948
+      },
+      "fy2017": {
+        "人口_人": 41180,
+        "歳入総額_千円": 15562417,
+        "歳出総額_千円": 14791451
+      },
+      "fy2018": {
+        "人口_人": 41947,
+        "歳入総額_千円": 16163899,
+        "歳出総額_千円": 15022086
+      },
+      "fy2019": {
+        "人口_人": 42378,
+        "歳入総額_千円": 18969370,
+        "歳出総額_千円": 18065959
+      },
+      "fy2020": {
+        "人口_人": 42581,
+        "歳入総額_千円": 23257302,
+        "歳出総額_千円": 22269783
+      },
+      "fy2021": {
+        "人口_人": 42532,
+        "歳入総額_千円": 20251930,
+        "歳出総額_千円": 18872466
+      },
+      "fy2022": {
+        "人口_人": 42283,
+        "歳入総額_千円": 20457648,
+        "歳出総額_千円": 18953519
+      },
+      "fy2023": {
+        "人口_人": 42296,
+        "歳入総額_千円": 20670515,
+        "歳出総額_千円": 19532282
+      },
+      "fy2024": {
+        "人口_人": 42023,
+        "歳入総額_千円": 21011114,
+        "歳出総額_千円": 19989572
+      }
+    },
+    {
+      "area_code": "235610",
+      "市区町村名": "設楽町",
+      "fy2015": {
+        "人口_人": 5274,
+        "歳入総額_千円": 6850918,
+        "歳出総額_千円": 6478605
+      },
+      "fy2016": {
+        "人口_人": 5104,
+        "歳入総額_千円": 5571966,
+        "歳出総額_千円": 5511385
+      },
+      "fy2017": {
+        "人口_人": 4948,
+        "歳入総額_千円": 5559736,
+        "歳出総額_千円": 5389903
+      },
+      "fy2018": {
+        "人口_人": 4838,
+        "歳入総額_千円": 6412412,
+        "歳出総額_千円": 6253838
+      },
+      "fy2019": {
+        "人口_人": 4727,
+        "歳入総額_千円": 6778836,
+        "歳出総額_千円": 6683375
+      },
+      "fy2020": {
+        "人口_人": 4618,
+        "歳入総額_千円": 7605136,
+        "歳出総額_千円": 7532023
+      },
+      "fy2021": {
+        "人口_人": 4528,
+        "歳入総額_千円": 6087254,
+        "歳出総額_千円": 5883481
+      },
+      "fy2022": {
+        "人口_人": 4342,
+        "歳入総額_千円": 6450240,
+        "歳出総額_千円": 6297775
+      },
+      "fy2023": {
+        "人口_人": 4188,
+        "歳入総額_千円": 6008580,
+        "歳出総額_千円": 5751696
+      },
+      "fy2024": {
+        "人口_人": 4051,
+        "歳入総額_千円": 6276345,
+        "歳出総額_千円": 6124198
+      }
+    },
+    {
+      "area_code": "235628",
+      "市区町村名": "東栄町",
+      "fy2015": {
+        "人口_人": 3539,
+        "歳入総額_千円": 3507000,
+        "歳出総額_千円": 3120246
+      },
+      "fy2016": {
+        "人口_人": 3413,
+        "歳入総額_千円": 3573489,
+        "歳出総額_千円": 3339249
+      },
+      "fy2017": {
+        "人口_人": 3292,
+        "歳入総額_千円": 3225790,
+        "歳出総額_千円": 3076411
+      },
+      "fy2018": {
+        "人口_人": 3214,
+        "歳入総額_千円": 4083460,
+        "歳出総額_千円": 3826270
+      },
+      "fy2019": {
+        "人口_人": 3134,
+        "歳入総額_千円": 4784676,
+        "歳出総額_千円": 4608196
+      },
+      "fy2020": {
+        "人口_人": 3052,
+        "歳入総額_千円": 4252500,
+        "歳出総額_千円": 3990555
+      },
+      "fy2021": {
+        "人口_人": 2935,
+        "歳入総額_千円": 4455470,
+        "歳出総額_千円": 4171048
+      },
+      "fy2022": {
+        "人口_人": 2850,
+        "歳入総額_千円": 4217971,
+        "歳出総額_千円": 3923075
+      },
+      "fy2023": {
+        "人口_人": 2774,
+        "歳入総額_千円": 4081175,
+        "歳出総額_千円": 3836722
+      },
+      "fy2024": {
+        "人口_人": 2703,
+        "歳入総額_千円": 4261444,
+        "歳出総額_千円": 4102827
+      }
+    },
+    {
+      "area_code": "235636",
+      "市区町村名": "豊根村",
+      "fy2015": {
+        "人口_人": 1187,
+        "歳入総額_千円": 2818068,
+        "歳出総額_千円": 2698093
+      },
+      "fy2016": {
+        "人口_人": 1183,
+        "歳入総額_千円": 2651888,
+        "歳出総額_千円": 2500367
+      },
+      "fy2017": {
+        "人口_人": 1156,
+        "歳入総額_千円": 2516496,
+        "歳出総額_千円": 2420865
+      },
+      "fy2018": {
+        "人口_人": 1119,
+        "歳入総額_千円": 2533137,
+        "歳出総額_千円": 2420445
+      },
+      "fy2019": {
+        "人口_人": 1090,
+        "歳入総額_千円": 2330839,
+        "歳出総額_千円": 2224647
+      },
+      "fy2020": {
+        "人口_人": 1057,
+        "歳入総額_千円": 2712278,
+        "歳出総額_千円": 2583678
+      },
+      "fy2021": {
+        "人口_人": 1030,
+        "歳入総額_千円": 2709548,
+        "歳出総額_千円": 2602919
+      },
+      "fy2022": {
+        "人口_人": 987,
+        "歳入総額_千円": 2575298,
+        "歳出総額_千円": 2462920
+      },
+      "fy2023": {
+        "人口_人": 963,
+        "歳入総額_千円": 2597869,
+        "歳出総額_千円": 2465161
+      },
+      "fy2024": {
+        "人口_人": 929,
+        "歳入総額_千円": 3160701,
+        "歳出総額_千円": 3073474
+      }
+    }
+  ],
+  "totals_by_year": {
+    "fy2015": {
+      "national": {
+        "municipality_count": 1741,
+        "歳入総額_合計_千円": 58019627794,
+        "歳出総額_合計_千円": 55925006636
+      },
+      "prefecture": {
+        "municipality_count": 54,
+        "歳入総額_合計_千円": 2897150215,
+        "歳出総額_合計_千円": 2796940773
+      }
+    },
+    "fy2016": {
+      "national": {
+        "municipality_count": 1741,
+        "歳入総額_合計_千円": 57746160597,
+        "歳出総額_合計_千円": 55941655716
+      },
+      "prefecture": {
+        "municipality_count": 54,
+        "歳入総額_合計_千円": 2919680587,
+        "歳出総額_合計_千円": 2826237078
+      }
+    },
+    "fy2017": {
+      "national": {
+        "municipality_count": 1741,
+        "歳入総額_合計_千円": 59193019470,
+        "歳出総額_合計_千円": 57404052184
+      },
+      "prefecture": {
+        "municipality_count": 54,
+        "歳入総額_合計_千円": 3008231086,
+        "歳出総額_合計_千円": 2920718377
+      }
+    },
+    "fy2018": {
+      "national": {
+        "municipality_count": 1741,
+        "歳入総額_合計_千円": 59256351462,
+        "歳出総額_合計_千円": 57439319868
+      },
+      "prefecture": {
+        "municipality_count": 54,
+        "歳入総額_合計_千円": 3095297990,
+        "歳出総額_合計_千円": 2993107694
+      }
+    },
+    "fy2019": {
+      "national": {
+        "municipality_count": 1741,
+        "歳入総額_合計_千円": 60761599903,
+        "歳出総額_合計_千円": 58888132135
+      },
+      "prefecture": {
+        "municipality_count": 54,
+        "歳入総額_合計_千円": 3193025779,
+        "歳出総額_合計_千円": 3084350940
+      }
+    },
+    "fy2020": {
+      "national": {
+        "municipality_count": 1741,
+        "歳入総額_合計_千円": 77307212480,
+        "歳出総額_合計_千円": 75023952709
+      },
+      "prefecture": {
+        "municipality_count": 54,
+        "歳入総額_合計_千円": 4130956427,
+        "歳出総額_合計_千円": 4007170577
+      }
+    },
+    "fy2021": {
+      "national": {
+        "municipality_count": 1741,
+        "歳入総額_合計_千円": 69855607272,
+        "歳出総額_合計_千円": 67033848047
+      },
+      "prefecture": {
+        "municipality_count": 54,
+        "歳入総額_合計_千円": 3617655513,
+        "歳出総額_合計_千円": 3469992872
+      }
+    },
+    "fy2022": {
+      "national": {
+        "municipality_count": 1741,
+        "歳入総額_合計_千円": 68382673934,
+        "歳出総額_合計_千円": 65886843920
+      },
+      "prefecture": {
+        "municipality_count": 54,
+        "歳入総額_合計_千円": 3647607204,
+        "歳出総額_合計_千円": 3512781816
+      }
+    },
+    "fy2023": {
+      "national": {
+        "municipality_count": 1741,
+        "歳入総額_合計_千円": 68659372044,
+        "歳出総額_合計_千円": 66360424559
+      },
+      "prefecture": {
+        "municipality_count": 54,
+        "歳入総額_合計_千円": 3627634744,
+        "歳出総額_合計_千円": 3497491264
+      }
+    },
+    "fy2024": {
+      "national": {
+        "municipality_count": 1741,
+        "歳入総額_合計_千円": 71399902523,
+        "歳出総額_合計_千円": 69109223128
+      },
+      "prefecture": {
+        "municipality_count": 54,
+        "歳入総額_合計_千円": 3878877474,
+        "歳出総額_合計_千円": 3740802664
+      }
+    }
+  },
+  "data_check_log": {
+    "extraction_issues": [],
+    "missing_codes_by_year": {}
+  }
+}

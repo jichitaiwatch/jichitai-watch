@@ -1,0 +1,43 @@
+{
+ "pref_dir": "23",
+ "fetched_at": "2026-11-30",
+ "flex": true,
+ "area_code": "232289",
+ "council": "岩倉市議会",
+ "manifest": "_ai-out/giketsu-batch/aichi/232289/manifest.tsv",
+ "pdf_dir": "_ai-out/giketsu-batch/aichi/232289/pdf",
+ "out": "data/giketsu/23/232289.json",
+ "report": "_ai-out/giketsu-batch/aichi/232289/report.txt",
+ "kind": "議案の議決結果・議員別賛否（運営者側で取得したPDF）",
+ "layouts": [
+  {
+   "col0": [
+    "件名"
+   ],
+   "no_col": 0,
+   "title_col": 1,
+   "member_start": 3,
+   "result_col": 2,
+   "names_rows": [
+    0
+   ],
+   "group_row": null,
+   "data_start": 1
+  }
+ ],
+ "label_sub": [
+  [
+   " *[（(]サイズ.*$",
+   ""
+  ]
+ ],
+ "legend": {
+  "×": "反対",
+  "○討論": null,
+  "×討論": null,
+  "退席": "退席",
+  "欠席": "欠席"
+ },
+ "legend_note": "岩倉市議会の審議結果PDFの凡例：「賛成は○ 反対は×」。「※議長は採決に加わらない」（記号「-」）。「○討論」「×討論」は凡例に説明が無く、統一語を付けていない。",
+ "granularity": "全議案の議員別賛否"
+}

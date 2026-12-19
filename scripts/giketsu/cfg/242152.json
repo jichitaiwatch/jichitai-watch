@@ -1,0 +1,58 @@
+{
+ "pref_dir": "24",
+ "fetched_at": "2026-11-30",
+ "flex": true,
+ "area_code": "242152",
+ "council": "志摩市議会",
+ "manifest": "_ai-out/giketsu-batch/mie/242152/manifest.tsv",
+ "pdf_dir": "_ai-out/giketsu-batch/mie/242152/pdf",
+ "out": "data/giketsu/24/242152.json",
+ "report": "_ai-out/giketsu-batch/mie/242152/report.txt",
+ "kind": "議員別賛否一覧（全議案）",
+ "hi_head": [
+  "番号",
+  "区分"
+ ],
+ "yes_tail": true,
+ "tail_regex": "賛成",
+ "layouts": [
+  {
+   "col0": [
+    "番号"
+   ],
+   "no_col": 0,
+   "title_col": 1,
+   "member_start": 2,
+   "result_col": null,
+   "names_rows": [
+    0
+   ],
+   "group_row": null,
+   "data_start": 1
+  },
+  {
+   "col0": [
+    "区分"
+   ],
+   "no_col": 1,
+   "title_col": 2,
+   "member_start": 3,
+   "result_col": null,
+   "names_rows": [
+    0
+   ],
+   "group_row": null,
+   "data_start": 1
+  }
+ ],
+ "legend": {
+  "×": "反対",
+  "除": "除斥",
+  "退": "退席",
+  "-": null,
+  "－": null,
+  "―": "除斥"
+ },
+ "legend_note": "志摩市議会の議員別賛否一覧の凡例：「○：賛成 ×：反対 欠：欠席 退：退席 ―：対象者のため除斥」。「○○議長は表決に加わりません」（議長の氏名は姓名、表の見出しは姓のみで、同姓の議員がいるため議長の列を決めていない）。右端に賛成・反対の人数が印字され、読んだ記号の数と照合した。議員名は表の見出しのとおり姓のみ。",
+ "granularity": "全議案の議員別賛否（議員名は姓のみ）"
+}

@@ -1,0 +1,357 @@
+{
+  "generated_by": "scripts/regions/gen_pref_areas.py",
+  "decided": "2026-12-14 運営者裁定（docs/launch-backlog.md L-19）",
+  "prefectures": {
+    "21": {
+      "source": "岐阜県の5圏域（岐阜・西濃・中濃・東濃・飛騨）。岐阜県公式サイト（市町村課ほか）で圏域ごとの市・郡を確認（2026-12-14）",
+      "source_url": "https://pref.gifu.lg.jp/kurashi/shichoson/shichoson-gyosei/11108/index_21441.html",
+      "areas": [
+        {
+          "id": "gifu",
+          "name": {
+            "ja": "岐阜地域",
+            "en": "Gifu area"
+          },
+          "sub": {
+            "ja": "県の中南部・岐阜市の周辺",
+            "en": "south-central, around Gifu City"
+          },
+          "area_codes": [
+            "212016",
+            "212091",
+            "212130",
+            "212156",
+            "212164",
+            "212181",
+            "213021",
+            "213039",
+            "214213"
+          ]
+        },
+        {
+          "id": "seino",
+          "name": {
+            "ja": "西濃",
+            "en": "Seino"
+          },
+          "sub": {
+            "ja": "県の南西部・大垣市の周辺",
+            "en": "southwest, around Ogaki City"
+          },
+          "area_codes": [
+            "212024",
+            "212211",
+            "213411",
+            "213616",
+            "213624",
+            "213811",
+            "213829",
+            "213837",
+            "214019",
+            "214035",
+            "214043"
+          ]
+        },
+        {
+          "id": "chuno",
+          "name": {
+            "ja": "中濃",
+            "en": "Chuno"
+          },
+          "sub": {
+            "ja": "県の中部・関市と美濃加茂市の周辺",
+            "en": "central, around Seki and Minokamo"
+          },
+          "area_codes": [
+            "212059",
+            "212075",
+            "212113",
+            "212148",
+            "212199",
+            "215015",
+            "215023",
+            "215031",
+            "215040",
+            "215058",
+            "215066",
+            "215074",
+            "215210"
+          ]
+        },
+        {
+          "id": "tono",
+          "name": {
+            "ja": "東濃",
+            "en": "Tono"
+          },
+          "sub": {
+            "ja": "県の南東部・多治見市と中津川市の周辺",
+            "en": "southeast, around Tajimi and Nakatsugawa"
+          },
+          "area_codes": [
+            "212041",
+            "212067",
+            "212083",
+            "212105",
+            "212121"
+          ]
+        },
+        {
+          "id": "hida",
+          "name": {
+            "ja": "飛騨",
+            "en": "Hida"
+          },
+          "sub": {
+            "ja": "県の北部・高山市の周辺",
+            "en": "north, around Takayama City"
+          },
+          "area_codes": [
+            "212032",
+            "212172",
+            "212202",
+            "216046"
+          ]
+        }
+      ]
+    },
+    "23": {
+      "source": "愛知県の地域区分（名古屋・尾張・海部・知多・西三河・東三河）。愛知県の災害関連情報ポータルサイト「市町村の情報」の6区分（2026-12-14 確認）",
+      "source_url": "http://www.pref.aichi.jp/site/aichisaigai-portal/aichisaigai-portal-sityouson.html",
+      "areas": [
+        {
+          "id": "nagoya",
+          "name": {
+            "ja": "名古屋市",
+            "en": "Nagoya City"
+          },
+          "sub": {
+            "ja": "県の西部・政令指定都市",
+            "en": "west, designated city"
+          },
+          "area_codes": [
+            "231002"
+          ]
+        },
+        {
+          "id": "owari",
+          "name": {
+            "ja": "尾張",
+            "en": "Owari"
+          },
+          "sub": {
+            "ja": "県の北西部・一宮市と春日井市の周辺",
+            "en": "northwest, around Ichinomiya and Kasugai"
+          },
+          "area_codes": [
+            "232033",
+            "232041",
+            "232068",
+            "232157",
+            "232173",
+            "232190",
+            "232203",
+            "232262",
+            "232289",
+            "232297",
+            "232301",
+            "232335",
+            "232343",
+            "232386",
+            "233021",
+            "233421",
+            "233617",
+            "233625"
+          ]
+        },
+        {
+          "id": "ama",
+          "name": {
+            "ja": "海部",
+            "en": "Ama"
+          },
+          "sub": {
+            "ja": "県の西端・津島市と愛西市の周辺",
+            "en": "far west, around Tsushima and Aisai"
+          },
+          "area_codes": [
+            "232084",
+            "232327",
+            "232351",
+            "232378",
+            "234249",
+            "234257",
+            "234273"
+          ]
+        },
+        {
+          "id": "chita",
+          "name": {
+            "ja": "知多",
+            "en": "Chita"
+          },
+          "sub": {
+            "ja": "知多半島・半田市の周辺",
+            "en": "Chita Peninsula, around Handa City"
+          },
+          "area_codes": [
+            "232050",
+            "232165",
+            "232220",
+            "232238",
+            "232246",
+            "234419",
+            "234427",
+            "234451",
+            "234460",
+            "234478"
+          ]
+        },
+        {
+          "id": "nishimikawa",
+          "name": {
+            "ja": "西三河",
+            "en": "Nishi-Mikawa"
+          },
+          "sub": {
+            "ja": "県の中部・岡崎市と豊田市の周辺",
+            "en": "central, around Okazaki and Toyota"
+          },
+          "area_codes": [
+            "232025",
+            "232092",
+            "232106",
+            "232114",
+            "232122",
+            "232131",
+            "232254",
+            "232271",
+            "232360",
+            "235016"
+          ]
+        },
+        {
+          "id": "higashimikawa",
+          "name": {
+            "ja": "東三河",
+            "en": "Higashi-Mikawa"
+          },
+          "sub": {
+            "ja": "県の東部・豊橋市の周辺",
+            "en": "east, around Toyohashi City"
+          },
+          "area_codes": [
+            "232017",
+            "232076",
+            "232149",
+            "232211",
+            "232319",
+            "235610",
+            "235628",
+            "235636"
+          ]
+        }
+      ]
+    },
+    "24": {
+      "source": "三重県の5圏域（北勢・中南勢・伊勢志摩・伊賀・東紀州）。三重県の都市計画区域マスタープランの圏域と三重県人口ビジョンの地域区分（2026-12-14 確認）。統計の「中勢」（津市のみ）と「南勢」は原則①（1区分4自治体以上）に合わせ、県の圏域どおり中南勢にまとめた",
+      "source_url": "https://www.pref.mie.lg.jp/TOSHIKI/HP/17409018251.htm",
+      "areas": [
+        {
+          "id": "hokusei",
+          "name": {
+            "ja": "北勢",
+            "en": "Hokusei"
+          },
+          "sub": {
+            "ja": "県の北部・四日市市と鈴鹿市の周辺",
+            "en": "north, around Yokkaichi and Suzuka"
+          },
+          "area_codes": [
+            "242021",
+            "242055",
+            "242071",
+            "242101",
+            "242144",
+            "243035",
+            "243248",
+            "243418",
+            "243434",
+            "243442"
+          ]
+        },
+        {
+          "id": "chunansei",
+          "name": {
+            "ja": "中南勢",
+            "en": "Chunansei"
+          },
+          "sub": {
+            "ja": "県の中部・津市と松阪市の周辺",
+            "en": "central, around Tsu and Matsusaka"
+          },
+          "area_codes": [
+            "242012",
+            "242047",
+            "244414",
+            "244422",
+            "244431"
+          ]
+        },
+        {
+          "id": "iseshima",
+          "name": {
+            "ja": "伊勢志摩",
+            "en": "Ise-Shima"
+          },
+          "sub": {
+            "ja": "県の南東部・伊勢市の周辺",
+            "en": "southeast, around Ise City"
+          },
+          "area_codes": [
+            "242039",
+            "242110",
+            "242152",
+            "244619",
+            "244708",
+            "244716",
+            "244724"
+          ]
+        },
+        {
+          "id": "iga",
+          "name": {
+            "ja": "伊賀",
+            "en": "Iga"
+          },
+          "sub": {
+            "ja": "県の西部・伊賀市と名張市",
+            "en": "west, Iga and Nabari"
+          },
+          "area_codes": [
+            "242080",
+            "242161"
+          ]
+        },
+        {
+          "id": "higashikishu",
+          "name": {
+            "ja": "東紀州",
+            "en": "Higashi-Kishu"
+          },
+          "sub": {
+            "ja": "県の南部・尾鷲市と熊野市の周辺",
+            "en": "south, around Owase and Kumano"
+          },
+          "area_codes": [
+            "242098",
+            "242128",
+            "245437",
+            "245615",
+            "245623"
+          ]
+        }
+      ]
+    }
+  }
+}

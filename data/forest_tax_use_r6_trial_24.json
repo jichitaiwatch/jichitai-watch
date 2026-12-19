@@ -1,0 +1,639 @@
+{
+ "updated": "2026-10-17",
+ "fiscal_year": "令和6年度",
+ "unit": "円",
+ "notes": "試作（D-24）。公開しない。各自治体の使途公表（令和6年度）を読み取った値。jouyo_yenは総務省PDF。katsuyo_yenは基金積立を除く事業への充当額（basisが事業費の団体は財源内訳が無い）。kikin_tsumitate_yenは基金への積立額。check=整合は活用額＋基金積立額が譲与額に一致、不一致は資料の値のまま（推定で直さない）、確定できないは機械で数値の対応を決められなかったもの（値は空・読み取れた数値を備考に）、未取得は機械で探して到達できなかったもの。基金残高・未執行額は載せない（L-8裁定）。 main_usesは金額の大きい順に最大3件で、基金への積立も使途として含める（2026-10-17 運営者裁定）。",
+ "data": [
+  {
+   "area_code": "242012",
+   "city_name": "津市",
+   "jouyo_yen": 187781000,
+   "katsuyo_yen": 166713000,
+   "katsuyo_basis": "譲与税充当額",
+   "kikin_tsumitate_yen": 21068000,
+   "main_uses": [
+    {
+     "name": "森林経営管理事業（境界明確化）",
+     "yen": 80190000
+    },
+    {
+     "name": "森林経営管理事業（森林整備）",
+     "yen": 73315000
+    },
+    {
+     "name": "基金への積立",
+     "yen": 21068000
+    }
+   ],
+   "source_url": "https://www.info.city.tsu.mie.jp/_res/projects/default_project/_page_/001/004/264/r6sito.pdf",
+   "check": "整合",
+   "note": "資料の合計187,781千円から基金積立21,068千円を除いた額を活用額とした",
+   "source_page_url": "https://www.info.city.tsu.mie.jp/sangyou_shigoto/nourinsuisangyou/1004254/1004264.html"
+  },
+  {
+   "area_code": "242021",
+   "city_name": "四日市市",
+   "jouyo_yen": 40222000,
+   "katsuyo_yen": 0,
+   "katsuyo_basis": "譲与税充当額",
+   "kikin_tsumitate_yen": 40222000,
+   "main_uses": [
+    {
+     "name": "森林環境基金への積立",
+     "yen": 40222000
+    }
+   ],
+   "source_url": "https://www.city.yokkaichi.lg.jp/www/contents/1752803911054/simple/zyouyozei.pdf",
+   "check": "整合",
+   "note": "全額を基金へ積立。資料の積立総額40,461,854円のうち譲与税分",
+   "source_page_url": "https://www.city.yokkaichi.lg.jp/www/contents/1752803911054/index.html"
+  },
+  {
+   "area_code": "242039",
+   "city_name": "伊勢市",
+   "jouyo_yen": 44275000,
+   "katsuyo_yen": 51526000,
+   "katsuyo_basis": "基金からの繰入れ7,252千円を含む",
+   "kikin_tsumitate_yen": null,
+   "main_uses": [
+    {
+     "name": "意向調査",
+     "yen": 30032000
+    },
+    {
+     "name": "公園整備",
+     "yen": 16212000
+    },
+    {
+     "name": "園路整備",
+     "yen": 2997000
+    }
+   ],
+   "source_url": "https://www.city.ise.mie.jp/_res/projects/default_project/_page_/001/010/675/r6.pdf",
+   "check": "不一致（資料の値のまま）",
+   "note": "活用額が譲与額（44,275千円）を超える。資料に基金からの繰入れ7,252千円を含むと注記。基金積立額の記載なし。主な使途は「うち森林環境譲与税」の額（公園整備の事業費は39,559千円）。Grok・Composerの2系統で資料の数字を確認",
+   "source_page_url": "https://www.city.ise.mie.jp/sangyo/nourin/ringyou/1010675.html"
+  },
+  {
+   "area_code": "242047",
+   "city_name": "松阪市",
+   "jouyo_yen": 178114000,
+   "katsuyo_yen": 152445303,
+   "katsuyo_basis": "譲与税充当額",
+   "kikin_tsumitate_yen": 25668697,
+   "main_uses": [
+    {
+     "name": "森林整備",
+     "yen": 110894803
+    },
+    {
+     "name": "木材利用",
+     "yen": 33097200
+    },
+    {
+     "name": "基金への積立",
+     "yen": 25668697
+    }
+   ],
+   "source_url": "https://www.city.matsusaka.mie.jp/uploaded/life/111600_742559_misc.pdf",
+   "check": "整合",
+   "note": "活用額と基金積立額の合計が譲与額と一致",
+   "source_page_url": "https://www.city.matsusaka.mie.jp/soshiki/33/sinnrin.html"
+  },
+  {
+   "area_code": "242055",
+   "city_name": "桑名市",
+   "jouyo_yen": 21734000,
+   "katsuyo_yen": 36078000,
+   "katsuyo_basis": "譲与税充当額",
+   "kikin_tsumitate_yen": null,
+   "main_uses": [
+    {
+     "name": "森林整備の準備作業",
+     "yen": 28666000
+    },
+    {
+     "name": "木材・普及啓発関係",
+     "yen": 6500000
+    },
+    {
+     "name": "専門員の雇用",
+     "yen": 912000
+    }
+   ],
+   "source_url": "https://www.city.kuwana.lg.jp/documents/1343/r06jyouyozeishito.pdf",
+   "check": "不一致（資料の値のまま）",
+   "note": "活用額が令和6年度の譲与額（21,734,000円）を超える。資料の合計行は譲与額と同額で、事業別の合計と一致しない",
+   "source_page_url": "https://www.city.kuwana.lg.jp/norin/shigoto/sangyou/2-682-313-281-441.html"
+  },
+  {
+   "area_code": "242071",
+   "city_name": "鈴鹿市",
+   "jouyo_yen": 30250000,
+   "katsuyo_yen": 41660000,
+   "katsuyo_basis": "事業費（財源内訳なし）",
+   "kikin_tsumitate_yen": 8060000,
+   "main_uses": [
+    {
+     "name": "鈴鹿市文化会館木材利用事業",
+     "yen": 19470000
+    },
+    {
+     "name": "基金への積立",
+     "yen": 8060000
+    },
+    {
+     "name": "境界明確化及び標準値調査業務委託",
+     "yen": 7361000
+    }
+   ],
+   "source_url": "https://www.city.suzuka.lg.jp/_res/projects/default_project/_page_/001/003/371/1.pdf",
+   "check": "不一致（資料の値のまま）",
+   "note": "資料の合計49,720千円は譲与額を超える。財源の内訳が資料に無い",
+   "source_page_url": "https://www.city.suzuka.lg.jp/sangyo/nousui/1003361/1003371.html"
+  },
+  {
+   "area_code": "242080",
+   "city_name": "名張市",
+   "jouyo_yen": 28169000,
+   "katsuyo_yen": 22294682,
+   "katsuyo_basis": "譲与税充当額",
+   "kikin_tsumitate_yen": 5874318,
+   "main_uses": [
+    {
+     "name": "意向調査",
+     "yen": 13341900
+    },
+    {
+     "name": "基金への積立",
+     "yen": 5874318
+    },
+    {
+     "name": "私有林整備",
+     "yen": 4996200
+    }
+   ],
+   "source_url": "https://www.city.nabari.lg.jp/s035/100/021/sitokouhyouR6.pdf",
+   "check": "整合",
+   "note": "活用額と基金積立額の合計が譲与額と一致",
+   "source_page_url": "https://www.city.nabari.lg.jp/s035/100/020/20210126132708.html"
+  },
+  {
+   "area_code": "242098",
+   "city_name": "尾鷲市",
+   "jouyo_yen": 50660000,
+   "katsuyo_yen": 18733000,
+   "katsuyo_basis": "譲与税充当額",
+   "kikin_tsumitate_yen": null,
+   "main_uses": [
+    {
+     "name": "森林経営管理事業（間伐業務委託）",
+     "yen": 6215000
+    },
+    {
+     "name": "森林経営管理事業（境界確認業務委託）",
+     "yen": 4180000
+    },
+    {
+     "name": "保育所施設整備事業",
+     "yen": 4089000
+    }
+   ],
+   "source_url": "https://www.city.owase.lg.jp/cmsfiles/contents/0000023/23748/sito.pdf",
+   "check": "不一致（資料の値のまま）",
+   "note": "活用額が譲与額を大きく下回るが、差額の扱いは資料に記載なし",
+   "source_page_url": "https://www.city.owase.lg.jp/0000022472.html"
+  },
+  {
+   "area_code": "242101",
+   "city_name": "亀山市",
+   "jouyo_yen": 50485000,
+   "katsuyo_yen": null,
+   "katsuyo_basis": null,
+   "kikin_tsumitate_yen": null,
+   "main_uses": [],
+   "source_url": "https://www.city.kameyama.mie.jp/docs/2020092400241/file_contents/file_202510223114925_1.pdf",
+   "check": "確定できない",
+   "note": "表の列が崩れ、機械で列の対応を確定できない（読み取れた数値：譲与額51,454,000円・活用額48,792,465円・基金積立13,686,000円）",
+   "source_page_url": "https://www.city.kameyama.mie.jp/docs/2020092400241/"
+  },
+  {
+   "area_code": "242110",
+   "city_name": "鳥羽市",
+   "jouyo_yen": 9664000,
+   "katsuyo_yen": 9090800,
+   "katsuyo_basis": "譲与税充当額",
+   "kikin_tsumitate_yen": 573200,
+   "main_uses": [
+    {
+     "name": "加茂地区森林整備業務",
+     "yen": 4944500
+    },
+    {
+     "name": "会計年度任用職員の雇用",
+     "yen": 3242540
+    },
+    {
+     "name": "森林GIS保守点検業務",
+     "yen": 769560
+    }
+   ],
+   "source_url": "https://www.city.toba.mie.jp/material/files/group/38/tobashi_R6shinnrinnkannkyoujouyozei_shitohoukokuhyou.pdf",
+   "check": "整合",
+   "note": "活用額と基金積立額の合計が譲与額と一致",
+   "source_page_url": "https://www.city.toba.mie.jp/soshiki/norin/gyomu/nogyo_ringyo_suisan/ringyo/2300.html"
+  },
+  {
+   "area_code": "242128",
+   "city_name": "熊野市",
+   "jouyo_yen": 158071000,
+   "katsuyo_yen": 117044019,
+   "katsuyo_basis": "譲与税充当額",
+   "kikin_tsumitate_yen": 67492718,
+   "main_uses": [
+    {
+     "name": "基金への積立",
+     "yen": 67492718
+    },
+    {
+     "name": "森林経営管理制度の事業",
+     "yen": 48612656
+    },
+    {
+     "name": "森林経営管理制度の事業",
+     "yen": 25300000
+    }
+   ],
+   "source_url": "https://www.city.kumano.lg.jp/assets/images/content/content_20250827_084444.xlsx",
+   "check": "不一致（資料の値のまま）",
+   "note": "資料に譲与額の行・合計行が無い。活用額は各事業の「うち森林環境譲与税」の合計（機械の足し算）。基金積立の事業内容に「令和5年度からの繰越明許事業の執行残額、令和6年度事業の執行残額及び基金の預金利子の合計額」とあり、金額は譲与額と別。事業名の表記が2系統の読み取りで異なるため共通部分のみ。入口ページは令和7年度分で、令和6年度のExcelは直接URLにある",
+   "source_page_url": "https://www.city.kumano.lg.jp/life/?content=319"
+  },
+  {
+   "area_code": "242144",
+   "city_name": "いなべ市",
+   "jouyo_yen": 24614000,
+   "katsuyo_yen": 20083520,
+   "katsuyo_basis": "譲与税充当額",
+   "kikin_tsumitate_yen": 4544992,
+   "main_uses": [
+    {
+     "name": "民有林整備",
+     "yen": 9082320
+    },
+    {
+     "name": "木造公共建築物の整備等",
+     "yen": 5909200
+    },
+    {
+     "name": "基金への積立",
+     "yen": 4544992
+    }
+   ],
+   "source_url": "https://www.city.inabe.mie.jp/_res/projects/default_project/_page_/001/010/236/r6kessann.pdf",
+   "check": "整合",
+   "note": "資料の譲与額24,628,512円は預金利子を含む",
+   "source_page_url": "https://www.city.inabe.mie.jp/sangyo/noringyo/norinsuisangyo/1010236.html"
+  },
+  {
+   "area_code": "242152",
+   "city_name": "志摩市",
+   "jouyo_yen": 13478000,
+   "katsuyo_yen": 12044000,
+   "katsuyo_basis": "譲与税充当額",
+   "kikin_tsumitate_yen": 1434000,
+   "main_uses": [
+    {
+     "name": "意向調査・境界確認業務",
+     "yen": 5139000
+    },
+    {
+     "name": "調整伐等",
+     "yen": 3795000
+    },
+    {
+     "name": "施設整備用備品購入",
+     "yen": 1958000
+    }
+   ],
+   "source_url": "https://www.city.shima.mie.jp/material/files/group/38/R06sito.pdf",
+   "check": "整合",
+   "note": "事業別の「うち当該年度の森林環境譲与税」の合計。活用額と基金積立額の合計が譲与額と一致",
+   "source_page_url": "https://www.city.shima.mie.jp/kakuka/suisannourin/norinka/atarashiisatomisoseiniyorumachizukuri/1600247850385.html"
+  },
+  {
+   "area_code": "242161",
+   "city_name": "伊賀市",
+   "jouyo_yen": 97912000,
+   "katsuyo_yen": 83158367,
+   "katsuyo_basis": "譲与税充当額",
+   "kikin_tsumitate_yen": null,
+   "main_uses": [
+    {
+     "name": "森林経営管理意向調査業務委託",
+     "yen": 17820000
+    },
+    {
+     "name": "未整備協定林整備業務委託",
+     "yen": 16049000
+    },
+    {
+     "name": "森林作業道整備事業補助金",
+     "yen": 14839000
+    }
+   ],
+   "source_url": "https://www.city.iga.lg.jp/cmsfiles/contents/0000013/13306/0910R6shinrinkankyojyoyozeikouhyou.pdf",
+   "check": "不一致（資料の値のまま）",
+   "note": "活用額は活用状況の資料、事業別は別資料（事業費）。基金積立の記載なし",
+   "source_page_url": "https://www.city.iga.lg.jp/0000013306.html"
+  },
+  {
+   "area_code": "243035",
+   "city_name": "木曽岬町",
+   "jouyo_yen": 675000,
+   "katsuyo_yen": 0,
+   "katsuyo_basis": "譲与税充当額",
+   "kikin_tsumitate_yen": 675000,
+   "main_uses": [
+    {
+     "name": "森林環境譲与税基金積立",
+     "yen": 675000
+    }
+   ],
+   "source_url": "https://www.town.kisosaki.lg.jp/cmsfiles/contents/0000001/1827/R6shinrinkankyou.pdf",
+   "check": "整合",
+   "note": "全額を基金へ積立",
+   "source_page_url": "https://www.town.kisosaki.lg.jp/0000001827.html"
+  },
+  {
+   "area_code": "243248",
+   "city_name": "東員町",
+   "jouyo_yen": 3640000,
+   "katsuyo_yen": null,
+   "katsuyo_basis": null,
+   "kikin_tsumitate_yen": null,
+   "main_uses": [],
+   "source_url": "https://www.town.toin.lg.jp/material/files/group/1/r6shinrin_jouyozei.pdf",
+   "check": "未取得",
+   "note": "機械で探した結果、到達できなかった：入口の「R6」名のPDFは中身が令和5年度。課の一覧・県のリンク集・Wayback も令和6年度の使途資料なし（2系統で確認）",
+   "source_page_url": "https://www.town.toin.lg.jp/soshiki/1012/1/2/737.html"
+  },
+  {
+   "area_code": "243418",
+   "city_name": "菰野町",
+   "jouyo_yen": 14562000,
+   "katsuyo_yen": null,
+   "katsuyo_basis": null,
+   "kikin_tsumitate_yen": null,
+   "main_uses": [],
+   "source_url": "https://www2.town.komono.mie.jp/soshiki/11/2047.html",
+   "check": "未取得",
+   "note": "機械で探した結果、到達できなかった：入口は令和5年度まで。課の一覧・検索・県のリンク集・Wayback も令和6年度の使途資料なし（2系統で確認）"
+  },
+  {
+   "area_code": "243434",
+   "city_name": "朝日町",
+   "jouyo_yen": 1305000,
+   "katsuyo_yen": 0,
+   "katsuyo_basis": "譲与税充当額",
+   "kikin_tsumitate_yen": 1305000,
+   "main_uses": [
+    {
+     "name": "朝日町森林環境譲与税基金積立",
+     "yen": 1305000
+    }
+   ],
+   "source_url": "https://www2.town.asahi.mie.jp/www/contents/1607647644901/files/R06.pdf",
+   "check": "整合",
+   "note": "全額を基金へ積立",
+   "source_page_url": "https://www2.town.asahi.mie.jp/www/contents/1607647644901/index.html"
+  },
+  {
+   "area_code": "243442",
+   "city_name": "川越町",
+   "jouyo_yen": 1695000,
+   "katsuyo_yen": 0,
+   "katsuyo_basis": "譲与税充当額",
+   "kikin_tsumitate_yen": 1728000,
+   "main_uses": [
+    {
+     "name": "森林環境譲与税基金積立",
+     "yen": 1728000
+    }
+   ],
+   "source_url": "https://www.town.kawagoe.mie.jp/_res/projects/default_project/_page_/001/001/889/r6_sinrinkankyo.pdf",
+   "check": "不一致（資料の値のまま）",
+   "note": "資料の譲与額（1,728千円）が総務省PDF（1,695千円）と異なる",
+   "source_page_url": "https://www.town.kawagoe.mie.jp/sangyo_business/nouringyo/1001889.html"
+  },
+  {
+   "area_code": "244414",
+   "city_name": "多気町",
+   "jouyo_yen": 13383000,
+   "katsuyo_yen": 19569420,
+   "katsuyo_basis": "譲与税充当額",
+   "kikin_tsumitate_yen": null,
+   "main_uses": [
+    {
+     "name": "森林整備事業（間伐）",
+     "yen": 9452300
+    },
+    {
+     "name": "森林経営管理事業（境界明確化）",
+     "yen": 6429500
+    },
+    {
+     "name": "森林作業道開設等整備事業",
+     "yen": 1200000
+    }
+   ],
+   "source_url": "https://www.town.taki.mie.jp/material/files/group/9/jyouyozei6saisin.pdf",
+   "check": "不一致（資料の値のまま）",
+   "note": "活用額が譲与額（13,383,000円）を超える",
+   "source_page_url": "https://www.town.taki.mie.jp/life/soshiki/norinshoko/rinngyou/2929.html"
+  },
+  {
+   "area_code": "244422",
+   "city_name": "明和町",
+   "jouyo_yen": 3589000,
+   "katsuyo_yen": 0,
+   "katsuyo_basis": "譲与税充当額",
+   "kikin_tsumitate_yen": 3589000,
+   "main_uses": [
+    {
+     "name": "基金積立（公共施設木質化のため）",
+     "yen": 3589000
+    }
+   ],
+   "source_url": "https://www.town.meiwa.mie.jp/material/files/group/16/zyouyozei06.pdf",
+   "check": "整合",
+   "note": "全額を基金へ積立",
+   "source_page_url": "https://www.town.meiwa.mie.jp/main/soshiki/nousui_shoukouk/nourink/shinrin_ryokuka/2895.html"
+  },
+  {
+   "area_code": "244431",
+   "city_name": "大台町",
+   "jouyo_yen": 117293000,
+   "katsuyo_yen": 163240000,
+   "katsuyo_basis": "事業費（財源内訳なし）",
+   "kikin_tsumitate_yen": null,
+   "main_uses": [
+    {
+     "name": "森林経営管理間伐事業",
+     "yen": 58659000
+    },
+    {
+     "name": "森林経営管理事業（境界明確化・意向調査）",
+     "yen": 36366000
+    },
+    {
+     "name": "作業道開設補助金",
+     "yen": 34000000
+    }
+   ],
+   "source_url": "https://www.odaitown.jp/material/files/group/13/jouoyozeiR6_correct.pdf",
+   "check": "不一致（資料の値のまま）",
+   "note": "事業別の合計。資料の譲与額欄は累計（448,850千円）で、単年度の活用額は読み取れなかった",
+   "source_page_url": "https://www.odaitown.jp/soshiki/yakuba/1_1/1/2/692.html"
+  },
+  {
+   "area_code": "244619",
+   "city_name": "玉城町",
+   "jouyo_yen": 6695000,
+   "katsuyo_yen": null,
+   "katsuyo_basis": null,
+   "kikin_tsumitate_yen": null,
+   "main_uses": [],
+   "source_url": "https://kizuna.town.tamaki.mie.jp/sangyobusiness/noringyo/documents/shinrinkankyou_jouyozei.R6.pdf",
+   "check": "確定できない",
+   "note": "表の列と数値の対応が機械で確定できない（読み取れた数値：6,695・2,625.7・4,069.3 千円）",
+   "source_page_url": "https://kizuna.town.tamaki.mie.jp/sangyobusiness/noringyo/kankyozouyozeishito.html"
+  },
+  {
+   "area_code": "244708",
+   "city_name": "度会町",
+   "jouyo_yen": 45307000,
+   "katsuyo_yen": 23706000,
+   "katsuyo_basis": "譲与税充当額",
+   "kikin_tsumitate_yen": 21601000,
+   "main_uses": [
+    {
+     "name": "基金への積立",
+     "yen": 21601000
+    },
+    {
+     "name": "私有林整備",
+     "yen": 8164200
+    },
+    {
+     "name": "意向調査・集積計画等作成",
+     "yen": 7819000
+    }
+   ],
+   "source_url": "https://www.town.watarai.lg.jp/cmsfiles/contents/0000003/3193/R6_watarai.pdf",
+   "check": "整合",
+   "note": "画像のPDFを画面で読み取り（2系統で確認）。事業名の表記が2系統で異なるため、事業区分名を使用。事業総額の合計は45,307,900円で譲与額（45,307,000円）と900円差（他の財源）",
+   "source_page_url": "https://www.town.watarai.lg.jp/contents_detail.php?co=kak&frmId=3193"
+  },
+  {
+   "area_code": "244716",
+   "city_name": "大紀町",
+   "jouyo_yen": 79027000,
+   "katsuyo_yen": null,
+   "katsuyo_basis": null,
+   "kikin_tsumitate_yen": null,
+   "main_uses": [],
+   "source_url": "https://www.town.taiki.mie.jp/material/files/group/10/R6shinrinkankyoujyouyozeisiyoujyoukyou.pdf",
+   "check": "確定できない",
+   "note": "資料に単位の表記が無く、機械で確定できない（読み取れた数値：譲与額80,544・充当額合計60,544）",
+   "source_page_url": "https://www.town.taiki.mie.jp/shigoto_sangyo/norinsui/ringyo/1072.html"
+  },
+  {
+   "area_code": "244724",
+   "city_name": "南伊勢町",
+   "jouyo_yen": 45066000,
+   "katsuyo_yen": 10554500,
+   "katsuyo_basis": "譲与税充当額",
+   "kikin_tsumitate_yen": 34511500,
+   "main_uses": [
+    {
+     "name": "基金への積立",
+     "yen": 34511500
+    },
+    {
+     "name": "公有林整備",
+     "yen": 10554500
+    }
+   ],
+   "source_url": "https://www.town.minamiise.lg.jp/material/files/group/14/r6sihinnkannkyouzyouyoeishito6.pdf",
+   "check": "整合",
+   "note": "活用額と基金積立額の合計が譲与額と一致",
+   "source_page_url": "https://www.town.minamiise.lg.jp/admin/shoshiki/suisannourin/sangyou/ringyou/3617.html"
+  },
+  {
+   "area_code": "245437",
+   "city_name": "紀北町",
+   "jouyo_yen": 83496000,
+   "katsuyo_yen": 77752858,
+   "katsuyo_basis": "譲与税充当額",
+   "kikin_tsumitate_yen": 11012142,
+   "main_uses": [
+    {
+     "name": "境界明確化及び意向調査",
+     "yen": 36998473
+    },
+    {
+     "name": "林道整備",
+     "yen": 18805428
+    },
+    {
+     "name": "私有林整備",
+     "yen": 16741286
+    }
+   ],
+   "source_url": "https://www.town.mie-kihoku.lg.jp/wp-content/uploads/2025/11/b8955ddc99a43c29f4a382af64f20392.pdf",
+   "check": "不一致（資料の値のまま）",
+   "note": "活用額と基金積立額の合計が譲与額（83,496,000円）を超える",
+   "source_page_url": "https://www.town.mie-kihoku.lg.jp/2025/12/01/15301/"
+  },
+  {
+   "area_code": "245615",
+   "city_name": "御浜町",
+   "jouyo_yen": 18098000,
+   "katsuyo_yen": 19950000,
+   "katsuyo_basis": "譲与税充当額",
+   "kikin_tsumitate_yen": null,
+   "main_uses": [
+    {
+     "name": "間伐",
+     "yen": 12595000
+    },
+    {
+     "name": "施業地面積測量・標準値調査",
+     "yen": 3935000
+    },
+    {
+     "name": "人材育成（事務費等）",
+     "yen": 3420000
+    }
+   ],
+   "source_url": "https://www.town.mihama.mie.jp/material/files/group/8/mihama6.pdf",
+   "check": "不一致（資料の値のまま）",
+   "note": "活用額が令和6年度の譲与額（18,098,000円）を超える。基金積立の記載なし",
+   "source_page_url": "https://www.town.mihama.mie.jp/shigoto_sangyo/ringyousuisan/1721.html"
+  },
+  {
+   "area_code": "245623",
+   "city_name": "紀宝町",
+   "jouyo_yen": 30293000,
+   "katsuyo_yen": null,
+   "katsuyo_basis": null,
+   "kikin_tsumitate_yen": null,
+   "main_uses": [],
+   "source_url": "https://www.town.kiho.lg.jp/wp-content/uploads/2026/03/R6sinrinkankyouzyouyozeikessan.pdf",
+   "check": "確定できない",
+   "note": "基金積立861千円の財源が「基金繰入」と記載され、機械で活用額との関係を確定できない（読み取れた数値：譲与税29,432千円・基金繰入861千円）",
+   "source_page_url": "https://www.town.kiho.lg.jp/%e6%a3%ae%e6%9e%97%e7%92%b0%e5%a2%83%e8%ad%b2%e4%b8%8e%e7%a8%8e%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6/"
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "pref_dir": "23",
+ "fetched_at": "2026-12-01",
+ "type": "dayori",
+ "area_code": "232297",
+ "council": "豊明市議会",
+ "manifest": "_ai-out/giketsu-batch/aichi/232297/manifest_dayori.tsv",
+ "pdf_dir": "_ai-out/giketsu-batch/aichi/232297/pdf",
+ "out": "data/giketsu/23/232297.json",
+ "report": "_ai-out/giketsu-batch/aichi/232297/report.txt",
+ "kind": "議会だより（議案ごとの議員別賛否の表）",
+ "merge_same_label": true,
+ "merge_down": [
+  "議長",
+  "※"
+ ],
+ "legend": {
+  "×": "反対",
+  "議長": "議長"
+ },
+ "legend_note": "豊明市議会の議会だよりの表：「○：賛成　×：反対」「※議長は採決に加わらない」。議員名は表の見出しのとおり。議案番号は無く表の順に番号を付けた。取り込めた号のみ（No.265・266・268・269の一部）。",
+ "granularity": "全議案の議員別賛否（議会だより・直近4号）"
+}

@@ -40,3 +40,6 @@ i18n/_glossary_view.csv
 poc/recon-20261108-pref-council-cost/
 poc/recon-20261108-pref-juki/
 poc/recon-20261108-pref-kenzenka/
+
+# 他の市町村との比較の値（scripts/compare/gen-compare.mjs がビルドのたびに作る）
+public/compare/

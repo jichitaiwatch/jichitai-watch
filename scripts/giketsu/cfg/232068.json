@@ -1,0 +1,49 @@
+{
+ "pref_dir": "23",
+ "fetched_at": "2026-11-30",
+ "flex": true,
+ "area_code": "232068",
+ "council": "春日井市議会",
+ "manifest": "_ai-out/giketsu-batch/aichi/232068/manifest.tsv",
+ "pdf_dir": "_ai-out/giketsu-batch/aichi/232068/pdf",
+ "out": "data/giketsu/23/232068.json",
+ "report": "_ai-out/giketsu-batch/aichi/232068/report.txt",
+ "kind": "議案の議決結果・議員別賛否（運営者側で取得したPDF）",
+ "layouts": [
+  {
+   "col0": [
+    "氏名"
+   ],
+   "no_col": 0,
+   "title_col": 0,
+   "member_start": 1,
+   "result_col": null,
+   "names_rows": [
+    0
+   ],
+   "group_row": -1,
+   "data_start": 1
+  }
+ ],
+ "skip_sections": [
+  "議案等番号"
+ ],
+ "label_sub": [
+  [
+   "[（(].*$",
+   ""
+  ]
+ ],
+ "legend": {
+  "×": "反対",
+  "－": "除斥",
+  "議長": "議長",
+  "退": "退席",
+  "欠": "欠席"
+ },
+ "legend_note": "春日井市議会の議案等の表決結果の注記：「〇」賛成、「×」反対、「－」除斥、「退」退場、「欠」欠席。「議長は表決に参加しません」（記号は「議長」）。件名・議決結果の欄はこのPDFに無い。",
+ "granularity": "全議案の議員別賛否（件名・結果なし）",
+ "merge_down": [
+  "議長"
+ ]
+}

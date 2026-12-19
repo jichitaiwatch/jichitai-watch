@@ -1,0 +1,2995 @@
+{
+ "area_code": "244414",
+ "council": "多気町議会",
+ "schema": "giketsu-v0-draft",
+ "granularity": "議案×議決結果のみ（議員別の賛否なし）",
+ "roster_verified": null,
+ "legend_note": "町公表の会期ごとの「定例会報告」「臨時会報告」PDF（議案番号・件名・議決年月日・結果）。議員別・会派別の賛否は資料に無い。議決年月日の「〃」は上の行と同じ日として入れた。",
+ "sessions": [
+  {
+   "label": "令和8年第3回定例会",
+   "year": 2026,
+   "source": {
+    "file": "R89kekka1.pdf",
+    "format": "text-pdf-table",
+    "sha256": "8369808b0d324b04bfc8a9f9923946e0f9a85b522fb0f9e19fa9884cc5801e09",
+    "kind": "町公表「令和8年第3回多気町議会定例会結果報告」（議案番号・件名・議決年月日・結果）",
+    "fetched_at": "2026-12-04",
+    "page_url": "https://www.town.taki.mie.jp/life/soshiki/gikai_jimukyoku/teireikai/5280.html",
+    "url": "https://www.town.taki.mie.jp/material/files/group/14/R89kekka1.pdf"
+   },
+   "members": [],
+   "notes": [],
+   "items": [
+    {
+     "no": "議案第55号",
+     "title": "令和7年度多気町一般会計歳入歳出決算の認定について",
+     "date": "令和8年9月18日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第56号",
+     "title": "令和7年度多気町国民健康保険特別会計歳入歳出決算の認定について",
+     "date": "令和8年9月18日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第57号",
+     "title": "令和7年度多気町後期高齢者医療保険特別会計歳入歳出決算の認定について",
+     "date": "令和8年9月18日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第58号",
+     "title": "令和7年度多気町介護保険特別会計歳入歳出決算の認定について",
+     "date": "令和8年9月18日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第59号",
+     "title": "令和7年度多気町住宅新築資金等貸付特別会計歳入歳出決算の認定について",
+     "date": "令和8年9月18日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第60号",
+     "title": "令和7年度多気町水道事業会計剰余金の処分及び決算の認定について",
+     "date": "令和8年9月18日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第61号",
+     "title": "令和7年度多気町工業用水道事業会計剰余金の処分及び決算の認定について",
+     "date": "令和8年9月18日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第62号",
+     "title": "令和7年度多気町下水道事業会計剰余金の処分及び決算の認定について",
+     "date": "令和8年9月18日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第63号",
+     "title": "委員会の委員等の報酬及び費用弁償に関する条例の一部を改正する条例の制定について",
+     "date": "令和8年9月18日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第64号",
+     "title": "多気町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例の制定について",
+     "date": "令和8年9月18日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第65号",
+     "title": "多気町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例の制定について",
+     "date": "令和8年9月18日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第66号",
+     "title": "多気町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例の制定について",
+     "date": "令和8年9月18日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第67号",
+     "title": "令和8年度多気町一般会計補正予算(第6号)",
+     "date": "令和8年9月18日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第68号",
+     "title": "令和8度多気町国民健康保険特別会計補正予算(第1号)",
+     "date": "令和8年9月18日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第69号",
+     "title": "令和8年度多気町後期高齢者医療保険特別会計補正予算(第1号)",
+     "date": "令和8年9月18日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第70号",
+     "title": "令和8年度多気町介護保険特別会計補正予算(第2号)",
+     "date": "令和8年9月18日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "請願第1号",
+     "title": "子どもの貧困対策の推進と就学・修学支援に関わる制度の拡充を求める請願書",
+     "date": "令和8年9月18日",
+     "result_orig": "採択",
+     "check": null
+    },
+    {
+     "no": "請願第2号",
+     "title": "教職員の欠員を速やかに解消する施策の実行および教職員定数改善計画の策定・実施と教育予算拡充を求める請願書",
+     "date": "令和8年9月18日",
+     "result_orig": "不採択",
+     "check": null
+    },
+    {
+     "no": "請願第3号",
+     "title": "防災対策の充実を求める請願書",
+     "date": "令和8年9月18日",
+     "result_orig": "採択",
+     "check": null
+    },
+    {
+     "no": "請願第4号",
+     "title": "義務教育費国庫負担制度の充実を求める請願書",
+     "date": "令和8年9月18日",
+     "result_orig": "採択",
+     "check": null
+    },
+    {
+     "no": "議案第71号",
+     "title": "多気町企業版ふるさと納税活用支援事業認定審査会条例の制定について",
+     "date": "令和8年9月18日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第72号",
+     "title": "備品購入契約の締結について",
+     "date": "令和8年9月18日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第73号",
+     "title": "備品購入契約の締結について",
+     "date": "令和8年9月18日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "発議第4号",
+     "title": "子どもの貧困対策の推進と就学・修学支援に関わる制度の拡充を求める意見書",
+     "date": "令和8年9月18日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "発議第5号",
+     "title": "対策の充実を求める意見書",
+     "date": "令和8年9月18日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "発議第6号",
+     "title": "義務教育費国庫負担制度の充実を求める意見書",
+     "date": "令和8年9月18日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "報告第8号",
+     "title": "令和7年度決算に基づく健全化判断比率の報告について",
+     "date": null,
+     "result_orig": null,
+     "check": "結果の欄が空"
+    },
+    {
+     "no": "報告第9号",
+     "title": "令和7年度決算に基づく資金不足比率の報告について",
+     "date": null,
+     "result_orig": null,
+     "check": "結果の欄が空"
+    },
+    {
+     "no": "報告第11号",
+     "title": "専決処分の報告について",
+     "date": null,
+     "result_orig": null,
+     "check": "結果の欄が空"
+    },
+    {
+     "no": "報告第12号",
+     "title": "専決処分の報告について",
+     "date": null,
+     "result_orig": null,
+     "check": "結果の欄が空"
+    }
+   ]
+  },
+  {
+   "label": "令和8年第2回定例会",
+   "year": 2026,
+   "source": {
+    "file": "R86kekka.pdf",
+    "format": "text-pdf-table",
+    "sha256": "af93c9dfc8d961323e4e15a5b5392883d05d454c189851b5c036f8abd0225f61",
+    "kind": "町公表「令和8年第2回多気町議会定例会結果報告」（議案番号・件名・議決年月日・結果）",
+    "fetched_at": "2026-12-04",
+    "page_url": "https://www.town.taki.mie.jp/life/soshiki/gikai_jimukyoku/teireikai/5280.html",
+    "url": "https://www.town.taki.mie.jp/material/files/group/14/R86kekka.pdf"
+   },
+   "members": [],
+   "notes": [],
+   "items": [
+    {
+     "no": "議案第42号",
+     "title": "三重県市町公平委員会を共同設置する地方公共団体の数の増加及び三重県市町公平委員会共同設置規約の変更に関する協議について",
+     "date": "令和8年6月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第43号",
+     "title": "多気町総合計画条例の制定について",
+     "date": "令和8年6月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第44号",
+     "title": "多気町立集会所の設置及び管理に関する条例の一部を改正する条例の制定について",
+     "date": "令和8年6月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第45号",
+     "title": "備品購入契約の締結について",
+     "date": "令和8年6月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第46号",
+     "title": "損害賠償の額の決定について",
+     "date": "令和8年6月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第47号",
+     "title": "令和8年度多気町一般会計補正予算(第3号)",
+     "date": "令和8年6月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第48号",
+     "title": "令和8年度多気町介護保険特別会計補正予算(第1号)",
+     "date": "令和8年6月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第49号",
+     "title": "備品購入契約の締結について",
+     "date": "令和8年6月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第50号",
+     "title": "令和8年度多気町一般会計補正予算(第4号)",
+     "date": "令和8年6月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "報告第1号",
+     "title": "多気東部土地開発公社の経営状況の報告について",
+     "date": null,
+     "result_orig": null,
+     "check": "結果の欄が空"
+    },
+    {
+     "no": "報告第2号",
+     "title": "令和7年度多気町一般会計継続費繰越計算書",
+     "date": null,
+     "result_orig": null,
+     "check": "結果の欄が空"
+    },
+    {
+     "no": "報告第3号",
+     "title": "令和7年度多気町一般会計繰越明許費繰越計算書",
+     "date": null,
+     "result_orig": null,
+     "check": "結果の欄が空"
+    },
+    {
+     "no": "報告第4号",
+     "title": "令和7年度多気町水道事業会計予算繰越計算書",
+     "date": null,
+     "result_orig": null,
+     "check": "結果の欄が空"
+    },
+    {
+     "no": "報告第5号",
+     "title": "令和7年度多気町工業用水道事業会計予算繰越計算書",
+     "date": null,
+     "result_orig": null,
+     "check": "結果の欄が空"
+    },
+    {
+     "no": "報告第6号",
+     "title": "令和7年度多気町下水道事業会計予算繰越計算書",
+     "date": null,
+     "result_orig": null,
+     "check": "結果の欄が空"
+    }
+   ]
+  },
+  {
+   "label": "令和8年第1回定例会",
+   "year": 2026,
+   "source": {
+    "file": "HPR83.pdf",
+    "format": "text-pdf-table",
+    "sha256": "f182e00882c3c6a61e99ba011b7e1e9e7f6710a2d4eb2e44fbe31b3dcab09ebd",
+    "kind": "町公表「令和8年第1回多気町議会定例会結果報告」（議案番号・件名・議決年月日・結果）",
+    "fetched_at": "2026-12-04",
+    "page_url": "https://www.town.taki.mie.jp/life/soshiki/gikai_jimukyoku/teireikai/5280.html",
+    "url": "https://www.town.taki.mie.jp/material/files/group/14/HPR83.pdf"
+   },
+   "members": [],
+   "notes": [],
+   "items": [
+    {
+     "no": "議案第5号",
+     "title": "人権擁護委員の推薦について",
+     "date": "令和8年3月3日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第6号",
+     "title": "委員会の委員等の報酬及び費用弁償に関する条例の一部を改正する条例の制定について",
+     "date": "令和8年3月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第7号",
+     "title": "多気町組織改編に伴う関係条例の整備に関する条例の制定について",
+     "date": "令和8年3月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第8号",
+     "title": "多気町職員の給与に関する条例の一部を改正する条例の制定について",
+     "date": "令和8年3月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第9号",
+     "title": "町長、副町長及び教育長の給料及び旅費等に関する条例の一部を改正する条例の制定について",
+     "date": "令和8年3月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第10号",
+     "title": "多気町会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例の制定について",
+     "date": "令和8年3月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第11号",
+     "title": "多気町消防団員等公務災害補償条例の一部を改正する条例の制定について",
+     "date": "令和8年3月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第12号",
+     "title": "多気町ふるさと応援基金条例の一部を改正する条例の制定について",
+     "date": "令和8年3月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第13号",
+     "title": "多気町薬草薬樹公園活性化施設設置及び管理に関する条例の全部を改正する条例の制定について",
+     "date": "令和8年3月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第14号",
+     "title": "多気町工場立地法に基づく準則を定める条例の制定について",
+     "date": "令和8年3月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第15号",
+     "title": "多気町国民健康保険条例の一部を改正する条例の制定について",
+     "date": "令和8年3月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第16号",
+     "title": "多気町天啓の家の設置及び管理に関する条例を廃止する条例の制定について",
+     "date": "令和8年3月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第17号",
+     "title": "多気町町営バス設置条例の一部を改正する条例の制定について",
+     "date": "令和8年3月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第18号",
+     "title": "多気町美化センター設置及び利用条例の一部を改正する条例の制定について",
+     "date": "令和8年3月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第19号",
+     "title": "多気町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例の制定について",
+     "date": "令和8年3月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第20号",
+     "title": "多気町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例の制定について",
+     "date": "令和8年3月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第21号",
+     "title": "多気町放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例の制定について",
+     "date": "令和8年3月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第22号",
+     "title": "",
+     "date": "令和8年3月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第23号",
+     "title": "令和7年度多気町一般会計補正予算(第9号)",
+     "date": "令和8年3月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第24号",
+     "title": "令和7年度多気町国民健康保険特別会計補正予算(第3号)",
+     "date": "令和8年3月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第25号",
+     "title": "令和7年度多気町後期高齢者医療保険特別会計補正予算(第3号)",
+     "date": "令和8年3月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第26号",
+     "title": "令和7年度多気町介護保険特別会計補正予算(第3号)",
+     "date": "令和8年3月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第27号",
+     "title": "令和7年度多気町住宅新築資金等貸付特別会計補正予算(第1号)",
+     "date": "令和8年3月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第28号",
+     "title": "令和8年度多気町一般会計予算",
+     "date": "令和8年3月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第29号",
+     "title": "令和8年度多気町国民健康保険特別会計予算",
+     "date": "令和8年3月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第30号",
+     "title": "令和8年度多気町後期高齢者医療保険特別会計予算",
+     "date": "令和8年3月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第31号",
+     "title": "令和8年度多気町介護保険特別会計予算",
+     "date": "令和8年3月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第32号",
+     "title": "令和8年度多気町住宅新築資金等貸付特別会計予算",
+     "date": "令和8年3月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第33号",
+     "title": "令和8年度多気町水道事業会計予算",
+     "date": "令和8年3月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第34号",
+     "title": "令和8年度多気町工業用水道事業会計予算",
+     "date": "令和8年3月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第35号",
+     "title": "令和8年度多気町下水道事業会計予算",
+     "date": "令和8年3月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第36号",
+     "title": "多気町介護保険条例の一部を改正する条例の制定について",
+     "date": "令和8年3月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第37号",
+     "title": "工事変更請負契約の締結について",
+     "date": "令和8年3月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第38号",
+     "title": "令和7年度多気町一般会計補正予算(第10号)",
+     "date": "令和8年3月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第39号",
+     "title": "令和8年度多気町一般会計補正予算(第1号)",
+     "date": "令和8年3月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "発議第1号",
+     "title": "多気町議会委員会条例の一部を改正する条例の制定について",
+     "date": "令和8年3月16日",
+     "result_orig": "可決",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和8年第4回臨時会",
+   "year": 2026,
+   "source": {
+    "file": "R885kekka.pdf",
+    "format": "text-pdf-table",
+    "sha256": "703a7802f6469e9191b7902b09dde02a501a998a01789b16a7ef69ef15a8d582",
+    "kind": "町公表「令和8年第4回多気町議会臨時会結果報告」（議案番号・件名・議決年月日・結果）",
+    "fetched_at": "2026-12-04",
+    "page_url": "https://www.town.taki.mie.jp/life/soshiki/gikai_jimukyoku/rinjikai/5261.html",
+    "url": "https://www.town.taki.mie.jp/material/files/group/14/R885kekka.pdf"
+   },
+   "members": [],
+   "notes": [],
+   "items": [
+    {
+     "no": "選挙第3号",
+     "title": "多気町議会議長の選挙について",
+     "date": "令和8年8月5日",
+     "result_orig": "決定",
+     "check": null
+    },
+    {
+     "no": "選挙第4号",
+     "title": "多気町議会副議長の選挙について",
+     "date": "令和8年8月5日",
+     "result_orig": "決定",
+     "check": null
+    },
+    {
+     "no": "選挙第5号",
+     "title": "多気町松阪市学校組合議会議員の選挙について",
+     "date": "令和8年8月5日",
+     "result_orig": "決定",
+     "check": null
+    },
+    {
+     "no": "選挙第6号",
+     "title": "松阪地区広域衛生組合議会議員の選挙について",
+     "date": "令和8年8月5日",
+     "result_orig": "決定",
+     "check": null
+    },
+    {
+     "no": "選挙第7号",
+     "title": "松阪地区広域消防組合議会議員の選挙について",
+     "date": "令和8年8月5日",
+     "result_orig": "決定",
+     "check": null
+    },
+    {
+     "no": "選挙第8号",
+     "title": "香肌奥伊勢資源化広域連合議会議員の選挙について",
+     "date": "令和8年8月5日",
+     "result_orig": "決定",
+     "check": null
+    },
+    {
+     "no": "議案第51号",
+     "title": "多気町監査委員(議会選出)の選任について",
+     "date": "令和8年8月5日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第52号",
+     "title": "備品購入契約の締結について",
+     "date": "令和8年8月5日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第53号",
+     "title": "備品購入契約の締結について",
+     "date": "令和8年8月5日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第54号",
+     "title": "令和8年度多気町一般会計補正予算(第5号)",
+     "date": "令和8年8月5日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "発議第2号",
+     "title": "議会広報広聴特別委員会設置に関する決議",
+     "date": "令和8年8月5日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "発議第3号",
+     "title": "議会改革特別委員会設置に関する決議",
+     "date": "令和8年8月5日",
+     "result_orig": "可決",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和8年第3回臨時会",
+   "year": 2026,
+   "source": {
+    "file": "R8430kekka.pdf",
+    "format": "text-pdf-table",
+    "sha256": "50c94c8ea0783f7d42d8e8235f7ba776a3ca7d07f894cb189e1fb1cdde95bdc5",
+    "kind": "町公表「令和8年第3回多気町議会臨時会結果報告」（議案番号・件名・議決年月日・結果）",
+    "fetched_at": "2026-12-04",
+    "page_url": "https://www.town.taki.mie.jp/life/soshiki/gikai_jimukyoku/rinjikai/5261.html",
+    "url": "https://www.town.taki.mie.jp/material/files/group/14/R8430kekka.pdf"
+   },
+   "members": [],
+   "notes": [],
+   "items": [
+    {
+     "no": "議案第40号",
+     "title": "専決処分の承認について「多気町税条例の一部を改正する条例」",
+     "date": "令和8年4月24日",
+     "result_orig": "承認",
+     "check": null
+    },
+    {
+     "no": "議案第41号",
+     "title": "令和8年度多気町一般会計補正予算(第2号)",
+     "date": "令和8年4月30日",
+     "result_orig": "修正可決",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和8年第2回臨時会",
+   "year": 2026,
+   "source": {
+    "file": "R8218kekka.pdf",
+    "format": "text-pdf-table",
+    "sha256": "d7254b98cb1930161781b4b2d0ec73b03be9ca9b8daf3b13cfb3998478dc3d0d",
+    "kind": "町公表「令和8年第2回多気町議会臨時会結果報告」（議案番号・件名・議決年月日・結果）",
+    "fetched_at": "2026-12-04",
+    "page_url": "https://www.town.taki.mie.jp/life/soshiki/gikai_jimukyoku/rinjikai/5261.html",
+    "url": "https://www.town.taki.mie.jp/material/files/group/14/R8218kekka.pdf"
+   },
+   "members": [],
+   "notes": [],
+   "items": [
+    {
+     "no": "議案第2号",
+     "title": "専決処分の承認について「令和7年度多気町一般会計補正予算(専決第1号)」",
+     "date": "令和8年2月18日",
+     "result_orig": "承認",
+     "check": null
+    },
+    {
+     "no": "議案第3号",
+     "title": "多気町副町長の選任について",
+     "date": "令和8年2月18日",
+     "result_orig": "同意",
+     "check": null
+    },
+    {
+     "no": "議案第4号",
+     "title": "多気町監査委員(識見を有する者)の選任について",
+     "date": "令和8年2月18日",
+     "result_orig": "同意",
+     "check": null
+    },
+    {
+     "no": "選挙第1号",
+     "title": "三重県後期高齢者医療広域連合議会議員の選挙について",
+     "date": "令和8年2月18日",
+     "result_orig": "決定",
+     "check": null
+    },
+    {
+     "no": "選挙第2号",
+     "title": "多気町選挙管理委員会委員及び補充員の選挙について",
+     "date": "令和8年2月18日",
+     "result_orig": "決定",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和8年第1回臨時会",
+   "year": 2026,
+   "source": {
+    "file": "R81116kekka.pdf",
+    "format": "text-pdf-table",
+    "sha256": "bbcab742782b040127c06d162c8ad412830e065232b8070ea79c398cde1f01ea",
+    "kind": "町公表「令和8年第1回多気町議会臨時会結果報告」（議案番号・件名・議決年月日・結果）",
+    "fetched_at": "2026-12-04",
+    "page_url": "https://www.town.taki.mie.jp/life/soshiki/gikai_jimukyoku/rinjikai/5261.html",
+    "url": "https://www.town.taki.mie.jp/material/files/group/14/R81116kekka.pdf"
+   },
+   "members": [],
+   "notes": [],
+   "items": [
+    {
+     "no": "議案第1号",
+     "title": "令和7年度多気町一般会計補正予算(第8号)",
+     "date": "令和8年1月16日",
+     "result_orig": "可決",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和7年第4回定例会",
+   "year": 2025,
+   "source": {
+    "file": "R712HP.pdf",
+    "format": "text-pdf-table",
+    "sha256": "e315a4b632933b61d6d9cadc5db8e51eb4baf0d422cc11e79786229a0cc20e42",
+    "kind": "町公表「令和7年第4回多気町議会定例会結果報告」（議案番号・件名・議決年月日・結果）",
+    "fetched_at": "2026-12-04",
+    "page_url": "https://www.town.taki.mie.jp/life/soshiki/gikai_jimukyoku/teireikai/4684.html",
+    "url": "https://www.town.taki.mie.jp/material/files/group/14/R712HP.pdf"
+   },
+   "members": [],
+   "notes": [],
+   "items": [
+    {
+     "no": "議案第78号",
+     "title": "多気町教育委員会委員の任命について",
+     "date": "令和7年12月9日",
+     "result_orig": "同意",
+     "check": null
+    },
+    {
+     "no": "議案第79号",
+     "title": "多気町職員の給与に関する条例の一部を改正する条例の制定について",
+     "date": "令和7年12月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第80号",
+     "title": "町長、副町長及び教育長の給料及び旅費等に関する条例の一部を改正する条例の制定について",
+     "date": "令和7年12月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第81号",
+     "title": "多気町会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例の制定について",
+     "date": "令和7年12月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第82号",
+     "title": "多気町一般職の任期付職員の採用等に関する条例の一部を改正する条例の制定について",
+     "date": "令和7年12月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第83号",
+     "title": "多気町民を特殊詐欺等から守る条例の制定について",
+     "date": "令和7年12月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第84号",
+     "title": "多気町税条例等の一部を改正する条例の制定について",
+     "date": "令和7年12月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第85号",
+     "title": "多気町乳児等通園支援事業の設備及び運営に関する基準を定める条例の制定について",
+     "date": "令和7年12月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第86号",
+     "title": "多気町特定乳児等通園支援事業者の運営に関する基準を定める条例の制定について",
+     "date": "令和7年12月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第87号",
+     "title": "多気町立集会所の設置及び管理に関する条例の一部を改正する条例の制定について",
+     "date": "令和7年12月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第88号",
+     "title": "令和7年度多気町一般会計補正予算(第7号)",
+     "date": "令和7年12月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第89号",
+     "title": "令和7年度多気町国民健康保険特別会計補正予算(第2号)",
+     "date": "令和7年12月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第90号",
+     "title": "令和7年度多気町後期高齢者医療保険特別会計補正予算(第2号)",
+     "date": "令和7年12月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第91号",
+     "title": "令和7年度多気町介護保険特別会計補正予算(第2号)",
+     "date": "令和7年12月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第92号",
+     "title": "令和7年度多気町水道事業会計補正予算(第1号)",
+     "date": "令和7年12月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第93号",
+     "title": "令和7年度多気町下水道事業会計補正予算(第1号)",
+     "date": "令和7年12月16日",
+     "result_orig": "可決",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和7年第3回定例会",
+   "year": 2025,
+   "source": {
+    "file": "R709HP.pdf",
+    "format": "text-pdf-table",
+    "sha256": "6988101aa1ee3bdad100f55eabb78b336bc67b25582ed43040ca50231342a2ac",
+    "kind": "町公表「令和7年第3回定例会結果報告」（議案番号・件名・議決年月日・結果）",
+    "fetched_at": "2026-12-04",
+    "page_url": "https://www.town.taki.mie.jp/life/soshiki/gikai_jimukyoku/teireikai/4684.html",
+    "url": "https://www.town.taki.mie.jp/material/files/group/14/R709HP.pdf"
+   },
+   "members": [],
+   "notes": [],
+   "items": [
+    {
+     "no": "議案第60号",
+     "title": "令和6年度多気町一般会計歳入歳出決算の認定について",
+     "date": "令和7年9月19日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第61号",
+     "title": "令和6年度多気町国民健康保険特別会計歳入歳出決算の認定について",
+     "date": "令和7年9月19日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第62号",
+     "title": "令和6年度多気町後期高齢者医療保険特別会計歳入歳出決算の認定について",
+     "date": "令和7年9月19日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第63号",
+     "title": "令和6年度多気町介護保険特別会計歳入歳出決算の認定について",
+     "date": "令和7年9月19日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第64号",
+     "title": "令和6年度多気町住宅新築資金等貸付特別会計歳入歳出決算の認定について",
+     "date": "令和7年9月19日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第65号",
+     "title": "令和6年度多気町水道事業会計剰余金の処分及び決算の認定について",
+     "date": "令和7年9月19日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第66号",
+     "title": "令和6年度多気町工業用水道事業会計剰余金の処分及び決算の認定について",
+     "date": "令和7年9月19日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第67号",
+     "title": "令和6年度多気町下水道事業会計剰余金の処分及び決算の認定について",
+     "date": "令和7年9月19日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第68号",
+     "title": "多気町職員の育児休業等に関する条例の一部を改正する条例の制定について",
+     "date": "令和7年9月19日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第69号",
+     "title": "多気町職員の勤務時間、休暇等に関する条例の一部を改正する条例の制定について",
+     "date": "令和7年9月19日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第70号",
+     "title": "多気町の議会の議員及び長の選挙における選挙運動の公営に関する条例の一部を改正する条例の制定について",
+     "date": "令和7年9月19日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第71号",
+     "title": "多気町水道事業給水条例の一部を改正する条例の制定について",
+     "date": "令和7年9月19日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第72号",
+     "title": "多気町公共下水道条例の一部を改正する条例の制定について",
+     "date": "令和7年9月19日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第73号",
+     "title": "令和7年度多気町一般会計補正予算(第5号)",
+     "date": "令和7年9月19日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第74号",
+     "title": "令和7年度多気町国民健康保険特別会計補正予算(第1号)",
+     "date": "令和7年9月19日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第75号",
+     "title": "令和7年度多気町後期高齢者医療保険特別会計補正予算(第1号)",
+     "date": "令和7年9月19日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第76号",
+     "title": "令和7年度多気町介護保険特別会計補正予算(第1号)",
+     "date": "令和7年9月19日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "請願第2号",
+     "title": "子どもの貧困対策の推進と就学・修学支援に関わる制度の拡充を求める請願書",
+     "date": "令和7年9月19日",
+     "result_orig": "採択",
+     "check": null
+    },
+    {
+     "no": "請願第3号",
+     "title": "教職員の欠員を速やかに解消する施策の実行および教職員定数改善計画の策定・実施と教育予算拡充を求める請願書",
+     "date": "令和7年9月19日",
+     "result_orig": "採択",
+     "check": null
+    },
+    {
+     "no": "請願第4号",
+     "title": "防災対策の充実を求める請願書",
+     "date": "令和7年9月19日",
+     "result_orig": "採択",
+     "check": null
+    },
+    {
+     "no": "請願第5号",
+     "title": "義務教育費国庫負担制度の充実を求める請願書",
+     "date": "令和7年9月19日",
+     "result_orig": "採択",
+     "check": null
+    },
+    {
+     "no": "発議第2号",
+     "title": "子どもの貧困対策の推進と就学・修学支援に関わる制度の拡充を求める意見書",
+     "date": "令和7年9月19日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "発議第3号",
+     "title": "教職員の欠員を速やかに解消する施策の実行および教職員定数改善計画の策定・実施と教育予算拡充を求める意見書",
+     "date": "令和7年9月19日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "発議第4号",
+     "title": "防災対策の充実を求める意見書",
+     "date": "令和7年9月19日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "発議第5号",
+     "title": "義務教育費国庫負担制度の充実を求める意見書",
+     "date": "令和7年9月19日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "報告第8号",
+     "title": "令和6年度決算に基づく健全化判断比率の報告について",
+     "date": null,
+     "result_orig": null,
+     "check": "結果の欄が空"
+    },
+    {
+     "no": "報告第9号",
+     "title": "令和6年度決算に基づく資金不足比率の報告について",
+     "date": null,
+     "result_orig": null,
+     "check": "結果の欄が空"
+    }
+   ]
+  },
+  {
+   "label": "令和7年第2回定例会",
+   "year": 2025,
+   "source": {
+    "file": "R76HP.pdf",
+    "format": "text-pdf-table",
+    "sha256": "212479d02019f9e3584bcae0203d09fa899f5ef9c8e711e06355d4097c2ea40b",
+    "kind": "町公表「令和7年第2回定例会結果報告」（議案番号・件名・議決年月日・結果）",
+    "fetched_at": "2026-12-04",
+    "page_url": "https://www.town.taki.mie.jp/life/soshiki/gikai_jimukyoku/teireikai/4684.html",
+    "url": "https://www.town.taki.mie.jp/material/files/group/14/R76HP.pdf"
+   },
+   "members": [],
+   "notes": [],
+   "items": [
+    {
+     "no": "議案第50号",
+     "title": "多気町美化センター設置及び利用条例の一部を改正する条例の制定について",
+     "date": "令和7年6月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第51号",
+     "title": "松阪地区広域衛生組合規約の変更に関する協議について",
+     "date": "令和7年6月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第52号",
+     "title": "松阪地区広域消防組合規約の変更に関する協議について",
+     "date": "令和7年6月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第53号",
+     "title": "備品購入契約の締結について",
+     "date": "令和7年6月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第54号",
+     "title": "備品購入契約の締結について",
+     "date": "令和7年6月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第55号",
+     "title": "町道の認定について",
+     "date": "令和7年6月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第56号",
+     "title": "令和7年度多気町一般会計補正予算(第3号)",
+     "date": "令和7年6月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "報告第3号",
+     "title": "多気東部土地開発公社の経営状況の報告について",
+     "date": null,
+     "result_orig": null,
+     "check": "結果の欄が空"
+    },
+    {
+     "no": "報告第4号",
+     "title": "令和6年度多気町一般会計継続費繰越計算書",
+     "date": null,
+     "result_orig": null,
+     "check": "結果の欄が空"
+    },
+    {
+     "no": "報告第5号",
+     "title": "令和6年度多気町一般会計繰越明許費繰越計算書",
+     "date": null,
+     "result_orig": null,
+     "check": "結果の欄が空"
+    },
+    {
+     "no": "報告第6号",
+     "title": "令和6年度多気町水道事業会計予算繰越計算書",
+     "date": null,
+     "result_orig": null,
+     "check": "結果の欄が空"
+    },
+    {
+     "no": "報告第7号",
+     "title": "令和6年度多気町下水道事業会計予算繰越計算書",
+     "date": null,
+     "result_orig": null,
+     "check": "結果の欄が空"
+    },
+    {
+     "no": "報告第8号",
+     "title": "令和6年度私債権の放棄の報告について",
+     "date": null,
+     "result_orig": null,
+     "check": "結果の欄が空"
+    }
+   ]
+  },
+  {
+   "label": "令和7年第1回定例会",
+   "year": 2025,
+   "source": {
+    "file": "R7HP.pdf",
+    "format": "text-pdf-table",
+    "sha256": "120b1a3e6200ffd79197e48556d0ea69d1410613082bad3ea0f4f764b87c3996",
+    "kind": "町公表「令和7年第1回定例会結果報告」（議案番号・件名・議決年月日・結果）",
+    "fetched_at": "2026-12-04",
+    "page_url": "https://www.town.taki.mie.jp/life/soshiki/gikai_jimukyoku/teireikai/4684.html",
+    "url": "https://www.town.taki.mie.jp/material/files/group/14/R7HP.pdf"
+   },
+   "members": [],
+   "notes": [],
+   "items": [
+    {
+     "no": "議案第4号",
+     "title": "人権擁護委員の推薦について",
+     "date": "令和7年3月4日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第5号",
+     "title": "多気町行政手続における特定の個人を識別するための番号の利用等に関する法律に基づく個人番号の利用及び特定個人情報の提供に関する条例の一部を改正する条例の制定について",
+     "date": "令和7年3月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第6号",
+     "title": "多気町都市計画審議会設置条例の一部を改正する条例の制定について",
+     "date": "令和7年3月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第7号",
+     "title": "多気町都市計画マスタープラン等検討委員会設置条例の制定について",
+     "date": "令和7年3月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第8号",
+     "title": "多気町災害弔慰金の支給等に関する条例の一部を改正する条例の制定について",
+     "date": "令和7年3月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第9号",
+     "title": "委員会の委員等の報酬及び費用弁償に関する条例の一部を改正する条例の制定について",
+     "date": "令和7年3月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第10号",
+     "title": "多気町組織改編に伴う関係条例の整備に関する条例の制定について",
+     "date": "令和7年3月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第11号",
+     "title": "刑法等の一部を改正する法律の施行に伴う関係条例の整理に関する条例の制定について",
+     "date": "令和7年3月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第12号",
+     "title": "多気町職員の給与に関する条例等の一部を改正する条例の制定について",
+     "date": "令和7年3月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第13号",
+     "title": "多気町会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例の制定について",
+     "date": "令和7年3月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第14号",
+     "title": "多気町一般職の任期付職員の採用等に関する条例の一部を改正する条例の制定について",
+     "date": "令和7年3月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第15号",
+     "title": "多気町職員の勤務時間、休暇等に関する条例等の一部を改正する条例の制定について",
+     "date": "令和7年3月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第16号",
+     "title": "多気町職員の育児休業等に関する条例の一部を改正する条例の制定について",
+     "date": "令和7年3月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第17号",
+     "title": "多気町職員等の旅費に関する条例の一部を改正する条例の制定について",
+     "date": "令和7年3月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第18号",
+     "title": "多気町消防団員の定員、任免、給与、服務等に関する条例の一部を改正する条例の制定について",
+     "date": "令和7年3月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第19号",
+     "title": "多気町消防団員等公務災害補償条例の一部を改正する条例の制定について",
+     "date": "令和7年3月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第20号",
+     "title": "多気町非常勤消防団に係る退職報奨金の支給に関する条例の一部を改正する条例の制定について",
+     "date": "令和7年3月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第21号",
+     "title": "多気町福祉医療費の助成に関する条例の一部を改正する条例の制定について",
+     "date": "令和7年3月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第22号",
+     "title": "多気町国民健康保険条例の一部を改正する条例の制定について",
+     "date": "令和7年3月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第23号",
+     "title": "語学指導等を行う外国青年の報酬及び費用弁償に関する条例の一部を改正する条例の制定について",
+     "date": "令和7年3月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第24号",
+     "title": "多気町立公民館の設置及び管理に関する条例の一部を改正する条例の制定について",
+     "date": "令和7年3月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第25号",
+     "title": "辺地に係る公共的施設の総合整備計画の変更について",
+     "date": "令和7年3月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第26号",
+     "title": "多気町公の施設に係る指定管理者の指定について",
+     "date": "令和7年3月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第27号",
+     "title": "町道の変更について",
+     "date": "令和7年3月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第28号",
+     "title": "町道の廃止について",
+     "date": "令和7年3月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第29号",
+     "title": "令和6年度多気町一般会計補正予算(第11号)",
+     "date": "令和7年3月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第30号",
+     "title": "令和6年度多気町国民健康保険特別会計補正予算(第4号)",
+     "date": "令和7年3月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第31号",
+     "title": "令和6年度多気町後期高齢者医療保険特別会計補正予算(第3号)",
+     "date": "令和7年3月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第32号",
+     "title": "令和6年度多気町介護保険特別会計補正予算(第4号)",
+     "date": "令和7年3月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第33号",
+     "title": "令和6年度多気町住宅新築資金等貸付特別会計補正予算(第1号)",
+     "date": "令和7年3月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第34号",
+     "title": "令和7年度多気町一般会計予算",
+     "date": "令和7年3月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第35号",
+     "title": "令和7年度多気町国民健康保険特別会計予算",
+     "date": "令和7年3月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第36号",
+     "title": "令和7年度多気町後期高齢者医療保険特別会計予算",
+     "date": "令和7年3月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第37号",
+     "title": "令和7年度多気町介護保険特別会計予算",
+     "date": "令和7年3月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第38号",
+     "title": "令和7年度多気町住宅新築資金等貸付特別会計予算",
+     "date": "令和7年3月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第39号",
+     "title": "令和7年度多気町水道事業会計予算",
+     "date": "令和7年3月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第40号",
+     "title": "令和7年度多気町工業用水道事業会計予算",
+     "date": "令和7年3月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第41号",
+     "title": "令和7年度多気町下水道事業会計予算",
+     "date": "令和7年3月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "請願第1号",
+     "title": "「再審法改正を求める意見書」提出に関する請願",
+     "date": "令和7年3月17日",
+     "result_orig": "採択",
+     "check": null
+    },
+    {
+     "no": "議案第42号",
+     "title": "土地の取得について(追認)",
+     "date": "令和7年3月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "発議第1号",
+     "title": "多気町議会委員会条例の一部を改正する条例の制定について",
+     "date": "令和7年3月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "発議第2号",
+     "title": "刑事訴訟法の再審規定の改正を求める意見書",
+     "date": "令和7年3月17日",
+     "result_orig": "可決",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和7年第6回臨時会",
+   "year": 2025,
+   "source": {
+    "file": "R71027kekka.pdf",
+    "format": "text-pdf-table",
+    "sha256": "e309a254c54e03b52758408227f98b2938a1cae63ad581d2a5b1dbd8a73c3690",
+    "kind": "町公表「令和7年第6回多気町議会臨時会結果報告」（議案番号・件名・議決年月日・結果）",
+    "fetched_at": "2026-12-04",
+    "page_url": "https://www.town.taki.mie.jp/life/soshiki/gikai_jimukyoku/rinjikai/4672.html",
+    "url": "https://www.town.taki.mie.jp/material/files/group/14/R71027kekka.pdf"
+   },
+   "members": [],
+   "notes": [],
+   "items": [
+    {
+     "no": "議案第77号",
+     "title": "令和7年度多気町一般会計補正予算(第6号)",
+     "date": "令和7年10月27日",
+     "result_orig": "可決",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和7年第5回臨時会",
+   "year": 2025,
+   "source": {
+    "file": "R7813kekka.pdf",
+    "format": "text-pdf-table",
+    "sha256": "1e01980730e7f378de29f0c51d39f574bf290b5459163e3af4a3b2e805829625",
+    "kind": "町公表「令和7年第5回多気町議会臨時会結果報告」（議案番号・件名・議決年月日・結果）",
+    "fetched_at": "2026-12-04",
+    "page_url": "https://www.town.taki.mie.jp/life/soshiki/gikai_jimukyoku/rinjikai/4672.html",
+    "url": "https://www.town.taki.mie.jp/material/files/group/14/R7813kekka.pdf"
+   },
+   "members": [],
+   "notes": [],
+   "items": [
+    {
+     "no": "議案第59号",
+     "title": "備品購入契約の締結について",
+     "date": "令和7年8月13日",
+     "result_orig": "可決",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和7年第4回臨時会",
+   "year": 2025,
+   "source": {
+    "file": "R7724rinnzikekka.pdf",
+    "format": "text-pdf-table",
+    "sha256": "dee016d67717a46e1c9a3c53ec147b944fc26c50a908a82a27f6f78aacee20d3",
+    "kind": "町公表「令和7年第4回臨時会結果報告」（議案番号・件名・議決年月日・結果）",
+    "fetched_at": "2026-12-04",
+    "page_url": "https://www.town.taki.mie.jp/life/soshiki/gikai_jimukyoku/rinjikai/4672.html",
+    "url": "https://www.town.taki.mie.jp/material/files/group/14/R7724rinnzikekka.pdf"
+   },
+   "members": [],
+   "notes": [],
+   "items": [
+    {
+     "no": "議案第57号",
+     "title": "工事請負契約の締結について",
+     "date": "令和7年7月24日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第58号",
+     "title": "令和7年度多気町一般会計補正予算(第4号)",
+     "date": "令和7年7月24日",
+     "result_orig": "可決",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和7年第3回臨時会",
+   "year": 2025,
+   "source": {
+    "file": "r7519kekka.pdf",
+    "format": "text-pdf-table",
+    "sha256": "4fc08c986852ed2b6de2a3db6733da2b6d5f06247c61ef2ba1d4a07981466760",
+    "kind": "町公表「令和7年第3回多気町議会臨時会結果報告」（議案番号・件名・議決年月日・結果）",
+    "fetched_at": "2026-12-04",
+    "page_url": "https://www.town.taki.mie.jp/life/soshiki/gikai_jimukyoku/rinjikai/4672.html",
+    "url": "https://www.town.taki.mie.jp/material/files/group/14/r7519kekka.pdf"
+   },
+   "members": [],
+   "notes": [],
+   "items": [
+    {
+     "no": "議案第47号",
+     "title": "専決処分の承認について「多気町税条例の一部を改正する条例」",
+     "date": "令和7年5月19日",
+     "result_orig": "承認",
+     "check": null
+    },
+    {
+     "no": "議案第48号",
+     "title": "工事変更請負契約の締結について",
+     "date": "令和7年5月19日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第49号",
+     "title": "令和7年度多気町一般会計補正予算(第2号)",
+     "date": "令和7年5月19日",
+     "result_orig": "可決",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和7年第2回臨時会",
+   "year": 2025,
+   "source": {
+    "file": "R7331HP.pdf",
+    "format": "text-pdf-table",
+    "sha256": "24a73182e0459960d27fc1346f54da34065e42d666f3cdebc221a30c471da9ac",
+    "kind": "町公表「令和7年第2回多気町議会臨時会結果報告」（議案番号・件名・議決年月日・結果）",
+    "fetched_at": "2026-12-04",
+    "page_url": "https://www.town.taki.mie.jp/life/soshiki/gikai_jimukyoku/rinjikai/4672.html",
+    "url": "https://www.town.taki.mie.jp/material/files/group/14/R7331HP.pdf"
+   },
+   "members": [],
+   "notes": [],
+   "items": [
+    {
+     "no": "議案第43号",
+     "title": "多気町地域公共交通会議設置条例の一部を改正する条例の制定について",
+     "date": "令和7年3月31日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第44号",
+     "title": "工事変更請負契約の締結について",
+     "date": "令和7年3月31日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第45号",
+     "title": "令和6年度多気町一般会計補正予算(第12号)",
+     "date": "令和7年3月31日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第46号",
+     "title": "令和7年度多気町一般会計補正予算(第1号)",
+     "date": "令和7年3月31日",
+     "result_orig": "可決",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和7年第1回臨時会",
+   "year": 2025,
+   "source": {
+    "file": "R7124kekka.pdf",
+    "format": "text-pdf-table",
+    "sha256": "9825cc6a2c73b9c87eb1d27b0ace8228aaf01dc88daca2ff99298c8aa94c3dba",
+    "kind": "町公表「令和7年第1回多気町議会臨時会結果報告」（議案番号・件名・議決年月日・結果）",
+    "fetched_at": "2026-12-04",
+    "page_url": "https://www.town.taki.mie.jp/life/soshiki/gikai_jimukyoku/rinjikai/4672.html",
+    "url": "https://www.town.taki.mie.jp/material/files/group/14/R7124kekka.pdf"
+   },
+   "members": [],
+   "notes": [],
+   "items": [
+    {
+     "no": "議案第1号",
+     "title": "多気町公の施設に係る指定管理者の指定について",
+     "date": "令和7年1月24日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第2号",
+     "title": "工事請負契約の締結について",
+     "date": "令和7年1月24日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第3号",
+     "title": "令和6年度多気町一般会計補正予算(第10号)",
+     "date": "令和7年1月24日",
+     "result_orig": "可決",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和6年第4回定例会",
+   "year": 2024,
+   "source": {
+    "file": "R612HP.pdf",
+    "format": "text-pdf-table",
+    "sha256": "d2c5e13ca410ebd059c4162ee23f2a57eab353b023ee76fd9000bef3cbd81d9c",
+    "kind": "町公表「令和6年第4回定例会報告」（議案番号・件名・議決年月日・結果）",
+    "fetched_at": "2026-12-04",
+    "page_url": "https://www.town.taki.mie.jp/life/soshiki/gikai_jimukyoku/teireikai/3646.html",
+    "url": "https://www.town.taki.mie.jp/material/files/group/14/R612HP.pdf"
+   },
+   "members": [],
+   "notes": [],
+   "items": [
+    {
+     "no": "議案第98号",
+     "title": "多気町教育委員会委員の任命について",
+     "date": "令和6年12月10日",
+     "result_orig": "同意",
+     "check": null
+    },
+    {
+     "no": "議案第99号",
+     "title": "多気町布設工事監督者の配置基準及び資格基準並びに水道技術管理者の資格基準に関する条例の一部を改正する条例の制定について",
+     "date": "令和6年12月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第100号",
+     "title": "字の区域変更について",
+     "date": "令和6年12月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第101号",
+     "title": "権利の放棄について",
+     "date": "令和6年12月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第102号",
+     "title": "令和6年度多気町一般会計補正予算(第8号)",
+     "date": "令和6年12月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第103号",
+     "title": "令和6年度多気町介護保険特別会計補正予算(第2号)",
+     "date": "令和6年12月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第104号",
+     "title": "多気町職員の給与に関する条例の一部を改正する条例の制定について",
+     "date": "令和6年12月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第105号",
+     "title": "町長、副町長及び教育長の給料及び旅費等に関する条例の一部を改正する条例の制定について",
+     "date": "令和6年12月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第106号",
+     "title": "令和6年度一般会計補正予算(第9号)",
+     "date": "令和6年12月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第107号",
+     "title": "令和6年度国民健康保険特別会計補正予算(第3号)",
+     "date": "令和6年12月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第108号",
+     "title": "令和6年度後期高齢者医療保険特別会計補正予算(第2号)",
+     "date": "令和6年12月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第109号",
+     "title": "令和6年度介護保険特別会計補正予算(第3号)",
+     "date": "令和6年12月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第110号",
+     "title": "令和6年度水道事業会計補正予算(第1号)",
+     "date": "令和6年12月16日",
+     "result_orig": "可決",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和6年第3回定例会",
+   "year": 2024,
+   "source": {
+    "file": "R609kekkahoukoku.pdf",
+    "format": "text-pdf-table",
+    "sha256": "9ef657a02e3d80912997df503fa4b31695ee7901b177f32def857e9d51304808",
+    "kind": "町公表「令和6年第3回定例会報告」（議案番号・件名・議決年月日・結果）",
+    "fetched_at": "2026-12-04",
+    "page_url": "https://www.town.taki.mie.jp/life/soshiki/gikai_jimukyoku/teireikai/3646.html",
+    "url": "https://www.town.taki.mie.jp/material/files/group/14/R609kekkahoukoku.pdf"
+   },
+   "members": [],
+   "notes": [],
+   "items": [
+    {
+     "no": "議案第65号",
+     "title": "多気町農業委員会委員の任命について",
+     "date": "令和6年9月9日",
+     "result_orig": "同意",
+     "check": null
+    },
+    {
+     "no": "議案第66号",
+     "title": "多気町農業委員会委員の任命について",
+     "date": "令和6年9月9日",
+     "result_orig": "同意",
+     "check": null
+    },
+    {
+     "no": "議案第67号",
+     "title": "多気町農業委員会委員の任命について",
+     "date": "令和6年9月9日",
+     "result_orig": "同意",
+     "check": null
+    },
+    {
+     "no": "議案第68号",
+     "title": "多気町農業委員会委員の任命について",
+     "date": "令和6年9月9日",
+     "result_orig": "同意",
+     "check": null
+    },
+    {
+     "no": "議案第69号",
+     "title": "多気町農業委員会委員の任命について",
+     "date": "令和6年9月9日",
+     "result_orig": "同意",
+     "check": null
+    },
+    {
+     "no": "議案第70号",
+     "title": "多気町農業委員会委員の任命について",
+     "date": "令和6年9月9日",
+     "result_orig": "同意",
+     "check": null
+    },
+    {
+     "no": "議案第71号",
+     "title": "多気町農業委員会委員の任命について",
+     "date": "令和6年9月9日",
+     "result_orig": "同意",
+     "check": null
+    },
+    {
+     "no": "議案第72号",
+     "title": "多気町農業委員会委員の任命について",
+     "date": "令和6年9月9日",
+     "result_orig": "同意",
+     "check": null
+    },
+    {
+     "no": "議案第73号",
+     "title": "多気町農業委員会委員の任命について",
+     "date": "令和6年9月9日",
+     "result_orig": "同意",
+     "check": null
+    },
+    {
+     "no": "議案第74号",
+     "title": "多気町農業委員会委員の任命について",
+     "date": "令和6年9月9日",
+     "result_orig": "同意",
+     "check": null
+    },
+    {
+     "no": "議案第75号",
+     "title": "多気町農業委員会委員の任命について",
+     "date": "令和6年9月9日",
+     "result_orig": "同意",
+     "check": null
+    },
+    {
+     "no": "議案第76号",
+     "title": "多気町農業委員会委員の任命について",
+     "date": "令和6年9月9日",
+     "result_orig": "同意",
+     "check": null
+    },
+    {
+     "no": "議案第77号",
+     "title": "多気町農業委員会委員の任命について",
+     "date": "令和6年9月9日",
+     "result_orig": "同意",
+     "check": null
+    },
+    {
+     "no": "議案第78号",
+     "title": "多気町農業委員会委員の任命について",
+     "date": "令和6年9月9日",
+     "result_orig": "同意",
+     "check": null
+    },
+    {
+     "no": "議案第79号",
+     "title": "多気町農業委員会委員の任命について",
+     "date": "令和6年9月9日",
+     "result_orig": "同意",
+     "check": null
+    },
+    {
+     "no": "議案第80号",
+     "title": "令和5年度多気町一般会計歳入歳出決算の認定について",
+     "date": "令和6年9月20日",
+     "result_orig": "認定",
+     "check": null
+    },
+    {
+     "no": "議案第81号",
+     "title": "令和5年度多気町国民健康保険特別会計歳入歳出決算の認定について",
+     "date": "令和6年9月20日",
+     "result_orig": "認定",
+     "check": null
+    },
+    {
+     "no": "議案第82号",
+     "title": "令和5年度多気町後期高齢者医療保険特別会計歳入歳出決算の認定について",
+     "date": "令和6年9月20日",
+     "result_orig": "認定",
+     "check": null
+    },
+    {
+     "no": "議案第83号",
+     "title": "令和5年度多気町介護保険特別会計歳入歳出決算の認定について",
+     "date": "令和6年9月20日",
+     "result_orig": "認定",
+     "check": null
+    },
+    {
+     "no": "議案第84号",
+     "title": "令和5年度多気町住宅新築資金等貸付特別会計歳入歳出決算の認定について",
+     "date": "令和6年9月20日",
+     "result_orig": "認定",
+     "check": null
+    },
+    {
+     "no": "議案第85号",
+     "title": "令和5年度多気町水道事業会計剰余金の処分及び決算の認定について",
+     "date": "令和6年9月20日",
+     "result_orig": "認定",
+     "check": null
+    },
+    {
+     "no": "議案第86号",
+     "title": "令和5年度多気町工業用水道事業会計剰余金の処分及び決算の認定について",
+     "date": "令和6年9月20日",
+     "result_orig": "認定",
+     "check": null
+    },
+    {
+     "no": "議案第87号",
+     "title": "令和5年度多気町下水道事業会計剰余金の処分及び決算の認定について",
+     "date": "令和6年9月20日",
+     "result_orig": "認定",
+     "check": null
+    },
+    {
+     "no": "議案第88号",
+     "title": "多気町行政手続における特定の個人を識別するための番号の利用等に関する法律に基づく個人番号の利用及び特定個人情報の提供に関する条例の一部を改正する条例の制定について",
+     "date": "令和6年9月20日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第89号",
+     "title": "多気町国民健康保険条例の一部を改正する条例の制定について",
+     "date": "令和6年9月20日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第90号",
+     "title": "三重県後期高齢者医療広域連合規約の一部変更に関する協議について",
+     "date": "令和6年9月20日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第91号",
+     "title": "令和6年度多気町一般会計補正予算(第5号)",
+     "date": "令和6年9月20日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第92号",
+     "title": "令和6年度多気町国民健康保険特別会計補正予算(第2号)",
+     "date": "令和6年9月20日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第93号",
+     "title": "令和6年度多気町後期高齢者医療保険特別会計補正予算(第1号)",
+     "date": "令和6年9月20日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第94号",
+     "title": "令和6年度多気町介護保険特別会計補正予算(第1号)",
+     "date": "令和6年9月20日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "請願第1号",
+     "title": "子どもの貧困対策の推進と就学・修学支援に関わる制度の拡充を求める請願書",
+     "date": "令和6年9月20日",
+     "result_orig": "採択",
+     "check": null
+    },
+    {
+     "no": "請願第2号",
+     "title": "教職員の欠員を速やかに解消する施策の実行および教職員定数改善計画の策定・実施と教育予算拡充を求める請願書",
+     "date": "令和6年9月20日",
+     "result_orig": "採択",
+     "check": null
+    },
+    {
+     "no": "請願第3号",
+     "title": "防災対策の充実を求める請願書",
+     "date": "令和6年9月20日",
+     "result_orig": "採択",
+     "check": null
+    },
+    {
+     "no": "請願第4号",
+     "title": "義務教育費国庫負担制度の充実を求める請願書",
+     "date": "令和6年9月20日",
+     "result_orig": "採択",
+     "check": null
+    },
+    {
+     "no": "請願第5号",
+     "title": "現行の健康保険証の存続を求める意見書の提出を求める請願書",
+     "date": "令和6年9月20日",
+     "result_orig": "不採択",
+     "check": null
+    },
+    {
+     "no": "議案第95号",
+     "title": "令和6年度多気町一般会計補正予算(第6号)",
+     "date": "令和6年9月20日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "発議第5号",
+     "title": "子どもの貧困対策の推進と就学・修学支援に関わる制度の拡充を求める意見書",
+     "date": "令和6年9月20日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "発議第6号",
+     "title": "教職員の欠員を速やかに解消する施策の実行および教職員定数改善計画の策定・実施と教育予算拡充を求める意見書",
+     "date": "令和6年9月20日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "発議第7号",
+     "title": "防災対策の充実を求める意見書",
+     "date": "令和6年9月20日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "発議第8号",
+     "title": "義務教育費国庫負担制度の充実を求める意見書",
+     "date": "令和6年9月20日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "報告第8号",
+     "title": "令和5年度決算に基づく健全化判断比率の報告について",
+     "date": null,
+     "result_orig": null,
+     "check": "結果の欄が空"
+    },
+    {
+     "no": "報告第9号",
+     "title": "令和5年度決算に基づく資金不足比率の報告について",
+     "date": null,
+     "result_orig": null,
+     "check": "結果の欄が空"
+    }
+   ]
+  },
+  {
+   "label": "令和6年第2回定例会",
+   "year": 2024,
+   "source": {
+    "file": "R606HP.pdf",
+    "format": "text-pdf-table",
+    "sha256": "cd5f74ba2a59d270103d57e2d5041870d40eec9664bc84123eb2cb882960c7b5",
+    "kind": "町公表「令和6年第2回定例会報告」（議案番号・件名・議決年月日・結果）",
+    "fetched_at": "2026-12-04",
+    "page_url": "https://www.town.taki.mie.jp/life/soshiki/gikai_jimukyoku/teireikai/3646.html",
+    "url": "https://www.town.taki.mie.jp/material/files/group/14/R606HP.pdf"
+   },
+   "members": [],
+   "notes": [],
+   "items": [
+    {
+     "no": "発議第4号",
+     "title": "多気町議会委員会条例の一部を改正する条例の制定について",
+     "date": "令和6年6月10日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第55号",
+     "title": "多気町勢和台マウンテンバイクコースの設置及び管理に関する条例の一部を改正する条例の制定について",
+     "date": "令和6年6月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第56号",
+     "title": "多気町職員の給与に関する条例の一部を改正する条例の制定について",
+     "date": "令和6年6月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第57号",
+     "title": "多気町会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例の制定について",
+     "date": "令和6年6月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第58号",
+     "title": "令和6年度多気町一般会計補正予算(第3号)",
+     "date": "令和6年6月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第59号",
+     "title": "令和6年度多気町国民健康保険特別会計補正予算(第1号)",
+     "date": "令和6年6月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第60号",
+     "title": "工事請負契約の締結について「防災行政無線整備工事」",
+     "date": "令和6年6月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第61号",
+     "title": "備品購入契約の締結について「消防団小型動力ポンプ付軽積載車」",
+     "date": "令和6年6月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第62号",
+     "title": "工事請負契約の締結について「統合こども園敷地造成工事」",
+     "date": "令和6年6月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "報告第2号",
+     "title": "令和5年度多気東部土地開発公社決算書の報告について",
+     "date": null,
+     "result_orig": null,
+     "check": "結果の欄が空"
+    },
+    {
+     "no": "報告第3号",
+     "title": "令和5年度多気町一般会計継続費繰越計算書",
+     "date": null,
+     "result_orig": null,
+     "check": "結果の欄が空"
+    },
+    {
+     "no": "報告第4号",
+     "title": "令和5年度多気町一般会計繰越明許費繰越計算書",
+     "date": null,
+     "result_orig": null,
+     "check": "結果の欄が空"
+    },
+    {
+     "no": "報告第5号",
+     "title": "令和5年度多気町水道事業会計予算繰越計算書",
+     "date": null,
+     "result_orig": null,
+     "check": "結果の欄が空"
+    },
+    {
+     "no": "報告第6号",
+     "title": "令和5年度多気町下水道事業会計予算繰越計算書",
+     "date": null,
+     "result_orig": null,
+     "check": "結果の欄が空"
+    },
+    {
+     "no": "報告第7号",
+     "title": "令和5年度私債権の放棄の報告について",
+     "date": null,
+     "result_orig": null,
+     "check": "結果の欄が空"
+    }
+   ]
+  },
+  {
+   "label": "令和6年第1回定例会",
+   "year": 2024,
+   "source": {
+    "file": "teireikai202403.pdf",
+    "format": "text-pdf-table",
+    "sha256": "f3c747dd55f98e05f23c5c83629bf7c6ec05449894e4b49ec64141cb776204ad",
+    "kind": "町公表「令和6年第1回定例会報告」（議案番号・件名・議決年月日・結果）",
+    "fetched_at": "2026-12-04",
+    "page_url": "https://www.town.taki.mie.jp/life/soshiki/gikai_jimukyoku/teireikai/3646.html",
+    "url": "https://www.town.taki.mie.jp/material/files/group/14/teireikai202403.pdf"
+   },
+   "members": [],
+   "notes": [],
+   "items": [
+    {
+     "no": "発議第1号",
+     "title": "専決処分事項の追加指定について",
+     "date": "令和6年3月4日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第2号",
+     "title": "人権擁護委員の推薦について",
+     "date": "令和6年3月4日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第3号",
+     "title": "人権擁護委員の推薦について",
+     "date": "令和6年3月4日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第4号",
+     "title": "人権擁護委員の推薦について",
+     "date": "令和6年3月4日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第5号",
+     "title": "人権擁護委員の推薦について",
+     "date": "令和6年3月4日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第6号",
+     "title": "多気町会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例の制定について",
+     "date": "令和6年3月15日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第7号",
+     "title": "多気町職員の育児休業等に関する条例の一部を改正する条例の制定について",
+     "date": "令和6年3月15日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第8号",
+     "title": "多気町監査委員条例の一部を改正する条例の制定について",
+     "date": "令和6年3月15日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第9号",
+     "title": "多気町消防団員等公務災害補償条例の一部を改正する条例の制定について",
+     "date": "令和6年3月15日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第10号",
+     "title": "多気町行政手続における特定の個人を識別するための番号の利用等に関する法律に基づく個人番号の利用及び特定個人情報の提供に関する条例の一部を改正する条例の制定について",
+     "date": "令和6年3月15日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第11号",
+     "title": "多気町国民健康保険条例の一部を改正する条例の制定について",
+     "date": "令和6年3月15日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第12号",
+     "title": "多気町地域福祉計画策定委員会設置条例の制定について",
+     "date": "令和6年3月15日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第13号",
+     "title": "多気町介護保険条例の一部を改正する条例の制定について",
+     "date": "令和6年3月15日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第14号",
+     "title": "多気町介護保険法に基づく指定介護予防支援等の事業の人員及び運営並びに指定介護予防支援等に係る介護予防のための効果的な支援の方法に係る基準に関する条例の一部を改正する条例の制定について",
+     "date": "令和6年3月15日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第15号",
+     "title": "多気町介護保険法に基づく指定地域密着型サービスの事業の人員、設備及び運営に係る基準に関する条例の一部を改正する条例の制定について",
+     "date": "令和6年3月15日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第16号",
+     "title": "多気町指定居宅介護支援事業者の指定に関し必要な事項並びに指定居宅介護支援等の事業の人員及び運営に関する基準を定める条例の一部を改正する条例の制定について",
+     "date": "令和6年3月15日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第17号",
+     "title": "多気町介護保険法に基づく指定地域密着型介護予防サービスの事業の人員、設備及び運営並びに指定地域密着型介護予防サービスに係る介護予防のための効果的な支援の方法に係る基準に関する条例の一部を改正する条例の制定について",
+     "date": "令和6年3月15日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第18号",
+     "title": "多気町介護保険法に基づき地域包括支援センターの設置者が遵守すべき基準に関する条例の一部を改正する条例の制定について",
+     "date": "令和6年3月15日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第19号",
+     "title": "多気町立保育園条例の一部を改正する条例の制定について",
+     "date": "令和6年3月15日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第20号",
+     "title": "多気町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例の制定について",
+     "date": "令和6年3月15日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第21号",
+     "title": "多気地域小学校統合準備委員会設置条例の制定について",
+     "date": "令和6年3月15日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第22号",
+     "title": "多気町中学校部活動検討委員会設置条例の制定について",
+     "date": "令和6年3月15日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第23号",
+     "title": "委員会の委員等の報酬及び費用弁償に関する条例の一部を改正する条例の制定について",
+     "date": "令和6年3月15日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第24号",
+     "title": "多気町立公民館の設置及び管理に関する条例の一部を改正する条例の制定について",
+     "date": "令和6年3月15日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第25号",
+     "title": "多気町立集会所の設置及び管理に関する条例の一部を改正する条例の制定について",
+     "date": "令和6年3月15日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第26号",
+     "title": "多気町水道事業給水条例の一部を改正する条例の制定について",
+     "date": "令和6年3月15日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第27号",
+     "title": "多気町水道事業の設置等に関する条例の一部を改正する条例の制定について",
+     "date": "令和6年3月15日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第28号",
+     "title": "多気町布設工事監督者の配置基準及び資格基準並びに水道技術管理者の資格基準に関する条例の一部を改正する条例の制定について",
+     "date": "令和6年3月15日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第29号",
+     "title": "多気町工業用水道事業の設置等に関する条例の一部を改正する条例の制定について",
+     "date": "令和6年3月15日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第30号",
+     "title": "多気町下水道事業の設置等に関する条例の一部を改正する条例の制定について",
+     "date": "令和6年3月15日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第31号",
+     "title": "三重地方税管理回収機構規約の変更に関する協議について",
+     "date": "令和6年3月15日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第32号",
+     "title": "町道の認定について",
+     "date": "令和6年3月15日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第33号",
+     "title": "町道の廃止について",
+     "date": "令和6年3月15日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第34号",
+     "title": "多気町公の施設に係る指定管理者の指定について",
+     "date": "令和6年3月15日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第35号",
+     "title": "令和5年度多気町一般会計補正予算(第12号)",
+     "date": "令和6年3月15日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第36号",
+     "title": "令和5年度多気町国民健康保険特別会計補正予算(第4号)",
+     "date": "令和6年3月15日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第37号",
+     "title": "令和5年度多気町後期高齢者医療保険特別会計補正予算(第3号)",
+     "date": "令和6年3月15日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第38号",
+     "title": "令和5年度多気町介護保険特別会計補正予算(第4号)",
+     "date": "令和6年3月15日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第39号",
+     "title": "令和5年度多気町住宅新築資金等貸付特別会計補正予算(第1号)",
+     "date": "令和6年3月15日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第40号",
+     "title": "令和6年度多気町一般会計予算",
+     "date": "令和6年3月15日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第41号",
+     "title": "令和6年度多気町国民健康保険特別会計予算",
+     "date": "令和6年3月15日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第42号",
+     "title": "令和6年度多気町後期高齢者医療保険特別会計予算",
+     "date": "令和6年3月15日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第43号",
+     "title": "令和6年度多気町介護保険特別会計予算",
+     "date": "令和6年3月15日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第44号",
+     "title": "令和6年度多気町住宅新築資金等貸付特別会計予算",
+     "date": "令和6年3月15日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第45号",
+     "title": "令和6年度多気町水道事業会計予算",
+     "date": "令和6年3月15日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第46号",
+     "title": "令和6年度多気町工業用水道事業会計予算",
+     "date": "令和6年3月15日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第47号",
+     "title": "令和6年度多気町下水道事業会計予算",
+     "date": "令和6年3月15日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第48号",
+     "title": "多気町税条例の一部を改正する条例の制定について",
+     "date": "令和6年3月15日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第49号",
+     "title": "多気町公の施設に係る指定管理者の指定について",
+     "date": "令和6年3月15日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第50号",
+     "title": "令和5年度多気町一般会計補正予算(第13号)",
+     "date": "令和6年3月15日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "発議第2号",
+     "title": "学校給食への公的補助を強め、早急に学校給食費無償化の実現に取り組むことを求める意見書",
+     "date": "令和6年3月15日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "発議第3号",
+     "title": "防災・減災、国土強靭化対策の拡充を求める意見書",
+     "date": "令和6年3月15日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "報告第1号",
+     "title": "専決処分の報告について",
+     "date": null,
+     "result_orig": null,
+     "check": "結果の欄が空"
+    }
+   ]
+  },
+  {
+   "label": "令和6年第5回臨時会",
+   "year": 2024,
+   "source": {
+    "file": "kekka61105.pdf",
+    "format": "text-pdf-table",
+    "sha256": "5d9a2930b4af87c4d4cae165f52a6391fa32baf579139212452516270a21561d",
+    "kind": "町公表「令和6年第5回多気町議会臨時会結果」（議案番号・件名・議決年月日・結果）",
+    "fetched_at": "2026-12-04",
+    "page_url": "https://www.town.taki.mie.jp/life/soshiki/gikai_jimukyoku/rinjikai/3623.html",
+    "url": "https://www.town.taki.mie.jp/material/files/group/14/kekka61105.pdf"
+   },
+   "members": [],
+   "notes": [],
+   "items": [
+    {
+     "no": "議案第96号",
+     "title": "専決処分の承認について「令和6年度多気町一般会計補正予算(専決第1号)」",
+     "date": "令和6年11月5日",
+     "result_orig": "承認",
+     "check": null
+    },
+    {
+     "no": "議案第97号",
+     "title": "令和6年度多気町一般会計補正予算(第7号)",
+     "date": "令和6年11月5日",
+     "result_orig": "可決",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和6年第4回臨時会",
+   "year": 2024,
+   "source": {
+    "file": "kekkaR60801.pdf",
+    "format": "text-pdf-table",
+    "sha256": "2c7c7e0262040f6cfeb673a41a9530fbfa96a747a5a02baa13ff3e4c064165b3",
+    "kind": "町公表「令和6年第4回臨時会結果」（議案番号・件名・議決年月日・結果）",
+    "fetched_at": "2026-12-04",
+    "page_url": "https://www.town.taki.mie.jp/life/soshiki/gikai_jimukyoku/rinjikai/3623.html",
+    "url": "https://www.town.taki.mie.jp/material/files/group/14/kekkaR60801.pdf"
+   },
+   "members": [],
+   "notes": [],
+   "items": [
+    {
+     "no": "議案第63号",
+     "title": "令和6年度一般会計補正予算(第4号)",
+     "date": "令和6年8月1日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "選挙第5号",
+     "title": "多気町議会議長の選挙について",
+     "date": "令和6年8月1日",
+     "result_orig": "決定",
+     "check": null
+    },
+    {
+     "no": "選挙第6号",
+     "title": "多気町議会副議長の選挙について",
+     "date": "令和6年8月1日",
+     "result_orig": "〃",
+     "check": null
+    },
+    {
+     "no": "議案第64号",
+     "title": "多気町監査委員の選任について(議会選出)",
+     "date": "令和6年8月1日",
+     "result_orig": "同意",
+     "check": null
+    },
+    {
+     "no": "選挙第1号",
+     "title": "多気町松阪市学校組合議会議員の選挙について",
+     "date": "令和6年8月1日",
+     "result_orig": "〃",
+     "check": null
+    },
+    {
+     "no": "選挙第2号",
+     "title": "松阪地区広域衛生組合議会議員の選挙について",
+     "date": "令和6年8月1日",
+     "result_orig": "〃",
+     "check": null
+    },
+    {
+     "no": "選挙第3号",
+     "title": "松阪地区広域消防組合議会議員の選挙について",
+     "date": "令和6年8月1日",
+     "result_orig": "〃",
+     "check": null
+    },
+    {
+     "no": "選挙第4号",
+     "title": "香肌奥伊勢資源化広域連合議会議員の選挙について",
+     "date": "令和6年8月1日",
+     "result_orig": "〃",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和6年第3回臨時会",
+   "year": 2024,
+   "source": {
+    "file": "rinnzikai060517.pdf",
+    "format": "text-pdf-table",
+    "sha256": "8aa5a2ea578aa0902ba5a2be8fd1f477885c71e8add7c54f7494b2312029bb3e",
+    "kind": "町公表「令和6年第3回臨時会結果」（議案番号・件名・議決年月日・結果）",
+    "fetched_at": "2026-12-04",
+    "page_url": "https://www.town.taki.mie.jp/life/soshiki/gikai_jimukyoku/rinjikai/3623.html",
+    "url": "https://www.town.taki.mie.jp/material/files/group/14/rinnzikai060517.pdf"
+   },
+   "members": [],
+   "notes": [],
+   "items": [
+    {
+     "no": "議案第53号",
+     "title": "専決処分の承認について「多気町税条例の一部を改正する条例」",
+     "date": "令和6年5月17日",
+     "result_orig": "承認",
+     "check": null
+    },
+    {
+     "no": "議案第54号",
+     "title": "令和6年度多気町一般会計補正予算(第2号)",
+     "date": "令和6年5月17日",
+     "result_orig": "可決",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和6年第2回臨時会",
+   "year": 2024,
+   "source": {
+    "file": "keltuka20240329.pdf",
+    "format": "text-pdf-table",
+    "sha256": "58edf9fc4231e13be1a3f6ae0fc599812d0c5dc2b10019bd83cd61fc40006097",
+    "kind": "町公表「令和6年第2回臨時会報告」（議案番号・件名・議決年月日・結果）",
+    "fetched_at": "2026-12-04",
+    "page_url": "https://www.town.taki.mie.jp/life/soshiki/gikai_jimukyoku/rinjikai/3623.html",
+    "url": "https://www.town.taki.mie.jp/material/files/group/14/keltuka20240329.pdf"
+   },
+   "members": [],
+   "notes": [],
+   "items": [
+    {
+     "no": "議案第51号",
+     "title": "多気町会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例の制定について",
+     "date": "令和6年3月29日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第52号",
+     "title": "令和6年度多気町一般会計補正予算(第1号)",
+     "date": "令和6年3月29日",
+     "result_orig": "可決",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和6年第1回臨時会",
+   "year": 2024,
+   "source": {
+    "file": "kettuka060215.pdf",
+    "format": "text-pdf-table",
+    "sha256": "8f91bc091269fcf330614b9cb119ce11f61f9cdb40c0f151dce6dcba941660f5",
+    "kind": "町公表「令和6年第1回臨時会報告」（議案番号・件名・議決年月日・結果）",
+    "fetched_at": "2026-12-04",
+    "page_url": "https://www.town.taki.mie.jp/life/soshiki/gikai_jimukyoku/rinjikai/3623.html",
+    "url": "https://www.town.taki.mie.jp/material/files/group/14/kettuka060215.pdf"
+   },
+   "members": [],
+   "notes": [],
+   "items": [
+    {
+     "no": "議案第1号",
+     "title": "令和5年度多気町一般会計補正予算(第11号)",
+     "date": "令和6年2月15日",
+     "result_orig": "可決",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和5年第8回臨時会",
+   "year": 2023,
+   "source": {
+    "file": "kekka20231228.pdf",
+    "format": "text-pdf-table",
+    "sha256": "4f547988a8c364dbaacb5996afb2210e49bedf54d5f67e64171920a9340e3774",
+    "kind": "町公表「令和5年度第8回臨時会報告」（議案番号・件名・議決年月日・結果）",
+    "fetched_at": "2026-12-04",
+    "page_url": "https://www.town.taki.mie.jp/life/soshiki/gikai_jimukyoku/rinjikai/1936.html",
+    "url": "https://www.town.taki.mie.jp/material/files/group/14/kekka20231228.pdf"
+   },
+   "members": [],
+   "notes": [],
+   "items": [
+    {
+     "no": "議案第103号",
+     "title": "工事変更請負契約の締結について",
+     "date": "令和5年12月28日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第104号",
+     "title": "令和5年度多気町一般会計補正予算(第10号)",
+     "date": "令和5年12月28日",
+     "result_orig": "可決",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和5年第7回臨時会",
+   "year": 2023,
+   "source": {
+    "file": "kekka.pdf",
+    "format": "text-pdf-table",
+    "sha256": "48c92f06597aa536668d652e271d4c258800c41116a4c12972dfaafc248d0a9f",
+    "kind": "町公表「令和5年度第7回臨時会報告」（議案番号・件名・議決年月日・結果）",
+    "fetched_at": "2026-12-04",
+    "page_url": "https://www.town.taki.mie.jp/life/soshiki/gikai_jimukyoku/rinjikai/1936.html",
+    "url": "https://www.town.taki.mie.jp/material/files/group/14/kekka.pdf"
+   },
+   "members": [],
+   "notes": [],
+   "items": [
+    {
+     "no": "議案第83号",
+     "title": "令和5年度多気町一般会計補正予算(第7号)",
+     "date": "令和5年12月1日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第84号",
+     "title": "工事変更請負契約の締結について",
+     "date": "令和5年12月1日",
+     "result_orig": "可決",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和5年第6回臨時会",
+   "year": 2023,
+   "source": {
+    "file": "houkoku1124.pdf",
+    "format": "text-pdf-table",
+    "sha256": "e890c9e3a82e6721d98498cf04b414b470b46cf43ab3d1ff2ba45e17ff2b6b1a",
+    "kind": "町公表「令和5年第6回臨時会報告」（議案番号・件名・議決年月日・結果）",
+    "fetched_at": "2026-12-04",
+    "page_url": "https://www.town.taki.mie.jp/life/soshiki/gikai_jimukyoku/rinjikai/1936.html",
+    "url": "https://www.town.taki.mie.jp/material/files/group/14/houkoku1124.pdf"
+   },
+   "members": [],
+   "notes": [],
+   "items": [
+    {
+     "no": "議案第82号",
+     "title": "令和5年度多気町一般会計補正予算(第6号)",
+     "date": "令和5年11月24日",
+     "result_orig": "否決",
+     "check": null
+    }
+   ]
+  }
+ ]
+}

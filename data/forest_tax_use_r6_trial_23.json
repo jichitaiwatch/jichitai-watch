@@ -1,0 +1,1151 @@
+{
+ "updated": "2026-10-17",
+ "fiscal_year": "令和6年度",
+ "unit": "円",
+ "notes": "試作（D-24）。公開しない。各自治体の使途公表（令和6年度）を読み取った値。jouyo_yenは総務省PDF。katsuyo_yenは基金積立を除く事業への充当額（basisが事業費の団体は財源内訳が無い）。kikin_tsumitate_yenは基金への積立額。check=整合は活用額＋基金積立額が譲与額に一致、不一致は資料の値のまま（推定で直さない）、確定できないは機械で数値の対応を決められなかったもの（値は空・読み取れた数値を備考に）、未取得は機械で探して到達できなかったもの。基金残高・未執行額は載せない（L-8裁定）。 main_usesは金額の大きい順に最大3件で、基金への積立も使途として含める（2026-10-17 運営者裁定）。",
+ "data": [
+  {
+   "area_code": "231002",
+   "city_name": "名古屋市",
+   "jouyo_yen": 269836000,
+   "katsuyo_yen": 269836000,
+   "katsuyo_basis": "譲与税充当額",
+   "kikin_tsumitate_yen": null,
+   "main_uses": [
+    {
+     "name": "東山の森整備",
+     "yen": 90399000
+    },
+    {
+     "name": "グローバル人材を育む和室活用事業",
+     "yen": 65734000
+    },
+    {
+     "name": "樹林地育成事業",
+     "yen": 59112000
+    }
+   ],
+   "source_url": "https://www.city.nagoya.jp/kurashi/zeikin/1037356/1011985/1037359/1012175/1040303.html",
+   "check": "整合",
+   "note": "ページ本文に「譲与額269,836千円を以下の事業に活用」とあり、事業一覧の合計が同額。基金積立の記載なし。PDFは無くHTMLの表"
+  },
+  {
+   "area_code": "232017",
+   "city_name": "豊橋市",
+   "jouyo_yen": 54086000,
+   "katsuyo_yen": 35160963,
+   "katsuyo_basis": "譲与税充当額",
+   "kikin_tsumitate_yen": 18925037,
+   "main_uses": [
+    {
+     "name": "森林環境整備推進事業",
+     "yen": 19455700
+    },
+    {
+     "name": "森林環境譲与税基金積立",
+     "yen": 18925037
+    },
+    {
+     "name": "豊橋自然歩道整備事業",
+     "yen": 15083013
+    }
+   ],
+   "source_url": "https://www.city.toyohashi.lg.jp/secure/80558/令和6年度活用実績.pdf",
+   "check": "整合",
+   "note": "事業3件の「うち森林環境譲与税」の合計（機械の足し算）。基金積立の行は「森林環境譲与税基金積立」。資料の合計行は54,086,000円（外部AI2系統が確認）",
+   "source_page_url": "https://www.city.toyohashi.lg.jp/44863.htm"
+  },
+  {
+   "area_code": "232025",
+   "city_name": "岡崎市",
+   "jouyo_yen": 112621000,
+   "katsuyo_yen": 112621000,
+   "katsuyo_basis": "譲与税充当額",
+   "kikin_tsumitate_yen": null,
+   "main_uses": [
+    {
+     "name": "森林の整備に関する施策",
+     "yen": 81676000
+    },
+    {
+     "name": "木材の利用の促進",
+     "yen": 22468000
+    }
+   ],
+   "source_url": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/010/956/01.pdf",
+   "check": "整合",
+   "note": "令和6年度の主要施策成果説明書「森林環境譲与税の使途状況」の充当額計112,621千円（歳入の決算額と同額）。基金積立の行なし。小さい2区分は行名と数字の対応を機械で確定できず、主な使途は2件のみ。審議会の会議録は内訳が異なる（資料の値のまま）",
+   "source_page_url": "https://www.city.okazaki.lg.jp/shisei/yosan/1006101/1010956.html"
+  },
+  {
+   "area_code": "232033",
+   "city_name": "一宮市",
+   "jouyo_yen": 42805000,
+   "katsuyo_yen": 20429000,
+   "katsuyo_basis": "譲与税充当額",
+   "kikin_tsumitate_yen": 22376000,
+   "main_uses": [
+    {
+     "name": "基金への積立",
+     "yen": 22376000
+    },
+    {
+     "name": "尾西緑道の通路橋を更新",
+     "yen": 11133000
+    },
+    {
+     "name": "浅井山公園のベンチを更新",
+     "yen": 4284000
+    }
+   ],
+   "source_url": "https://www.city.ichinomiya.aichi.jp/_res/projects/default_project/_page_/001/035/779/2019-2024katuyoujyoukyou.pdf",
+   "check": "整合",
+   "note": "活用額と基金積立額の合計が譲与額と一致。基金積立について「823千円は令和7年度に積立」の注記",
+   "source_page_url": "https://www.city.ichinomiya.aichi.jp/machidukuri/kouenryokuchi/1044407/1010061/1035779.html"
+  },
+  {
+   "area_code": "232041",
+   "city_name": "瀬戸市",
+   "jouyo_yen": 21924000,
+   "katsuyo_yen": 26051000,
+   "katsuyo_basis": "譲与税充当額",
+   "kikin_tsumitate_yen": null,
+   "main_uses": [
+    {
+     "name": "木材利用（小学校長寿命化工事に係る内装等木質化）",
+     "yen": 21924000
+    },
+    {
+     "name": "森林整備（公共施設樹木点検）",
+     "yen": 3634000
+    },
+    {
+     "name": "普及啓発（森林整備普及啓発）",
+     "yen": 493000
+    }
+   ],
+   "source_url": "https://www.city.seto.aichi.jp/docs/2010/11/10/03822/files/06joukyou.pdf",
+   "check": "不一致（資料の値のまま）",
+   "note": "充当表の「森林環境譲与税」列3行の合計（機械の足し算）。注記に「森林整備と普及啓発は過去に基金に積み立てた譲与税を充当」とあり、歳入は21,924千円。基金積立の行なし",
+   "source_page_url": "https://www.city.seto.aichi.jp/docs/2010/11/10/03822/"
+  },
+  {
+   "area_code": "232050",
+   "city_name": "半田市",
+   "jouyo_yen": 13245000,
+   "katsuyo_yen": 15000000,
+   "katsuyo_basis": "譲与税充当額",
+   "kikin_tsumitate_yen": null,
+   "main_uses": [
+    {
+     "name": "民間保育施設建設費補助事業",
+     "yen": 15000000
+    }
+   ],
+   "source_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/010/588/r6sinrinkankyouzyouyozei.pdf",
+   "check": "不一致（資料の値のまま）",
+   "note": "資料の譲与額（15,000千円）が総務省PDF（13,245千円）と異なる。事業は1件（事業費194,999千円のうち譲与税15,000千円）",
+   "source_page_url": "https://www.city.handa.lg.jp/shisei/yosan/1005481/1009814/1010588.html"
+  },
+  {
+   "area_code": "232068",
+   "city_name": "春日井市",
+   "jouyo_yen": 36785000,
+   "katsuyo_yen": 29453000,
+   "katsuyo_basis": "譲与税充当額",
+   "kikin_tsumitate_yen": null,
+   "main_uses": [
+    {
+     "name": "牛山保育園一部木質化改修",
+     "yen": 7590000
+    },
+    {
+     "name": "木曽ひのき使用の命名紙入り写真立て",
+     "yen": 5742000
+    },
+    {
+     "name": "保育園国産木製玩具導入",
+     "yen": 5444000
+    }
+   ],
+   "source_url": "https://www.city.kasugai.lg.jp/_res/projects/default_project/_page_/001/034/182/R6torikumi.pdf",
+   "check": "不一致（資料の値のまま）",
+   "note": "PDFの事業7件の譲与税充当額の合計（機械の足し算。PDF自体に年度・合計の記載なし。入口ページの表記は「令和6年度取組内容」）。ページに譲与額36,785千円と「残額を基金積立」の文言のみで、基金積立の金額の記載なし",
+   "source_page_url": "https://www.city.kasugai.lg.jp/business/1009248/nougyo/1034182.html"
+  },
+  {
+   "area_code": "232076",
+   "city_name": "豊川市",
+   "jouyo_yen": 36875000,
+   "katsuyo_yen": 15151000,
+   "katsuyo_basis": "譲与税充当額",
+   "kikin_tsumitate_yen": 30681000,
+   "main_uses": [
+    {
+     "name": "豊川市森林環境保全基金",
+     "yen": 30681000
+    },
+    {
+     "name": "森林整備事業（意向調査・境界測量・選木調査）",
+     "yen": 5454000
+    },
+    {
+     "name": "宮路山展望休憩室改修",
+     "yen": 4840000
+    }
+   ],
+   "source_url": "https://www.city.toyokawa.lg.jp/material/files/group/31/R6shinrin.pdf",
+   "check": "不一致（資料の値のまま）",
+   "note": "事業と基金の合計（45,832千円）が譲与額（36,875千円）を上回る。差の理由は資料に記載なし",
+   "source_page_url": "https://www.city.toyokawa.lg.jp/shigoto_sangyo/norinchikusangyo/3/15948.html"
+  },
+  {
+   "area_code": "232084",
+   "city_name": "津島市",
+   "jouyo_yen": 6833000,
+   "katsuyo_yen": 0,
+   "katsuyo_basis": "譲与税充当額",
+   "kikin_tsumitate_yen": 6833000,
+   "main_uses": [
+    {
+     "name": "基金への積立",
+     "yen": 6833000
+    }
+   ],
+   "source_url": "https://www.city.tsushima.lg.jp/shisei/zaisei/zaiseikouhyou/sinrinn.files/R6shinrin.pdf",
+   "check": "整合",
+   "note": "本文に「全額基金へ積立」。表の基金積立は当該年度の譲与税6,833千円、基金残高欄の積立額は6,839千円。北小学校の木製備品5,718千円は基金取崩で実施（当該年度の譲与税は0）",
+   "source_page_url": "https://www.city.tsushima.lg.jp/shisei/zaisei/zaiseikouhyou/sinrinn.html"
+  },
+  {
+   "area_code": "232092",
+   "city_name": "碧南市",
+   "jouyo_yen": 8124000,
+   "katsuyo_yen": null,
+   "katsuyo_basis": null,
+   "kikin_tsumitate_yen": null,
+   "main_uses": [],
+   "source_url": "https://www.city.hekinan.lg.jp/material/files/group/70/R6sinrinzyoyo.pdf",
+   "check": "確定できない",
+   "note": "年度が確定できない（読み取れた数値：令和6年度譲与額8,124千円・市民病院の机・椅子の更新のうち譲与税8,000千円。本文に「令和7年度においては…市民病院の待合室等の机・椅子の更新を予定」の文言があり、8,000千円が令和6年度の事業か機械で確定できない）",
+   "source_page_url": "https://www.city.hekinan.lg.jp/soshiki/kikaku_zaisei/zaiseika/finance/15079.html"
+  },
+  {
+   "area_code": "232106",
+   "city_name": "刈谷市",
+   "jouyo_yen": 17272000,
+   "katsuyo_yen": 17272000,
+   "katsuyo_basis": "譲与税充当額",
+   "kikin_tsumitate_yen": null,
+   "main_uses": [
+    {
+     "name": "公園施設更新事業（ベンチ52基）",
+     "yen": 15030000
+    },
+    {
+     "name": "誕生お祝い事業（木製おもちゃ1,211個）",
+     "yen": 2242000
+    }
+   ],
+   "source_url": "https://www.city.kariya.lg.jp/sangyo/ringyo/1006577.html",
+   "check": "整合",
+   "note": "ページ本文の事業別の譲与税充当額の合計（機械の足し算）。譲与額・基金積立の記載なし。PDFは無くHTMLの表"
+  },
+  {
+   "area_code": "232114",
+   "city_name": "豊田市",
+   "jouyo_yen": 212766000,
+   "katsuyo_yen": 212766000,
+   "katsuyo_basis": "譲与税充当額",
+   "kikin_tsumitate_yen": null,
+   "main_uses": [
+    {
+     "name": "間伐促進事業",
+     "yen": 75239000
+    },
+    {
+     "name": "間伐材搬出路網開設費補助金",
+     "yen": 47404313
+    },
+    {
+     "name": "森づくり推進組織育成事業",
+     "yen": 41921200
+    }
+   ],
+   "source_url": "https://www.city.toyota.aichi.jp/_res/projects/default_project/_page_/001/054/790/r0709/01.pdf",
+   "check": "整合",
+   "note": "事業別の「うち森林環境譲与税充当額」の合計212,766,000円（資料の合計行）。基金積立の記載なし",
+   "source_page_url": "https://www.city.toyota.aichi.jp/sangyo/nogyo/1009277/1073830/1054790.html"
+  },
+  {
+   "area_code": "232122",
+   "city_name": "安城市",
+   "jouyo_yen": 21079000,
+   "katsuyo_yen": null,
+   "katsuyo_basis": null,
+   "kikin_tsumitate_yen": null,
+   "main_uses": [],
+   "source_url": "https://www.city.anjo.aichi.jp/shisei/zaisei/yosan/documents/6gyouseihoukokusyo1.pdf",
+   "check": "確定できない",
+   "note": "事業別の金額の列が機械で確定できない（読み取れた数値：令和6年度の歳入21,079,000円・事業費2,392千円の普通財産管理事業・事業費4,837千円の環境学習・意識啓発推進事業。使途の公表ページは令和7年度）",
+   "source_page_url": "https://www.city.anjo.aichi.jp/shisei/zaisei/yosan/kessan.html"
+  },
+  {
+   "area_code": "232131",
+   "city_name": "西尾市",
+   "jouyo_yen": 20830000,
+   "katsuyo_yen": 20830000,
+   "katsuyo_basis": "譲与税充当額",
+   "kikin_tsumitate_yen": null,
+   "main_uses": [
+    {
+     "name": "森林環境整備事業",
+     "yen": 20830000
+    }
+   ],
+   "source_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/003/081/20250917.pdf",
+   "check": "整合",
+   "note": "事業1件（総事業費21,293,832円のうち譲与税20,830,000円）。基金積立の記載なし",
+   "source_page_url": "https://www.city.nishio.aichi.jp/sangyo/norinsuisan/1001503/1003081.html"
+  },
+  {
+   "area_code": "232149",
+   "city_name": "蒲郡市",
+   "jouyo_yen": 12947000,
+   "katsuyo_yen": null,
+   "katsuyo_basis": null,
+   "kikin_tsumitate_yen": null,
+   "main_uses": [],
+   "source_url": "https://www.city.gamagori.lg.jp/uploaded/attachment/111798.pdf",
+   "check": "確定できない",
+   "note": "表の列の対応を機械で確定できない（読み取れた数値：決算額12,947千円・森林経営管理事業10,835千円・森林整備促進基金積立金563千円。資料の率73.3％・889.0％と7,942千円・5,005千円が同じ頁にあるが、列の対応は読み取りで確定できない。林業振興費の別表に積立金5,252千円もある）"
+  },
+  {
+   "area_code": "232157",
+   "city_name": "犬山市",
+   "jouyo_yen": 9623000,
+   "katsuyo_yen": 0,
+   "katsuyo_basis": "譲与税充当額",
+   "kikin_tsumitate_yen": 9623000,
+   "main_uses": [
+    {
+     "name": "基金への積立",
+     "yen": 9623000
+    }
+   ],
+   "source_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/007/070/r6-2.pdf",
+   "check": "整合",
+   "note": "事業2件（犬山ふれあいの森整備事業・犬山南小学校改築工事）の「当該年度の森林環境譲与税」は0円で、基金取崩額・他の財源で実施。譲与税は全額基金へ積立",
+   "source_page_url": "https://www.city.inuyama.aichi.jp/kurashi/gomi/1005043/1007070.html"
+  },
+  {
+   "area_code": "232165",
+   "city_name": "常滑市",
+   "jouyo_yen": 6804000,
+   "katsuyo_yen": 1650000,
+   "katsuyo_basis": "譲与税充当額",
+   "kikin_tsumitate_yen": 5167000,
+   "main_uses": [
+    {
+     "name": "基金への積立",
+     "yen": 5167000
+    },
+    {
+     "name": "小脇公園喫茶室木質化実施計画作成",
+     "yen": 1650000
+    }
+   ],
+   "source_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/005/163/R6shito.pdf",
+   "check": "整合",
+   "note": "活用額と基金積立額の合計（6,817千円）が総務省PDFの譲与額（6,804千円）と異なる",
+   "source_page_url": "https://www.city.tokoname.aichi.jp/shisei/hoshin/1005163.html"
+  },
+  {
+   "area_code": "232173",
+   "city_name": "江南市",
+   "jouyo_yen": 11017000,
+   "katsuyo_yen": 17380000,
+   "katsuyo_basis": "譲与税充当額",
+   "kikin_tsumitate_yen": null,
+   "main_uses": [
+    {
+     "name": "小学校3校の木製ロッカー",
+     "yen": 17380000
+    }
+   ],
+   "source_url": "https://www.city.konan.lg.jp/_res/projects/default_project/_page_/001/007/709/kouhugaku.pdf",
+   "check": "不一致（資料の値のまま）",
+   "note": "基金取崩6,363千円を含む（譲与税歳入分は11,017千円）。基金積立の記載なし。活用額が譲与額を超える",
+   "source_page_url": "https://www.city.konan.lg.jp/kurashi/nougyou/1003114/1007709.html"
+  },
+  {
+   "area_code": "232190",
+   "city_name": "小牧市",
+   "jouyo_yen": 17747000,
+   "katsuyo_yen": 6083000,
+   "katsuyo_basis": "譲与税充当額",
+   "kikin_tsumitate_yen": 11664000,
+   "main_uses": [
+    {
+     "name": "基金への積立",
+     "yen": 11664000
+    },
+    {
+     "name": "健康増進施設整備事業",
+     "yen": 6083000
+    }
+   ],
+   "source_url": "https://www.city.komaki.aichi.jp/material/files/group/12/r6shito.pdf",
+   "check": "整合",
+   "note": "活用額と基金積立額の合計が譲与額と一致",
+   "source_page_url": "https://www.city.komaki.aichi.jp/admin/soshiki/chiikikassei/nousei/3/1/rinmu/31394.html"
+  },
+  {
+   "area_code": "232203",
+   "city_name": "稲沢市",
+   "jouyo_yen": 15482000,
+   "katsuyo_yen": 0,
+   "katsuyo_basis": "譲与税充当額",
+   "kikin_tsumitate_yen": 15482000,
+   "main_uses": [
+    {
+     "name": "基金への積立",
+     "yen": 15482000
+    }
+   ],
+   "source_url": "https://www.city.inazawa.aichi.jp/cmsfiles/contents/0000003/3582/r6_sinrin.pdf",
+   "check": "整合",
+   "note": "事業5件の「当該年度の森林環境譲与税」は0円で、基金取崩額で実施。譲与税は全額基金へ積立",
+   "source_page_url": "https://www.city.inazawa.aichi.jp/0000003582.html"
+  },
+  {
+   "area_code": "232211",
+   "city_name": "新城市",
+   "jouyo_yen": 178161000,
+   "katsuyo_yen": 101638000,
+   "katsuyo_basis": "譲与税充当額",
+   "kikin_tsumitate_yen": 76523000,
+   "main_uses": [
+    {
+     "name": "森づくり基金積立事業",
+     "yen": 76523000
+    },
+    {
+     "name": "雁峰山整備事業",
+     "yen": 27826000
+    },
+    {
+     "name": "市単独林道事業",
+     "yen": 20926000
+    }
+   ],
+   "source_url": "https://www.city.shinshiro.lg.jp/sangyo/nogyo-ringyo/ringyo/shinrinzoyo.files/R6shinrinkankyoujouyozei.pdf",
+   "check": "整合",
+   "note": "基金積立を除く14事業の森林環境譲与税充当額の合計（機械の足し算）。資料に「令和6年度森林環境譲与額178,161千円」とあり、活用額＋基金積立額と一致",
+   "source_page_url": "https://www.city.shinshiro.lg.jp/sangyo/nogyo-ringyo/ringyo/shinrinzoyo.html"
+  },
+  {
+   "area_code": "232220",
+   "city_name": "東海市",
+   "jouyo_yen": 13157000,
+   "katsuyo_yen": 13157000,
+   "katsuyo_basis": "譲与税充当額",
+   "kikin_tsumitate_yen": null,
+   "main_uses": [
+    {
+     "name": "小中学校木祖村木材製品購入事業",
+     "yen": 13157000
+    }
+   ],
+   "source_url": "https://www.city.tokai.aichi.jp/_res/projects/default_project/_page_/001/003/738/shinrinkankyou6.pdf",
+   "check": "整合",
+   "note": "事業1件（事業費15,033千円のうち譲与税13,157千円）。基金積立の記載なし",
+   "source_page_url": "https://www.city.tokai.aichi.jp/shisei/1003714/1003733/1003738.html"
+  },
+  {
+   "area_code": "232238",
+   "city_name": "大府市",
+   "jouyo_yen": 10636000,
+   "katsuyo_yen": 10640000,
+   "katsuyo_basis": "譲与税充当額",
+   "kikin_tsumitate_yen": null,
+   "main_uses": [
+    {
+     "name": "児童センター整備事業",
+     "yen": 10640000
+    }
+   ],
+   "source_url": "https://www.city.obu.aichi.jp/shisei/zaisei/kessan/1037202/1037203.html",
+   "check": "整合",
+   "note": "資料の表記は「1,064万円」（万円単位）。基金積立の記載なし。PDFは無くHTML"
+  },
+  {
+   "area_code": "232246",
+   "city_name": "知多市",
+   "jouyo_yen": 9521000,
+   "katsuyo_yen": 0,
+   "katsuyo_basis": "譲与税充当額",
+   "kikin_tsumitate_yen": 9521000,
+   "main_uses": [
+    {
+     "name": "基金への積立",
+     "yen": 9521000
+    }
+   ],
+   "source_url": "https://www.city.chita.lg.jp/docs/2023111300034/file_contents/shinrin_06.pdf",
+   "check": "整合",
+   "note": "資料に「6年度」「全額基金に積み立てました」とあり、積立額9,521千円は総務省PDFの譲与額と一致。事業への充当の記載なし",
+   "source_page_url": "https://www.city.chita.lg.jp/docs/2023111300034/"
+  },
+  {
+   "area_code": "232254",
+   "city_name": "知立市",
+   "jouyo_yen": 8094000,
+   "katsuyo_yen": 8094000,
+   "katsuyo_basis": "譲与税充当額",
+   "kikin_tsumitate_yen": null,
+   "main_uses": [
+    {
+     "name": "育児健康支援事業",
+     "yen": 3369000
+    },
+    {
+     "name": "児童クラブ運営事業",
+     "yen": 2364000
+    },
+    {
+     "name": "図書館管理運営事業",
+     "yen": 1987000
+    }
+   ],
+   "source_url": "https://www.city.chiryu.aichi.jp/material/files/group/4/shinrin_jutosaki_R6.pdf",
+   "check": "整合",
+   "note": "事業5件の「うち森林環境譲与税」の合計（機械の足し算）。PDF自体に年度の記載なし（入口ページの表記は「令和6年度森林環境譲与税使途一覧」）。基金積立の記載なし",
+   "source_page_url": "https://www.city.chiryu.aichi.jp/soshiki/kikaku/zaimu/gyomu/16168.html"
+  },
+  {
+   "area_code": "232262",
+   "city_name": "尾張旭市",
+   "jouyo_yen": 11236000,
+   "katsuyo_yen": 11236000,
+   "katsuyo_basis": "譲与税充当額",
+   "kikin_tsumitate_yen": null,
+   "main_uses": [
+    {
+     "name": "保育園遊戯室床改修工事事業",
+     "yen": 5300000
+    },
+    {
+     "name": "小・中学校施設維持運営事業",
+     "yen": 2900000
+    },
+    {
+     "name": "全国植樹祭理念継承事業",
+     "yen": 2600000
+    }
+   ],
+   "source_url": "https://www.city.owariasahi.lg.jp/uploaded/attachment/34577.pdf",
+   "check": "整合",
+   "note": "事業4件の森林環境譲与税の合計（機械の足し算）。基金積立の行なし。譲与額の記載なし",
+   "source_page_url": "https://www.city.owariasahi.lg.jp/page/27624.html"
+  },
+  {
+   "area_code": "232271",
+   "city_name": "高浜市",
+   "jouyo_yen": 5169000,
+   "katsuyo_yen": 10516000,
+   "katsuyo_basis": "譲与税充当額",
+   "kikin_tsumitate_yen": null,
+   "main_uses": [
+    {
+     "name": "公共施設における木材利用",
+     "yen": 10516000
+    }
+   ],
+   "source_url": "https://www.city.takahama.lg.jp/uploaded/attachment/27907.pdf",
+   "check": "不一致（資料の値のまま）",
+   "note": "令和6年度の決算の概要のコラム。資料の譲与額は5,100千円、事業費10,516千円（うち譲与税10,516千円）で、事業が譲与額を超える。基金積立の記載なし"
+  },
+  {
+   "area_code": "232289",
+   "city_name": "岩倉市",
+   "jouyo_yen": 5380000,
+   "katsuyo_yen": 431000,
+   "katsuyo_basis": "譲与税充当額",
+   "kikin_tsumitate_yen": 4951000,
+   "main_uses": [
+    {
+     "name": "基金への積立",
+     "yen": 4951000
+    },
+    {
+     "name": "大野市との交流事業",
+     "yen": 296000
+    },
+    {
+     "name": "観光振興事業",
+     "yen": 135000
+    }
+   ],
+   "source_url": "https://www.city.iwakura.aichi.jp/cmsfiles/contents/0000004/4720/sitokouhyouR6.pdf",
+   "check": "整合",
+   "note": "資料の表の列見出しが「令和元年度の森林環境譲与税」となっている（ページ見出しは令和6年度）。活用額と基金積立額の合計（5,382千円）が総務省PDFの譲与額（5,380千円）と異なる",
+   "source_page_url": "https://www.city.iwakura.aichi.jp/0000004720.html"
+  },
+  {
+   "area_code": "232297",
+   "city_name": "豊明市",
+   "jouyo_yen": 7902000,
+   "katsuyo_yen": 9186000,
+   "katsuyo_basis": "譲与税充当額",
+   "kikin_tsumitate_yen": null,
+   "main_uses": [
+    {
+     "name": "木造公共建築物の整備等",
+     "yen": 6980000
+    },
+    {
+     "name": "木材利用・普及啓発（食器・おもちゃの贈呈）",
+     "yen": 1728000
+    },
+    {
+     "name": "木材利用・普及啓発（田んぼダム流出調整板）",
+     "yen": 478000
+    }
+   ],
+   "source_url": "https://www.city.toyoake.lg.jp/14276.htm",
+   "check": "不一致（資料の値のまま）",
+   "note": "令和6年度事業3件の決算額の合計（機械の足し算）。資料の交付額は9,186千円で一致。令和6年度の表に積立の行なし"
+  },
+  {
+   "area_code": "232301",
+   "city_name": "日進市",
+   "jouyo_yen": 12066000,
+   "katsuyo_yen": 10525000,
+   "katsuyo_basis": "譲与税充当額",
+   "kikin_tsumitate_yen": 1541000,
+   "main_uses": [
+    {
+     "name": "木造公共建築物の整備等",
+     "yen": 8340000
+    },
+    {
+     "name": "平成日進の森林（１号山）の間伐・歩道整備",
+     "yen": 2185000
+    },
+    {
+     "name": "基金への積立",
+     "yen": 1541000
+    }
+   ],
+   "source_url": "https://www.city.nisshin.lg.jp/material/files/group/142/R6shinrin.pdf",
+   "check": "整合",
+   "note": "活用額は2事業の活用額の合計（機械の足し算）。活用額と基金積立額の合計が譲与額と一致。基金積立の事業費欄は1,551千円",
+   "source_page_url": "https://www.city.nisshin.lg.jp/department/toshisangyo/nousei/kurashi/nougyou/ringyou/jyouyozei/15294.html"
+  },
+  {
+   "area_code": "232319",
+   "city_name": "田原市",
+   "jouyo_yen": 22054000,
+   "katsuyo_yen": 7174000,
+   "katsuyo_basis": "譲与税充当額",
+   "kikin_tsumitate_yen": null,
+   "main_uses": [
+    {
+     "name": "大草小学校木製背面ロッカー改修工事",
+     "yen": 7149000
+    },
+    {
+     "name": "木材利用普及啓発物品購入",
+     "yen": 25000
+    }
+   ],
+   "source_url": "https://www.city.tahara.aichi.jp/_res/projects/default_project/_page_/001/007/385/r6.pdf",
+   "check": "不一致（資料の値のまま）",
+   "note": "資料に「令和6年度決算額：7,174千円」とあり、事業2件の充当額の合計と同額。譲与額・基金積立の記載なし。総務省PDFの譲与額（22,054千円）より小さい",
+   "source_page_url": "https://www.city.tahara.aichi.jp/kankou/nogyou/1005073/1007385.html"
+  },
+  {
+   "area_code": "232327",
+   "city_name": "愛西市",
+   "jouyo_yen": 6821000,
+   "katsuyo_yen": null,
+   "katsuyo_basis": null,
+   "kikin_tsumitate_yen": 6821000,
+   "main_uses": [
+    {
+     "name": "基金への積立",
+     "yen": 6821000
+    }
+   ],
+   "source_url": "https://www.city.aisai.lg.jp/cmsfiles/contents/0000017/17493/r6joyozei.pdf",
+   "check": "確定できない",
+   "note": "令和6年度単年度の事業充当を確定できない（読み取れた数値：令和6年度の基金積立のうち譲与税6,821千円・事業費6,926千円。道の駅再整備事業は令和5〜6年度で事業費1,131,900千円のうち譲与税13,500千円＝単年度の額ではない）",
+   "source_page_url": "https://www.city.aisai.lg.jp/0000017493.html"
+  },
+  {
+   "area_code": "232335",
+   "city_name": "清須市",
+   "jouyo_yen": 7924000,
+   "katsuyo_yen": 7924000,
+   "katsuyo_basis": "譲与税充当額",
+   "kikin_tsumitate_yen": null,
+   "main_uses": [
+    {
+     "name": "清洲公園・清洲古城跡公園整備費（遊具）",
+     "yen": 5028000
+    },
+    {
+     "name": "星の宮保育園整備費（木製滑り台）",
+     "yen": 1554000
+    },
+    {
+     "name": "都市公園管理費（新川橋橋詰ポケットパークの修繕）",
+     "yen": 1342000
+    }
+   ],
+   "source_url": "https://www.city.kiyosu.aichi.jp/shisei_joho/zaisei_jokyo/kessan/reiwa06nendo/R6seikahoukokusho.files/R6shuyoushisakuseikahoukokusho.pdf",
+   "check": "整合",
+   "note": "資料の「うち森林環境譲与税」合計7,924千円（成果報告書32頁）。繰入金「森林環境整備等基金」4,000千円が同じ事業に充てられている。基金積立の行なし。譲与額の記載なし",
+   "source_page_url": "https://www.city.kiyosu.aichi.jp/shisei_joho/zaisei_jokyo/kessan/reiwa06nendo/R6seikahoukokusho.html"
+  },
+  {
+   "area_code": "232343",
+   "city_name": "北名古屋市",
+   "jouyo_yen": 9686000,
+   "katsuyo_yen": 3686000,
+   "katsuyo_basis": "譲与税充当額",
+   "kikin_tsumitate_yen": 6000000,
+   "main_uses": [
+    {
+     "name": "基金への積立",
+     "yen": 6000000
+    },
+    {
+     "name": "学校施設における木製机の導入",
+     "yen": 3686000
+    }
+   ],
+   "source_url": "https://www.city.kitanagoya.lg.jp/_res/projects/default_project/_page_/001/005/118/r6_sinrinkankyou.pdf",
+   "check": "整合",
+   "note": "活用額と基金積立額の合計が譲与額と一致",
+   "source_page_url": "https://www.city.kitanagoya.lg.jp/shisei/zaisei/1005116/1005117/1005118.html"
+  },
+  {
+   "area_code": "232351",
+   "city_name": "弥富市",
+   "jouyo_yen": 5010000,
+   "katsuyo_yen": 0,
+   "katsuyo_basis": "譲与税充当額",
+   "kikin_tsumitate_yen": 5010000,
+   "main_uses": [
+    {
+     "name": "基金への積立",
+     "yen": 5010000
+    }
+   ],
+   "source_url": "https://www.city.yatomi.lg.jp/_res/projects/default_project/_page_/001/006/032/R6sinnrinn.pdf",
+   "check": "整合",
+   "note": "本文に「令和6年度に譲与された森林環境譲与税は全額基金積立」。財源内訳の森林環境譲与税列は5,010千円（決算額50,822千円、その他の財源45,812千円）",
+   "source_page_url": "https://www.city.yatomi.lg.jp/shisei/1000738/1000744.html"
+  },
+  {
+   "area_code": "232360",
+   "city_name": "みよし市",
+   "jouyo_yen": 7668000,
+   "katsuyo_yen": 7668000,
+   "katsuyo_basis": "譲与税充当額",
+   "kikin_tsumitate_yen": null,
+   "main_uses": [
+    {
+     "name": "友好の森維持管理事業",
+     "yen": 5581400
+    },
+    {
+     "name": "小学校管理運営事業",
+     "yen": 751241
+    },
+    {
+     "name": "記念樹配布事業",
+     "yen": 678562
+    }
+   ],
+   "source_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/6/R6_sinnrinnkannkyoujouyozei.pdf",
+   "check": "整合",
+   "note": "表の「決算」列の「うち譲与税」の合計（機械の足し算）。ページに譲与額7,668千円。基金積立の記載なし",
+   "source_page_url": "https://www.city.aichi-miyoshi.lg.jp/soshiki/keieikikaku/zaisei/3/1_1/10060.html"
+  },
+  {
+   "area_code": "232378",
+   "city_name": "あま市",
+   "jouyo_yen": 9657000,
+   "katsuyo_yen": 9657000,
+   "katsuyo_basis": "譲与税充当額",
+   "kikin_tsumitate_yen": null,
+   "main_uses": [],
+   "source_url": "https://www.city.ama.aichi.jp/_res/projects/default_project/_page_/001/006/821/R06shinrinkankyoujouyozeisito.pdf",
+   "check": "整合",
+   "note": "資料の「うち譲与額」9,657千円（3事業で1つのセル）。3事業の事業総額は2,860千円・5,698千円・1,980千円で合計と一致しない。事業ごとの譲与額の記載がなく主な使途の金額は載せない。基金積立の行なし",
+   "source_page_url": "https://www.city.ama.aichi.jp/bussiness/sangyo/1003831/1006821.html"
+  },
+  {
+   "area_code": "232386",
+   "city_name": "長久手市",
+   "jouyo_yen": 8446000,
+   "katsuyo_yen": 8444000,
+   "katsuyo_basis": "譲与税充当額",
+   "kikin_tsumitate_yen": null,
+   "main_uses": [
+    {
+     "name": "平成こども塾体験学習事業",
+     "yen": 4060000
+    },
+    {
+     "name": "出産祝い事業",
+     "yen": 2242000
+    },
+    {
+     "name": "小中学校用物品等購入事業",
+     "yen": 1478000
+    }
+   ],
+   "source_url": "https://www.city.nagakute.lg.jp/material/files/group/6/R6gaiyou.pdf",
+   "check": "整合",
+   "note": "令和6年度決算概要の充当表の「森林環境譲与税」列の合計8,444千円（行ごとの金額は同じ行の他の列と合計が合う）。歳入は8,446千円。基金積立の行なし",
+   "source_page_url": "https://www.city.nagakute.lg.jp/soshiki/somubu/zaiseika/1/1/kessan/13323.html"
+  },
+  {
+   "area_code": "233021",
+   "city_name": "東郷町",
+   "jouyo_yen": 5255000,
+   "katsuyo_yen": 0,
+   "katsuyo_basis": "譲与税充当額",
+   "kikin_tsumitate_yen": 5255000,
+   "main_uses": [
+    {
+     "name": "基金への積立",
+     "yen": 5255000
+    }
+   ],
+   "source_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/somuzaiseika/gyomuannai/3/1/1/12979.html",
+   "check": "整合",
+   "note": "ページに「令和6年度交付額全額を森林環境譲与税基金に積み立てました」とある。PDFは無くHTML"
+  },
+  {
+   "area_code": "233421",
+   "city_name": "豊山町",
+   "jouyo_yen": 1750000,
+   "katsuyo_yen": 0,
+   "katsuyo_basis": "譲与税充当額",
+   "kikin_tsumitate_yen": 1750000,
+   "main_uses": [
+    {
+     "name": "基金への積立",
+     "yen": 1750000
+    }
+   ],
+   "source_url": "https://www.town.toyoyama.lg.jp/chosei/yakuba-annai/1001329/1003754.html",
+   "check": "整合",
+   "note": "活用実績は「豊山町森林環境譲与税基金へ積み立て」1,750,000円。PDFは無くHTML"
+  },
+  {
+   "area_code": "233617",
+   "city_name": "大口町",
+   "jouyo_yen": 3096000,
+   "katsuyo_yen": 4426000,
+   "katsuyo_basis": "譲与税充当額",
+   "kikin_tsumitate_yen": 0,
+   "main_uses": [
+    {
+     "name": "大口西児童クラブ建設事業",
+     "yen": 4426000
+    }
+   ],
+   "source_url": "https://www.town.oguchi.lg.jp/secure/13147/kessannzyoukyouitirann.pdf",
+   "check": "不一致（資料の値のまま）",
+   "note": "基金取崩1,330千円を含む（譲与税分は3,096千円）。基金積立額は0円と記載。活用額が譲与額を超える",
+   "source_page_url": "https://www.town.oguchi.lg.jp/5944.htm"
+  },
+  {
+   "area_code": "233625",
+   "city_name": "扶桑町",
+   "jouyo_yen": 3826000,
+   "katsuyo_yen": 0,
+   "katsuyo_basis": "譲与税充当額",
+   "kikin_tsumitate_yen": 3826000,
+   "main_uses": [
+    {
+     "name": "基金への積立",
+     "yen": 3826000
+    }
+   ],
+   "source_url": "https://www.town.fuso.lg.jp/sangyo/1002317/1002408.html",
+   "check": "整合",
+   "note": "使途欄に「今後の木材利用等の事業に備え、3,826,000円を森林環境譲与税基金へ積み立て」。PDFは無くHTML"
+  },
+  {
+   "area_code": "234249",
+   "city_name": "大治町",
+   "jouyo_yen": 3632000,
+   "katsuyo_yen": 0,
+   "katsuyo_basis": "譲与税充当額",
+   "kikin_tsumitate_yen": 3632000,
+   "main_uses": [
+    {
+     "name": "基金への積立",
+     "yen": 3632000
+    }
+   ],
+   "source_url": "https://www.town.oharu.aichi.jp/secure/1395/R6shinrinkankyou.pdf",
+   "check": "整合",
+   "note": "事業は「大治町森林環境譲与税基金」への積立のみ（うち森林環境譲与税3,632千円）",
+   "source_page_url": "https://www.town.oharu.aichi.jp/1400.htm"
+  },
+  {
+   "area_code": "234257",
+   "city_name": "蟹江町",
+   "jouyo_yen": 4372000,
+   "katsuyo_yen": 0,
+   "katsuyo_basis": "譲与税充当額",
+   "kikin_tsumitate_yen": 4372000,
+   "main_uses": [
+    {
+     "name": "基金への積立",
+     "yen": 4372000
+    }
+   ],
+   "source_url": "https://www.town.kanie.aichi.jp/uploaded/life/32355_68194_misc.pdf",
+   "check": "整合",
+   "note": "事業は基金積立（4,372千円）の1件のみ。活用額欄の「0」は、資料に列見出しだけで項目名が明示されていない",
+   "source_page_url": "https://www.town.kanie.aichi.jp/soshiki/13/shinrinkannkyojoyozei.html"
+  },
+  {
+   "area_code": "234273",
+   "city_name": "飛島村",
+   "jouyo_yen": 885000,
+   "katsuyo_yen": 885000,
+   "katsuyo_basis": "譲与税充当額",
+   "kikin_tsumitate_yen": null,
+   "main_uses": [
+    {
+     "name": "農業振興管理事業（国産間伐材交通安全ストラップの配布）",
+     "yen": 421000
+    },
+    {
+     "name": "明るい青少年を育てる活動推進事業（親子木工教室の開催）",
+     "yen": 361000
+    },
+    {
+     "name": "戸籍住基台帳管理事業（新生児へ木材製品を配布）",
+     "yen": 103000
+    }
+   ],
+   "source_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/002/288/r6_sinrin_kankyo_sito.pdf",
+   "check": "整合",
+   "note": "事業3件の「うち森林環境譲与税」の合計885千円（資料の合計行）。基金積立の記載なし",
+   "source_page_url": "https://www.vill.tobishima.aichi.jp/sonsei/zaisei/1002288.html"
+  },
+  {
+   "area_code": "234419",
+   "city_name": "阿久比町",
+   "jouyo_yen": 3399000,
+   "katsuyo_yen": 3399000,
+   "katsuyo_basis": "譲与税充当額",
+   "kikin_tsumitate_yen": null,
+   "main_uses": [
+    {
+     "name": "英比小学校児童用ロッカー等改修事業",
+     "yen": 1924000
+    },
+    {
+     "name": "板山高根湿地木道整備事業",
+     "yen": 1276000
+    },
+    {
+     "name": "給食用木製箸購入事業",
+     "yen": 199000
+    }
+   ],
+   "source_url": "https://www.town.agui.lg.jp/cmsfiles/contents/0000005/5253/R6-shinrinkankyou.pdf",
+   "check": "整合",
+   "note": "事業3件の「森林環境譲与税分(A)」の合計3,399千円（資料の合計行）。基金積立の記載なし",
+   "source_page_url": "https://www.town.agui.lg.jp/0000005253.html"
+  },
+  {
+   "area_code": "234427",
+   "city_name": "東浦町",
+   "jouyo_yen": 5680000,
+   "katsuyo_yen": 7062000,
+   "katsuyo_basis": "譲与税充当額",
+   "kikin_tsumitate_yen": null,
+   "main_uses": [
+    {
+     "name": "木製品の購入（木製ベンチ・木製下駄箱）",
+     "yen": 7062000
+    }
+   ],
+   "source_url": "https://www.town.aichi-higashiura.lg.jp/material/files/group/104/R6_shito.pdf",
+   "check": "不一致（資料の値のまま）",
+   "note": "事業費7,062千円（うち譲与税7,062千円）の1件。総務省PDFの譲与額（5,680千円）を超える。基金積立の記載なし",
+   "source_page_url": "https://www.town.aichi-higashiura.lg.jp/soshiki/toshiseibi/koen/gyomu/torikumi/10778.html"
+  },
+  {
+   "area_code": "234451",
+   "city_name": "南知多町",
+   "jouyo_yen": 2314000,
+   "katsuyo_yen": 0,
+   "katsuyo_basis": "譲与税充当額",
+   "kikin_tsumitate_yen": 2314000,
+   "main_uses": [
+    {
+     "name": "基金への積立",
+     "yen": 2314000
+    }
+   ],
+   "source_url": "https://www.town.minamichita.lg.jp/kankosangyou/nougyou/1003434/1003441/1003168.html",
+   "check": "整合",
+   "note": "「事業総額2,314,000円（基金積立）」のみ。南知多中学校（令和14年度までに建築）の木材購入のための積立と記載。PDFは無くHTML"
+  },
+  {
+   "area_code": "234460",
+   "city_name": "美浜町",
+   "jouyo_yen": 3124000,
+   "katsuyo_yen": 1485000,
+   "katsuyo_basis": "譲与税充当額",
+   "kikin_tsumitate_yen": 1640000,
+   "main_uses": [
+    {
+     "name": "基金への積立",
+     "yen": 1640000
+    },
+    {
+     "name": "木造公共建築物の整備等（保育所下駄箱設置）",
+     "yen": 1485000
+    }
+   ],
+   "source_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/28/reiwa6nenndosinnrinnkannkyou.pdf",
+   "check": "整合",
+   "note": "活用額と基金積立額の合計（3,125千円）は総務省PDFの譲与額（3,124千円）と1千円の差",
+   "source_page_url": "https://www.town.aichi-mihama.lg.jp/soshiki/sangyo/nogyoshinko/1/3/2/3/382.html"
+  },
+  {
+   "area_code": "234478",
+   "city_name": "武豊町",
+   "jouyo_yen": 4880000,
+   "katsuyo_yen": 4880000,
+   "katsuyo_basis": "譲与税充当額",
+   "kikin_tsumitate_yen": null,
+   "main_uses": [
+    {
+     "name": "東大高保育園施設整備事業",
+     "yen": 4880000
+    }
+   ],
+   "source_url": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/002/511/r6shinrinn.pdf",
+   "check": "整合",
+   "note": "事業1件（事業総額1,003,443千円のうち令和6年度の森林環境譲与税4,880千円）。基金積立の記載なし",
+   "source_page_url": "https://www.town.taketoyo.lg.jp/chousei/1001542/1002495/1002503/1002511.html"
+  },
+  {
+   "area_code": "235016",
+   "city_name": "幸田町",
+   "jouyo_yen": 7835000,
+   "katsuyo_yen": 7835000,
+   "katsuyo_basis": "譲与税充当額",
+   "kikin_tsumitate_yen": null,
+   "main_uses": [
+    {
+     "name": "森林サービス産業基本計画策定業務",
+     "yen": 7277000
+    },
+    {
+     "name": "深溝小学校整備事業",
+     "yen": 342000
+    },
+    {
+     "name": "森林整備事業集積計画策定業務（意向調査）",
+     "yen": 216000
+    }
+   ],
+   "source_url": "https://www.town.kota.lg.jp/soshiki/13/12210.html",
+   "check": "整合",
+   "note": "事業3件の森林環境譲与税充当額の合計（機械の足し算）。基金積立の記載なし。PDFは無くHTML"
+  },
+  {
+   "area_code": "235610",
+   "city_name": "設楽町",
+   "jouyo_yen": 105897000,
+   "katsuyo_yen": 87188194,
+   "katsuyo_basis": "譲与税充当額",
+   "kikin_tsumitate_yen": 18708806,
+   "main_uses": [
+    {
+     "name": "森林境界明確化事業補助金",
+     "yen": 27675000
+    },
+    {
+     "name": "森づくり基金への積立て",
+     "yen": 18708806
+    },
+    {
+     "name": "間伐材搬出事業補助金",
+     "yen": 12572691
+    }
+   ],
+   "source_url": "https://www.town.shitara.lg.jp/soshiki/7/7991.html",
+   "check": "整合",
+   "note": "表の計105,897,000円から基金積立を除いた額（機械の引き算）。表の注記に「歳出額の計は105,907,000円」。PDFは無くHTML"
+  },
+  {
+   "area_code": "235628",
+   "city_name": "東栄町",
+   "jouyo_yen": 65864000,
+   "katsuyo_yen": 57047000,
+   "katsuyo_basis": "譲与税充当額",
+   "kikin_tsumitate_yen": 6903000,
+   "main_uses": [
+    {
+     "name": "森林関連データ整備事業",
+     "yen": 23496000
+    },
+    {
+     "name": "森林経営管理制度補助業務・作業部会事業",
+     "yen": 12630000
+    },
+    {
+     "name": "境界明確化事業",
+     "yen": 7113000
+    }
+   ],
+   "source_url": "https://www.town.toei.aichi.jp/secure/4388/R6jouyozeishito.pdf",
+   "check": "不一致（資料の値のまま）",
+   "note": "表の合計63,950千円から森づくり基金積立6,903千円を除いた額（機械の引き算）。合計が総務省PDFの譲与額（65,864千円）と異なる。千円未満は四捨五入表示と注記",
+   "source_page_url": "https://www.town.toei.aichi.jp/3299.htm"
+  },
+  {
+   "area_code": "235636",
+   "city_name": "豊根村",
+   "jouyo_yen": 72991000,
+   "katsuyo_yen": 63597000,
+   "katsuyo_basis": "譲与税充当額",
+   "kikin_tsumitate_yen": 9394000,
+   "main_uses": [
+    {
+     "name": "木サイクルセンター運営管理",
+     "yen": 15587000
+    },
+    {
+     "name": "林道の崩土除去・簡易修繕",
+     "yen": 12500000
+    },
+    {
+     "name": "豊根村地番図現況図整備業務",
+     "yen": 11600000
+    }
+   ],
+   "source_url": "https://www.vill.toyone.aichi.jp/material/files/group/6/shinrinjouyozei1-6-2.pdf",
+   "check": "整合",
+   "note": "基金積立を除く9事業の「うち森林環境譲与税」の合計（機械の足し算）。資料の合計行は72,991千円で、活用額＋基金積立額と一致。地番図の事業は事業費10,934千円に対し譲与税11,600千円（資料の値のまま）。外部AI1系統が画面で読み取り、反証側は表を取得できなかった"
+  }
+ ]
+}

@@ -1,0 +1,3199 @@
+{
+ "area_code": "245437",
+ "council": "紀北町議会",
+ "schema": "giketsu-v0-draft",
+ "granularity": "議案×議決結果のみ（議員別の賛否なし）",
+ "roster_verified": null,
+ "legend_note": "紀北町議会の会議録（各会期の採決の日のPDF）にある本会議の採決の記録（「委員長報告のとおり決定することに賛成の方は起立を願います」「起立全員です／起立多数です」「したがって、本案は…可決することに決定いたしました」）から作った。議員別の賛否は会議録に名前が出ないため付けていない。tally_orig は起立の記録と議長の宣告。",
+ "sessions": [
+  {
+   "label": "令和4年10月19日臨時会",
+   "year": 2022,
+   "source": {
+    "file": "assets25_pdf_R4_rinji3.pdf",
+    "format": "text-pdf-minutes",
+    "sha256": "fce6137cd20d9aa19d0e4a22a9ee6c4e46c9a2426ad9001c9e263d5363638c42",
+    "kind": "紀北町議会の会議録（採決の日のPDF）の本会議の採決の記録",
+    "fetched_at": "2026-12-07",
+    "page_url": "https://www.town.mie-kihoku.lg.jp/2023/04/06/534/",
+    "url": "https://www.town.mie-kihoku.lg.jp/assets25/pdf/R4_rinji3.pdf"
+   },
+   "members": [],
+   "notes": [],
+   "items": [
+    {
+     "no": "議案第41号",
+     "title": "令和4年度紀北町一般会計補正予算(第5号)",
+     "date": "令和4年10月19日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 全員起立です。",
+     "check": null
+    },
+    {
+     "no": "議案第42号",
+     "title": "令和4年度紀北町一般会計補正予算(第6号)",
+     "date": "令和4年10月19日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和4年12月1日臨時会",
+   "year": 2022,
+   "source": {
+    "file": "assets25_pdf_R4_rinji4.pdf",
+    "format": "text-pdf-minutes",
+    "sha256": "c51ef022492b664c3dee3e93fc7f7038d9f61ef461ddfeefab667d2da3eee58c",
+    "kind": "紀北町議会の会議録（採決の日のPDF）の本会議の採決の記録",
+    "fetched_at": "2026-12-07",
+    "page_url": "https://www.town.mie-kihoku.lg.jp/2023/04/06/534/",
+    "url": "https://www.town.mie-kihoku.lg.jp/assets25/pdf/R4_rinji4.pdf"
+   },
+   "members": [],
+   "notes": [],
+   "items": [
+    {
+     "no": "議案第43号",
+     "title": "紀北町監査委員の選任につき同意を求めることについて",
+     "date": "令和4年12月1日",
+     "result_orig": "同意",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和4年12月定例会",
+   "year": 2022,
+   "source": {
+    "file": "assets25_pdf_R4_12teireikai_heikai.pdf",
+    "format": "text-pdf-minutes",
+    "sha256": "3c01a576c8587f3db70cac58a2108e21f9a8c5fb9fe31ef01565fbd3e95f0752",
+    "kind": "紀北町議会の会議録（採決の日のPDF）の本会議の採決の記録",
+    "fetched_at": "2026-12-07",
+    "page_url": "https://www.town.mie-kihoku.lg.jp/2023/04/06/534/",
+    "url": "https://www.town.mie-kihoku.lg.jp/assets25/pdf/R4_12teireikai_heikai.pdf"
+   },
+   "members": [],
+   "notes": [],
+   "items": [
+    {
+     "no": "議案第45号",
+     "title": "紀北町職員の降給に関する条例",
+     "date": "令和4年12月16日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第46号",
+     "title": "紀北町職員の定年の引上げ等に伴う関係条例の整備に関する条例",
+     "date": "令和4年12月16日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第47号",
+     "title": "紀北町職員の定年等に関する条例の一部を改正する条例",
+     "date": "令和4年12月16日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第48号",
+     "title": "紀北町一般職の職員の給与に関する条例の一部を改正する条例",
+     "date": "令和4年12月16日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第49号",
+     "title": "紀北町現業職員の給与の種類及び基準を定める条例の一部を改正する条例",
+     "date": "令和4年12月16日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第50号",
+     "title": "紀北町税条例等の一部を改正する条例の一部を改正する条例",
+     "date": "令和4年12月16日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第51号",
+     "title": "紀北町立幼稚園条例の一部を改正する条例",
+     "date": "令和4年12月16日",
+     "result_orig": "可決",
+     "tally_orig": "多数起立 起立多数です。",
+     "check": null
+    },
+    {
+     "no": "議案第52号",
+     "title": "三重県市町総合事務組合規約の変更に関する協議について",
+     "date": "令和4年12月16日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 全員起立です。",
+     "check": null
+    },
+    {
+     "no": "議案第53号",
+     "title": "令和4年度紀北町一般会計補正予算(第7号)",
+     "date": "令和4年12月16日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 全員起立です。",
+     "check": null
+    },
+    {
+     "no": "議案第54号",
+     "title": "令和4年度紀北町国民健康保険事業特別会計補正予算(第2号)",
+     "date": "令和4年12月16日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第55号",
+     "title": "令和4年度紀北町後期高齢者医療特別会計補正予算(第2号)",
+     "date": "令和4年12月16日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第56号",
+     "title": "令和4年度紀北町介護サービス事業特別会計補正予算(第2号)",
+     "date": "令和4年12月16日",
+     "result_orig": "可決",
+     "tally_orig": "多数起立 起立多数です。",
+     "check": null
+    },
+    {
+     "no": "議案第57号",
+     "title": "令和4年度紀北町水道事業会計補正予算(第2号)",
+     "date": "令和4年12月16日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和4年1月19日臨時会",
+   "year": 2022,
+   "source": {
+    "file": "assets25_pdf_R4_rinji1.pdf",
+    "format": "text-pdf-minutes",
+    "sha256": "b7d335912247002ee097d05671ecda675c34904761607e32a7f4742bb24d9ee4",
+    "kind": "紀北町議会の会議録（採決の日のPDF）の本会議の採決の記録",
+    "fetched_at": "2026-12-07",
+    "page_url": "https://www.town.mie-kihoku.lg.jp/2023/04/06/534/",
+    "url": "https://www.town.mie-kihoku.lg.jp/assets25/pdf/R4_rinji1.pdf"
+   },
+   "members": [],
+   "notes": [],
+   "items": [
+    {
+     "no": "議案第1号",
+     "title": "",
+     "date": "令和4年1月19日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和4年3月定例会",
+   "year": 2022,
+   "source": {
+    "file": "assets25_pdf_R4_3teireikai_heikai.pdf",
+    "format": "text-pdf-minutes",
+    "sha256": "2f9e185f8763e906266eb0cd7dc0b88289d2ea399d27bdf62463a226f6266428",
+    "kind": "紀北町議会の会議録（採決の日のPDF）の本会議の採決の記録",
+    "fetched_at": "2026-12-07",
+    "page_url": "https://www.town.mie-kihoku.lg.jp/2023/04/06/534/",
+    "url": "https://www.town.mie-kihoku.lg.jp/assets25/pdf/R4_3teireikai_heikai.pdf"
+   },
+   "members": [],
+   "notes": [
+    "会議録の起立の問い 22 件のうち 20 件を読んだ（残りは修正案・再議・一括採決など形が違う採決で、この取り込みでは読んでいない）"
+   ],
+   "items": [
+    {
+     "no": "議案第3号",
+     "title": "紀北町個人情報保護条例の一部を改正する条例",
+     "date": null,
+     "result_orig": "可決",
+     "tally_orig": "挙手じゃなくて起立でございます。(多数起立)入江康仁議長起立多数です。",
+     "check": null
+    },
+    {
+     "no": "議案第4号",
+     "title": "紀北町職員の育児休業等に関する条例の一部を改正する条例",
+     "date": null,
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第5号",
+     "title": "紀北町一般職の職員の給与に関する条例の一部を改正する条例",
+     "date": null,
+     "result_orig": "可決",
+     "tally_orig": "多数起立 起立多数です。",
+     "check": null
+    },
+    {
+     "no": "議案第6号",
+     "title": "紀北町臨時駐車場条例の一部を改正する条例",
+     "date": null,
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第7号",
+     "title": "紀北町消防団条例等の一部を改正する条例",
+     "date": null,
+     "result_orig": "可決",
+     "tally_orig": "多数起立 起立多数です。",
+     "check": null
+    },
+    {
+     "no": "議案第8号",
+     "title": "紀北町集会所の指定管理者の指定について",
+     "date": null,
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第9号",
+     "title": "三浦及び矢口漁港海岸保全施設整備事業の変更委託事業契約の締結について(令和2年度分)",
+     "date": null,
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第10号",
+     "title": "矢口漁港海岸保全施設整備事業の変更委託事業契約の締結について(令和3年度分)",
+     "date": null,
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第11号",
+     "title": "令和3年度紀北町一般会計補正予算(第12号)",
+     "date": null,
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第12号",
+     "title": "令和3年度紀北町国民健康保険事業特別会計補正予算(第3号)",
+     "date": null,
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第13号",
+     "title": "令和3年度紀北町後期高齢者医療特別会計補正予算(第3号)",
+     "date": null,
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第14号",
+     "title": "令和3年度紀北町介護サービス事業特別会計補正予算(第3号)",
+     "date": null,
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第15号",
+     "title": "令和3年度紀北町水道事業会計補正予算(第3号)",
+     "date": null,
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第16号",
+     "title": "令和4年度紀北町一般会計予算",
+     "date": null,
+     "result_orig": "可決",
+     "tally_orig": "修正案：少数起立 起立少数です。（否決）／原案：多数起立 起立多数です。",
+     "check": "修正案が出され、修正案の採決のあとに原案を採決した（tally_orig に両方の記録）"
+    },
+    {
+     "no": "議案第17号",
+     "title": "令和4年度紀北町国民健康保険事業特別会計予算",
+     "date": null,
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第18号",
+     "title": "令和4年度紀北町後期高齢者医療特別会計予算",
+     "date": null,
+     "result_orig": "可決",
+     "tally_orig": "多数起立 起立多数です。",
+     "check": null
+    },
+    {
+     "no": "議案第19号",
+     "title": "令和4年度紀北町介護サービス事業特別会計予算",
+     "date": null,
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第20号",
+     "title": "令和4年度紀北町水道事業会計予算",
+     "date": null,
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第21号",
+     "title": "令和4年度紀北町一般会計補正予算(第1号)",
+     "date": null,
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第20号",
+     "title": "令和4年度紀北町水道事業会計予算",
+     "date": null,
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和4年6月定例会",
+   "year": 2022,
+   "source": {
+    "file": "assets25_pdf_R4_6teireikai_heikai.pdf",
+    "format": "text-pdf-minutes",
+    "sha256": "90462de10730e36cf91097043eaff91074a6da8b89cec053e7756c12031bfdaa",
+    "kind": "紀北町議会の会議録（採決の日のPDF）の本会議の採決の記録",
+    "fetched_at": "2026-12-07",
+    "page_url": "https://www.town.mie-kihoku.lg.jp/2023/04/06/534/",
+    "url": "https://www.town.mie-kihoku.lg.jp/assets25/pdf/R4_6teireikai_heikai.pdf"
+   },
+   "members": [],
+   "notes": [],
+   "items": [
+    {
+     "no": "議案第23号",
+     "title": "紀北町税条例等の一部を改正する条例",
+     "date": null,
+     "result_orig": "可決",
+     "tally_orig": "全員起立 全員起立です。",
+     "check": null
+    },
+    {
+     "no": "議案第24号",
+     "title": "紀北町国民健康保険条例の一部を改正する条例",
+     "date": null,
+     "result_orig": "可決",
+     "tally_orig": "全員起立 全員起立です。",
+     "check": null
+    },
+    {
+     "no": "議案第25号",
+     "title": "専決処分の承認を求めることについて",
+     "date": null,
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第26号",
+     "title": "上里集会所建築工事請負契約の締結について",
+     "date": null,
+     "result_orig": "可決",
+     "tally_orig": "多数起立 起立多数です。",
+     "check": null
+    },
+    {
+     "no": "議案第27号",
+     "title": "塵芥車購入契約の締結について",
+     "date": null,
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第28号",
+     "title": "",
+     "date": null,
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第29号",
+     "title": "小型動力ポンプ付積載車購入契約の締結について",
+     "date": null,
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第30号",
+     "title": "",
+     "date": null,
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和4年8月3日臨時会",
+   "year": 2022,
+   "source": {
+    "file": "assets25_pdf_R4_rinji2.pdf",
+    "format": "text-pdf-minutes",
+    "sha256": "810b48f3008dc40734681c2cc128b2b5a1c877328ab3e4493b934d120458bedb",
+    "kind": "紀北町議会の会議録（採決の日のPDF）の本会議の採決の記録",
+    "fetched_at": "2026-12-07",
+    "page_url": "https://www.town.mie-kihoku.lg.jp/2023/04/06/534/",
+    "url": "https://www.town.mie-kihoku.lg.jp/assets25/pdf/R4_rinji2.pdf"
+   },
+   "members": [],
+   "notes": [],
+   "items": [
+    {
+     "no": "議案第31号",
+     "title": "令和4年度紀北町一般会計補正予算(第3号)",
+     "date": "令和4年8月3日",
+     "result_orig": "可決",
+     "tally_orig": "多数起立 起立多数です。",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和4年9月定例会",
+   "year": 2022,
+   "source": {
+    "file": "assets25_pdf_R4_9teireikai_heikai.pdf",
+    "format": "text-pdf-minutes",
+    "sha256": "9f5fc6f43ab77ca0cc935ba6c9661ba8c7344d1398a1a878b9819774e394c85b",
+    "kind": "紀北町議会の会議録（採決の日のPDF）の本会議の採決の記録",
+    "fetched_at": "2026-12-07",
+    "page_url": "https://www.town.mie-kihoku.lg.jp/2023/04/06/534/",
+    "url": "https://www.town.mie-kihoku.lg.jp/assets25/pdf/R4_9teireikai_heikai.pdf"
+   },
+   "members": [],
+   "notes": [],
+   "items": [
+    {
+     "no": "議案第32号",
+     "title": "紀北町情報通信技術を活用した行政の推進等に関する条例",
+     "date": "令和4年9月22日",
+     "result_orig": "可決",
+     "tally_orig": "多数起立 起立多数です。",
+     "check": null
+    },
+    {
+     "no": "議案第33号",
+     "title": "紀北町議会議員及び紀北町長の選挙における選挙運動の公費負担に関する条例の一部を改正する条例",
+     "date": "令和4年9月22日",
+     "result_orig": "可決",
+     "tally_orig": "多数起立 起立多数です。",
+     "check": null
+    },
+    {
+     "no": "議案第34号",
+     "title": "紀北町職員の育児休業等に関する条例の一部を改正する条例",
+     "date": "令和4年9月22日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第35号",
+     "title": "昇降式介護浴槽購入契約の締結について",
+     "date": "令和4年9月22日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 全員起立です。",
+     "check": null
+    },
+    {
+     "no": "議案第36号",
+     "title": "令和4年度紀北町一般会計補正予算(第4号)",
+     "date": "令和4年9月22日",
+     "result_orig": "可決",
+     "tally_orig": "多数起立 起立多数です。",
+     "check": null
+    },
+    {
+     "no": "議案第37号",
+     "title": "令和4年度紀北町国民健康保険事業特別会計補正予算(第1号)",
+     "date": "令和4年9月22日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 全員起立です。",
+     "check": null
+    },
+    {
+     "no": "議案第38号",
+     "title": "令和4年度紀北町後期高齢者医療特別会計補正予算(第1号)",
+     "date": "令和4年9月22日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 全員起立です。",
+     "check": null
+    },
+    {
+     "no": "議案第39号",
+     "title": "令和4年度紀北町介護サービス事業特別会計補正予算(第1号)",
+     "date": "令和4年9月22日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第40号",
+     "title": "令和3年度紀北町水道事業会計利益の処分について",
+     "date": "令和4年9月22日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "認定第1号",
+     "title": "令和3年度紀北町一般会計歳入歳出決算認定について",
+     "date": "令和4年9月22日",
+     "result_orig": "認定",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "認定第2号",
+     "title": "令和3年度紀北町国民健康保険事業特別会計歳入歳出決算認定について",
+     "date": "令和4年9月22日",
+     "result_orig": "認定",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "認定第3号",
+     "title": "令和3年度紀北町後期高齢者医療特別会計歳入歳出決算認定について",
+     "date": "令和4年9月22日",
+     "result_orig": "認定",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "認定第4号",
+     "title": "令和3年度紀北町介護サービス事業特別会計歳入歳出決算認定について",
+     "date": "令和4年9月22日",
+     "result_orig": "認定",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "認定第5号",
+     "title": "令和3年度紀北町水道事業会計決算認定について",
+     "date": "令和4年9月22日",
+     "result_orig": "認定",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "発議第4号",
+     "title": "紀北町議会会議規則の一部を改正する規則",
+     "date": "令和4年9月22日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "発議第5号",
+     "title": "紀北町議会委員会条例の一部を改正する条例",
+     "date": "令和4年9月22日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和5年12月定例会",
+   "year": 2023,
+   "source": {
+    "file": "assets25_pdf_heikai20231215.pdf",
+    "format": "text-pdf-minutes",
+    "sha256": "e3fee3ff12c4fe033331416574c794bd8b1b16801f778319d29cc554693aaec1",
+    "kind": "紀北町議会の会議録（採決の日のPDF）の本会議の採決の記録",
+    "fetched_at": "2026-12-07",
+    "page_url": "https://www.town.mie-kihoku.lg.jp/2024/04/09/568/",
+    "url": "https://www.town.mie-kihoku.lg.jp/assets25/pdf/heikai20231215.pdf"
+   },
+   "members": [],
+   "notes": [],
+   "items": [
+    {
+     "no": "議案第43号",
+     "title": "紀北町公告式条例の一部を改正する条例",
+     "date": "令和5年12月15日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第44号",
+     "title": "紀北町監査委員条例の一部を改正する条例",
+     "date": "令和5年12月15日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第45号",
+     "title": "紀北町一般職の職員の給与に関する条例の一部を改正する条例",
+     "date": "令和5年12月15日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第46号",
+     "title": "紀北町現業職員の給与の種類及び基準を定める条例の一部を改正する条例",
+     "date": "令和5年12月15日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第47号",
+     "title": "紀北町国民健康保険条例の一部を改正する条例",
+     "date": "令和5年12月15日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第48号",
+     "title": "紀北町水道事業の設置等に関する条例の一部を改正する条例",
+     "date": "令和5年12月15日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第49号",
+     "title": "紀北町水道事業給水条例の一部を改正する条例",
+     "date": "令和5年12月15日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第50号",
+     "title": "矢口漁港海岸保全施設整備事業の変更委託事業契約の締結について(令和4年度分)",
+     "date": "令和5年12月15日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第51号",
+     "title": "紀北町道の路線認定について",
+     "date": "令和5年12月15日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第52号",
+     "title": "令和5年度紀北町一般会計補正予算(第5号)",
+     "date": "令和5年12月15日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第53号",
+     "title": "令和5年度紀北町国民健康保険事業特別会計補正予算(第2号)",
+     "date": "令和5年12月15日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第54号",
+     "title": "令和5年度紀北町後期高齢者医療特別会計補正予算(第2号)",
+     "date": "令和5年12月15日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第55号",
+     "title": "令和5年度紀北町介護サービス事業特別会計補正予算(第2号)",
+     "date": "令和5年12月15日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第56号",
+     "title": "令和5年度紀北町水道事業会計補正予算(第2号)",
+     "date": "令和5年12月15日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "認定第1号",
+     "title": "令和4年度紀北町一般会計歳入歳出決算認定について",
+     "date": "令和5年12月15日",
+     "result_orig": "認定",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "認定第2号",
+     "title": "令和4年度紀北町国民健康保険事業特別会計歳入歳出決算認定について",
+     "date": "令和5年12月15日",
+     "result_orig": "認定",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "認定第3号",
+     "title": "令和4年度紀北町後期高齢者医療特別会計歳入歳出決算認定について",
+     "date": "令和5年12月15日",
+     "result_orig": "認定",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "認定第4号",
+     "title": "令和4年度紀北町介護サービス事業特別会計歳入歳出決算認定について",
+     "date": "令和5年12月15日",
+     "result_orig": "認定",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "認定第5号",
+     "title": "令和4年度紀北町水道事業会計決算認定について",
+     "date": "令和5年12月15日",
+     "result_orig": "認定",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第57号",
+     "title": "汐ノ津呂排水機場整備工事(その1)請負契約の締結について",
+     "date": "令和5年12月15日",
+     "result_orig": "可決",
+     "tally_orig": "起立多数 起立多数です。",
+     "check": null
+    },
+    {
+     "no": "議案第58号",
+     "title": "令和5年度紀北町一般会計補正予算(第6号)",
+     "date": "令和5年12月15日",
+     "result_orig": "可決",
+     "tally_orig": "起立全員 起立全員です。",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和5年1月20日臨時会",
+   "year": 2023,
+   "source": {
+    "file": "assets25_pdf_R5_rinji1.pdf",
+    "format": "text-pdf-minutes",
+    "sha256": "6258a154ebec9a4675b9b7ca84dbbe96710e06b3fcd94a4825c24c15640afe6a",
+    "kind": "紀北町議会の会議録（採決の日のPDF）の本会議の採決の記録",
+    "fetched_at": "2026-12-07",
+    "page_url": "https://www.town.mie-kihoku.lg.jp/2024/04/09/568/",
+    "url": "https://www.town.mie-kihoku.lg.jp/assets25/pdf/R5_rinji1.pdf"
+   },
+   "members": [],
+   "notes": [],
+   "items": [
+    {
+     "no": "議案第1号",
+     "title": "令和4年度紀北町一般会計補正予算(第8号)",
+     "date": "令和5年1月20日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和5年3月定例会",
+   "year": 2023,
+   "source": {
+    "file": "assets25_pdf_R5_3teireikai_heikai.pdf",
+    "format": "text-pdf-minutes",
+    "sha256": "259c4d7aef94b75cffa263f0b5e81f58c457568bf355da377915e5832e2ba722",
+    "kind": "紀北町議会の会議録（採決の日のPDF）の本会議の採決の記録",
+    "fetched_at": "2026-12-07",
+    "page_url": "https://www.town.mie-kihoku.lg.jp/2024/04/09/568/",
+    "url": "https://www.town.mie-kihoku.lg.jp/assets25/pdf/R5_3teireikai_heikai.pdf"
+   },
+   "members": [],
+   "notes": [
+    "会議録の起立の問い 24 件のうち 21 件を読んだ（残りは修正案・再議・一括採決など形が違う採決で、この取り込みでは読んでいない）"
+   ],
+   "items": [
+    {
+     "no": "議案第2号",
+     "title": "紀北町個人情報の保護に関する法律施行条例",
+     "date": "令和5年3月20日",
+     "result_orig": "可決",
+     "tally_orig": "多数起立 起立多数です。",
+     "check": null
+    },
+    {
+     "no": "議案第3号",
+     "title": "紀北町情報公開・個人情報保護審査会条例",
+     "date": "令和5年3月20日",
+     "result_orig": "可決",
+     "tally_orig": "多数起立 起立多数です。",
+     "check": null
+    },
+    {
+     "no": "議案第4号",
+     "title": "紀北町情報公開条例の一部を改正する条例",
+     "date": "令和5年3月20日",
+     "result_orig": "可決",
+     "tally_orig": "多数起立 起立多数です。",
+     "check": null
+    },
+    {
+     "no": "議案第5号",
+     "title": "紀北町集会所条例の一部を改正する条例",
+     "date": "令和5年3月20日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 全員起立です。",
+     "check": null
+    },
+    {
+     "no": "議案第6号",
+     "title": "紀北町会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例",
+     "date": "令和5年3月20日",
+     "result_orig": "可決",
+     "tally_orig": "多数起立 起立多数です。",
+     "check": null
+    },
+    {
+     "no": "議案第7号",
+     "title": "紀北町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例",
+     "date": "令和5年3月20日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第8号",
+     "title": "紀北町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例",
+     "date": "令和5年3月20日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 全員起立です。",
+     "check": null
+    },
+    {
+     "no": "議案第9号",
+     "title": "紀北町放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例",
+     "date": "令和5年3月20日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第10号",
+     "title": "紀北町国民健康保険条例の一部を改正する条例",
+     "date": "令和5年3月20日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第11号",
+     "title": "和具の浜海水浴場施設の指定管理者の指定について",
+     "date": "令和5年3月20日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第12号",
+     "title": "紀北町健康増進施設の指定管理者の指定について",
+     "date": "令和5年3月20日",
+     "result_orig": "可決",
+     "tally_orig": "多数起立 起立多数です。",
+     "check": null
+    },
+    {
+     "no": "議案第13号",
+     "title": "矢口漁港海岸保全施設整備事業の変更委託事業契約の締結について(令和3年度分)",
+     "date": "令和5年3月20日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第14号",
+     "title": "令和4年度紀北町一般会計補正予算(第9号)",
+     "date": "令和5年3月20日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第15号",
+     "title": "令和4年度紀北町国民健康保険事業特別会計補正予算(第3号)",
+     "date": "令和5年3月20日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第16号",
+     "title": "令和4年度紀北町後期高齢者医療特別会計補正予算(第3号)",
+     "date": "令和5年3月20日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第17号",
+     "title": "令和4年度紀北町介護サービス事業特別会計補正予算(第3号)",
+     "date": "令和5年3月20日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第19号",
+     "title": "令和5年度紀北町国民健康保険事業特別会計予算",
+     "date": "令和5年3月20日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第20号",
+     "title": "令和5年度紀北町後期高齢者医療特別会計予算",
+     "date": "令和5年3月20日",
+     "result_orig": "可決",
+     "tally_orig": "多数起立 起立多数です。",
+     "check": null
+    },
+    {
+     "no": "議案第21号",
+     "title": "令和5年度紀北町介護サービス事業特別会計予算",
+     "date": "令和5年3月20日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第22号",
+     "title": "令和5年度紀北町水道事業会計予算",
+     "date": "令和5年3月20日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "発議第1号",
+     "title": "紀北町議会の個人情報の保護に関する条例",
+     "date": "令和5年3月20日",
+     "result_orig": "可決",
+     "tally_orig": "多数起立 起立多数です。",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和5年5月25日臨時会",
+   "year": 2023,
+   "source": {
+    "file": "assets25_pdf_R5_5rinnji2.pdf",
+    "format": "text-pdf-minutes",
+    "sha256": "8fad2d0ee22930b23d7ee729dd7ac26a5d5ed247aa7c0058af9f71340666c1f8",
+    "kind": "紀北町議会の会議録（採決の日のPDF）の本会議の採決の記録",
+    "fetched_at": "2026-12-07",
+    "page_url": "https://www.town.mie-kihoku.lg.jp/2024/04/09/568/",
+    "url": "https://www.town.mie-kihoku.lg.jp/assets25/pdf/R5_5rinnji2.pdf"
+   },
+   "members": [],
+   "notes": [
+    "会議録の起立の問い 4 件のうち 2 件を読んだ（残りは修正案・再議・一括採決など形が違う採決で、この取り込みでは読んでいない）"
+   ],
+   "items": [
+    {
+     "no": "議案第23号",
+     "title": "専決処分の承認を求めることについて",
+     "date": "令和5年5月25日",
+     "result_orig": "原案のとおり",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第24号",
+     "title": "令和5年度紀北町一般会計補正予算(第1号)",
+     "date": "令和5年5月25日",
+     "result_orig": "原案のとおり",
+     "tally_orig": "全員起立 全員起立です。",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和5年6月定例会",
+   "year": 2023,
+   "source": {
+    "file": "assets25_pdf_R5_6teireikai_heikai.pdf",
+    "format": "text-pdf-minutes",
+    "sha256": "49e2ab28957ed08fe9d941bd777f6d3c99efbda1c92982bc1709e419bbcd53c5",
+    "kind": "紀北町議会の会議録（採決の日のPDF）の本会議の採決の記録",
+    "fetched_at": "2026-12-07",
+    "page_url": "https://www.town.mie-kihoku.lg.jp/2024/04/09/568/",
+    "url": "https://www.town.mie-kihoku.lg.jp/assets25/pdf/R5_6teireikai_heikai.pdf"
+   },
+   "members": [],
+   "notes": [],
+   "items": [
+    {
+     "no": "議案第25号",
+     "title": "紀北町印鑑条例の一部を改正する条例",
+     "date": null,
+     "result_orig": "可決",
+     "tally_orig": "多数起立 起立多数です。",
+     "check": null
+    },
+    {
+     "no": "議案第26号",
+     "title": "紀北町税条例の一部を改正する条例",
+     "date": null,
+     "result_orig": "可決",
+     "tally_orig": "多数起立 起立多数です。",
+     "check": null
+    },
+    {
+     "no": "議案第27号",
+     "title": "紀北町国民健康保険条例の一部を改正する条例",
+     "date": null,
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第28号",
+     "title": "矢口漁港海岸保全施設整備事業の委託事業契約の締結について",
+     "date": null,
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第29号",
+     "title": "令和5年度紀北町一般会計補正予算(第2号)",
+     "date": null,
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "発議第2号",
+     "title": "議会改革調査検討特別委員会設置に関する決議",
+     "date": null,
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和5年9月定例会",
+   "year": 2023,
+   "source": {
+    "file": "assets25_pdf_R5_9teireikai_heikai.pdf",
+    "format": "text-pdf-minutes",
+    "sha256": "5390badeaddc3010eab44cce658129ef9677c65a13bb01edc8555cf7267259df",
+    "kind": "紀北町議会の会議録（採決の日のPDF）の本会議の採決の記録",
+    "fetched_at": "2026-12-07",
+    "page_url": "https://www.town.mie-kihoku.lg.jp/2024/04/09/568/",
+    "url": "https://www.town.mie-kihoku.lg.jp/assets25/pdf/R5_9teireikai_heikai.pdf"
+   },
+   "members": [],
+   "notes": [],
+   "items": [
+    {
+     "no": "議案第33号",
+     "title": "専決処分の承認を求めることについて",
+     "date": "令和5年9月15日",
+     "result_orig": "承認",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第34号",
+     "title": "令和5年度紀北町一般会計補正予算(第4号)",
+     "date": "令和5年9月15日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第35号",
+     "title": "令和5年度紀北町国民健康保険事業特別会計補正予算(第1号)",
+     "date": "令和5年9月15日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第36号",
+     "title": "令和5年度紀北町後期高齢者医療特別会計補正予算(第1号)",
+     "date": "令和5年9月15日",
+     "result_orig": "可決",
+     "tally_orig": "多数起立 起立多数です。",
+     "check": null
+    },
+    {
+     "no": "議案第37号",
+     "title": "令和5年度紀北町介護サービス事業特別会計補正予算(第1号)",
+     "date": "令和5年9月15日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第38号",
+     "title": "令和5年度紀北町水道事業会計補正予算(第1号)",
+     "date": "令和5年9月15日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第39号",
+     "title": "令和4年度紀北町水道事業会計利益の処分について",
+     "date": "令和5年9月15日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "請願第1号",
+     "title": "義務教育費国庫負担制度の充実を求める請願書",
+     "date": "令和5年9月15日",
+     "result_orig": "採択",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "請願第2号",
+     "title": "教職員の欠員や不補充を速やかに解消する施策の実行および教職員定数改善計画の策定・実施と教育予算拡充を求める請願書",
+     "date": "令和5年9月15日",
+     "result_orig": "採択",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "請願第3号",
+     "title": "子どもの貧困対策の推進と就学・修学支援に関わる制度の拡充を求める請願書",
+     "date": "令和5年9月15日",
+     "result_orig": "採択",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "請願第4号",
+     "title": "防災対策の充実を求める請願書",
+     "date": "令和5年9月15日",
+     "result_orig": "採択",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "発議第4号",
+     "title": "",
+     "date": "令和5年9月15日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "意見書案第1号",
+     "title": "義務教育費国庫負担制度の充実を求める意見書",
+     "date": "令和5年9月15日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "意見書案第2号",
+     "title": "教職員の欠員や不補充を速やかに解消する施策の実行および教職員定数改善計画の策定・実施と教育予算拡充を求める意見書",
+     "date": "令和5年9月15日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "意見書案第3号",
+     "title": "子どもの貧困対策の推進と就学・修学支援に関わる制度の拡充を求める意見書",
+     "date": "令和5年9月15日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "意見書案第4号",
+     "title": "防災対策の充実を求める意見書",
+     "date": "令和5年9月15日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和6年10月24日臨時会",
+   "year": 2024,
+   "source": {
+    "file": "assets25_pdf_dainikairinnjikai.pdf",
+    "format": "text-pdf-minutes",
+    "sha256": "bf0e17b65b0f0ff9f721e184087cee5d02d061e625857d76fee5365819587c56",
+    "kind": "紀北町議会の会議録（採決の日のPDF）の本会議の採決の記録",
+    "fetched_at": "2026-12-07",
+    "page_url": "https://www.town.mie-kihoku.lg.jp/2024/07/12/570/",
+    "url": "https://www.town.mie-kihoku.lg.jp/assets25/pdf/dainikairinnjikai.pdf"
+   },
+   "members": [],
+   "notes": [],
+   "items": [
+    {
+     "no": "議案第58号",
+     "title": "紀北町公平委員会委員の選任につき同意を求めることについて",
+     "date": "令和6年10月24日",
+     "result_orig": "同意",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第59号",
+     "title": "専決処分の承認を求めることについて",
+     "date": "令和6年10月24日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第60号",
+     "title": "汐ノ津呂排水機場整備工事(その2)請負契約の締結について",
+     "date": "令和6年10月24日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和6年12月2日臨時会",
+   "year": 2024,
+   "source": {
+    "file": "2025_03_d05df7c9341c09e6f61656474582e9a5.pdf",
+    "format": "text-pdf-minutes",
+    "sha256": "5f4dcd4c90b47eeeb882e363e39aeefd2ca359989c0c95c78507ef8a24d96ee3",
+    "kind": "紀北町議会の会議録（採決の日のPDF）の本会議の採決の記録",
+    "fetched_at": "2026-12-07",
+    "page_url": "https://www.town.mie-kihoku.lg.jp/2024/07/12/570/",
+    "url": "https://www.town.mie-kihoku.lg.jp/wp-content/uploads/2025/03/d05df7c9341c09e6f61656474582e9a5.pdf"
+   },
+   "members": [],
+   "notes": [],
+   "items": [
+    {
+     "no": "議案第61号",
+     "title": "紀北町監査委員の選任につき同意を求めることについて",
+     "date": "令和6年12月2日",
+     "result_orig": "同意",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和6年12月定例会",
+   "year": 2024,
+   "source": {
+    "file": "2024_07_94b5beecbb5b77dd3bd8b6f495f0eac0.pdf",
+    "format": "text-pdf-minutes",
+    "sha256": "ceb1fa496485047f4d7fb4c576b7fb7d4bc60bc9ce1f9aead4a217a389015f94",
+    "kind": "紀北町議会の会議録（採決の日のPDF）の本会議の採決の記録",
+    "fetched_at": "2026-12-07",
+    "page_url": "https://www.town.mie-kihoku.lg.jp/2024/07/12/570/",
+    "url": "https://www.town.mie-kihoku.lg.jp/wp-content/uploads/2024/07/94b5beecbb5b77dd3bd8b6f495f0eac0.pdf"
+   },
+   "members": [],
+   "notes": [],
+   "items": [
+    {
+     "no": "議案第62号",
+     "title": "紀北町の特定の事務を取り扱う郵便局の指定について",
+     "date": "令和6年12月20日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第63号",
+     "title": "紀北町総合支所条例の一部を改正する条例",
+     "date": "令和6年12月20日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第64号",
+     "title": "紀北町公告式条例の一部を改正する条例",
+     "date": "令和6年12月20日",
+     "result_orig": "可決",
+     "tally_orig": "多数起立 起立多数です。",
+     "check": null
+    },
+    {
+     "no": "議案第65号",
+     "title": "紀北町印鑑条例の一部を改正する条例",
+     "date": "令和6年12月20日",
+     "result_orig": "可決",
+     "tally_orig": "多数起立 起立多数です。",
+     "check": null
+    },
+    {
+     "no": "議案第66号",
+     "title": "紀北町国民健康保険条例の一部を改正する条例",
+     "date": "令和6年12月20日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第67号",
+     "title": "紀北町普通河川管理条例の一部を改正する条例",
+     "date": "令和6年12月20日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第68号",
+     "title": "刑法等の一部を改正する法律の施行に伴う関係条例の整理に関する条例",
+     "date": "令和6年12月20日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第69号",
+     "title": "紀北町布設工事監督者の配置基準及び資格基準並びに水道技術管理者の資格基準に関する条例の一部を改正する条例",
+     "date": "令和6年12月20日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第70号",
+     "title": "汐ノ津呂排水機場整備工事(その1)請負変更契約の締結について",
+     "date": "令和6年12月20日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第71号",
+     "title": "令和6年度紀北町一般会計補正予算(第4号)",
+     "date": "令和6年12月20日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第72号",
+     "title": "令和6年度紀北町国民健康保険事業特別会計補正予算(第3号)",
+     "date": "令和6年12月20日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第73号",
+     "title": "令和6年度紀北町後期高齢者医療特別会計補正予算(第2号)",
+     "date": "令和6年12月20日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第74号",
+     "title": "令和6年度紀北町介護サービス事業特別会計補正予算(第2号)",
+     "date": "令和6年12月20日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第75号",
+     "title": "令和6年度紀北町水道事業会計補正予算(第1号)",
+     "date": "令和6年12月20日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "請願第1号",
+     "title": "道路舗装についての請願",
+     "date": "令和6年12月20日",
+     "result_orig": "不採択",
+     "tally_orig": "起立なし 起立なしです。",
+     "check": null
+    },
+    {
+     "no": "認定第1号",
+     "title": "令和5年度紀北町一般会計歳入歳出決算認定について",
+     "date": "令和6年12月20日",
+     "result_orig": "認定",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "認定第2号",
+     "title": "令和5年度紀北町国民健康保険事業特別会計歳入歳出決算認定について",
+     "date": "令和6年12月20日",
+     "result_orig": "認定",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "認定第3号",
+     "title": "令和5年度紀北町後期高齢者医療特別会計歳入歳出決算認定について",
+     "date": "令和6年12月20日",
+     "result_orig": "認定",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "認定第4号",
+     "title": "令和5年度紀北町介護サービス事業特別会計歳入歳出決算認定について",
+     "date": "令和6年12月20日",
+     "result_orig": "認定",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "認定第5号",
+     "title": "令和5年度紀北町水道事業会計決算認定について",
+     "date": "令和6年12月20日",
+     "result_orig": "認定",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第76号",
+     "title": "紀北町一般職の職員の給与に関する条例の一部を改正する条例",
+     "date": "令和6年12月20日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第77号",
+     "title": "紀北町現業職員の給与の種類及び基準を定める条例の一部を改正する条例",
+     "date": "令和6年12月20日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第78号",
+     "title": "令和6年度紀北町一般会計補正予算(第5号)",
+     "date": "令和6年12月20日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第79号",
+     "title": "令和6年度紀北町国民健康保険事業特別会計補正予算(第4号)",
+     "date": "令和6年12月20日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第80号",
+     "title": "令和6年度紀北町後期高齢者医療特別会計補正予算(第3号)",
+     "date": "令和6年12月20日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第81号",
+     "title": "令和6年度紀北町介護サービス事業特別会計補正予算(第3号)",
+     "date": "令和6年12月20日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第82号",
+     "title": "令和6年度紀北町水道事業会計補正予算(第2号)",
+     "date": "令和6年12月20日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "発議第11号",
+     "title": "紀北町議会の個人情報の保護に関する条例の一部を改正する条例",
+     "date": "令和6年12月20日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和6年1月17日臨時会",
+   "year": 2024,
+   "source": {
+    "file": "assets25_pdf_20240117rinnjikai.pdf",
+    "format": "text-pdf-minutes",
+    "sha256": "cbd766f6ea335096c76de6be1408acd1768bf760aa81a1afbe7d18ed6ced180e",
+    "kind": "紀北町議会の会議録（採決の日のPDF）の本会議の採決の記録",
+    "fetched_at": "2026-12-07",
+    "page_url": "https://www.town.mie-kihoku.lg.jp/2024/07/12/570/",
+    "url": "https://www.town.mie-kihoku.lg.jp/assets25/pdf/20240117rinnjikai.pdf"
+   },
+   "members": [],
+   "notes": [],
+   "items": [
+    {
+     "no": "議案第1号",
+     "title": "紀北町手数料条例の一部を改正する条例",
+     "date": "令和6年1月17日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第2号",
+     "title": "矢口漁港海岸保全施設整備事業の変更委託事業契約の締結について(令和5年度分)",
+     "date": "令和6年1月17日",
+     "result_orig": "可決",
+     "tally_orig": "多数起立 起立多数です。",
+     "check": null
+    },
+    {
+     "no": "議案第3号",
+     "title": "令和5年度紀北町一般会計補正予算(第7号)",
+     "date": "令和6年1月17日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和6年3月定例会",
+   "year": 2024,
+   "source": {
+    "file": "assets25_pdf_R060318sanngatuteireikai.pdf",
+    "format": "text-pdf-minutes",
+    "sha256": "ee5bb211b9ae771d5df4c9ca98a4da80029d1837e6b00680730b7e65a2ec91b9",
+    "kind": "紀北町議会の会議録（採決の日のPDF）の本会議の採決の記録",
+    "fetched_at": "2026-12-07",
+    "page_url": "https://www.town.mie-kihoku.lg.jp/2024/07/12/570/",
+    "url": "https://www.town.mie-kihoku.lg.jp/assets25/pdf/R060318sanngatuteireikai.pdf"
+   },
+   "members": [],
+   "notes": [],
+   "items": [
+    {
+     "no": "議案第4号",
+     "title": "三重地方税管理回収機構規約の変更に関する協議について",
+     "date": "令和6年3月18日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第5号",
+     "title": "紀北町個人番号の利用及び特定個人情報の提供に関する条例の一部を改正する条例",
+     "date": "令和6年3月18日",
+     "result_orig": "可決",
+     "tally_orig": "多数起立 起立多数です。",
+     "check": null
+    },
+    {
+     "no": "議案第6号",
+     "title": "紀北町会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例",
+     "date": "令和6年3月18日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 全員起立です。",
+     "check": null
+    },
+    {
+     "no": "議案第7号",
+     "title": "紀北町職員の育児休業等に関する条例の一部を改正する条例",
+     "date": "令和6年3月18日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第8号",
+     "title": "紀北町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例",
+     "date": "令和6年3月18日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 全員起立です。",
+     "check": null
+    },
+    {
+     "no": "議案第9号",
+     "title": "紀北町国民健康保険条例の一部を改正する条例",
+     "date": "令和6年3月18日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 全員起立です。",
+     "check": null
+    },
+    {
+     "no": "議案第10号",
+     "title": "紀北町漁港管理条例の一部を改正する条例",
+     "date": "令和6年3月18日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 全員起立です。",
+     "check": null
+    },
+    {
+     "no": "議案第11号",
+     "title": "紀北町営住宅条例の一部を改正する条例",
+     "date": "令和6年3月18日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 全員起立です。",
+     "check": null
+    },
+    {
+     "no": "議案第12号",
+     "title": "紀北町消防団員等公務災害補償条例の一部を改正する条例",
+     "date": "令和6年3月18日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 全員起立です。",
+     "check": null
+    },
+    {
+     "no": "議案第13号",
+     "title": "紀北町立小学校設置条例の一部を改正する条例",
+     "date": "令和6年3月18日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 全員起立です。",
+     "check": null
+    },
+    {
+     "no": "議案第14号",
+     "title": "紀北町布設工事監督者の配置基準及び資格基準並びに水道技術管理者の資格基準に関する条例の一部を改正する条例",
+     "date": "令和6年3月18日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 全員起立です。",
+     "check": null
+    },
+    {
+     "no": "議案第15号",
+     "title": "令和5年度紀北町一般会計補正予算(第8号)",
+     "date": "令和6年3月18日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 全員起立です。",
+     "check": null
+    },
+    {
+     "no": "議案第16号",
+     "title": "令和5年度紀北町国民健康保険事業特別会計補正予算(第3号)",
+     "date": "令和6年3月18日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 全員起立です。",
+     "check": null
+    },
+    {
+     "no": "議案第17号",
+     "title": "令和5年度紀北町後期高齢者医療特別会計補正予算(第3号)",
+     "date": "令和6年3月18日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 全員起立です。",
+     "check": null
+    },
+    {
+     "no": "議案第18号",
+     "title": "令和5年度紀北町介護サービス事業特別会計補正予算(第3号)",
+     "date": "令和6年3月18日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 全員起立です。",
+     "check": null
+    },
+    {
+     "no": "議案第19号",
+     "title": "令和6年度紀北町一般会計予算",
+     "date": "令和6年3月18日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 全員起立です。",
+     "check": null
+    },
+    {
+     "no": "議案第20号",
+     "title": "令和6年度紀北町国民健康保険事業特別会計予算",
+     "date": "令和6年3月18日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 全員起立です。",
+     "check": null
+    },
+    {
+     "no": "議案第21号",
+     "title": "令和6年度紀北町後期高齢者医療特別会計予算",
+     "date": "令和6年3月18日",
+     "result_orig": "可決",
+     "tally_orig": "多数起立 起立多数です。",
+     "check": null
+    },
+    {
+     "no": "議案第22号",
+     "title": "令和6年度紀北町介護サービス事業特別会計予算",
+     "date": "令和6年3月18日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 全員起立です。",
+     "check": null
+    },
+    {
+     "no": "議案第23号",
+     "title": "令和6年度紀北町水道事業会計予算",
+     "date": "令和6年3月18日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 全員起立です。",
+     "check": null
+    },
+    {
+     "no": "議案第24号",
+     "title": "紀北町税条例の一部を改正する条例",
+     "date": "令和6年3月18日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 全員起立です。",
+     "check": null
+    },
+    {
+     "no": "議案第25号",
+     "title": "令和5年度紀北町一般会計補正予算(第9号)",
+     "date": "令和6年3月18日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 全員起立です。",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和6年6月定例会",
+   "year": 2024,
+   "source": {
+    "file": "assets25_pdf_iinnchouhoukoku.pdf",
+    "format": "text-pdf-minutes",
+    "sha256": "83f1a4ea6eba8b610fefa913c1caa9e9c968c28e56823a2646d86f3309a4c482",
+    "kind": "紀北町議会の会議録（採決の日のPDF）の本会議の採決の記録",
+    "fetched_at": "2026-12-07",
+    "page_url": "https://www.town.mie-kihoku.lg.jp/2024/07/12/570/",
+    "url": "https://www.town.mie-kihoku.lg.jp/assets25/pdf/iinnchouhoukoku.pdf"
+   },
+   "members": [],
+   "notes": [],
+   "items": [
+    {
+     "no": "議案第40号",
+     "title": "紀北町税条例の一部を改正する条例",
+     "date": null,
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第41号",
+     "title": "紀北町福祉医療費の助成に関する条例の一部を改正する条例",
+     "date": null,
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第42号",
+     "title": "紀北町災害弔慰金の支給等に関する条例の一部を改正する条例",
+     "date": null,
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第43号",
+     "title": "紀北町国民健康保険条例の一部を改正する条例",
+     "date": null,
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第44号",
+     "title": "紀北町農林業試作園条例を廃止する条例",
+     "date": null,
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第45号",
+     "title": "専決処分の承認を求めることについて",
+     "date": null,
+     "result_orig": "可決",
+     "tally_orig": "多数起立 起立多数です。",
+     "check": null
+    },
+    {
+     "no": "議案第46号",
+     "title": "専決処分の承認を求めることについて",
+     "date": null,
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第47号",
+     "title": "令和6年度紀北町一般会計補正予算(第1号)",
+     "date": null,
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第48号",
+     "title": "令和6年度紀北町国民健康保険事業特別会計補正予算(第1号)",
+     "date": null,
+     "result_orig": "可決",
+     "tally_orig": "多数起立 起立多数です。",
+     "check": null
+    },
+    {
+     "no": "意見書案第1号",
+     "title": "防災・減災、国土強靱化対策の拡充を求める意見書",
+     "date": null,
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和6年9月定例会",
+   "year": 2024,
+   "source": {
+    "file": "2024_07_fa7e381311d466094d399df029c7ec9a-1.pdf",
+    "format": "text-pdf-minutes",
+    "sha256": "0e9638d048a50381cfbb032761620e0c42eb8785e1703b77638717c8d4c3e250",
+    "kind": "紀北町議会の会議録（採決の日のPDF）の本会議の採決の記録",
+    "fetched_at": "2026-12-07",
+    "page_url": "https://www.town.mie-kihoku.lg.jp/2024/07/12/570/",
+    "url": "https://www.town.mie-kihoku.lg.jp/wp-content/uploads/2024/07/fa7e381311d466094d399df029c7ec9a-1.pdf"
+   },
+   "members": [],
+   "notes": [],
+   "items": [
+    {
+     "no": "議案第50号",
+     "title": "三重県後期高齢者医療広域連合規約の一部変更に関する協議について",
+     "date": "令和6年9月13日",
+     "result_orig": "可決",
+     "tally_orig": "多数起立 起立多数です。",
+     "check": null
+    },
+    {
+     "no": "議案第51号",
+     "title": "紀北町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例",
+     "date": "令和6年9月13日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第52号",
+     "title": "紀北町国民健康保険条例の一部を改正する条例",
+     "date": "令和6年9月13日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第53号",
+     "title": "令和6年度紀北町一般会計補正予算(第2号)",
+     "date": "令和6年9月13日",
+     "result_orig": "可決",
+     "tally_orig": "多数起立 起立多数です。",
+     "check": null
+    },
+    {
+     "no": "議案第54号",
+     "title": "令和6年度紀北町国民健康保険事業特別会計補正予算(第2号)",
+     "date": "令和6年9月13日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第55号",
+     "title": "令和6年度紀北町後期高齢者医療特別会計補正予算(第1号)",
+     "date": "令和6年9月13日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第56号",
+     "title": "令和6年度紀北町介護サービス事業特別会計補正予算(第1号)",
+     "date": "令和6年9月13日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第57号",
+     "title": "令和5年度紀北町水道事業会計利益の処分について",
+     "date": "令和6年9月13日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "発議第2号",
+     "title": "紀北町議会委員会条例の一部を改正する条例",
+     "date": "令和6年9月13日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "意見書案第2号",
+     "title": "健康保険証の存続を求める意見書",
+     "date": "令和6年9月13日",
+     "result_orig": "否決",
+     "tally_orig": "少数起立 起立少数です。",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和7年12月定例会",
+   "year": 2025,
+   "source": {
+    "file": "2026_08_c296d1f2653762241e14585caef648b9.pdf",
+    "format": "text-pdf-minutes",
+    "sha256": "01be8fcba963ec577bbc6f2fc08f7606593ad9aec73190eac2c524f18b5583b5",
+    "kind": "紀北町議会の会議録（採決の日のPDF）の本会議の採決の記録",
+    "fetched_at": "2026-12-07",
+    "page_url": "https://www.town.mie-kihoku.lg.jp/2025/06/12/8857/",
+    "url": "https://www.town.mie-kihoku.lg.jp/wp-content/uploads/2026/08/c296d1f2653762241e14585caef648b9.pdf"
+   },
+   "members": [],
+   "notes": [],
+   "items": [
+    {
+     "no": "議案第63号",
+     "title": "紀北町乳児等通園支援事業の設備及び運営に関する基準を定める条例",
+     "date": "令和7年12月19日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第64号",
+     "title": "紀北町特定乳児等通園支援事業の運営に関する基準を定める条例",
+     "date": "令和7年12月19日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第65号",
+     "title": "紀北町長及び副町長の給与及び旅費等に関する条例の一部を改正する条例",
+     "date": "令和7年12月19日",
+     "result_orig": "可決",
+     "tally_orig": "多数起立 起立多数です。",
+     "check": null
+    },
+    {
+     "no": "議案第66号",
+     "title": "紀北町職員等の旅費に関する条例の一部を改正する条例",
+     "date": "令和7年12月19日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第67号",
+     "title": "紀北町一般職の職員の給与に関する条例の一部を改正する条例",
+     "date": "令和7年12月19日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第68号",
+     "title": "紀北町現業職員の給与の種類及び基準を定める条例の一部を改正する条例",
+     "date": "令和7年12月19日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第69号",
+     "title": "紀北町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例",
+     "date": "令和7年12月19日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第70号",
+     "title": "児童福祉法等の一部を改正する法律の施行に伴う関係条例の整備に関する条例",
+     "date": "令和7年12月19日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第71号",
+     "title": "紀北町水道事業給水条例の一部を改正する条例",
+     "date": "令和7年12月19日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第72号",
+     "title": "専決処分の承認を求めることについて",
+     "date": "令和7年12月19日",
+     "result_orig": "承認",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第73号",
+     "title": "紀北町道の路線変更について",
+     "date": "令和7年12月19日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第74号",
+     "title": "令和7年度紀北町一般会計補正予算(第4号)",
+     "date": "令和7年12月19日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第75号",
+     "title": "令和7年度紀北町国民健康保険事業特別会計補正予算(第2号)",
+     "date": "令和7年12月19日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第76号",
+     "title": "令和7年度紀北町後期高齢者医療特別会計補正予算(第2号)",
+     "date": "令和7年12月19日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第77号",
+     "title": "令和7年度紀北町介護サービス事業特別会計補正予算(第2号)",
+     "date": "令和7年12月19日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第78号",
+     "title": "令和7年度紀北町水道事業会計補正予算(第2号)",
+     "date": "令和7年12月19日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "認定第1号",
+     "title": "令和6年度紀北町一般会計歳入歳出決算認定について",
+     "date": "令和7年12月19日",
+     "result_orig": "認定",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "認定第2号",
+     "title": "令和6年度紀北町国民健康保険事業特別会計歳入歳出決算認定について",
+     "date": "令和7年12月19日",
+     "result_orig": "認定",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "認定第3号",
+     "title": "令和6年度紀北町後期高齢者医療特別会計歳入歳出決算認定について",
+     "date": "令和7年12月19日",
+     "result_orig": "認定",
+     "tally_orig": "多数起立 起立多数です。",
+     "check": null
+    },
+    {
+     "no": "認定第4号",
+     "title": "令和6年度紀北町介護サービス事業特別会計歳入歳出決算認定について",
+     "date": "令和7年12月19日",
+     "result_orig": "認定",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "認定第5号",
+     "title": "令和6年度紀北町水道事業会計決算認定について",
+     "date": "令和7年12月19日",
+     "result_orig": "認定",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "発議第11号",
+     "title": "紀北町議会議員定数条例の一部を改正する条例",
+     "date": "令和7年12月19日",
+     "result_orig": "可決",
+     "tally_orig": "多数起立 起立多数です。",
+     "check": null
+    },
+    {
+     "no": "議案第79号",
+     "title": "令和7年度紀北町一般会計補正予算(第5号)",
+     "date": "令和7年12月19日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和7年1月22日臨時会",
+   "year": 2025,
+   "source": {
+    "file": "2025_06_9b2f5c9c72623309d45d01284b7c7c09.pdf",
+    "format": "text-pdf-minutes",
+    "sha256": "28a67a562f8a9f5d3105828f147d1c805cc5cd8b4750c57d4b5fc7d6a131a11e",
+    "kind": "紀北町議会の会議録（採決の日のPDF）の本会議の採決の記録",
+    "fetched_at": "2026-12-07",
+    "page_url": "https://www.town.mie-kihoku.lg.jp/2025/06/12/8857/",
+    "url": "https://www.town.mie-kihoku.lg.jp/wp-content/uploads/2025/06/9b2f5c9c72623309d45d01284b7c7c09.pdf"
+   },
+   "members": [],
+   "notes": [],
+   "items": [
+    {
+     "no": "議案第1号",
+     "title": "矢口漁港海岸保全施設整備事業の変更委託事業契約の締結について(令和6年度分)",
+     "date": "令和7年1月22日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 全員起立です。",
+     "check": null
+    },
+    {
+     "no": "議案第2号",
+     "title": "山居3地区急傾斜地崩壊対策工事(その4)の委託事業契約の締結について",
+     "date": "令和7年1月22日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第3号",
+     "title": "令和6年度紀北町一般会計補正予算(第6号)",
+     "date": "令和7年1月22日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "発議第1号",
+     "title": "紀北町議会議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例",
+     "date": "令和7年1月22日",
+     "result_orig": "可決",
+     "tally_orig": "多数起立 起立多数です。",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和7年3月定例会",
+   "year": 2025,
+   "source": {
+    "file": "2025_08_83434d4ffe0d5b2d7b766153ba897382.pdf",
+    "format": "text-pdf-minutes",
+    "sha256": "0c68941055fe527aefdfe5934c140c33bd9af09c32b1e01ae83399e4480538c2",
+    "kind": "紀北町議会の会議録（採決の日のPDF）の本会議の採決の記録",
+    "fetched_at": "2026-12-07",
+    "page_url": "https://www.town.mie-kihoku.lg.jp/2025/06/12/8857/",
+    "url": "https://www.town.mie-kihoku.lg.jp/wp-content/uploads/2025/08/83434d4ffe0d5b2d7b766153ba897382.pdf"
+   },
+   "members": [],
+   "notes": [],
+   "items": [
+    {
+     "no": "議案第5号",
+     "title": "紀北町企業版ふるさと納税地方創生基金条例",
+     "date": "令和7年3月18日",
+     "result_orig": "可決",
+     "tally_orig": "多数起立 起立多数です。",
+     "check": null
+    },
+    {
+     "no": "議案第6号",
+     "title": "紀北地域児童発達支援施設条例",
+     "date": "令和7年3月18日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第7号",
+     "title": "紀北町情報通信技術を活用した行政の推進等に関する条例の一部を改正する条例",
+     "date": "令和7年3月18日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第8号",
+     "title": "紀北町個人番号の利用及び特定個人情報の提供に関する条例の一部を改正する条例",
+     "date": "令和7年3月18日",
+     "result_orig": "可決",
+     "tally_orig": "多数起立 起立多数です。",
+     "check": null
+    },
+    {
+     "no": "議案第9号",
+     "title": "紀北町職員の勤務時間、休暇等に関する条例の一部を改正する条例",
+     "date": "令和7年3月18日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第10号",
+     "title": "紀北町職員の育児休業等に関する条例の一部を改正する条例",
+     "date": "令和7年3月18日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第11号",
+     "title": "紀北町一般職の職員の給与に関する条例の一部を改正する条例",
+     "date": "令和7年3月18日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第12号",
+     "title": "紀北町現業職員の給与の種類及び基準を定める条例の一部を改正する条例",
+     "date": "令和7年3月18日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第13号",
+     "title": "紀北町会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例",
+     "date": "令和7年3月18日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第14号",
+     "title": "紀北町学校基本財産条例の一部を改正する条例",
+     "date": "令和7年3月18日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第15号",
+     "title": "紀北町税条例の一部を改正する条例",
+     "date": "令和7年3月18日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第16号",
+     "title": "紀北町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例",
+     "date": "令和7年3月18日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第17号",
+     "title": "紀北町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例",
+     "date": "令和7年3月18日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第18号",
+     "title": "紀北町消防団員等公務災害補償条例の一部を改正する条例",
+     "date": "令和7年3月18日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第19号",
+     "title": "紀北町非常勤消防団員に係る退職報償金の支給に関する条例の一部を改正する条例",
+     "date": "令和7年3月18日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第20号",
+     "title": "紀北町布設工事監督者の配置基準及び資格基準並びに水道技術管理者の資格基準に関する条例の一部を改正する条例等の一部を改正する条例",
+     "date": "令和7年3月18日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第21号",
+     "title": "紀北地域児童発達支援施設の指定管理者の指定について",
+     "date": "令和7年3月18日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第22号",
+     "title": "紀北町デイサービスセンターの指定管理者の指定について",
+     "date": "令和7年3月18日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第23号",
+     "title": "紀北町在宅介護支援センターの指定管理者の指定について",
+     "date": "令和7年3月18日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第24号",
+     "title": "紀北町「道の駅」海山交流ホールの指定管理者の指定について",
+     "date": "令和7年3月18日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第25号",
+     "title": "紀北町森林公園オートキャンプ場の指定管理者の指定について",
+     "date": "令和7年3月18日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第26号",
+     "title": "紀勢自動車道地域振興施設の指定管理者の指定について",
+     "date": "令和7年3月18日",
+     "result_orig": "可決",
+     "tally_orig": "多数起立 起立多数です。",
+     "check": null
+    },
+    {
+     "no": "議案第27号",
+     "title": "紀北町林業総合センターの指定管理者の指定について",
+     "date": "令和7年3月18日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第28号",
+     "title": "紀北町木材乾燥機場の指定管理者の指定について",
+     "date": "令和7年3月18日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第29号",
+     "title": "令和6年度紀北町一般会計補正予算(第7号)",
+     "date": "令和7年3月18日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第30号",
+     "title": "令和6年度紀北町国民健康保険事業特別会計補正予算(第5号)",
+     "date": "令和7年3月18日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第31号",
+     "title": "令和6年度紀北町後期高齢者医療特別会計補正予算(第4号)",
+     "date": "令和7年3月18日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第32号",
+     "title": "",
+     "date": "令和7年3月18日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第33号",
+     "title": "令和7年度紀北町一般会計予算",
+     "date": "令和7年3月18日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第34号",
+     "title": "令和7年度紀北町国民健康保険事業特別会計予算",
+     "date": "令和7年3月18日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第35号",
+     "title": "令和7年度紀北町後期高齢者医療特別会計予算",
+     "date": "令和7年3月18日",
+     "result_orig": "可決",
+     "tally_orig": "多数起立 起立多数です。",
+     "check": null
+    },
+    {
+     "no": "議案第36号",
+     "title": "令和7年度紀北町介護サービス事業特別会計予算",
+     "date": "令和7年3月18日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第37号",
+     "title": "令和7年度紀北町水道事業会計予算",
+     "date": "令和7年3月18日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "請願第1号",
+     "title": "「再審法改正を求める意見書」採択に関する請願",
+     "date": "令和7年3月18日",
+     "result_orig": "採択",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第38号",
+     "title": "紀北町教育委員会教育長の任命につき同意を求めることについて",
+     "date": "令和7年3月18日",
+     "result_orig": "同意",
+     "tally_orig": "多数起立 起立多数です。",
+     "check": null
+    },
+    {
+     "no": "議案第39号",
+     "title": "損害賠償の額の決定及び和解について",
+     "date": "令和7年3月18日",
+     "result_orig": "可決",
+     "tally_orig": "多数起立 起立多数です。",
+     "check": null
+    },
+    {
+     "no": "発議第2号",
+     "title": "町営住宅の入居要件緩和を求める決議",
+     "date": "令和7年3月18日",
+     "result_orig": "否決",
+     "tally_orig": "少数起立 起立少数です。",
+     "check": null
+    },
+    {
+     "no": "意見書案第1号",
+     "title": "再審法改正を求める意見書",
+     "date": "令和7年3月18日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和7年6月定例会",
+   "year": 2025,
+   "source": {
+    "file": "2025_09_ad25f18c1c140de3698126a59a84eaa2.pdf",
+    "format": "text-pdf-minutes",
+    "sha256": "fa55f1b7da00d89b9343cab8b1f800d92dc37ed151ad54248adcd20b2820cd27",
+    "kind": "紀北町議会の会議録（採決の日のPDF）の本会議の採決の記録",
+    "fetched_at": "2026-12-07",
+    "page_url": "https://www.town.mie-kihoku.lg.jp/2025/06/12/8857/",
+    "url": "https://www.town.mie-kihoku.lg.jp/wp-content/uploads/2025/09/ad25f18c1c140de3698126a59a84eaa2.pdf"
+   },
+   "members": [],
+   "notes": [],
+   "items": [
+    {
+     "no": "議案第40号",
+     "title": "紀北町税条例の一部を改正する条例",
+     "date": "令和7年6月13日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第41号",
+     "title": "紀北町福祉医療費の助成に関する条例の一部を改正する条例",
+     "date": "令和7年6月13日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第42号",
+     "title": "紀北町国民健康保険条例の一部を改正する条例",
+     "date": "令和7年6月13日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第43号",
+     "title": "紀北町木材乾燥機場条例の一部を改正する条例",
+     "date": "令和7年6月13日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第44号",
+     "title": "専決処分の承認を求めることについて",
+     "date": "令和7年6月13日",
+     "result_orig": "承認",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第45号",
+     "title": "矢口漁港海岸保全施設整備事業の委託事業契約の締結について(令和7年度分)",
+     "date": "令和7年6月13日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第46号",
+     "title": "汐ノ津呂排水機場整備工事(その2)請負変更契約の締結について",
+     "date": "令和7年6月13日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第47号",
+     "title": "中学校生徒用端末購入契約の締結について",
+     "date": "令和7年6月13日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第48号",
+     "title": "令和7年度紀北町一般会計補正予算(第1号)",
+     "date": "令和7年6月13日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和7年7月9日臨時会",
+   "year": 2025,
+   "source": {
+    "file": "2025_11_f2c24b1851eba77616694ab2ef39a87d.pdf",
+    "format": "text-pdf-minutes",
+    "sha256": "82735d86804313cbc6b0f1301456d1c683bed788113a1187e5223cb84a98578e",
+    "kind": "紀北町議会の会議録（採決の日のPDF）の本会議の採決の記録",
+    "fetched_at": "2026-12-07",
+    "page_url": "https://www.town.mie-kihoku.lg.jp/2025/06/12/8857/",
+    "url": "https://www.town.mie-kihoku.lg.jp/wp-content/uploads/2025/11/f2c24b1851eba77616694ab2ef39a87d.pdf"
+   },
+   "members": [],
+   "notes": [],
+   "items": [
+    {
+     "no": "発議第3号",
+     "title": "紀北町議会会議規則の一部を改正する規則",
+     "date": "令和7年7月9日",
+     "result_orig": "可決",
+     "tally_orig": "多数起立 起立多数です。",
+     "check": null
+    },
+    {
+     "no": "発議第4号",
+     "title": "東篤布議員に対する議員辞職勧告決議",
+     "date": "令和7年7月9日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和7年9月定例会",
+   "year": 2025,
+   "source": {
+    "file": "2025_06_0aa9cec68a50a4b65d7a7ea1560d6f8e.pdf",
+    "format": "text-pdf-minutes",
+    "sha256": "cd680b773a6a12b2272f7d6bf13d241411eac658feca078f76f0379978aa018b",
+    "kind": "紀北町議会の会議録（採決の日のPDF）の本会議の採決の記録",
+    "fetched_at": "2026-12-07",
+    "page_url": "https://www.town.mie-kihoku.lg.jp/2025/06/12/8857/",
+    "url": "https://www.town.mie-kihoku.lg.jp/wp-content/uploads/2025/06/0aa9cec68a50a4b65d7a7ea1560d6f8e.pdf"
+   },
+   "members": [],
+   "notes": [],
+   "items": [
+    {
+     "no": "議案第49号",
+     "title": "紀北町議会議員及び紀北町長の選挙における選挙運動の公費負担に関する条例の一部を改正する条例",
+     "date": "令和7年9月19日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第50号",
+     "title": "紀北町職員の勤務時間、休暇等に関する条例の一部を改正する条例",
+     "date": "令和7年9月19日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第51号",
+     "title": "紀北町職員の育児休業等に関する条例の一部を改正する条例",
+     "date": "令和7年9月19日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第52号",
+     "title": "準用河川宮前川河川改修工事請負契約の締結について",
+     "date": "令和7年9月19日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第53号",
+     "title": "汐ノ津呂排水機場整備工事(その3)請負契約の締結について",
+     "date": "令和7年9月19日",
+     "result_orig": "可決",
+     "tally_orig": "多数起立 起立多数です。",
+     "check": null
+    },
+    {
+     "no": "議案第54号",
+     "title": "令和7年度紀北町一般会計補正予算(第2号)の一部を改正する条例",
+     "date": "令和7年9月19日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第55号",
+     "title": "令和7年度紀北町国民健康保険事業特別会計補正予算(第1号)",
+     "date": "令和7年9月19日",
+     "result_orig": "可決",
+     "tally_orig": "多数起立 起立多数です。",
+     "check": null
+    },
+    {
+     "no": "議案第56号",
+     "title": "令和7年度紀北町後期高齢者医療特別会計補正予算(第1号)",
+     "date": "令和7年9月19日",
+     "result_orig": "可決",
+     "tally_orig": "多数起立 起立多数です。",
+     "check": null
+    },
+    {
+     "no": "議案第57号",
+     "title": "令和7年度紀北町介護サービス事業特別会計補正予算(第1号)",
+     "date": "令和7年9月19日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第58号",
+     "title": "令和7年度紀北町水道事業会計補正予算(第1号)",
+     "date": "令和7年9月19日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第59号",
+     "title": "令和6年度紀北町水道事業会計利益の処分について",
+     "date": "令和7年9月19日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "発議第7号",
+     "title": "紀北町議会会議規則の一部を改正する規則",
+     "date": "令和7年9月19日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "発議第8号",
+     "title": "紀北町議会委員会条例の一部を改正する条例",
+     "date": "令和7年9月19日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員でございます。",
+     "check": null
+    },
+    {
+     "no": "議案第60号",
+     "title": "紀北町教育委員会委員の任命につき同意を求めることについて",
+     "date": "令和7年9月19日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和8年1月27日臨時会",
+   "year": 2026,
+   "source": {
+    "file": "2026_08_0dcdb4eef22b32d5b2f633edfa9c4fc0.pdf",
+    "format": "text-pdf-minutes",
+    "sha256": "3933c891f754543cb91dfdeb7618bd26ee18fbb111c0bc356f5d83b96333fa62",
+    "kind": "紀北町議会の会議録（採決の日のPDF）の本会議の採決の記録",
+    "fetched_at": "2026-12-07",
+    "page_url": "https://www.town.mie-kihoku.lg.jp/2026/08/14/23844/",
+    "url": "https://www.town.mie-kihoku.lg.jp/wp-content/uploads/2026/08/0dcdb4eef22b32d5b2f633edfa9c4fc0.pdf"
+   },
+   "members": [],
+   "notes": [],
+   "items": [
+    {
+     "no": "議案第1号",
+     "title": "専決処分の承認を求めることについて",
+     "date": "令和8年1月27日",
+     "result_orig": "承認",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第2号",
+     "title": "汐ノ津呂排水機場建屋建築工事請負契約の締結について",
+     "date": "令和8年1月27日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第3号",
+     "title": "令和7年度紀北町一般会計補正予算(第7号)",
+     "date": "令和8年1月27日",
+     "result_orig": "可決",
+     "tally_orig": "多数起立 起立多数です。",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和8年3月定例会",
+   "year": 2026,
+   "source": {
+    "file": "2026_08_83434d4ffe0d5b2d7b766153ba897382.pdf",
+    "format": "text-pdf-minutes",
+    "sha256": "2d12de466aef826acb0fbd592c5951e47840b315d47eaeddce47776ac7983b4d",
+    "kind": "紀北町議会の会議録（採決の日のPDF）の本会議の採決の記録",
+    "fetched_at": "2026-12-07",
+    "page_url": "https://www.town.mie-kihoku.lg.jp/2026/08/14/23844/",
+    "url": "https://www.town.mie-kihoku.lg.jp/wp-content/uploads/2026/08/83434d4ffe0d5b2d7b766153ba897382.pdf"
+   },
+   "members": [],
+   "notes": [],
+   "items": [
+    {
+     "no": "議案第4号",
+     "title": "紀北町過疎地域持続的発展計画の策定について",
+     "date": "令和8年3月18日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第5号",
+     "title": "紀北町災害からライフラインを守る事前伐採事業分担金徴収条例",
+     "date": "令和8年3月18日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第6号",
+     "title": "紀北町監査委員条例の一部を改正する条例",
+     "date": "令和8年3月18日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第7号",
+     "title": "紀北町行政手続条例の一部を改正する条例",
+     "date": "令和8年3月18日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第8号",
+     "title": "紀北町一般職の職員の給与に関する条例の一部を改正する条例",
+     "date": "令和8年3月18日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第9号",
+     "title": "紀北町会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例",
+     "date": "令和8年3月18日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第10号",
+     "title": "紀北町乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例",
+     "date": "令和8年3月18日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第11号",
+     "title": "紀北町国民健康保険条例の一部を改正する条例",
+     "date": "令和8年3月18日",
+     "result_orig": "可決",
+     "tally_orig": "多数起立 起立多数です。",
+     "check": null
+    },
+    {
+     "no": "議案第12号",
+     "title": "紀北町森林公園オートキャンプ場条例の一部を改正する条例",
+     "date": "令和8年3月18日",
+     "result_orig": "可決",
+     "tally_orig": "多数起立 起立多数です。",
+     "check": null
+    },
+    {
+     "no": "議案第13号",
+     "title": "紀北町消防団員等公務災害補償条例の一部を改正する条例",
+     "date": "令和8年3月18日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第14号",
+     "title": "紀北町水道事業の設置等に関する条例の一部を改正する条例",
+     "date": "令和8年3月18日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第15号",
+     "title": "準用河川宮前川河川改修工事請負変更契約の締結について",
+     "date": "令和8年3月18日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第16号",
+     "title": "令和7年度紀北町一般会計補正予算(第8号)",
+     "date": "令和8年3月18日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第17号",
+     "title": "令和7年度紀北町国民健康保険事業特別会計補正予算(第3号)",
+     "date": "令和8年3月18日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第18号",
+     "title": "令和7年度紀北町後期高齢者医療特別会計補正予算(第3号)",
+     "date": "令和8年3月18日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第19号",
+     "title": "令和7年度紀北町介護サービス事業特別会計補正予算(第3号)",
+     "date": "令和8年3月18日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第20号",
+     "title": "令和8年度紀北町一般会計予算",
+     "date": "令和8年3月18日",
+     "result_orig": "可決",
+     "tally_orig": "多数起立 起立多数です。",
+     "check": null
+    },
+    {
+     "no": "議案第21号",
+     "title": "令和8年度紀北町国民健康保険事業特別会計予算",
+     "date": "令和8年3月18日",
+     "result_orig": "可決",
+     "tally_orig": "多数起立 起立多数です。",
+     "check": null
+    },
+    {
+     "no": "議案第22号",
+     "title": "令和8年度紀北町後期高齢者医療特別会計予算",
+     "date": "令和8年3月18日",
+     "result_orig": "可決",
+     "tally_orig": "多数起立 起立多数です。",
+     "check": null
+    },
+    {
+     "no": "議案第23号",
+     "title": "令和8年度紀北町介護サービス事業特別会計予算",
+     "date": "令和8年3月18日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第24号",
+     "title": "令和8年度紀北町水道事業会計予算",
+     "date": "令和8年3月18日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和8年6月定例会",
+   "year": 2026,
+   "source": {
+    "file": "2026_10_a153365326b9e645e08c81dbb0b81574.pdf",
+    "format": "text-pdf-minutes",
+    "sha256": "1d1bdbac06e3d62654f7a66d2ae2286a27eaa91e6655478aa99afce653daacfc",
+    "kind": "紀北町議会の会議録（採決の日のPDF）の本会議の採決の記録",
+    "fetched_at": "2026-12-07",
+    "page_url": "https://www.town.mie-kihoku.lg.jp/2026/08/14/23844/",
+    "url": "https://www.town.mie-kihoku.lg.jp/wp-content/uploads/2026/10/a153365326b9e645e08c81dbb0b81574.pdf"
+   },
+   "members": [],
+   "notes": [],
+   "items": [
+    {
+     "no": "議案第25号",
+     "title": "紀北町印鑑条例の一部を改正する条例",
+     "date": "令和8年6月19日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第26号",
+     "title": "紀北町税条例の一部を改正する条例",
+     "date": "令和8年6月19日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第27号",
+     "title": "紀北町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例",
+     "date": "令和8年6月19日",
+     "result_orig": "可決",
+     "tally_orig": "多数起立 起立多数です。",
+     "check": null
+    },
+    {
+     "no": "議案第28号",
+     "title": "紀北町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例",
+     "date": "令和8年6月19日",
+     "result_orig": "可決",
+     "tally_orig": "多数起立 起立多数です。",
+     "check": null
+    },
+    {
+     "no": "議案第29号",
+     "title": "紀北町消防団員等公務災害補償条例の一部を改正する条例",
+     "date": "令和8年6月19日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第30号",
+     "title": "紀北町水道事業給水条例の一部を改正する条例",
+     "date": "令和8年6月19日",
+     "result_orig": "可決",
+     "tally_orig": "多数起立 起立多数です。",
+     "check": null
+    },
+    {
+     "no": "議案第31号",
+     "title": "専決処分の承認を求めることについて",
+     "date": "令和8年6月19日",
+     "result_orig": "承認",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第32号",
+     "title": "小学校児童用端末購入契約の締結について",
+     "date": "令和8年6月19日",
+     "result_orig": "可決",
+     "tally_orig": "多数起立 起立多数です。",
+     "check": null
+    },
+    {
+     "no": "議案第33号",
+     "title": "令和8年度紀北町一般会計補正予算(第1号)",
+     "date": "令和8年6月19日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第34号",
+     "title": "令和8年度紀北町水道事業会計補正予算(第1号)",
+     "date": "令和8年6月19日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    },
+    {
+     "no": "議案第35号",
+     "title": "令和8年度紀北町一般会計補正予算(第2号)",
+     "date": "令和8年6月19日",
+     "result_orig": "可決",
+     "tally_orig": "全員起立 起立全員です。",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和8年8月6日臨時会",
+   "year": 2026,
+   "source": {
+    "file": "2026_10_aff61215d8ecb9253d848c749f09c9e3-1.pdf",
+    "format": "text-pdf-minutes",
+    "sha256": "5ac5f59a96f50498c5d7614e52445066c9b26941a12fecd58358bcfce64fb0d3",
+    "kind": "紀北町議会の会議録（採決の日のPDF）の本会議の採決の記録",
+    "fetched_at": "2026-12-07",
+    "page_url": "https://www.town.mie-kihoku.lg.jp/2026/08/14/23844/",
+    "url": "https://www.town.mie-kihoku.lg.jp/wp-content/uploads/2026/10/aff61215d8ecb9253d848c749f09c9e3-1.pdf"
+   },
+   "members": [],
+   "notes": [],
+   "items": [
+    {
+     "no": "議案第36号",
+     "title": "汐ノ津呂排水機場建屋建築工事請負変更契約の締結について",
+     "date": "令和8年8月6日",
+     "result_orig": "可決",
+     "tally_orig": "多数起立 起立多数です。",
+     "check": null
+    }
+   ]
+  }
+ ]
+}

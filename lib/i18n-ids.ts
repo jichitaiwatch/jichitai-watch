@@ -6,9 +6,7 @@
 // "use client" のファイルに置かないこと（サーバー側からは値として読めなくなるため）。
 
 export const SEARCH_MSG_IDS = [
-  "sr-municipality-page",
   "val-in-preparation",
-  "sr-back",
   "p-sr-results",
   "ui-nav-search",
   "sr-placeholder",
@@ -26,7 +24,7 @@ export const SEARCH_MSG_IDS = [
   "sr-loading",
 ] as const;
 
-export const HOME_SEARCH_MSG_IDS = ["sr-placeholder", "sr-input-label", "ui-nav-search", "p-example"] as const;
+export const HOME_SEARCH_MSG_IDS = ["sr-placeholder", "sr-input-label", "home-search-go"] as const;
 
 const CHART_COMMON = ["val-no-data", "p-scroll-region", "col-fiscal-year", "p-fy"] as const;
 

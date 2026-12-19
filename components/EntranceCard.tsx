@@ -1,35 +1,42 @@
 import Link from "@/components/SiteLink";
 import type { EntranceSummaryItem } from "@/lib/card-registry";
+import { FieldIcon, type FieldId } from "@/components/FieldIcon";
+import { Arrow } from "@/components/ui/Parts";
 import { t } from "@/lib/i18n";
 
 interface EntranceCardProps {
   href: string;
   label: string;
+  /** 4分野の絵（2026-12-14 UI改修）。区の一覧など絵の無いカードは未指定 */
+  icon?: FieldId;
+  /** 何が分かるかの短い説明（2026-12-14 UI改修・予期の導線） */
+  desc?: string;
   summary?: EntranceSummaryItem[];
 }
 
 /**
  * 入口画面（4カード：まち／行政／議会／くらし）用のリンクカード。
- * 中身のサマリー表示（0-1〜0-4）は#19実装済み（content-spec-v1.md §7.15が正本）。
+ * 2026-12-14 UI改修（UIプロトタイプに準拠）：絵・分野名・何が分かるかの説明・右矢印を並べ、枠全体をリンクにする。
+ * 中身の要約（0-1〜0-4。content-spec-v1.md §7.15）は運営者裁定②で残す。
  * 並び順はENTRANCE_TABS配列順・summary配列順であって優劣ではない（D-4/D-6/D-12）。
- * サマリーは事実の文字列のみで、強調色・信号色・順位バッジ・矢印色分け等は付けない。
+ * 要約は事実の文字列のみで、強調色・信号色・順位バッジ・矢印色分け等は付けない。
  */
-export function EntranceCard({ href, label, summary }: EntranceCardProps) {
+export function EntranceCard({ href, label, icon, desc, summary }: EntranceCardProps) {
   return (
-    <Link
-      href={href}
-      className="flex min-h-[96px] flex-col items-center justify-center gap-1 rounded-lg border border-stone-200 bg-white px-3 py-6 text-center shadow-sm transition hover:border-[var(--current)] focus-visible:border-[var(--current)] hover:shadow-md sm:min-h-[120px]"
-    >
-      <span className="fs-title font-semibold text-teal-950">{label}</span>
-      {summary && summary.length > 0 && (
-        <div className="mt-1 flex flex-col gap-0.5">
-          {summary.map((item) => (
-            <span key={item.label} className="fs-sub text-stone-600">
-              {item.label}{t("ui-label-sep")}{item.value}
-            </span>
-          ))}
-        </div>
-      )}
+    <Link href={href} className="ui-tile">
+      {icon && <FieldIcon id={icon} />}
+      <div className="min-w-0">
+        <h3>{label}</h3>
+        {desc && <p>{desc}</p>}
+        {summary && summary.length > 0 && (
+          <ul>
+            {summary.map((item) => (
+              <li key={item.label}>{item.label}{t("ui-label-sep")}{item.value}</li>
+            ))}
+          </ul>
+        )}
+      </div>
+      <Arrow />
     </Link>
   );
 }

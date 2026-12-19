@@ -1,4 +1,5 @@
 import { SiteFooter } from "@/components/SiteFooter";
+import { SiteHeader } from "@/components/SiteHeader";
 
 // app/[pref]/layout.tsx — 地域ページ・入口・4タブ・経年（/{pref}/**）共通のフッター。
 // C-2 N-4：これらのページからトップ・検索・/about・/data・/corrections（訂正窓口・Gate 4）へ
@@ -8,6 +9,7 @@ import { SiteFooter } from "@/components/SiteFooter";
 export default function PrefLayout({ children }: { children: React.ReactNode }) {
   return (
     <>
+      <SiteHeader />
       {children}
       <SiteFooter />
     </>

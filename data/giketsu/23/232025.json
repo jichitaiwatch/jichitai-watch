@@ -1,0 +1,8775 @@
+{
+ "area_code": "232025",
+ "council": "岡崎市議会",
+ "schema": "giketsu-v0-draft",
+ "granularity": "賛否が分かれた議案などの議員別賛否（市議会だより第216号〜。令和4年12月定例会〜）",
+ "roster_verified": false,
+ "legend_note": "市議会だよりの議員別賛否の表。会期名は一覧のページのリンクの文字（号・発行日・会期）から。",
+ "sessions": [
+  {
+   "label": "令和4年12月定例会（市議会だより第216号）",
+   "year": 2022,
+   "source": {
+    "file": "216.pdf",
+    "format": "cell-pdf-table",
+    "sha256": "751ad90a4d4619b84100404b432d93316cbf2056a6179746878f4640d4a201a6",
+    "kind": "市議会だより（市のサイトのPDF。運営者側で保存）",
+    "fetched_at": "2026-12-03",
+    "page_url": "https://www.city.okazaki.lg.jp/shigikai/dayori/1009856.html",
+    "url": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/856/216.pdf"
+   },
+   "chair_seats": [],
+   "notes": [
+    "凡例（資料の文）：反＝険・○＝賛成・×＝反対・議＝議長・議長＝議長"
+   ],
+   "members": [
+    {
+     "seat": 1,
+     "name": "磯部亮次",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 2,
+     "name": "小木曽智洋",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 3,
+     "name": "荻野秀範",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 4,
+     "name": "加藤義幸",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 5,
+     "name": "酒井正一",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 6,
+     "name": "鈴木静男",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 7,
+     "name": "中根武彦",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 8,
+     "name": "野々山雄一郎",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 9,
+     "name": "野本篤",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 10,
+     "name": "蜂須賀喜久好",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 11,
+     "name": "原田範次",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 12,
+     "name": "廣重敦",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 13,
+     "name": "前田麗子",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 14,
+     "name": "簗瀬太",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 15,
+     "name": "井町圭孝",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 16,
+     "name": "井村伸幸",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 17,
+     "name": "加藤学",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 18,
+     "name": "加藤嘉哉",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 19,
+     "name": "佐藤哲朗",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 20,
+     "name": "柴田敏光",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 21,
+     "name": "原紀彦",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 22,
+     "name": "三宅健司",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 23,
+     "name": "青山晃子",
+     "group": "チャレンジ岡崎",
+     "vacant": false
+    },
+    {
+     "seat": 24,
+     "name": "小田高之",
+     "group": "チャレンジ岡崎",
+     "vacant": false
+    },
+    {
+     "seat": 25,
+     "name": "近藤敏浩",
+     "group": "チャレンジ岡崎",
+     "vacant": false
+    },
+    {
+     "seat": 26,
+     "name": "杉山智騎",
+     "group": "チャレンジ岡崎",
+     "vacant": false
+    },
+    {
+     "seat": 27,
+     "name": "土谷直樹",
+     "group": "公明党",
+     "vacant": false
+    },
+    {
+     "seat": 28,
+     "name": "野島さつき",
+     "group": "公明党",
+     "vacant": false
+    },
+    {
+     "seat": 29,
+     "name": "畑尻宣長",
+     "group": "公明党",
+     "vacant": false
+    },
+    {
+     "seat": 30,
+     "name": "鈴木雅子",
+     "group": "無・共",
+     "vacant": false
+    },
+    {
+     "seat": 31,
+     "name": "中根善明",
+     "group": "無・共",
+     "vacant": false
+    },
+    {
+     "seat": 32,
+     "name": "大原昌幸",
+     "group": "無所属",
+     "vacant": false
+    },
+    {
+     "seat": 33,
+     "name": "田口正夫",
+     "group": "無所属",
+     "vacant": false
+    },
+    {
+     "seat": 34,
+     "name": "三塩菜摘",
+     "group": "無所属",
+     "vacant": false
+    },
+    {
+     "seat": 35,
+     "name": "柳賢一",
+     "group": "無所属",
+     "vacant": false
+    },
+    {
+     "seat": 36,
+     "name": "杉浦久直",
+     "group": "議",
+     "vacant": false
+    },
+    {
+     "seat": 37,
+     "name": "鈴木英樹",
+     "group": "副",
+     "vacant": false
+    }
+   ],
+   "items": [
+    {
+     "no": "",
+     "title": "市１１４、１１７、１１８、１２２、１２４、１３２、議１１",
+     "result_orig": null,
+     "check": "議案番号が表に無い",
+     "counts": {
+      "賛成": 31,
+      "反対": 2
+     },
+     "votes": {
+      "1": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "／",
+       "std": null
+      },
+      "3": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "／",
+       "std": null
+      },
+      "12": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "14": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "15": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "16": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "17": {
+       "orig": "／",
+       "std": null
+      },
+      "18": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "19": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "20": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "21": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "22": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "23": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "24": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "25": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "26": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "27": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "28": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "29": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "30": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "31": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "32": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "33": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "34": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "35": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "36": {
+       "orig": "−",
+       "std": null
+      },
+      "37": {
+       "orig": "○",
+       "std": "賛成"
+      }
+     }
+    },
+    {
+     "no": "",
+     "title": "市１２０、１２７",
+     "result_orig": null,
+     "check": "議案番号が表に無い",
+     "counts": {
+      "賛成": 30,
+      "反対": 3
+     },
+     "votes": {
+      "1": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "／",
+       "std": null
+      },
+      "3": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "／",
+       "std": null
+      },
+      "12": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "14": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "15": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "16": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "17": {
+       "orig": "／",
+       "std": null
+      },
+      "18": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "19": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "20": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "21": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "22": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "23": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "24": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "25": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "26": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "27": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "28": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "29": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "30": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "31": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "32": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "33": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "34": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "35": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "36": {
+       "orig": "−",
+       "std": null
+      },
+      "37": {
+       "orig": "○",
+       "std": "賛成"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "label": "令和5年12月定例会（市議会だより第221号）",
+   "year": 2023,
+   "source": {
+    "file": "221.pdf",
+    "format": "cell-pdf-table",
+    "sha256": "6b813d94388048b253dd3df12a07376ebd8e02ebbac8a0c0681a3670aae2ae02",
+    "kind": "市議会だより（市のサイトのPDF。運営者側で保存）",
+    "fetched_at": "2026-12-03",
+    "page_url": "https://www.city.okazaki.lg.jp/shigikai/dayori/1009856.html",
+    "url": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/856/221.pdf"
+   },
+   "chair_seats": [],
+   "notes": [
+    "凡例（資料の文）：議＝議長・欠＝利・ー＝物や場所・○＝賛成・×＝反対・議長＝議長"
+   ],
+   "members": [
+    {
+     "seat": 1,
+     "name": "磯部亮次",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 2,
+     "name": "荻野秀範",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 3,
+     "name": "加藤義幸",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 4,
+     "name": "酒井正一",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 5,
+     "name": "杉浦久直",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 6,
+     "name": "鈴木静男",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 7,
+     "name": "中根武彦",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 8,
+     "name": "野々山雄一郎",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 9,
+     "name": "野本篤",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 10,
+     "name": "蜂須賀喜久好",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 11,
+     "name": "原田範次",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 12,
+     "name": "廣重敦",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 13,
+     "name": "前田麗子",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 14,
+     "name": "簗瀬太",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 15,
+     "name": "井町圭孝",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 16,
+     "name": "加藤学",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 17,
+     "name": "加藤嘉哉",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 18,
+     "name": "佐藤哲朗",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 19,
+     "name": "柴田敏光",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 20,
+     "name": "鈴木英樹",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 21,
+     "name": "原紀彦",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 22,
+     "name": "三宅健司",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 23,
+     "name": "青山晃子",
+     "group": "チャレンジ岡崎",
+     "vacant": false
+    },
+    {
+     "seat": 24,
+     "name": "小田高之",
+     "group": "チャレンジ岡崎",
+     "vacant": false
+    },
+    {
+     "seat": 25,
+     "name": "近藤敏浩",
+     "group": "チャレンジ岡崎",
+     "vacant": false
+    },
+    {
+     "seat": 26,
+     "name": "杉山智騎",
+     "group": "チャレンジ岡崎",
+     "vacant": false
+    },
+    {
+     "seat": 27,
+     "name": "土谷直樹",
+     "group": "公明党",
+     "vacant": false
+    },
+    {
+     "seat": 28,
+     "name": "野島さつき",
+     "group": "公明党",
+     "vacant": false
+    },
+    {
+     "seat": 29,
+     "name": "畑尻宣長",
+     "group": "公明党",
+     "vacant": false
+    },
+    {
+     "seat": 30,
+     "name": "鈴木雅子",
+     "group": "無・共",
+     "vacant": false
+    },
+    {
+     "seat": 31,
+     "name": "中根善明",
+     "group": "無・共",
+     "vacant": false
+    },
+    {
+     "seat": 32,
+     "name": "大原昌幸",
+     "group": "無所属",
+     "vacant": false
+    },
+    {
+     "seat": 33,
+     "name": "田口正夫",
+     "group": "無所属",
+     "vacant": false
+    },
+    {
+     "seat": 34,
+     "name": "三塩菜摘",
+     "group": "無所属",
+     "vacant": false
+    },
+    {
+     "seat": 35,
+     "name": "柳賢一",
+     "group": "無所属",
+     "vacant": false
+    },
+    {
+     "seat": 36,
+     "name": "小木曽智洋",
+     "group": "議",
+     "vacant": false
+    },
+    {
+     "seat": 37,
+     "name": "井村伸幸",
+     "group": "副",
+     "vacant": false
+    }
+   ],
+   "items": [
+    {
+     "no": "",
+     "title": "市９２、９７、９８１０２〜１０９、１１３",
+     "result_orig": null,
+     "check": "件名の欄の「、」が記号のマスに入っている（記号は読み、元の文字は orig に残した）／議案番号が表に無い",
+     "counts": {
+      "賛成": 34,
+      "反対": 2
+     },
+     "votes": {
+      "1": {
+       "orig": "、○",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "14": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "15": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "16": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "17": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "18": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "19": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "20": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "21": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "22": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "23": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "24": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "25": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "26": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "27": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "28": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "29": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "30": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "31": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "32": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "33": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "34": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "35": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "36": {
+       "orig": "−",
+       "std": null
+      },
+      "37": {
+       "orig": "○",
+       "std": "賛成"
+      }
+     }
+    },
+    {
+     "no": "",
+     "title": "市９３、９９",
+     "result_orig": null,
+     "check": "議案番号が表に無い",
+     "counts": {
+      "賛成": 33,
+      "反対": 3
+     },
+     "votes": {
+      "1": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "14": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "15": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "16": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "17": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "18": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "19": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "20": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "21": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "22": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "23": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "24": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "25": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "26": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "27": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "28": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "29": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "30": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "31": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "32": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "33": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "34": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "35": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "36": {
+       "orig": "−",
+       "std": null
+      },
+      "37": {
+       "orig": "○",
+       "std": "賛成"
+      }
+     }
+    },
+    {
+     "no": "",
+     "title": "請４、６、７",
+     "result_orig": null,
+     "check": "議案番号が表に無い",
+     "counts": {
+      "反対": 33,
+      "賛成": 3
+     },
+     "votes": {
+      "1": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "2": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "3": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "4": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "5": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "6": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "7": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "8": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "9": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "10": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "11": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "12": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "13": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "14": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "15": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "16": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "17": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "18": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "19": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "20": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "21": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "22": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "23": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "24": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "25": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "26": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "27": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "28": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "29": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "30": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "31": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "32": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "33": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "34": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "35": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "36": {
+       "orig": "−",
+       "std": null
+      },
+      "37": {
+       "orig": "×",
+       "std": "反対"
+      }
+     }
+    },
+    {
+     "no": "",
+     "title": "請５",
+     "result_orig": null,
+     "check": "議案番号が表に無い",
+     "counts": {
+      "反対": 34,
+      "賛成": 2
+     },
+     "votes": {
+      "1": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "2": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "3": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "4": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "5": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "6": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "7": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "8": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "9": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "10": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "11": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "12": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "13": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "14": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "15": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "16": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "17": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "18": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "19": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "20": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "21": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "22": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "23": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "24": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "25": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "26": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "27": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "28": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "29": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "30": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "31": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "32": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "33": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "34": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "35": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "36": {
+       "orig": "−",
+       "std": null
+      },
+      "37": {
+       "orig": "×",
+       "std": "反対"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "label": "令和5年6月定例会（市議会だより第218号）",
+   "year": 2023,
+   "source": {
+    "file": "218.pdf",
+    "format": "cell-pdf-table",
+    "sha256": "d69ebb5587f03baba7d723fc6ea7cdc0dcb670b9539dfd8c812373ab1f9121cf",
+    "kind": "市議会だより（市のサイトのPDF。運営者側で保存）",
+    "fetched_at": "2026-12-03",
+    "page_url": "https://www.city.okazaki.lg.jp/shigikai/dayori/1009856.html",
+    "url": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/856/218.pdf"
+   },
+   "chair_seats": [],
+   "notes": [
+    "凡例（資料の文）：議＝議長・ー＝児童養護施設等の退所者・反＝を・○＝賛成・×＝反対・議長＝議長"
+   ],
+   "members": [
+    {
+     "seat": 1,
+     "name": "磯部亮次",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 2,
+     "name": "小木曽智洋",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 3,
+     "name": "荻野秀範",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 4,
+     "name": "加藤義幸",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 5,
+     "name": "酒井正一",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 6,
+     "name": "鈴木静男",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 7,
+     "name": "中根武彦",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 8,
+     "name": "野々山雄一郎",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 9,
+     "name": "野本篤",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 10,
+     "name": "蜂須賀喜久好",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 11,
+     "name": "原田範次",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 12,
+     "name": "廣重敦",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 13,
+     "name": "前田麗子",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 14,
+     "name": "簗瀬太",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 15,
+     "name": "井町圭孝",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 16,
+     "name": "井村伸幸",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 17,
+     "name": "加藤学",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 18,
+     "name": "加藤嘉哉",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 19,
+     "name": "佐藤哲朗",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 20,
+     "name": "柴田敏光",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 21,
+     "name": "原紀彦",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 22,
+     "name": "三宅健司",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 23,
+     "name": "青山晃子",
+     "group": "チャレンジ岡崎",
+     "vacant": false
+    },
+    {
+     "seat": 24,
+     "name": "小田高之",
+     "group": "チャレンジ岡崎",
+     "vacant": false
+    },
+    {
+     "seat": 25,
+     "name": "近藤敏浩",
+     "group": "チャレンジ岡崎",
+     "vacant": false
+    },
+    {
+     "seat": 26,
+     "name": "杉山智騎",
+     "group": "チャレンジ岡崎",
+     "vacant": false
+    },
+    {
+     "seat": 27,
+     "name": "土谷直樹",
+     "group": "公明党",
+     "vacant": false
+    },
+    {
+     "seat": 28,
+     "name": "野島さつき",
+     "group": "公明党",
+     "vacant": false
+    },
+    {
+     "seat": 29,
+     "name": "畑尻宣長",
+     "group": "公明党",
+     "vacant": false
+    },
+    {
+     "seat": 30,
+     "name": "鈴木雅子",
+     "group": "無・共",
+     "vacant": false
+    },
+    {
+     "seat": 31,
+     "name": "中根善明",
+     "group": "無・共",
+     "vacant": false
+    },
+    {
+     "seat": 32,
+     "name": "大原昌幸",
+     "group": "無所属",
+     "vacant": false
+    },
+    {
+     "seat": 33,
+     "name": "田口正夫",
+     "group": "無所属",
+     "vacant": false
+    },
+    {
+     "seat": 34,
+     "name": "三塩菜摘",
+     "group": "無所属",
+     "vacant": false
+    },
+    {
+     "seat": 35,
+     "name": "柳賢一",
+     "group": "無所属",
+     "vacant": false
+    },
+    {
+     "seat": 36,
+     "name": "杉浦久直",
+     "group": "議",
+     "vacant": false
+    },
+    {
+     "seat": 37,
+     "name": "鈴木英樹",
+     "group": "副",
+     "vacant": false
+    }
+   ],
+   "items": [
+    {
+     "no": "",
+     "title": "市４７、４８、５２、５４、５７、５８",
+     "result_orig": null,
+     "check": "議案番号が表に無い",
+     "counts": {
+      "賛成": 34,
+      "反対": 2
+     },
+     "votes": {
+      "1": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "14": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "15": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "16": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "17": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "18": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "19": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "20": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "21": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "22": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "23": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "24": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "25": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "26": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "27": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "28": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "29": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "30": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "31": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "32": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "33": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "34": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "35": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "36": {
+       "orig": "−",
+       "std": null
+      },
+      "37": {
+       "orig": "○",
+       "std": "賛成"
+      }
+     }
+    },
+    {
+     "no": "",
+     "title": "請２",
+     "result_orig": null,
+     "check": "議案番号が表に無い",
+     "counts": {
+      "反対": 34,
+      "賛成": 2
+     },
+     "votes": {
+      "1": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "2": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "3": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "4": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "5": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "6": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "7": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "8": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "9": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "10": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "11": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "12": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "13": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "14": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "15": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "16": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "17": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "18": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "19": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "20": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "21": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "22": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "23": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "24": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "25": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "26": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "27": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "28": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "29": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "30": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "31": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "32": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "33": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "34": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "35": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "36": {
+       "orig": "−",
+       "std": null
+      },
+      "37": {
+       "orig": "×",
+       "std": "反対"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "label": "令和5年9月定例会（市議会だより第219号）",
+   "year": 2023,
+   "source": {
+    "file": "219.pdf",
+    "format": "cell-pdf-table",
+    "sha256": "a159cf3093d3835eff47e0b3428d63b1709a2fd22d729a30fb28c5f02be5bd8c",
+    "kind": "市議会だより（市のサイトのPDF。運営者側で保存）",
+    "fetched_at": "2026-12-03",
+    "page_url": "https://www.city.okazaki.lg.jp/shigikai/dayori/1009856.html",
+    "url": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/856/219.pdf"
+   },
+   "chair_seats": [],
+   "notes": [
+    "凡例（資料の文）：議＝議長・採＝制・○＝賛成・×＝反対・議長＝議長"
+   ],
+   "members": [
+    {
+     "seat": 1,
+     "name": "磯部亮次",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 2,
+     "name": "小木曽智洋",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 3,
+     "name": "荻野秀範",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 4,
+     "name": "加藤義幸",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 5,
+     "name": "酒井正一",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 6,
+     "name": "鈴木静男",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 7,
+     "name": "中根武彦",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 8,
+     "name": "野々山雄一郎",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 9,
+     "name": "野本篤",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 10,
+     "name": "蜂須賀喜久好",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 11,
+     "name": "原田範次",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 12,
+     "name": "廣重敦",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 13,
+     "name": "前田麗子",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 14,
+     "name": "簗瀬太",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 15,
+     "name": "井町圭孝",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 16,
+     "name": "井村伸幸",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 17,
+     "name": "加藤学",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 18,
+     "name": "加藤嘉哉",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 19,
+     "name": "佐藤哲朗",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 20,
+     "name": "柴田敏光",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 21,
+     "name": "原紀彦",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 22,
+     "name": "三宅健司",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 23,
+     "name": "青山晃子",
+     "group": "チャレンジ岡崎",
+     "vacant": false
+    },
+    {
+     "seat": 24,
+     "name": "小田高之",
+     "group": "チャレンジ岡崎",
+     "vacant": false
+    },
+    {
+     "seat": 25,
+     "name": "近藤敏浩",
+     "group": "チャレンジ岡崎",
+     "vacant": false
+    },
+    {
+     "seat": 26,
+     "name": "杉山智騎",
+     "group": "チャレンジ岡崎",
+     "vacant": false
+    },
+    {
+     "seat": 27,
+     "name": "土谷直樹",
+     "group": "公明党",
+     "vacant": false
+    },
+    {
+     "seat": 28,
+     "name": "野島さつき",
+     "group": "公明党",
+     "vacant": false
+    },
+    {
+     "seat": 29,
+     "name": "畑尻宣長",
+     "group": "公明党",
+     "vacant": false
+    },
+    {
+     "seat": 30,
+     "name": "鈴木雅子",
+     "group": "無・共",
+     "vacant": false
+    },
+    {
+     "seat": 31,
+     "name": "中根善明",
+     "group": "無・共",
+     "vacant": false
+    },
+    {
+     "seat": 32,
+     "name": "大原昌幸",
+     "group": "無所属",
+     "vacant": false
+    },
+    {
+     "seat": 33,
+     "name": "田口正夫",
+     "group": "無所属",
+     "vacant": false
+    },
+    {
+     "seat": 34,
+     "name": "三塩菜摘",
+     "group": "無所属",
+     "vacant": false
+    },
+    {
+     "seat": 35,
+     "name": "柳賢一",
+     "group": "無所属",
+     "vacant": false
+    },
+    {
+     "seat": 36,
+     "name": "杉浦久直",
+     "group": "議",
+     "vacant": false
+    },
+    {
+     "seat": 37,
+     "name": "鈴木英樹",
+     "group": "副",
+     "vacant": false
+    }
+   ],
+   "items": [
+    {
+     "no": "",
+     "title": "認１、３、４市６４、６８、７３７４、７６、７８",
+     "result_orig": null,
+     "check": "件名の欄の「、」が記号のマスに入っている（記号は読み、元の文字は orig に残した）／議案番号が表に無い",
+     "counts": {
+      "賛成": 34,
+      "反対": 2
+     },
+     "votes": {
+      "1": {
+       "orig": "、○",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "14": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "15": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "16": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "17": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "18": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "19": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "20": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "21": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "22": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "23": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "24": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "25": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "26": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "27": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "28": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "29": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "30": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "31": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "32": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "33": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "34": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "35": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "36": {
+       "orig": "−",
+       "std": null
+      },
+      "37": {
+       "orig": "○",
+       "std": "賛成"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "label": "令和6年12月定例会（市議会だより第226号）",
+   "year": 2024,
+   "source": {
+    "file": "226.pdf",
+    "format": "cell-pdf-table",
+    "sha256": "66d1385f7d157f15ab1d2d1992af269daad526292f40c67425b26f747d61181c",
+    "kind": "市議会だより（市のサイトのPDF。運営者側で保存）",
+    "fetched_at": "2026-12-03",
+    "page_url": "https://www.city.okazaki.lg.jp/shigikai/dayori/1009856.html",
+    "url": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/856/226.pdf"
+   },
+   "chair_seats": [],
+   "notes": [
+    "凡例（資料の文）：議＝議長・○＝賛成・×＝反対・議長＝議長"
+   ],
+   "members": [
+    {
+     "seat": 1,
+     "name": "磯部亮次",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 2,
+     "name": "荻野秀範",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 3,
+     "name": "加藤義幸",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 4,
+     "name": "金山直樹",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 5,
+     "name": "神谷茂樹",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 6,
+     "name": "酒井正一",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 7,
+     "name": "杉浦久直",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 8,
+     "name": "鈴木静男",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 9,
+     "name": "田口正夫",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 10,
+     "name": "中根武彦",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 11,
+     "name": "野々山雄一郎",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 12,
+     "name": "野本篤",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 13,
+     "name": "蜂須賀一郎",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 14,
+     "name": "前田麗子",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 15,
+     "name": "加藤嘉哉",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 16,
+     "name": "佐藤哲朗",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 17,
+     "name": "柴田敏光",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 18,
+     "name": "白井正樹",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 19,
+     "name": "鈴木英樹",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 20,
+     "name": "瀬戸清太郎",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 21,
+     "name": "原紀彦",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 22,
+     "name": "土谷直樹",
+     "group": "公明党",
+     "vacant": false
+    },
+    {
+     "seat": 23,
+     "name": "野島さつき",
+     "group": "公明党",
+     "vacant": false
+    },
+    {
+     "seat": 24,
+     "name": "畑尻宣長",
+     "group": "公明党",
+     "vacant": false
+    },
+    {
+     "seat": 25,
+     "name": "山村栄",
+     "group": "公明党",
+     "vacant": false
+    },
+    {
+     "seat": 26,
+     "name": "小田高之",
+     "group": "チャレンジ岡崎",
+     "vacant": false
+    },
+    {
+     "seat": 27,
+     "name": "杉山智騎",
+     "group": "チャレンジ岡崎",
+     "vacant": false
+    },
+    {
+     "seat": 28,
+     "name": "福田澄代",
+     "group": "チャレンジ岡崎",
+     "vacant": false
+    },
+    {
+     "seat": 29,
+     "name": "鈴木雅子",
+     "group": "無・共",
+     "vacant": false
+    },
+    {
+     "seat": 30,
+     "name": "中根善明",
+     "group": "無・共",
+     "vacant": false
+    },
+    {
+     "seat": 31,
+     "name": "伊藤正義",
+     "group": "無・参",
+     "vacant": false
+    },
+    {
+     "seat": 32,
+     "name": "大原昌幸",
+     "group": "無所属",
+     "vacant": false
+    },
+    {
+     "seat": 33,
+     "name": "加藤史朗",
+     "group": "無所属",
+     "vacant": false
+    },
+    {
+     "seat": 34,
+     "name": "本多勝",
+     "group": "無所属",
+     "vacant": false
+    },
+    {
+     "seat": 35,
+     "name": "三浦康宏",
+     "group": "無所属",
+     "vacant": false
+    },
+    {
+     "seat": 36,
+     "name": "簗瀬太",
+     "group": "議",
+     "vacant": false
+    },
+    {
+     "seat": 37,
+     "name": "井町圭孝",
+     "group": "副",
+     "vacant": false
+    }
+   ],
+   "items": [
+    {
+     "no": "",
+     "title": "市１１６、１２４１２６、１３１、１３９",
+     "result_orig": null,
+     "check": "件名の欄の「、」が記号のマスに入っている（記号は読み、元の文字は orig に残した）／議案番号が表に無い",
+     "counts": {
+      "賛成": 30,
+      "反対": 2
+     },
+     "votes": {
+      "1": {
+       "orig": "、○",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "14": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "15": {
+       "orig": "／",
+       "std": null
+      },
+      "16": {
+       "orig": "／",
+       "std": null
+      },
+      "17": {
+       "orig": "／",
+       "std": null
+      },
+      "18": {
+       "orig": "／",
+       "std": null
+      },
+      "19": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "20": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "21": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "22": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "23": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "24": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "25": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "26": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "27": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "28": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "29": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "30": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "31": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "32": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "33": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "34": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "35": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "36": {
+       "orig": "−",
+       "std": null
+      },
+      "37": {
+       "orig": "○",
+       "std": "賛成"
+      }
+     }
+    },
+    {
+     "no": "",
+     "title": "市１２２、１２９",
+     "result_orig": null,
+     "check": "議案番号が表に無い",
+     "counts": {
+      "賛成": 28,
+      "反対": 4
+     },
+     "votes": {
+      "1": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "14": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "15": {
+       "orig": "／",
+       "std": null
+      },
+      "16": {
+       "orig": "／",
+       "std": null
+      },
+      "17": {
+       "orig": "／",
+       "std": null
+      },
+      "18": {
+       "orig": "／",
+       "std": null
+      },
+      "19": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "20": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "21": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "22": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "23": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "24": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "25": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "26": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "27": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "28": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "29": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "30": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "31": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "32": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "33": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "34": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "35": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "36": {
+       "orig": "−",
+       "std": null
+      },
+      "37": {
+       "orig": "○",
+       "std": "賛成"
+      }
+     }
+    },
+    {
+     "no": "",
+     "title": "請４、６",
+     "result_orig": null,
+     "check": "議案番号が表に無い",
+     "counts": {
+      "反対": 30,
+      "賛成": 2
+     },
+     "votes": {
+      "1": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "2": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "3": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "4": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "5": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "6": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "7": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "8": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "9": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "10": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "11": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "12": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "13": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "14": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "15": {
+       "orig": "／",
+       "std": null
+      },
+      "16": {
+       "orig": "／",
+       "std": null
+      },
+      "17": {
+       "orig": "／",
+       "std": null
+      },
+      "18": {
+       "orig": "／",
+       "std": null
+      },
+      "19": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "20": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "21": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "22": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "23": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "24": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "25": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "26": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "27": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "28": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "29": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "30": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "31": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "32": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "33": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "34": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "35": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "36": {
+       "orig": "−",
+       "std": null
+      },
+      "37": {
+       "orig": "×",
+       "std": "反対"
+      }
+     }
+    },
+    {
+     "no": "",
+     "title": "請５",
+     "result_orig": null,
+     "check": "議案番号が表に無い",
+     "counts": {
+      "反対": 29,
+      "賛成": 3
+     },
+     "votes": {
+      "1": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "2": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "3": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "4": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "5": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "6": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "7": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "8": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "9": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "10": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "11": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "12": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "13": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "14": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "15": {
+       "orig": "／",
+       "std": null
+      },
+      "16": {
+       "orig": "／",
+       "std": null
+      },
+      "17": {
+       "orig": "／",
+       "std": null
+      },
+      "18": {
+       "orig": "／",
+       "std": null
+      },
+      "19": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "20": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "21": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "22": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "23": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "24": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "25": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "26": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "27": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "28": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "29": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "30": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "31": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "32": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "33": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "34": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "35": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "36": {
+       "orig": "−",
+       "std": null
+      },
+      "37": {
+       "orig": "×",
+       "std": "反対"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "label": "令和6年3月定例会（市議会だより第222号）",
+   "year": 2024,
+   "source": {
+    "file": "222.pdf",
+    "format": "cell-pdf-table",
+    "sha256": "92afaff2992e684f6472e8016893bf8685b2c741558794a17bc3588e9a629cd9",
+    "kind": "市議会だより（市のサイトのPDF。運営者側で保存）",
+    "fetched_at": "2026-12-03",
+    "page_url": "https://www.city.okazaki.lg.jp/shigikai/dayori/1009856.html",
+    "url": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/856/222.pdf"
+   },
+   "chair_seats": [],
+   "notes": [
+    "凡例（資料の文）：反＝ス・○＝賛成・×＝反対・議＝議長・議長＝議長"
+   ],
+   "members": [
+    {
+     "seat": 1,
+     "name": "磯部亮次",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 2,
+     "name": "荻野秀範",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 3,
+     "name": "加藤義幸",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 4,
+     "name": "酒井正一",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 5,
+     "name": "杉浦久直",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 6,
+     "name": "鈴木静男",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 7,
+     "name": "中根武彦",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 8,
+     "name": "野々山雄一郎",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 9,
+     "name": "野本篤",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 10,
+     "name": "蜂須賀喜久好",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 11,
+     "name": "原田範次",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 12,
+     "name": "廣重敦",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 13,
+     "name": "前田麗子",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 14,
+     "name": "簗瀬太",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 15,
+     "name": "井町圭孝",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 16,
+     "name": "加藤学",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 17,
+     "name": "加藤嘉哉",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 18,
+     "name": "佐藤哲朗",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 19,
+     "name": "柴田敏光",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 20,
+     "name": "鈴木英樹",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 21,
+     "name": "原紀彦",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 22,
+     "name": "三宅健司",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 23,
+     "name": "青山晃子",
+     "group": "チャレンジ岡崎",
+     "vacant": false
+    },
+    {
+     "seat": 24,
+     "name": "小田高之",
+     "group": "チャレンジ岡崎",
+     "vacant": false
+    },
+    {
+     "seat": 25,
+     "name": "近藤敏浩",
+     "group": "チャレンジ岡崎",
+     "vacant": false
+    },
+    {
+     "seat": 26,
+     "name": "杉山智騎",
+     "group": "チャレンジ岡崎",
+     "vacant": false
+    },
+    {
+     "seat": 27,
+     "name": "土谷直樹",
+     "group": "公明党",
+     "vacant": false
+    },
+    {
+     "seat": 28,
+     "name": "野島さつき",
+     "group": "公明党",
+     "vacant": false
+    },
+    {
+     "seat": 29,
+     "name": "畑尻宣長",
+     "group": "公明党",
+     "vacant": false
+    },
+    {
+     "seat": 30,
+     "name": "鈴木雅子",
+     "group": "無・共",
+     "vacant": false
+    },
+    {
+     "seat": 31,
+     "name": "中根善明",
+     "group": "無・共",
+     "vacant": false
+    },
+    {
+     "seat": 32,
+     "name": "大原昌幸",
+     "group": "無所属",
+     "vacant": false
+    },
+    {
+     "seat": 33,
+     "name": "田口正夫",
+     "group": "無所属",
+     "vacant": false
+    },
+    {
+     "seat": 34,
+     "name": "三塩菜摘",
+     "group": "無所属",
+     "vacant": false
+    },
+    {
+     "seat": 35,
+     "name": "柳賢一",
+     "group": "無所属",
+     "vacant": false
+    },
+    {
+     "seat": 36,
+     "name": "小木曽智洋",
+     "group": "議",
+     "vacant": false
+    },
+    {
+     "seat": 37,
+     "name": "井村伸幸",
+     "group": "副",
+     "vacant": false
+    }
+   ],
+   "items": [
+    {
+     "no": "",
+     "title": "市３、４、１３１６、１７、２４、３９、４０、４１、４９、５１",
+     "result_orig": null,
+     "check": "件名の欄の「、」が記号のマスに入っている（記号は読み、元の文字は orig に残した）／議案番号が表に無い",
+     "counts": {
+      "賛成": 33,
+      "反対": 2
+     },
+     "votes": {
+      "1": {
+       "orig": "、○",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "／",
+       "std": null
+      },
+      "3": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "14": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "15": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "16": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "17": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "18": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "19": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "20": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "21": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "22": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "23": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "24": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "25": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "26": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "27": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "28": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "29": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "30": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "31": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "32": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "33": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "34": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "35": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "36": {
+       "orig": "−",
+       "std": null
+      },
+      "37": {
+       "orig": "○",
+       "std": "賛成"
+      }
+     }
+    },
+    {
+     "no": "",
+     "title": "市１１、３７",
+     "result_orig": null,
+     "check": "議案番号が表に無い",
+     "counts": {
+      "賛成": 32,
+      "反対": 3
+     },
+     "votes": {
+      "1": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "／",
+       "std": null
+      },
+      "3": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "14": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "15": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "16": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "17": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "18": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "19": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "20": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "21": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "22": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "23": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "24": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "25": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "26": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "27": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "28": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "29": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "30": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "31": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "32": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "33": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "34": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "35": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "36": {
+       "orig": "−",
+       "std": null
+      },
+      "37": {
+       "orig": "○",
+       "std": "賛成"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "label": "令和6年6月定例会（市議会だより第223号）",
+   "year": 2024,
+   "source": {
+    "file": "223.pdf",
+    "format": "cell-pdf-table",
+    "sha256": "33029aba7beff5920c51c6d98b50300e384424ab9b8dcb36a84c0844eeefa066",
+    "kind": "市議会だより（市のサイトのPDF。運営者側で保存）",
+    "fetched_at": "2026-12-03",
+    "page_url": "https://www.city.okazaki.lg.jp/shigikai/dayori/1009856.html",
+    "url": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/856/223.pdf"
+   },
+   "chair_seats": [],
+   "notes": [
+    "凡例（資料の文）：議＝議長・賛＝て・○＝賛成・×＝反対・議長＝議長"
+   ],
+   "members": [
+    {
+     "seat": 1,
+     "name": "磯部亮次",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 2,
+     "name": "荻野秀範",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 3,
+     "name": "加藤義幸",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 4,
+     "name": "酒井正一",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 5,
+     "name": "杉浦久直",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 6,
+     "name": "鈴木静男",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 7,
+     "name": "中根武彦",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 8,
+     "name": "野々山雄一郎",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 9,
+     "name": "野本篤",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 10,
+     "name": "蜂須賀喜久好",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 11,
+     "name": "原田範次",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 12,
+     "name": "廣重敦",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 13,
+     "name": "前田麗子",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 14,
+     "name": "簗瀬太",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 15,
+     "name": "井町圭孝",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 16,
+     "name": "加藤学",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 17,
+     "name": "加藤嘉哉",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 18,
+     "name": "佐藤哲朗",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 19,
+     "name": "柴田敏光",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 20,
+     "name": "鈴木英樹",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 21,
+     "name": "原紀彦",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 22,
+     "name": "三宅健司",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 23,
+     "name": "青山晃子",
+     "group": "チャレンジ岡崎",
+     "vacant": false
+    },
+    {
+     "seat": 24,
+     "name": "小田高之",
+     "group": "チャレンジ岡崎",
+     "vacant": false
+    },
+    {
+     "seat": 25,
+     "name": "近藤敏浩",
+     "group": "チャレンジ岡崎",
+     "vacant": false
+    },
+    {
+     "seat": 26,
+     "name": "杉山智騎",
+     "group": "チャレンジ岡崎",
+     "vacant": false
+    },
+    {
+     "seat": 27,
+     "name": "土谷直樹",
+     "group": "公明党",
+     "vacant": false
+    },
+    {
+     "seat": 28,
+     "name": "野島さつき",
+     "group": "公明党",
+     "vacant": false
+    },
+    {
+     "seat": 29,
+     "name": "畑尻宣長",
+     "group": "公明党",
+     "vacant": false
+    },
+    {
+     "seat": 30,
+     "name": "鈴木雅子",
+     "group": "無・共",
+     "vacant": false
+    },
+    {
+     "seat": 31,
+     "name": "中根善明",
+     "group": "無・共",
+     "vacant": false
+    },
+    {
+     "seat": 32,
+     "name": "大原昌幸",
+     "group": "無所属",
+     "vacant": false
+    },
+    {
+     "seat": 33,
+     "name": "田口正夫",
+     "group": "無所属",
+     "vacant": false
+    },
+    {
+     "seat": 34,
+     "name": "三塩菜摘",
+     "group": "無所属",
+     "vacant": false
+    },
+    {
+     "seat": 35,
+     "name": "柳賢一",
+     "group": "無所属",
+     "vacant": false
+    },
+    {
+     "seat": 36,
+     "name": "小木曽智洋",
+     "group": "議",
+     "vacant": false
+    },
+    {
+     "seat": 37,
+     "name": "井村伸幸",
+     "group": "副",
+     "vacant": false
+    }
+   ],
+   "items": [
+    {
+     "no": "",
+     "title": "市５８、６７、７０、７３",
+     "result_orig": null,
+     "check": "議案番号が表に無い",
+     "counts": {
+      "賛成": 34,
+      "反対": 2
+     },
+     "votes": {
+      "1": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "14": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "15": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "16": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "17": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "18": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "19": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "20": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "21": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "22": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "23": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "24": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "25": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "26": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "27": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "28": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "29": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "30": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "31": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "32": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "33": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "34": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "35": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "36": {
+       "orig": "−",
+       "std": null
+      },
+      "37": {
+       "orig": "○",
+       "std": "賛成"
+      }
+     }
+    },
+    {
+     "no": "",
+     "title": "市７２、７７",
+     "result_orig": null,
+     "check": "議案番号が表に無い",
+     "counts": {
+      "賛成": 35,
+      "反対": 1
+     },
+     "votes": {
+      "1": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "14": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "15": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "16": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "17": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "18": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "19": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "20": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "21": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "22": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "23": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "24": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "25": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "26": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "27": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "28": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "29": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "30": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "31": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "32": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "33": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "34": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "35": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "36": {
+       "orig": "−",
+       "std": null
+      },
+      "37": {
+       "orig": "○",
+       "std": "賛成"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "label": "令和6年9月定例会（市議会だより第224号）",
+   "year": 2024,
+   "source": {
+    "file": "224.pdf",
+    "format": "cell-pdf-table",
+    "sha256": "501a6c6ff6bb2a1d11cce2e5bf287d60f6458a5b7be62d5b4adf437281b656bb",
+    "kind": "市議会だより（市のサイトのPDF。運営者側で保存）",
+    "fetched_at": "2026-12-03",
+    "page_url": "https://www.city.okazaki.lg.jp/shigikai/dayori/1009856.html",
+    "url": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/856/224.pdf"
+   },
+   "chair_seats": [],
+   "notes": [
+    "凡例（資料の文）：議＝議長・○＝賛成・×＝反対・議長＝議長"
+   ],
+   "members": [
+    {
+     "seat": 1,
+     "name": "磯部亮次",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 2,
+     "name": "荻野秀範",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 3,
+     "name": "加藤義幸",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 4,
+     "name": "酒井正一",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 5,
+     "name": "杉浦久直",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 6,
+     "name": "鈴木静男",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 7,
+     "name": "中根武彦",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 8,
+     "name": "野々山雄一郎",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 9,
+     "name": "野本篤",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 10,
+     "name": "蜂須賀喜久好",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 11,
+     "name": "原田範次",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 12,
+     "name": "廣重敦",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 13,
+     "name": "前田麗子",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 14,
+     "name": "簗瀬太",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 15,
+     "name": "井町圭孝",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 16,
+     "name": "加藤学",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 17,
+     "name": "加藤嘉哉",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 18,
+     "name": "佐藤哲朗",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 19,
+     "name": "柴田敏光",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 20,
+     "name": "鈴木英樹",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 21,
+     "name": "原紀彦",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 22,
+     "name": "三宅健司",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 23,
+     "name": "青山晃子",
+     "group": "チャレンジ岡崎",
+     "vacant": false
+    },
+    {
+     "seat": 24,
+     "name": "小田高之",
+     "group": "チャレンジ岡崎",
+     "vacant": false
+    },
+    {
+     "seat": 25,
+     "name": "近藤敏浩",
+     "group": "チャレンジ岡崎",
+     "vacant": false
+    },
+    {
+     "seat": 26,
+     "name": "杉山智騎",
+     "group": "チャレンジ岡崎",
+     "vacant": false
+    },
+    {
+     "seat": 27,
+     "name": "土谷直樹",
+     "group": "公明党",
+     "vacant": false
+    },
+    {
+     "seat": 28,
+     "name": "野島さつき",
+     "group": "公明党",
+     "vacant": false
+    },
+    {
+     "seat": 29,
+     "name": "畑尻宣長",
+     "group": "公明党",
+     "vacant": false
+    },
+    {
+     "seat": 30,
+     "name": "鈴木雅子",
+     "group": "無・共",
+     "vacant": false
+    },
+    {
+     "seat": 31,
+     "name": "中根善明",
+     "group": "無・共",
+     "vacant": false
+    },
+    {
+     "seat": 32,
+     "name": "大原昌幸",
+     "group": "無所属",
+     "vacant": false
+    },
+    {
+     "seat": 33,
+     "name": "田口正夫",
+     "group": "無所属",
+     "vacant": false
+    },
+    {
+     "seat": 34,
+     "name": "三塩菜摘",
+     "group": "無所属",
+     "vacant": false
+    },
+    {
+     "seat": 35,
+     "name": "柳賢一",
+     "group": "無所属",
+     "vacant": false
+    },
+    {
+     "seat": 36,
+     "name": "小木曽智洋",
+     "group": "議",
+     "vacant": false
+    },
+    {
+     "seat": 37,
+     "name": "井村伸幸",
+     "group": "副",
+     "vacant": false
+    }
+   ],
+   "items": [
+    {
+     "no": "",
+     "title": "認１、４、市９０、９２、９７、９８、議４",
+     "result_orig": null,
+     "check": "議案番号が表に無い",
+     "counts": {
+      "賛成": 33,
+      "反対": 2
+     },
+     "votes": {
+      "1": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "14": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "15": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "16": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "17": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "18": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "19": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "20": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "21": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "22": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "23": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "24": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "25": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "26": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "27": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "28": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "29": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "30": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "31": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "32": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "33": {
+       "orig": "／",
+       "std": null
+      },
+      "34": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "35": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "36": {
+       "orig": "−",
+       "std": null
+      },
+      "37": {
+       "orig": "○",
+       "std": "賛成"
+      }
+     }
+    },
+    {
+     "no": "",
+     "title": "市８８",
+     "result_orig": null,
+     "check": "議案番号が表に無い",
+     "counts": {
+      "賛成": 34,
+      "反対": 1
+     },
+     "votes": {
+      "1": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "14": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "15": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "16": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "17": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "18": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "19": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "20": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "21": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "22": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "23": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "24": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "25": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "26": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "27": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "28": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "29": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "30": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "31": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "32": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "33": {
+       "orig": "／",
+       "std": null
+      },
+      "34": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "35": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "36": {
+       "orig": "−",
+       "std": null
+      },
+      "37": {
+       "orig": "○",
+       "std": "賛成"
+      }
+     }
+    },
+    {
+     "no": "",
+     "title": "市８９、９１",
+     "result_orig": null,
+     "check": "議案番号が表に無い",
+     "counts": {
+      "反対": 31,
+      "賛成": 4
+     },
+     "votes": {
+      "1": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "2": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "3": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "4": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "5": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "6": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "7": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "8": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "9": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "10": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "11": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "12": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "13": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "14": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "15": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "16": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "17": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "18": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "19": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "20": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "21": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "22": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "23": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "24": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "25": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "26": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "27": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "28": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "29": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "30": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "31": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "32": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "33": {
+       "orig": "／",
+       "std": null
+      },
+      "34": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "35": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "36": {
+       "orig": "−",
+       "std": null
+      },
+      "37": {
+       "orig": "×",
+       "std": "反対"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "label": "令和7年12月定例会（市議会だより第231号）",
+   "year": 2025,
+   "source": {
+    "file": "231.pdf",
+    "format": "cell-pdf-table",
+    "sha256": "51bda9569cc01e9b52ea5513cdb099208d1c3264b67e15734e1799beb35880d2",
+    "kind": "市議会だより（市のサイトのPDF。運営者側で保存）",
+    "fetched_at": "2026-12-03",
+    "page_url": "https://www.city.okazaki.lg.jp/shigikai/dayori/1009856.html",
+    "url": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/856/231.pdf"
+   },
+   "chair_seats": [],
+   "notes": [
+    "凡例（資料の文）：ー＝解・／＝付・○＝賛成・×＝反対）・議＝議長・議長＝議長"
+   ],
+   "members": [
+    {
+     "seat": 1,
+     "name": "磯部亮次",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 2,
+     "name": "加藤史朗",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 3,
+     "name": "加藤義幸",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 4,
+     "name": "金山直樹",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 5,
+     "name": "神谷茂樹",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 6,
+     "name": "酒井正一",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 7,
+     "name": "杉浦久直",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 8,
+     "name": "鈴木静男",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 9,
+     "name": "田口正夫",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 10,
+     "name": "中根武彦",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 11,
+     "name": "野々山雄一郎",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 12,
+     "name": "野本篤",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 13,
+     "name": "蜂須賀一郎",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 14,
+     "name": "前田麗子",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 15,
+     "name": "三浦康宏",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 16,
+     "name": "簗瀬太",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 17,
+     "name": "井町圭孝",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 18,
+     "name": "加藤嘉哉",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 19,
+     "name": "佐藤哲朗",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 20,
+     "name": "柴田敏光",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 21,
+     "name": "白井正樹",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 22,
+     "name": "鈴木英樹",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 23,
+     "name": "瀬戸清太郎",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 24,
+     "name": "原紀彦",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 25,
+     "name": "土谷直樹",
+     "group": "公明党",
+     "vacant": false
+    },
+    {
+     "seat": 26,
+     "name": "野島さつき",
+     "group": "公明党",
+     "vacant": false
+    },
+    {
+     "seat": 27,
+     "name": "山村栄",
+     "group": "公明党",
+     "vacant": false
+    },
+    {
+     "seat": 28,
+     "name": "小田高之",
+     "group": "チャレンジ岡崎",
+     "vacant": false
+    },
+    {
+     "seat": 29,
+     "name": "杉山智騎",
+     "group": "チャレンジ岡崎",
+     "vacant": false
+    },
+    {
+     "seat": 30,
+     "name": "福田澄代",
+     "group": "チャレンジ岡崎",
+     "vacant": false
+    },
+    {
+     "seat": 31,
+     "name": "鈴木雅子",
+     "group": "無・共",
+     "vacant": false
+    },
+    {
+     "seat": 32,
+     "name": "中根善明",
+     "group": "無・共",
+     "vacant": false
+    },
+    {
+     "seat": 33,
+     "name": "伊藤正義",
+     "group": "無・参",
+     "vacant": false
+    },
+    {
+     "seat": 34,
+     "name": "大原昌幸",
+     "group": "無所属",
+     "vacant": false
+    },
+    {
+     "seat": 35,
+     "name": "本多勝",
+     "group": "無所属",
+     "vacant": false
+    },
+    {
+     "seat": 36,
+     "name": "荻野秀範",
+     "group": "議",
+     "vacant": false
+    },
+    {
+     "seat": 37,
+     "name": "畑尻宣長",
+     "group": "副",
+     "vacant": false
+    }
+   ],
+   "items": [
+    {
+     "no": "",
+     "title": "市148、149、159、163、164、183",
+     "result_orig": null,
+     "check": "議案番号が表に無い",
+     "counts": {
+      "賛成": 34,
+      "反対": 2
+     },
+     "votes": {
+      "1": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "14": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "15": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "16": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "17": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "18": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "19": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "20": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "21": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "22": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "23": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "24": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "25": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "26": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "27": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "28": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "29": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "30": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "31": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "32": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "33": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "34": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "35": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "36": {
+       "orig": "−",
+       "std": null
+      },
+      "37": {
+       "orig": "○",
+       "std": "賛成"
+      }
+     }
+    },
+    {
+     "no": "",
+     "title": "市161、170",
+     "result_orig": null,
+     "check": "議案番号が表に無い",
+     "counts": {
+      "賛成": 32,
+      "反対": 4
+     },
+     "votes": {
+      "1": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "14": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "15": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "16": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "17": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "18": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "19": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "20": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "21": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "22": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "23": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "24": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "25": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "26": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "27": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "28": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "29": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "30": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "31": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "32": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "33": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "34": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "35": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "36": {
+       "orig": "−",
+       "std": null
+      },
+      "37": {
+       "orig": "○",
+       "std": "賛成"
+      }
+     }
+    },
+    {
+     "no": "",
+     "title": "請２",
+     "result_orig": null,
+     "check": "議案番号が表に無い",
+     "counts": {
+      "反対": 34,
+      "賛成": 2
+     },
+     "votes": {
+      "1": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "2": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "3": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "4": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "5": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "6": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "7": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "8": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "9": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "10": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "11": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "12": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "13": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "14": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "15": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "16": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "17": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "18": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "19": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "20": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "21": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "22": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "23": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "24": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "25": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "26": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "27": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "28": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "29": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "30": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "31": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "32": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "33": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "34": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "35": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "36": {
+       "orig": "−",
+       "std": null
+      },
+      "37": {
+       "orig": "×",
+       "std": "反対"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "label": "令和7年3月定例会（市議会だより第227号）",
+   "year": 2025,
+   "source": {
+    "file": "227.pdf",
+    "format": "cell-pdf-table",
+    "sha256": "bcca27beb73acf5fd4827576a0357b842883674afc1714479e3bc4d7e1fb3e50",
+    "kind": "市議会だより（市のサイトのPDF。運営者側で保存）",
+    "fetched_at": "2026-12-03",
+    "page_url": "https://www.city.okazaki.lg.jp/shigikai/dayori/1009856.html",
+    "url": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/856/227.pdf"
+   },
+   "chair_seats": [],
+   "notes": [
+    "凡例（資料の文）：○＝賛成・×＝反対）・議＝議長・議長＝議長"
+   ],
+   "members": [
+    {
+     "seat": 1,
+     "name": "磯部亮次",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 2,
+     "name": "荻野秀範",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 3,
+     "name": "加藤義幸",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 4,
+     "name": "金山直樹",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 5,
+     "name": "神谷茂樹",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 6,
+     "name": "酒井正一",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 7,
+     "name": "杉浦久直",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 8,
+     "name": "鈴木静男",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 9,
+     "name": "田口正夫",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 10,
+     "name": "中根武彦",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 11,
+     "name": "野々山雄一郎",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 12,
+     "name": "野本篤",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 13,
+     "name": "蜂須賀一郎",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 14,
+     "name": "前田麗子",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 15,
+     "name": "加藤嘉哉",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 16,
+     "name": "佐藤哲朗",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 17,
+     "name": "柴田敏光",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 18,
+     "name": "白井正樹",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 19,
+     "name": "鈴木英樹",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 20,
+     "name": "瀬戸清太郎",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 21,
+     "name": "原紀彦",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 22,
+     "name": "土谷直樹",
+     "group": "公明党",
+     "vacant": false
+    },
+    {
+     "seat": 23,
+     "name": "野島さつき",
+     "group": "公明党",
+     "vacant": false
+    },
+    {
+     "seat": 24,
+     "name": "畑尻宣長",
+     "group": "公明党",
+     "vacant": false
+    },
+    {
+     "seat": 25,
+     "name": "山村栄",
+     "group": "公明党",
+     "vacant": false
+    },
+    {
+     "seat": 26,
+     "name": "小田高之",
+     "group": "チャレンジ岡崎",
+     "vacant": false
+    },
+    {
+     "seat": 27,
+     "name": "杉山智騎",
+     "group": "チャレンジ岡崎",
+     "vacant": false
+    },
+    {
+     "seat": 28,
+     "name": "福田澄代",
+     "group": "チャレンジ岡崎",
+     "vacant": false
+    },
+    {
+     "seat": 29,
+     "name": "鈴木雅子",
+     "group": "無・共",
+     "vacant": false
+    },
+    {
+     "seat": 30,
+     "name": "中根善明",
+     "group": "無・共",
+     "vacant": false
+    },
+    {
+     "seat": 31,
+     "name": "伊藤正義",
+     "group": "無・参",
+     "vacant": false
+    },
+    {
+     "seat": 32,
+     "name": "大原昌幸",
+     "group": "無所属",
+     "vacant": false
+    },
+    {
+     "seat": 33,
+     "name": "加藤史朗",
+     "group": "無所属",
+     "vacant": false
+    },
+    {
+     "seat": 34,
+     "name": "本多勝",
+     "group": "無所属",
+     "vacant": false
+    },
+    {
+     "seat": 35,
+     "name": "三浦康宏",
+     "group": "無所属",
+     "vacant": false
+    },
+    {
+     "seat": 36,
+     "name": "簗瀬太",
+     "group": "議",
+     "vacant": false
+    },
+    {
+     "seat": 37,
+     "name": "井町圭孝",
+     "group": "副",
+     "vacant": false
+    }
+   ],
+   "items": [
+    {
+     "no": "",
+     "title": "市10、11、21、23、2８、2９、33、3４、3５、3６、3７、４４、６0、６1、６2、７1、議1",
+     "result_orig": null,
+     "check": "議案番号が表に無い",
+     "counts": {
+      "賛成": 34,
+      "反対": 2
+     },
+     "votes": {
+      "1": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "14": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "15": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "16": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "17": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "18": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "19": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "20": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "21": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "22": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "23": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "24": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "25": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "26": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "27": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "28": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "29": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "30": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "31": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "32": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "33": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "34": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "35": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "36": {
+       "orig": "－",
+       "std": null
+      },
+      "37": {
+       "orig": "○",
+       "std": "賛成"
+      }
+     }
+    },
+    {
+     "no": "",
+     "title": "市５８",
+     "result_orig": null,
+     "check": "議案番号が表に無い",
+     "counts": {
+      "賛成": 32,
+      "反対": 4
+     },
+     "votes": {
+      "1": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "14": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "15": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "16": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "17": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "18": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "19": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "20": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "21": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "22": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "23": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "24": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "25": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "26": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "27": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "28": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "29": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "30": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "31": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "32": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "33": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "34": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "35": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "36": {
+       "orig": "－",
+       "std": null
+      },
+      "37": {
+       "orig": "○",
+       "std": "賛成"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "label": "令和7年6月定例会（市議会だより第228号）",
+   "year": 2025,
+   "source": {
+    "file": "228.pdf",
+    "format": "cell-pdf-table",
+    "sha256": "ae2938b56f7b10572144866460316c7aaba7cf802ab1902916ae63eeba08023a",
+    "kind": "市議会だより（市のサイトのPDF。運営者側で保存）",
+    "fetched_at": "2026-12-03",
+    "page_url": "https://www.city.okazaki.lg.jp/shigikai/dayori/1009856.html",
+    "url": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/856/228.pdf"
+   },
+   "chair_seats": [],
+   "notes": [
+    "凡例（資料の文）：不＝さ・ー＝必・○＝賛成・×＝反対）・議＝議長・議長＝議長"
+   ],
+   "members": [
+    {
+     "seat": 1,
+     "name": "磯部亮次",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 2,
+     "name": "荻野秀範",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 3,
+     "name": "加藤義幸",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 4,
+     "name": "金山直樹",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 5,
+     "name": "神谷茂樹",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 6,
+     "name": "酒井正一",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 7,
+     "name": "杉浦久直",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 8,
+     "name": "鈴木静男",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 9,
+     "name": "田口正夫",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 10,
+     "name": "中根武彦",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 11,
+     "name": "野々山雄一郎",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 12,
+     "name": "野本篤",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 13,
+     "name": "蜂須賀一郎",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 14,
+     "name": "前田麗子",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 15,
+     "name": "加藤嘉哉",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 16,
+     "name": "佐藤哲朗",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 17,
+     "name": "柴田敏光",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 18,
+     "name": "白井正樹",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 19,
+     "name": "鈴木英樹",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 20,
+     "name": "瀬戸清太郎",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 21,
+     "name": "原紀彦",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 22,
+     "name": "土谷直樹",
+     "group": "公明党",
+     "vacant": false
+    },
+    {
+     "seat": 23,
+     "name": "野島さつき",
+     "group": "公明党",
+     "vacant": false
+    },
+    {
+     "seat": 24,
+     "name": "畑尻宣長",
+     "group": "公明党",
+     "vacant": false
+    },
+    {
+     "seat": 25,
+     "name": "山村栄",
+     "group": "公明党",
+     "vacant": false
+    },
+    {
+     "seat": 26,
+     "name": "小田高之",
+     "group": "チャレンジ岡崎",
+     "vacant": false
+    },
+    {
+     "seat": 27,
+     "name": "杉山智騎",
+     "group": "チャレンジ岡崎",
+     "vacant": false
+    },
+    {
+     "seat": 28,
+     "name": "福田澄代",
+     "group": "チャレンジ岡崎",
+     "vacant": false
+    },
+    {
+     "seat": 29,
+     "name": "鈴木雅子",
+     "group": "無・共",
+     "vacant": false
+    },
+    {
+     "seat": 30,
+     "name": "中根善明",
+     "group": "無・共",
+     "vacant": false
+    },
+    {
+     "seat": 31,
+     "name": "伊藤正義",
+     "group": "無・参",
+     "vacant": false
+    },
+    {
+     "seat": 32,
+     "name": "大原昌幸",
+     "group": "無所属",
+     "vacant": false
+    },
+    {
+     "seat": 33,
+     "name": "加藤史朗",
+     "group": "無所属",
+     "vacant": false
+    },
+    {
+     "seat": 34,
+     "name": "本多勝",
+     "group": "無所属",
+     "vacant": false
+    },
+    {
+     "seat": 35,
+     "name": "三浦康宏",
+     "group": "無所属",
+     "vacant": false
+    },
+    {
+     "seat": 36,
+     "name": "簗瀬太",
+     "group": "議",
+     "vacant": false
+    },
+    {
+     "seat": 37,
+     "name": "井町圭孝",
+     "group": "副",
+     "vacant": false
+    }
+   ],
+   "items": [
+    {
+     "no": "",
+     "title": "市85､88",
+     "result_orig": null,
+     "check": "議案番号が表に無い",
+     "counts": {
+      "賛成": 34,
+      "反対": 2
+     },
+     "votes": {
+      "1": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "14": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "15": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "16": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "17": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "18": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "19": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "20": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "21": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "22": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "23": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "24": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "25": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "26": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "27": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "28": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "29": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "30": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "31": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "32": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "33": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "34": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "35": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "36": {
+       "orig": "−",
+       "std": null
+      },
+      "37": {
+       "orig": "○",
+       "std": "賛成"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "label": "令和7年9月定例会（市議会だより第229号）",
+   "year": 2025,
+   "source": {
+    "file": "229.pdf",
+    "format": "cell-pdf-table",
+    "sha256": "656fc5d4e2652c9bb0d750af2b122a01c3b7f46bf285028eb80cb7de6803c154",
+    "kind": "市議会だより（市のサイトのPDF。運営者側で保存）",
+    "fetched_at": "2026-12-03",
+    "page_url": "https://www.city.okazaki.lg.jp/shigikai/dayori/1009856.html",
+    "url": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/856/229.pdf"
+   },
+   "chair_seats": [],
+   "notes": [
+    "凡例（資料の文）：ー＝岡・不＝し・○＝賛成・×＝反対）・議＝議長・議長＝議長"
+   ],
+   "members": [
+    {
+     "seat": 1,
+     "name": "磯部亮次",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 2,
+     "name": "荻野秀範",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 3,
+     "name": "加藤義幸",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 4,
+     "name": "金山直樹",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 5,
+     "name": "神谷茂樹",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 6,
+     "name": "酒井正一",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 7,
+     "name": "杉浦久直",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 8,
+     "name": "鈴木静男",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 9,
+     "name": "田口正夫",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 10,
+     "name": "中根武彦",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 11,
+     "name": "野々山雄一郎",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 12,
+     "name": "野本篤",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 13,
+     "name": "蜂須賀一郎",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 14,
+     "name": "前田麗子",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 15,
+     "name": "加藤嘉哉",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 16,
+     "name": "佐藤哲朗",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 17,
+     "name": "柴田敏光",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 18,
+     "name": "白井正樹",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 19,
+     "name": "鈴木英樹",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 20,
+     "name": "瀬戸清太郎",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 21,
+     "name": "原紀彦",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 22,
+     "name": "土谷直樹",
+     "group": "公明党",
+     "vacant": false
+    },
+    {
+     "seat": 23,
+     "name": "野島さつき",
+     "group": "公明党",
+     "vacant": false
+    },
+    {
+     "seat": 24,
+     "name": "畑尻宣長",
+     "group": "公明党",
+     "vacant": false
+    },
+    {
+     "seat": 25,
+     "name": "山村栄",
+     "group": "公明党",
+     "vacant": false
+    },
+    {
+     "seat": 26,
+     "name": "小田高之",
+     "group": "チャレンジ岡崎",
+     "vacant": false
+    },
+    {
+     "seat": 27,
+     "name": "杉山智騎",
+     "group": "チャレンジ岡崎",
+     "vacant": false
+    },
+    {
+     "seat": 28,
+     "name": "福田澄代",
+     "group": "チャレンジ岡崎",
+     "vacant": false
+    },
+    {
+     "seat": 29,
+     "name": "鈴木雅子",
+     "group": "無・共",
+     "vacant": false
+    },
+    {
+     "seat": 30,
+     "name": "中根善明",
+     "group": "無・共",
+     "vacant": false
+    },
+    {
+     "seat": 31,
+     "name": "伊藤正義",
+     "group": "無・参",
+     "vacant": false
+    },
+    {
+     "seat": 32,
+     "name": "大原昌幸",
+     "group": "無所属",
+     "vacant": false
+    },
+    {
+     "seat": 33,
+     "name": "加藤史朗",
+     "group": "無所属",
+     "vacant": false
+    },
+    {
+     "seat": 34,
+     "name": "本多勝",
+     "group": "無所属",
+     "vacant": false
+    },
+    {
+     "seat": 35,
+     "name": "三浦康宏",
+     "group": "無所属",
+     "vacant": false
+    },
+    {
+     "seat": 36,
+     "name": "簗瀬太",
+     "group": "議",
+     "vacant": false
+    },
+    {
+     "seat": 37,
+     "name": "井町圭孝",
+     "group": "副",
+     "vacant": false
+    }
+   ],
+   "items": [
+    {
+     "no": "",
+     "title": "認1､市107､108､109､110､111､112､113､114､115､116､118､120､121､122､123､125､126､128､129､130､131､132､133､136､137､139",
+     "result_orig": null,
+     "check": "議案番号が表に無い",
+     "counts": {
+      "賛成": 33,
+      "反対": 2
+     },
+     "votes": {
+      "1": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "14": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "15": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "16": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "17": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "18": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "19": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "20": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "21": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "22": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "23": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "24": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "25": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "26": {
+       "orig": "／",
+       "std": null
+      },
+      "27": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "28": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "29": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "30": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "31": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "32": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "33": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "34": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "35": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "36": {
+       "orig": "−",
+       "std": null
+      },
+      "37": {
+       "orig": "○",
+       "std": "賛成"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "label": "令和8年3月定例会（市議会だより第232号）",
+   "year": 2026,
+   "source": {
+    "file": "232.pdf",
+    "format": "cell-pdf-table",
+    "sha256": "aa2d559710a8ee0e9818eb360f9b7abb3eb96dd8da5da316813e8cf3c6aa3ff2",
+    "kind": "市議会だより（市のサイトのPDF。運営者側で保存）",
+    "fetched_at": "2026-12-03",
+    "page_url": "https://www.city.okazaki.lg.jp/shigikai/dayori/1009856.html",
+    "url": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/856/232.pdf"
+   },
+   "chair_seats": [],
+   "notes": [
+    "凡例（資料の文）：○＝賛成・×＝反対・議＝議長・議長＝議長"
+   ],
+   "members": [
+    {
+     "seat": 1,
+     "name": "磯部亮次",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 2,
+     "name": "加藤史朗",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 3,
+     "name": "加藤義幸",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 4,
+     "name": "金山直樹",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 5,
+     "name": "神谷茂樹",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 6,
+     "name": "酒井正一",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 7,
+     "name": "杉浦久直",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 8,
+     "name": "鈴木静男",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 9,
+     "name": "田口正夫",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 10,
+     "name": "中根武彦",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 11,
+     "name": "野々山雄一郎",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 12,
+     "name": "野本篤",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 13,
+     "name": "蜂須賀一郎",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 14,
+     "name": "前田麗子",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 15,
+     "name": "三浦康宏",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 16,
+     "name": "簗瀬太",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 17,
+     "name": "井町圭孝",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 18,
+     "name": "加藤嘉哉",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 19,
+     "name": "佐藤哲朗",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 20,
+     "name": "柴田敏光",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 21,
+     "name": "白井正樹",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 22,
+     "name": "鈴木英樹",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 23,
+     "name": "瀬戸清太郎",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 24,
+     "name": "原紀彦",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 25,
+     "name": "土谷直樹",
+     "group": "公明党",
+     "vacant": false
+    },
+    {
+     "seat": 26,
+     "name": "野島さつき",
+     "group": "公明党",
+     "vacant": false
+    },
+    {
+     "seat": 27,
+     "name": "山村栄",
+     "group": "公明党",
+     "vacant": false
+    },
+    {
+     "seat": 28,
+     "name": "小田高之",
+     "group": "チャレンジ岡崎",
+     "vacant": false
+    },
+    {
+     "seat": 29,
+     "name": "杉山智騎",
+     "group": "チャレンジ岡崎",
+     "vacant": false
+    },
+    {
+     "seat": 30,
+     "name": "福田澄代",
+     "group": "チャレンジ岡崎",
+     "vacant": false
+    },
+    {
+     "seat": 31,
+     "name": "鈴木雅子",
+     "group": "無・共",
+     "vacant": false
+    },
+    {
+     "seat": 32,
+     "name": "中根善明",
+     "group": "無・共",
+     "vacant": false
+    },
+    {
+     "seat": 33,
+     "name": "伊藤正義",
+     "group": "無・参",
+     "vacant": false
+    },
+    {
+     "seat": 34,
+     "name": "大原昌幸",
+     "group": "無所属",
+     "vacant": false
+    },
+    {
+     "seat": 35,
+     "name": "本多勝",
+     "group": "無所属",
+     "vacant": false
+    },
+    {
+     "seat": 36,
+     "name": "荻野秀範",
+     "group": "議",
+     "vacant": false
+    },
+    {
+     "seat": 37,
+     "name": "畑尻宣長",
+     "group": "副",
+     "vacant": false
+    }
+   ],
+   "items": [
+    {
+     "no": "",
+     "title": "市27、31、34、36、39、57、58、59、60、68、69、70、72",
+     "result_orig": null,
+     "check": "議案番号が表に無い",
+     "counts": {
+      "賛成": 34,
+      "反対": 2
+     },
+     "votes": {
+      "1": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "14": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "15": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "16": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "17": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "18": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "19": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "20": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "21": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "22": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "23": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "24": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "25": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "26": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "27": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "28": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "29": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "30": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "31": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "32": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "33": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "34": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "35": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "36": {
+       "orig": "−",
+       "std": null
+      },
+      "37": {
+       "orig": "○",
+       "std": "賛成"
+      }
+     }
+    },
+    {
+     "no": "",
+     "title": "市56",
+     "result_orig": null,
+     "check": "議案番号が表に無い",
+     "counts": {
+      "賛成": 33,
+      "反対": 3
+     },
+     "votes": {
+      "1": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "14": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "15": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "16": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "17": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "18": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "19": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "20": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "21": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "22": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "23": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "24": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "25": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "26": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "27": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "28": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "29": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "30": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "31": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "32": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "33": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "34": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "35": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "36": {
+       "orig": "−",
+       "std": null
+      },
+      "37": {
+       "orig": "○",
+       "std": "賛成"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "label": "令和8年6月定例会（市議会だより第233号）",
+   "year": 2026,
+   "source": {
+    "file": "233.pdf",
+    "format": "cell-pdf-table",
+    "sha256": "8494893a8869472963a3fbeb3e779ee2c132bc687abbf65589e8defd5c229317",
+    "kind": "市議会だより（市のサイトのPDF。運営者側で保存）",
+    "fetched_at": "2026-12-03",
+    "page_url": "https://www.city.okazaki.lg.jp/shigikai/dayori/1009856.html",
+    "url": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/856/233.pdf"
+   },
+   "chair_seats": [],
+   "notes": [
+    "凡例（資料の文）：○＝賛成・×＝反対・議＝議長・議長＝議長"
+   ],
+   "members": [
+    {
+     "seat": 1,
+     "name": "磯部亮次",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 2,
+     "name": "加藤史朗",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 3,
+     "name": "加藤義幸",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 4,
+     "name": "金山直樹",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 5,
+     "name": "神谷茂樹",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 6,
+     "name": "酒井正一",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 7,
+     "name": "杉浦久直",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 8,
+     "name": "鈴木静男",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 9,
+     "name": "田口正夫",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 10,
+     "name": "中根武彦",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 11,
+     "name": "野々山雄一郎",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 12,
+     "name": "野本篤",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 13,
+     "name": "蜂須賀一郎",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 14,
+     "name": "前田麗子",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 15,
+     "name": "三浦康宏",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 16,
+     "name": "簗瀬太",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 17,
+     "name": "井町圭孝",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 18,
+     "name": "加藤嘉哉",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 19,
+     "name": "佐藤哲朗",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 20,
+     "name": "柴田敏光",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 21,
+     "name": "白井正樹",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 22,
+     "name": "鈴木英樹",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 23,
+     "name": "瀬戸清太郎",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 24,
+     "name": "原紀彦",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 25,
+     "name": "土谷直樹",
+     "group": "公明党",
+     "vacant": false
+    },
+    {
+     "seat": 26,
+     "name": "野島さつき",
+     "group": "公明党",
+     "vacant": false
+    },
+    {
+     "seat": 27,
+     "name": "山村栄",
+     "group": "公明党",
+     "vacant": false
+    },
+    {
+     "seat": 28,
+     "name": "小田高之",
+     "group": "チャレンジ岡崎",
+     "vacant": false
+    },
+    {
+     "seat": 29,
+     "name": "杉山智騎",
+     "group": "チャレンジ岡崎",
+     "vacant": false
+    },
+    {
+     "seat": 30,
+     "name": "福田澄代",
+     "group": "チャレンジ岡崎",
+     "vacant": false
+    },
+    {
+     "seat": 31,
+     "name": "鈴木雅子",
+     "group": "無・共",
+     "vacant": false
+    },
+    {
+     "seat": 32,
+     "name": "中根善明",
+     "group": "無・共",
+     "vacant": false
+    },
+    {
+     "seat": 33,
+     "name": "伊藤正義",
+     "group": "無・参",
+     "vacant": false
+    },
+    {
+     "seat": 34,
+     "name": "大原昌幸",
+     "group": "無所属",
+     "vacant": false
+    },
+    {
+     "seat": 35,
+     "name": "本多勝",
+     "group": "無所属",
+     "vacant": false
+    },
+    {
+     "seat": 36,
+     "name": "荻野秀範",
+     "group": "議",
+     "vacant": false
+    },
+    {
+     "seat": 37,
+     "name": "畑尻宣長",
+     "group": "副",
+     "vacant": false
+    }
+   ],
+   "items": [
+    {
+     "no": "",
+     "title": "市82、89、90、91、94",
+     "result_orig": null,
+     "check": "議案番号が表に無い",
+     "counts": {
+      "賛成": 34,
+      "反対": 2
+     },
+     "votes": {
+      "1": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "14": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "15": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "16": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "17": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "18": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "19": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "20": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "21": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "22": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "23": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "24": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "25": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "26": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "27": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "28": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "29": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "30": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "31": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "32": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "33": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "34": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "35": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "36": {
+       "orig": "−",
+       "std": null
+      },
+      "37": {
+       "orig": "○",
+       "std": "賛成"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "label": "令和8年9月定例会（市議会だより第234号）",
+   "year": 2026,
+   "source": {
+    "file": "234.pdf",
+    "format": "cell-pdf-table",
+    "sha256": "224ad747ecfc180e6daf3a6085e6015d75e9c811bb4c853307683a3bbd7ec4fb",
+    "kind": "市議会だより（市のサイトのPDF。運営者側で保存）",
+    "fetched_at": "2026-12-03",
+    "page_url": "https://www.city.okazaki.lg.jp/shigikai/dayori/1009856.html",
+    "url": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/856/234.pdf"
+   },
+   "chair_seats": [],
+   "notes": [
+    "凡例（資料の文）：○＝賛成・×＝反対・議＝議長・議長＝議長"
+   ],
+   "members": [
+    {
+     "seat": 1,
+     "name": "磯部亮次",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 2,
+     "name": "加藤史朗",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 3,
+     "name": "加藤義幸",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 4,
+     "name": "金山直樹",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 5,
+     "name": "神谷茂樹",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 6,
+     "name": "酒井正一",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 7,
+     "name": "杉浦久直",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 8,
+     "name": "鈴木静男",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 9,
+     "name": "田口正夫",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 10,
+     "name": "中根武彦",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 11,
+     "name": "野々山雄一郎",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 12,
+     "name": "野本篤",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 13,
+     "name": "蜂須賀一郎",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 14,
+     "name": "前田麗子",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 15,
+     "name": "三浦康宏",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 16,
+     "name": "簗瀬太",
+     "group": "自民清風会",
+     "vacant": false
+    },
+    {
+     "seat": 17,
+     "name": "井町圭孝",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 18,
+     "name": "加藤嘉哉",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 19,
+     "name": "佐藤哲朗",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 20,
+     "name": "柴田敏光",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 21,
+     "name": "白井正樹",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 22,
+     "name": "鈴木英樹",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 23,
+     "name": "瀬戸清太郎",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 24,
+     "name": "原紀彦",
+     "group": "民政クラブ",
+     "vacant": false
+    },
+    {
+     "seat": 25,
+     "name": "土谷直樹",
+     "group": "公明党",
+     "vacant": false
+    },
+    {
+     "seat": 26,
+     "name": "野島さつき",
+     "group": "公明党",
+     "vacant": false
+    },
+    {
+     "seat": 27,
+     "name": "山村栄",
+     "group": "公明党",
+     "vacant": false
+    },
+    {
+     "seat": 28,
+     "name": "小田高之",
+     "group": "チャレンジ岡崎",
+     "vacant": false
+    },
+    {
+     "seat": 29,
+     "name": "杉山智騎",
+     "group": "チャレンジ岡崎",
+     "vacant": false
+    },
+    {
+     "seat": 30,
+     "name": "福田澄代",
+     "group": "チャレンジ岡崎",
+     "vacant": false
+    },
+    {
+     "seat": 31,
+     "name": "鈴木雅子",
+     "group": "無・共",
+     "vacant": false
+    },
+    {
+     "seat": 32,
+     "name": "中根善明",
+     "group": "無・共",
+     "vacant": false
+    },
+    {
+     "seat": 33,
+     "name": "伊藤正義",
+     "group": "無・参",
+     "vacant": false
+    },
+    {
+     "seat": 34,
+     "name": "大原昌幸",
+     "group": "無所属",
+     "vacant": false
+    },
+    {
+     "seat": 35,
+     "name": "本多勝",
+     "group": "無所属",
+     "vacant": false
+    },
+    {
+     "seat": 36,
+     "name": "荻野秀範",
+     "group": "議",
+     "vacant": false
+    },
+    {
+     "seat": 37,
+     "name": "畑尻宣長",
+     "group": "副",
+     "vacant": false
+    }
+   ],
+   "items": [
+    {
+     "no": "",
+     "title": "認1、3、市96、113、117",
+     "result_orig": null,
+     "check": "議案番号が表に無い",
+     "counts": {
+      "賛成": 34,
+      "反対": 2
+     },
+     "votes": {
+      "1": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "14": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "15": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "16": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "17": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "18": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "19": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "20": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "21": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "22": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "23": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "24": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "25": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "26": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "27": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "28": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "29": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "30": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "31": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "32": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "33": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "34": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "35": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "36": {
+       "orig": "−",
+       "std": null
+      },
+      "37": {
+       "orig": "○",
+       "std": "賛成"
+      }
+     }
+    },
+    {
+     "no": "",
+     "title": "市110",
+     "result_orig": null,
+     "check": "議案番号が表に無い",
+     "counts": {
+      "賛成": 33,
+      "反対": 3
+     },
+     "votes": {
+      "1": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "14": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "15": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "16": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "17": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "18": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "19": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "20": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "21": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "22": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "23": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "24": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "25": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "26": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "27": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "28": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "29": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "30": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "31": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "32": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "33": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "34": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "35": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "36": {
+       "orig": "−",
+       "std": null
+      },
+      "37": {
+       "orig": "○",
+       "std": "賛成"
+      }
+     }
+    }
+   ]
+  }
+ ]
+}

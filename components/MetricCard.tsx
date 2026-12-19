@@ -1,157 +1,130 @@
-import { LOCALE } from "@/lib/locale";
-import type { ReactNode } from "react";
+import { Fragment, type ReactNode } from "react";
 import Link from "@/components/SiteLink";
-import { CardIcon, type CardIconId } from "./CardIcon";
+import { Arrow, Mark, type MarkId } from "@/components/ui/Parts";
 import { formatSince, type UnderReviewEntry } from "@/lib/under-review";
 import { t } from "@/lib/i18n";
 
 interface MetricCardProps {
-  /** ヘッダー層: 指標名 */
+  /** 見出し（指標名） */
   title: string;
-  /** ヘッダー層: 更新頻度 */
-  updateFrequency: string;
-  /** ヘッダー層: カード見出し左のアイコン（任意。未設定＝アイコン枠なし） */
-  iconId?: CardIconId;
-  /** ソースフッター層: 出典名 */
-  source: string;
-  /** ソースフッター層: 出典元へのリンク（存在する場合のみ） */
-  sourceUrl?: string;
-  /** ソースフッター層: データ更新日 */
-  updatedDate: string;
-  /** ソースフッター層: 対象年度（Gate 4・例「令和5年度（2023）」）。無ければ非表示 */
+  /** 見出しの左の線画（学校・医療。UIプロトタイプ） */
+  mark?: MarkId;
+  /** 見出しの右に出す時点（無ければ出さない） */
   periodLabel?: string;
-  /** ソースフッター層: データ取得日（Gate 4）。無ければ非表示 */
+  /** 「推移を見る」の行き先（見出しの横の小さなリンク） */
+  trendHref?: string;
+  /** 横幅いっぱい */
+  wide?: boolean;
+  /** 比べる相手の選択欄を見出しの右に置くカード */
+  pick?: boolean;
+  updateFrequency: string;
+  source: string;
+  sourceUrl?: string;
+  /** 出典が複数あるとき・団体ごとに違うときの名前とリンク（lib/source-links.ts）。あれば source・sourceUrl より優先 */
+  sourceLinks?: { label: string; url?: string }[];
+  updatedDate: string;
+  /** データ取得日（Gate 4）。無ければ非表示 */
   fetchedDate?: string;
-  /** Gate 4: 期限超過（次回更新予定＋猶予を過ぎた）。true でフッター上部に注記 */
+  /** Gate 4: 期限超過（次回更新予定＋猶予を過ぎた）。畳まずに出す */
   stale?: boolean;
-  /** 誤りの指摘を受けて確認中のカード（lib/under-review.ts）。あればカード内に「確認中」の旨を表示する。数値は非表示にしない。 */
+  /** 誤りの指摘を受けて確認中（lib/under-review.ts）。畳まずに出す。数値は非表示にしない */
   underReview?: UnderReviewEntry;
-  /** ソースフッター層: 追加の注記（例: 「機械抽出データ」） */
   note?: string;
-  /** 可視化層: カードタイプごとに差し替える中身 */
+  /** 自治体Watchが加工した値か（§4.5 I3）。出典の行に「自治体Watchが加工して作成」を出す */
+  processed?: boolean;
+  /** 「＋」の中の詳しい説明（定義・内訳・県内と全国の件数など。カードごと） */
+  details?: ReactNode;
   children: ReactNode;
 }
 
 /**
- * CLAUDE.md記載のカード3層構造（ヘッダー／可視化／ソースフッター）を共通実装する唯一のカード。
- * ヘッダーは design/mock の card-head を再現：左に title-icon（identity地・白）＋見出し（identity・800）、
- * 右に更新頻度バッジ（identity-soft地・identity文字・999px）。色・寸法・グラデは全て原本実測（行政のすがた.html）。
- * 中立性：アイコン・色は識別であって評価ではない（D-4/D-6/D-12）。M1〜M3はchildrenだけ差し替えて再利用する。
+ * 全カード共通の枠。形はUIプロトタイプ（2026-12-15 運営者指示「UIプロトタイプが正」）：
+ * 見出し・時点・「推移を見る」→ 中身 → 下端の1行（出典）。1行を押すと、詳しい説明・更新頻度・取得日が開く。
+ * 出典名の1行は常に出す（運営者裁定⑧）。長い注意書きはすべて「＋」の中（2026-12-15 運営者指示）。
  */
 export function MetricCard({
   title,
+  mark,
+  periodLabel,
+  trendHref,
+  wide,
+  pick,
   updateFrequency,
-  iconId,
   source,
   sourceUrl,
+  sourceLinks,
   updatedDate,
-  periodLabel,
   fetchedDate,
   stale,
   underReview,
   note,
+  processed,
+  details,
   children,
 }: MetricCardProps) {
   return (
-    <section
-      className="flex h-full flex-col overflow-hidden rounded-[10px] border border-[var(--line)] bg-[var(--surface)]"
-      style={{ boxShadow: "var(--card-shadow)" }}
-    >
-      <header
-        className="metric-head flex min-h-[38px] items-center justify-between gap-2.5 border-b border-[var(--card-head-border)] px-2.5 py-1.5 sm:px-3"
-        style={{ background: "var(--card-head-bg)" }}
-      >
-        <div className="flex min-w-0 items-center gap-2">
-          {iconId && (
-            <span
-              aria-hidden
-              className="grid h-[28px] w-[28px] shrink-0 place-items-center rounded-[5px] text-white sm:h-[29px] sm:w-[29px]"
-              style={{ background: "var(--identity)", boxShadow: "0 2px 5px rgb(0 73 49 / 17%)" }}
-            >
-              <CardIcon
-                id={iconId}
-                className={
-                  iconId === "daynight"
-                    ? "h-6 w-6 sm:h-[25px] sm:w-[25px]"
-                    : "h-[19px] w-[19px] sm:h-5 sm:w-5"
-                }
-              />
-            </span>
-          )}
-          <h2 className="metric-title truncate fs-title font-extrabold tracking-[0.015em] text-[var(--identity)]">
-            {title}
-          </h2>
-        </div>
-        {/* 英語は更新頻度の文が長く、縮めずに置くとスマホ幅で右へはみ出すので、縮めて折り返す形にする（日本語版は従来どおり） */}
-        <span
-          className={
-            LOCALE === "en"
-              ? "rounded-full bg-[var(--identity-soft)] px-2.5 py-1 fs-badge font-extrabold leading-tight text-[var(--identity)]"
-              : "shrink-0 rounded-full bg-[var(--identity-soft)] px-2.5 py-1 fs-badge font-extrabold leading-none text-[var(--identity)]"
-          }
-        >
-          {t("frame-freq")}{updateFrequency}
-        </span>
+    <article className={["ui-card", wide && "ui-wide", pick && "ui-card-pick"].filter(Boolean).join(" ")}>
+      <header className="ui-cap">
+        <h3>
+          {mark && <Mark k={mark} className={`ui-mark ui-mark-${mark}`} />}
+          {title}
+        </h3>
+        {(periodLabel || trendHref) && (
+          <div className="ui-cap-r">
+            {periodLabel && <span className="ui-small">{periodLabel}</span>}
+            {trendHref && (
+              <Link href={trendHref} className="ui-trend" aria-label={`${title}${t("ui-label-sep")}${t("db-trend")}`}>
+                {t("db-trend")}
+                <Arrow />
+              </Link>
+            )}
+          </div>
+        )}
       </header>
 
       {underReview && (
-        <p
-          role="note"
-          className="mx-3 mt-3 rounded border border-[var(--line)] bg-[var(--identity-soft)]/40 px-2.5 py-1.5 fs-source font-semibold text-[var(--muted)] sm:mx-4"
-        >
+        <p role="note" className="ui-review">
           {t("frame-review-1")}{formatSince(underReview.since)}{t("frame-review-2")}
           <Link href="/corrections" className="underline underline-offset-2">{t("ui-nav-corrections")}</Link>
           {t("frame-review-3")}
         </p>
       )}
+      {stale && <p className="ui-review">{t("frame-stale")}</p>}
 
-      <div className="flex-1 px-3 py-4 sm:px-4">{children}</div>
+      <div className="ui-inside">{children}</div>
 
-      <footer className="border-t border-[var(--line-soft)] bg-[var(--identity-soft)]/40 px-3 py-2.5 fs-source text-[var(--muted-light)] sm:px-4">
-        {stale && (
-          <p className="mb-1.5 fs-source font-semibold text-[var(--muted)]">
-            {t("frame-stale")}
-          </p>
-        )}
-        <div className="flex flex-wrap items-center gap-x-2 gap-y-1">
+      <details className="ui-fold">
+        <summary>
           <span>
-            {t("frame-source")}{" "}
-            {sourceUrl ? (
-              <a
-                href={sourceUrl}
-                target="_blank"
-                rel="noreferrer"
-                className="underline decoration-dotted underline-offset-2 hover:text-[var(--identity)]"
-              >
-                {source}
-              </a>
-            ) : (
-              source
-            )}
+            {t("frame-source-short")}
+            {(sourceLinks ?? [{ label: source, url: sourceUrl }]).map((s, i) => (
+              <Fragment key={s.label}>
+                {i > 0 && t("ui-list-sep")}
+                {s.url ? (
+                  <a href={s.url} target="_blank" rel="noreferrer">
+                    {s.label}
+                    {/* 英語版だけ：リンク先は日本語のページ（日本語版は空） */}
+                    {t("frame-ja-page")}
+                  </a>
+                ) : (
+                  s.label
+                )}
+              </Fragment>
+            ))}
+            {processed && <>{t("ui-list-sep")}{t("frame-processed")}</>}
+            <span className="sr-only"> {t("frame-details")}</span>
           </span>
-          {periodLabel && (
-            <>
-              <span aria-hidden className="text-[var(--line)]">{t("ui-dot-sep")}</span>
-              <span>{t("frame-period")}{periodLabel}</span>
-            </>
-          )}
-          <span aria-hidden className="text-[var(--line)]">
-            {t("ui-dot-sep")}
-          </span>
-          <span>{t("frame-updated")}{updatedDate}</span>
-          {fetchedDate && (
-            <>
-              <span aria-hidden className="text-[var(--line)]">{t("ui-dot-sep")}</span>
-              <span>{t("frame-fetched")}{fetchedDate}</span>
-            </>
-          )}
-          {note && (
-            <span className="ml-auto rounded border border-[var(--line)] px-1.5 py-0.5 fs-chip text-[var(--muted)]">
-              {note}
-            </span>
-          )}
+        </summary>
+        <div className="ui-foldbody">
+          {details}
+          {note && <p>{note}</p>}
+          <p className="ui-meta">
+            <span>{t("frame-freq")}{updateFrequency}</span>
+            <span>{t("frame-updated")}{updatedDate}</span>
+            {fetchedDate && <span>{t("frame-fetched")}{fetchedDate}</span>}
+          </p>
         </div>
-      </footer>
-    </section>
+      </details>
+    </article>
   );
 }

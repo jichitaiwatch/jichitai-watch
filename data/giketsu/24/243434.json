@@ -1,0 +1,6204 @@
+{
+ "area_code": "243434",
+ "council": "朝日町議会",
+ "schema": "giketsu-v0-draft",
+ "granularity": "議案×議決結果のみ（議員別の賛否なし）",
+ "roster_verified": null,
+ "legend_note": "町公表の年ごとの「議決事件一覧」のページ（https://www2.town.asahi.mie.jp/www/genre/1540526505131/index.html から進む）にある会期ごとの PDF（議案番号・議案名・議決年月日・結果）。議員別・会派別の賛否は資料に無い。会期名はページの題の年とリンクの文字（例「令和8年第1回臨時会」）。リンクの文字と PDF の1行目の会期が違うもの、別の会期と同じファイルを指すリンクは取り込んでいない。",
+ "sessions": [
+  {
+   "label": "令和8年第1回臨時会",
+   "year": 2026,
+   "source": {
+    "file": "8-rin1kekka.pdf",
+    "format": "text-pdf-table",
+    "sha256": "c21649902b6a454fde421c61b4cc5e5a45af99e47ab0270ff1fcd9ff210359ef",
+    "kind": "町公表の年ごとの「議決事件一覧」のページにある会期ごとの議決結果 PDF（議案番号・議案名・議決年月日・結果）",
+    "fetched_at": "2026-12-04",
+    "page_url": "https://www2.town.asahi.mie.jp/www/contents/1768530689058/index.html",
+    "url": "https://www2.town.asahi.mie.jp/www/contents/1768530689058/simple/8-rin1kekka.pdf"
+   },
+   "members": [],
+   "notes": [],
+   "items": [
+    {
+     "no": "議案第1号",
+     "title": "令和7年度朝日町一般会計補正予算(第4号)",
+     "date": "令和8年1月22日",
+     "result_orig": "可決",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和8年第1回定例会",
+   "year": 2026,
+   "source": {
+    "file": "8-1giketukekka.pdf",
+    "format": "text-pdf-table",
+    "sha256": "97082270a752e312cd1eb5284b18da87d3a7bc11d4daf9fae0ae98ca08941175",
+    "kind": "町公表の年ごとの「議決事件一覧」のページにある会期ごとの議決結果 PDF（議案番号・議案名・議決年月日・結果）",
+    "fetched_at": "2026-12-04",
+    "page_url": "https://www2.town.asahi.mie.jp/www/contents/1768530689058/index.html",
+    "url": "https://www2.town.asahi.mie.jp/www/contents/1768530689058/simple/8-1giketukekka.pdf"
+   },
+   "members": [],
+   "notes": [],
+   "items": [
+    {
+     "no": "議案第2号",
+     "title": "専決した令和7年度朝日町一般会計補正予算(第5号)の承認について",
+     "date": "令和8年3月2日",
+     "result_orig": "承認",
+     "check": null
+    },
+    {
+     "no": "議案第3号",
+     "title": "朝日町人権擁護委員の推薦について",
+     "date": "令和8年3月2日",
+     "result_orig": "同意",
+     "check": null
+    },
+    {
+     "no": "議案第4号",
+     "title": "朝日町の町長等、議員及び職員のハラスメントの防止等に関する条例案",
+     "date": "令和8年3月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第5号",
+     "title": "朝日町乳児等通園支援事業の設備及び運営に関する基準を定める条例案",
+     "date": "令和8年3月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第6号",
+     "title": "職員等の旅費制度の見直しに伴う関係条例の整備に関する条例案",
+     "date": "令和8年3月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第7号",
+     "title": "朝日町職員の給与に関する条例の一部を改正する条例案",
+     "date": "令和8年3月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第8号",
+     "title": "朝日町保育所等の利用者負担額に関する条例の一部を改正する条例案",
+     "date": "令和8年3月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第9号",
+     "title": "朝日町国民健康保険条例の一部を改正する条例案",
+     "date": "令和8年3月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第10号",
+     "title": "朝日町墓地公園の設置及び管理に関する条例の一部を改正する条例案",
+     "date": "令和8年3月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第11号",
+     "title": "朝日町消防団員等公務災害補償条例の一部を改正する条例案",
+     "date": "令和8年3月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第12号",
+     "title": "令和7年度朝日町一般会計補正予算(第6号)",
+     "date": "令和8年3月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第13号",
+     "title": "令和7年度朝日町国民健康保険特別会計補正予算(第3号)",
+     "date": "令和8年3月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第14号",
+     "title": "令和7年度朝日町介護保険特別会計補正予算(第4号)",
+     "date": "令和8年3月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第15号",
+     "title": "令和7年度朝日町墓地公園特別会計補正予算(第1号)",
+     "date": "令和8年3月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第16号",
+     "title": "令和7年度朝日町後期高齢者医療特別会計補正予算(第3号)",
+     "date": "令和8年3月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第17号",
+     "title": "令和7年度朝日町水道事業会計補正予算(第4号)",
+     "date": "令和8年3月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第18号",
+     "title": "令和7年度朝日町下水道事業会計補正予算(第4号)",
+     "date": "令和8年3月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第19号",
+     "title": "令和8年度朝日町一般会計予算",
+     "date": "令和8年3月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第20号",
+     "title": "令和8年度朝日町国民健康保険特別会計予算",
+     "date": "令和8年3月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第21号",
+     "title": "令和8年度朝日町介護保険特別会計予算",
+     "date": "令和8年3月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第22号",
+     "title": "令和8年度朝日町墓地公園特別会計予算",
+     "date": "令和8年3月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第23号",
+     "title": "令和8年度朝日町後期高齢者医療特別会計予算",
+     "date": "令和8年3月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第24号",
+     "title": "令和8年度朝日町水道事業会計予算",
+     "date": "令和8年3月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第25号",
+     "title": "令和8年度朝日町下水道事業会計予算",
+     "date": "令和8年3月16日",
+     "result_orig": "可決",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和8年第2回定例会",
+   "year": 2026,
+   "source": {
+    "file": "R8-2giketukekka.pdf",
+    "format": "text-pdf-table",
+    "sha256": "4f3dec5df501af58ff4e15addf2d7a4fd98989458d0580cbe6e76d9d0a7765f7",
+    "kind": "町公表の年ごとの「議決事件一覧」のページにある会期ごとの議決結果 PDF（議案番号・議案名・議決年月日・結果）",
+    "fetched_at": "2026-12-04",
+    "page_url": "https://www2.town.asahi.mie.jp/www/contents/1768530689058/index.html",
+    "url": "https://www2.town.asahi.mie.jp/www/contents/1768530689058/simple/R8-2giketukekka.pdf"
+   },
+   "members": [],
+   "notes": [],
+   "items": [
+    {
+     "no": "議案第26号",
+     "title": "専決した朝日町税条例の一部を改正する条例の承認について",
+     "date": "令和8年6月2日",
+     "result_orig": "承認",
+     "check": null
+    },
+    {
+     "no": "議案第27号",
+     "title": "朝日町農業委員会委員の任命について",
+     "date": "令和8年6月2日",
+     "result_orig": "同意",
+     "check": null
+    },
+    {
+     "no": "議案第28号",
+     "title": "朝日町税条例の一部を改正する条例案",
+     "date": "令和8年6月11日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第29号",
+     "title": "朝日町消防団員等公務災害補償条例の一部を改正する条例案",
+     "date": "令和8年6月11日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第30号",
+     "title": "令和8年度朝日町一般会計補正予算(第1号)",
+     "date": "令和8年6月11日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第31号",
+     "title": "令和8年度朝日町介護保険特別会計補正予算(第1号)",
+     "date": "令和8年6月11日",
+     "result_orig": "可決",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和8年第3回定例会",
+   "year": 2026,
+   "source": {
+    "file": "R8-3giketukekka.pdf",
+    "format": "text-pdf-table",
+    "sha256": "464b18743a2e4368cfb98696ebbf8beacacd28c78316a2fbcf2a173427397021",
+    "kind": "町公表の年ごとの「議決事件一覧」のページにある会期ごとの議決結果 PDF（議案番号・議案名・議決年月日・結果）",
+    "fetched_at": "2026-12-04",
+    "page_url": "https://www2.town.asahi.mie.jp/www/contents/1768530689058/index.html",
+    "url": "https://www2.town.asahi.mie.jp/www/contents/1768530689058/simple/R8-3giketukekka.pdf"
+   },
+   "members": [],
+   "notes": [],
+   "items": [
+    {
+     "no": "議案第32号",
+     "title": "朝日町公平委員会委員の選任について",
+     "date": "令和8年9月1日",
+     "result_orig": "同意",
+     "check": null
+    },
+    {
+     "no": "議案第33号",
+     "title": "朝日町教育委員会委員の任命について",
+     "date": "令和8年9月1日",
+     "result_orig": "同意",
+     "check": null
+    },
+    {
+     "no": "議案第34号",
+     "title": "工事請負契約の変更について",
+     "date": "令和8年9月1日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第35号",
+     "title": "財産の処分について",
+     "date": "令和8年9月10日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第36号",
+     "title": "朝日町職員の特殊勤務手当に関する条例の一部を改正する条例案",
+     "date": "令和8年9月10日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第37号",
+     "title": "令和7年度朝日町一般会計歳入歳出決算認定について",
+     "date": "令和8年9月10日",
+     "result_orig": "認定",
+     "check": null
+    },
+    {
+     "no": "議案第38号",
+     "title": "令和7年度朝日町国民健康保険特別会計歳入歳出決算認定について",
+     "date": "令和8年9月10日",
+     "result_orig": "認定",
+     "check": null
+    },
+    {
+     "no": "議案第39号",
+     "title": "令和7年度朝日町介護保険特別会計歳入歳出決算認定について",
+     "date": "令和8年9月10日",
+     "result_orig": "認定",
+     "check": null
+    },
+    {
+     "no": "議案第40号",
+     "title": "令和7年度朝日町墓地公園特別会計歳入歳出決算認定について",
+     "date": "令和8年9月10日",
+     "result_orig": "認定",
+     "check": null
+    },
+    {
+     "no": "議案第41号",
+     "title": "令和7年度朝日町後期高齢者医療特別会計歳入歳出決算認定について",
+     "date": "令和8年9月10日",
+     "result_orig": "認定",
+     "check": null
+    },
+    {
+     "no": "議案第42号",
+     "title": "令和7年度朝日町水道事業会計決算認定について",
+     "date": "令和8年9月10日",
+     "result_orig": "認定",
+     "check": null
+    },
+    {
+     "no": "議案第43号",
+     "title": "令和7年度朝日町下水道事業会計決算認定について",
+     "date": "令和8年9月10日",
+     "result_orig": "認定",
+     "check": null
+    },
+    {
+     "no": "議案第44号",
+     "title": "令和8年度朝日町一般会計補正予算(第2号)",
+     "date": "令和8年9月10日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第45号",
+     "title": "令和8年度朝日町墓地公園特別会計補正予算(第1号)",
+     "date": "令和8年9月10日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第46号",
+     "title": "令和8年度朝日町水道事業会計補正予算(第1号)",
+     "date": "令和8年9月10日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第47号",
+     "title": "令和8年度朝日町下水道事業会計補正予算(第1号)",
+     "date": "令和8年9月10日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第48号",
+     "title": "三重県三重郡老人福祉施設組合規約の変更に関する協議について",
+     "date": "令和8年9月1日",
+     "result_orig": "可決",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和7年第1回臨時会",
+   "year": 2025,
+   "source": {
+    "file": "R7-rin1giketukekka.pdf",
+    "format": "text-pdf-table",
+    "sha256": "00be6d6ca7da4a01cf48572851acbee0fba2e41ebb8e6abbabc00ddb25e1e387",
+    "kind": "町公表の年ごとの「議決事件一覧」のページにある会期ごとの議決結果 PDF（議案番号・議案名・議決年月日・結果）",
+    "fetched_at": "2026-12-04",
+    "page_url": "https://www2.town.asahi.mie.jp/www/contents/1736994739064/index.html",
+    "url": "https://www2.town.asahi.mie.jp/www/contents/1736994739064/simple/R7-rin1giketukekka.pdf"
+   },
+   "members": [],
+   "notes": [],
+   "items": [
+    {
+     "no": "議案第1号",
+     "title": "令和6年度朝日町一般会計補正予算(第6号)",
+     "date": "令和7年1月21日",
+     "result_orig": "可決",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和7年第1回定例会",
+   "year": 2025,
+   "source": {
+    "file": "R7-1giketukekka.pdf",
+    "format": "text-pdf-table",
+    "sha256": "6ede93d65d4ecdfb732427b29beb46cf025a59272948779a1bca36564977f0df",
+    "kind": "町公表の年ごとの「議決事件一覧」のページにある会期ごとの議決結果 PDF（議案番号・議案名・議決年月日・結果）",
+    "fetched_at": "2026-12-04",
+    "page_url": "https://www2.town.asahi.mie.jp/www/contents/1736994739064/index.html",
+    "url": "https://www2.town.asahi.mie.jp/www/contents/1736994739064/simple/R7-1giketukekka.pdf"
+   },
+   "members": [],
+   "notes": [],
+   "items": [
+    {
+     "no": "議案第2号",
+     "title": "朝日町人権擁護委員の推薦について",
+     "date": "令和7年3月18日",
+     "result_orig": "同意",
+     "check": null
+    },
+    {
+     "no": "議案第3号",
+     "title": "朝日町町道路線の認定について",
+     "date": "令和7年3月18日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第4号",
+     "title": "刑法等の一部を改正する法律の施行に伴う関係条例の整理に関する条例案",
+     "date": "令和7年3月18日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第5号",
+     "title": "行政手続における特定の個人を識別するための番号の利用等に関する法律の一部改正に伴う関係条例の整理に関する条例案",
+     "date": "令和7年3月18日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第6号",
+     "title": "朝日町課設置条例の一部を改正する条例案",
+     "date": "令和7年3月18日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第7号",
+     "title": "朝日町職員の勤務時間、休暇等に関する条例の一部を改正する条例案",
+     "date": "令和7年3月18日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第8号",
+     "title": "朝日町職員の育児休業等に関する条例の一部を改正する条例案",
+     "date": "令和7年3月18日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第9号",
+     "title": "朝日町職員の給与に関する条例の一部を改正する条例案",
+     "date": "令和7年3月18日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第10号",
+     "title": "朝日町災害弔慰金の支給等に関する条例の一部を改正する条例案",
+     "date": "令和7年3月18日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第11号",
+     "title": "朝日町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例案",
+     "date": "令和7年3月18日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第12号",
+     "title": "朝日町国民健康保険条例の一部を改正する条例案",
+     "date": "令和7年3月18日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第13号",
+     "title": "朝日町指定地域密着型サービスの事業の人員、設備及び運営に関する基準を定める条例の一部を改正する条例案",
+     "date": "令和7年3月18日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第14号",
+     "title": "朝日町包括的支援事業の実施に関する基準を定める条例の一部を改正する条例案",
+     "date": "令和7年3月18日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第15号",
+     "title": "朝日町移動等円滑化のために必要な特定公園施設の設置に関する基準を定める条例の一部を改正する条例案",
+     "date": "令和7年3月18日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第16号",
+     "title": "朝日町水道事業給水条例の一部を改正する条例案",
+     "date": "令和7年3月18日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第17号",
+     "title": "朝日町消防団員等公務災害補償条例の一部を改正する条例案",
+     "date": "令和7年3月18日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第18号",
+     "title": "朝日町非常勤消防団員に係る退職報償金の支給に関する条例の一部を改正する条例案",
+     "date": "令和7年3月18日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第19号",
+     "title": "令和6年度朝日町一般会計補正予算(第7号)",
+     "date": "令和7年3月18日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第20号",
+     "title": "令和6年度朝日町国民健康保険特別会計補正予算(第3号)",
+     "date": "令和7年3月18日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第21号",
+     "title": "令和6年度朝日町介護保険特別会計補正予算(第3号)",
+     "date": "令和7年3月18日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第22号",
+     "title": "令和6年度朝日町墓地公園特別会計補正予算(第2号)",
+     "date": "令和7年3月18日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第23号",
+     "title": "令和6年度朝日町後期高齢者医療特別会計補正予算(第2号)",
+     "date": "令和7年3月18日",
+     "result_orig": "可決",
+     "check": "議決年月日・結果のマスが上の行（議案第22号）と結合している（罫線の位置で確かめた）。同じ値を入れた"
+    },
+    {
+     "no": "議案第24号",
+     "title": "令和6年度朝日町水道事業会計補正予算(第3号)",
+     "date": "令和7年3月18日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第25号",
+     "title": "令和6年度朝日町下水道事業会計補正予算(第5号)",
+     "date": "令和7年3月18日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第26号",
+     "title": "令和7年度朝日町一般会計予算",
+     "date": "令和7年3月18日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第27号",
+     "title": "令和7年度朝日町国民健康保険特別会計予算",
+     "date": "令和7年3月18日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第28号",
+     "title": "令和7年度朝日町介護保険特別会計予算",
+     "date": "令和7年3月18日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第29号",
+     "title": "令和7年度朝日町墓地公園特別会計予算",
+     "date": "令和7年3月18日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第30号",
+     "title": "令和7年度朝日町後期高齢者医療特別会計予算",
+     "date": "令和7年3月18日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第31号",
+     "title": "令和7年度朝日町水道事業会計予算",
+     "date": "令和7年3月18日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第32号",
+     "title": "令和7年度朝日町下水道事業会計予算",
+     "date": "令和7年3月18日",
+     "result_orig": "可決",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和7年第2回臨時会",
+   "year": 2025,
+   "source": {
+    "file": "R7-rin2giketukekka.pdf",
+    "format": "text-pdf-table",
+    "sha256": "57741c8b5645c96266436c369e2d9326bc854f83f22cf358bf931f2003f7b41b",
+    "kind": "町公表の年ごとの「議決事件一覧」のページにある会期ごとの議決結果 PDF（議案番号・議案名・議決年月日・結果）",
+    "fetched_at": "2026-12-04",
+    "page_url": "https://www2.town.asahi.mie.jp/www/contents/1736994739064/index.html",
+    "url": "https://www2.town.asahi.mie.jp/www/contents/1736994739064/simple/R7-rin2giketukekka.pdf"
+   },
+   "members": [],
+   "notes": [],
+   "items": [
+    {
+     "no": "議案第33号",
+     "title": "専決した朝日町税条例の一部を改正する条例の承認について",
+     "date": "令和7年4月30日",
+     "result_orig": "承認",
+     "check": null
+    },
+    {
+     "no": "議案第34号",
+     "title": "朝日町監査委員の選任について",
+     "date": "令和7年4月30日",
+     "result_orig": "同意",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和7年第2回定例会",
+   "year": 2025,
+   "source": {
+    "file": "R7-2giketukekka.pdf",
+    "format": "text-pdf-table",
+    "sha256": "64a02bf069dcc6aef11a53e7a782adf198b052eff60a40df3f6d2cde32fdc19a",
+    "kind": "町公表の年ごとの「議決事件一覧」のページにある会期ごとの議決結果 PDF（議案番号・議案名・議決年月日・結果）",
+    "fetched_at": "2026-12-04",
+    "page_url": "https://www2.town.asahi.mie.jp/www/contents/1736994739064/index.html",
+    "url": "https://www2.town.asahi.mie.jp/www/contents/1736994739064/simple/R7-2giketukekka.pdf"
+   },
+   "members": [],
+   "notes": [],
+   "items": [
+    {
+     "no": "議案第35号",
+     "title": "朝日町固定資産評価員の選任について",
+     "date": "令和7年6月3日",
+     "result_orig": "同意",
+     "check": null
+    },
+    {
+     "no": "議案第36号",
+     "title": "物品購入契約の締結について",
+     "date": "令和7年6月3日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第37号",
+     "title": "朝日町税条例の一部を改正する条例案",
+     "date": "令和7年6月13日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第38号",
+     "title": "朝日町水道事業給水条例の一部を改正する条例案",
+     "date": "令和7年6月13日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第39号",
+     "title": "朝日町下水道条例の一部を改正する条例案",
+     "date": "令和7年6月13日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第40号",
+     "title": "令和7年度朝日町一般会計補正予算(第1号)",
+     "date": "令和7年6月13日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第41号",
+     "title": "令和7年度朝日町介護保険特別会計補正予算(第1号)",
+     "date": "令和7年6月13日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第42号",
+     "title": "令和7年度朝日町水道事業会計補正予算(第1号)",
+     "date": "令和7年6月13日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第43号",
+     "title": "令和7年度朝日町下水道事業会計補正予算(第1号)",
+     "date": "令和7年6月13日",
+     "result_orig": "可決",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和7年第3回定例会",
+   "year": 2025,
+   "source": {
+    "file": "R7-3giketukekka.pdf",
+    "format": "text-pdf-table",
+    "sha256": "5cacbdaf1bb327dc0432ec494d04691171af1dd42d3b5f534ad3ea87739f6885",
+    "kind": "町公表の年ごとの「議決事件一覧」のページにある会期ごとの議決結果 PDF（議案番号・議案名・議決年月日・結果）",
+    "fetched_at": "2026-12-04",
+    "page_url": "https://www2.town.asahi.mie.jp/www/contents/1736994739064/index.html",
+    "url": "https://www2.town.asahi.mie.jp/www/contents/1736994739064/simple/R7-3giketukekka.pdf"
+   },
+   "members": [],
+   "notes": [],
+   "items": [
+    {
+     "no": "議案第44号",
+     "title": "朝日町教育委員会教育長の任命について",
+     "date": "令和7年9月1日",
+     "result_orig": "同意",
+     "check": null
+    },
+    {
+     "no": "議案第45号",
+     "title": "朝日町教育委員会委員の任命について",
+     "date": "令和7年9月1日",
+     "result_orig": "同意",
+     "check": null
+    },
+    {
+     "no": "議案第46号",
+     "title": "朝日町附属機関設置条例の一部を改正する条例案",
+     "date": "令和7年9月10日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第47号",
+     "title": "朝日町職員の勤務時間、休暇等に関する条例の一部を改正する条例案",
+     "date": "令和7年9月10日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第48号",
+     "title": "朝日町職員の育児休業等に関する条例の一部を改正する条例案",
+     "date": "令和7年9月10日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第49号",
+     "title": "朝日町委員会の委員等の報酬及び費用弁償に関する条例の一部を改正する条例案",
+     "date": "令和7年9月10日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第50号",
+     "title": "令和6年度朝日町一般会計歳入歳出決算認定について",
+     "date": "令和7年9月10日",
+     "result_orig": "認定",
+     "check": null
+    },
+    {
+     "no": "議案第51号",
+     "title": "令和6年度朝日町国民健康保険特別会計歳入歳出決算認定について",
+     "date": "令和7年9月10日",
+     "result_orig": "認定",
+     "check": null
+    },
+    {
+     "no": "議案第52号",
+     "title": "令和6年度朝日町介護保険特別会計歳入歳出決算認定について",
+     "date": "令和7年9月10日",
+     "result_orig": "認定",
+     "check": null
+    },
+    {
+     "no": "議案第53号",
+     "title": "令和6年度朝日町墓地公園特別会計歳入歳出決算認定について",
+     "date": "令和7年9月10日",
+     "result_orig": "認定",
+     "check": null
+    },
+    {
+     "no": "議案第54号",
+     "title": "令和6年度朝日町後期高齢者医療特別会計歳入歳出決算認定について",
+     "date": "令和7年9月10日",
+     "result_orig": "認定",
+     "check": null
+    },
+    {
+     "no": "議案第55号",
+     "title": "令和6年度朝日町水道事業会計決算認定について",
+     "date": "令和7年9月10日",
+     "result_orig": "認定",
+     "check": null
+    },
+    {
+     "no": "議案第56号",
+     "title": "令和6年度朝日町下水道事業会計決算認定について",
+     "date": "令和7年9月10日",
+     "result_orig": "認定",
+     "check": null
+    },
+    {
+     "no": "議案第57号",
+     "title": "令和7年度朝日町一般会計補正予算(第2号)",
+     "date": "令和7年9月10日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第58号",
+     "title": "令和7年度朝日町国民健康保険特別会計補正予算(第1号)",
+     "date": "令和7年9月10日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第59号",
+     "title": "令和7年度朝日町介護保険特別会計補正予算(第2号)",
+     "date": "令和7年9月10日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第60号",
+     "title": "令和7年度朝日町後期高齢者医療特別会計補正予算(第1号)",
+     "date": "令和7年9月10日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第61号",
+     "title": "令和7年度朝日町水道事業会計補正予算(第2号)",
+     "date": "令和7年9月10日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第62号",
+     "title": "令和7年度朝日町下水道事業会計補正予算(第2号)",
+     "date": "令和7年9月10日",
+     "result_orig": "可決",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和7年第4回定例会",
+   "year": 2025,
+   "source": {
+    "file": "R7-4giketukekka.pdf",
+    "format": "text-pdf-table",
+    "sha256": "ca0197c1c12e0be9f56828756fcfdd196a76125653ac7ba715c32ab964873d32",
+    "kind": "町公表の年ごとの「議決事件一覧」のページにある会期ごとの議決結果 PDF（議案番号・議案名・議決年月日・結果）",
+    "fetched_at": "2026-12-04",
+    "page_url": "https://www2.town.asahi.mie.jp/www/contents/1736994739064/index.html",
+    "url": "https://www2.town.asahi.mie.jp/www/contents/1736994739064/simple/R7-4giketukekka.pdf"
+   },
+   "members": [],
+   "notes": [],
+   "items": [
+    {
+     "no": "議案第63号",
+     "title": "朝日町固定資産評価審査委員会委員の選任について",
+     "date": "令和7年12月1日",
+     "result_orig": "同意",
+     "check": null
+    },
+    {
+     "no": "議案第64号",
+     "title": "朝日町保健福祉センターの指定管理者の指定について",
+     "date": "令和7年12月10日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第65号",
+     "title": "朝日町児童館の指定管理者の指定について",
+     "date": "令和7年12月10日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第66号",
+     "title": "朝日町議会の議員の議員報酬及び費用弁償に関する条例の一部を改正する条例案",
+     "date": "令和7年12月10日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第67号",
+     "title": "朝日町町長等の給料及び旅費に関する条例の一部を改正する条例案",
+     "date": "令和7年12月10日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第68号",
+     "title": "朝日町職員の給与に関する条例の一部を改正する条例案",
+     "date": "令和7年12月10日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第69号",
+     "title": "朝日町会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例",
+     "date": "令和7年12月10日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第70号",
+     "title": "令和7年度朝日町一般会計補正予算(第3号)",
+     "date": "令和7年12月10日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第71号",
+     "title": "令和7年度朝日町国民健康保険特別会計補正予算(第2号)",
+     "date": "令和7年12月10日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第72号",
+     "title": "令和7年度朝日町介護保険特別会計補正予算(第3号)",
+     "date": "令和7年12月10日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第73号",
+     "title": "令和7年度朝日町後期高齢者医療特別会計補正予算(第2号)",
+     "date": "令和7年12月10日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第74号",
+     "title": "令和7年度朝日町水道事業会計補正予算(第3号)",
+     "date": "令和7年12月10日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第75号",
+     "title": "令和7年度朝日町下水道事業会計補正予算(第3号)",
+     "date": "令和7年12月10日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "請願第1号",
+     "title": "再審法改正を求める請願書",
+     "date": "令和7年12月10日",
+     "result_orig": "採択",
+     "check": null
+    },
+    {
+     "no": "意見書案第1号",
+     "title": "再審法改正を求める意見書",
+     "date": "令和7年12月10日",
+     "result_orig": "可決",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和6年第1回臨時会",
+   "year": 2024,
+   "source": {
+    "file": "R06-rin1giketukekka.pdf",
+    "format": "text-pdf-table",
+    "sha256": "1bee619020d8fffd7cd5c20675a3068f76f78172d012e6f28150c0dca7f2ff94",
+    "kind": "町公表の年ごとの「議決事件一覧」のページにある会期ごとの議決結果 PDF（議案番号・議案名・議決年月日・結果）",
+    "fetched_at": "2026-12-04",
+    "page_url": "https://www2.town.asahi.mie.jp/www/contents/1705906578525/index.html",
+    "url": "https://www2.town.asahi.mie.jp/www/contents/1705906578525/simple/R06-rin1giketukekka.pdf"
+   },
+   "members": [],
+   "notes": [],
+   "items": [
+    {
+     "no": "議案第1号",
+     "title": "朝日町手数料徴収条例の一部を改正する条例案",
+     "date": "令和6年1月29日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第2号",
+     "title": "令和5年度朝日町一般会計補正予算(第6号)",
+     "date": "令和6年1月29日",
+     "result_orig": "可決",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和6年第1回定例会",
+   "year": 2024,
+   "source": {
+    "file": "R06-1giketukekka.xls.pdf",
+    "format": "text-pdf-table",
+    "sha256": "31074c83017c5d964ce7e6086f6d2cb96ccc5387c47bceb43fec00dd31c5e29c",
+    "kind": "町公表の年ごとの「議決事件一覧」のページにある会期ごとの議決結果 PDF（議案番号・議案名・議決年月日・結果）",
+    "fetched_at": "2026-12-04",
+    "page_url": "https://www2.town.asahi.mie.jp/www/contents/1705906578525/index.html",
+    "url": "https://www2.town.asahi.mie.jp/www/contents/1705906578525/simple/R06-1giketukekka.xls.pdf"
+   },
+   "members": [],
+   "notes": [],
+   "items": [
+    {
+     "no": "議案第3号",
+     "title": "朝日町町道路線の認定について",
+     "date": "令和6年3月15日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第4号",
+     "title": "地方自治法の一部を改正する法律の施行に伴う関係条例の整理に関する条例案",
+     "date": "令和6年3月15日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第5号",
+     "title": "朝日町課設置条例の一部を改正する条例案",
+     "date": "令和6年3月15日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第6号",
+     "title": "行政手続における特定の個人を識別するための番号の利用等に関する法律に基づく個人番号の利用及び特定個人情報の提供に関する条例の一部を改正する条例案",
+     "date": "令和6年3月15日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第7号",
+     "title": "朝日町職員の育児休業等に関する条例の一部を改正する条例案",
+     "date": "令和6年3月15日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第8号",
+     "title": "朝日町町長等の給料及び旅費に関する条例の一部を改正する条例案",
+     "date": "令和6年3月15日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第9号",
+     "title": "朝日町会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例案",
+     "date": "令和6年3月15日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第10号",
+     "title": "朝日町国民健康保険条例の一部を改正する条例案",
+     "date": "令和6年3月15日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第11号",
+     "title": "朝日町介護保険条例の一部を改正する条例案",
+     "date": "令和6年3月15日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第12号",
+     "title": "朝日町指定居宅介護支援等の事業の人員及び運営に関する基準等を定める条例の一部を改正する条例案",
+     "date": "令和6年3月15日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第13号",
+     "title": "朝日町指定介護予防支援事業者の指定に関し必要な事項並びに指定介護予防支援等の事業の人員及び運営並びに指定介護予防支援等に係る介護予防のための効果的な支援の方法に関する基準を定める条例の一部を改正する条例案",
+     "date": "令和6年3月15日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第14号",
+     "title": "朝日町指定地域密着型サービスの事業の人員、設備及び運営に関する基準を定める条例の一部を改正する条例案",
+     "date": "令和6年3月15日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第15号",
+     "title": "朝日町指定地域密着型介護予防サービスの事業の人員、設備及び運営並びに指定域地密着型介護予防サービスに係る介護予防のための効果的な支援の方法に関する基準を定める条例",
+     "date": "令和6年3月15日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第16号",
+     "title": "朝日町消防団員等公務災害補償条例の一部を改正する条例案",
+     "date": "令和6年3月15日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第17号",
+     "title": "令和5年度朝日町一般会計補正予算(第7号)",
+     "date": "令和6年3月15日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第18号",
+     "title": "令和5年度朝日町国民健康保険特別会計補正予算(第3号)",
+     "date": "令和6年3月15日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第19号",
+     "title": "令和5年度朝日町介護保険特別会計補正予算(第3号)",
+     "date": "令和6年3月15日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第20号",
+     "title": "令和5年度朝日町墓地公園特別会計補正予算(第2号)",
+     "date": "令和6年3月15日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第21号",
+     "title": "令和5年度朝日町後期高齢者医療特別会計補正予算(第2号)",
+     "date": "令和6年3月15日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第22号",
+     "title": "令和5年度朝日町水道事業会計補正予算(第4号)",
+     "date": "令和6年3月15日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第23号",
+     "title": "令和5年度朝日町下水道事業会計補正予算(第4号)",
+     "date": "令和6年3月15日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第24号",
+     "title": "令和6年度朝日町一般会計予算",
+     "date": "令和6年3月15日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第25号",
+     "title": "令和6年度朝日町国民健康保険特別会計予算",
+     "date": "令和6年3月15日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第26号",
+     "title": "令和6年度朝日町介護保険特別会計予算",
+     "date": "令和6年3月15日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第27号",
+     "title": "令和6年度朝日町墓地公園特別会計予算",
+     "date": "令和6年3月15日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第28号",
+     "title": "令和6年度朝日町後期高齢者医療特別会計予算",
+     "date": null,
+     "result_orig": null,
+     "check": "結果の欄が空"
+    },
+    {
+     "no": "議案第29号",
+     "title": "令和6年度朝日町水道事業会計予算",
+     "date": "令和6年3月15日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第30号",
+     "title": "令和6年度朝日町下水道事業会計予算",
+     "date": "令和6年3月15日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第31号",
+     "title": "三重地方税管理回収機構規約の変更に関する協議について",
+     "date": "令和6年3月1日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第32号",
+     "title": "朝日町公平委員会委員の選任について",
+     "date": "令和6年3月1日",
+     "result_orig": "同意",
+     "check": null
+    },
+    {
+     "no": "議案第33号",
+     "title": "朝日町人権擁護委員の推薦について",
+     "date": "令和6年3月1日",
+     "result_orig": "同意",
+     "check": null
+    },
+    {
+     "no": "議案第34号",
+     "title": "朝日町副町長の選任について",
+     "date": "令和6年3月15日",
+     "result_orig": "同意",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和6年第2回定例会",
+   "year": 2024,
+   "source": {
+    "file": "R06-2giketukekka.pdf",
+    "format": "text-pdf-table",
+    "sha256": "b12c9c1fb633c531bc5d0f5b80a5315fc82af4e61a4d29c7be2fa162489b3baa",
+    "kind": "町公表の年ごとの「議決事件一覧」のページにある会期ごとの議決結果 PDF（議案番号・議案名・議決年月日・結果）",
+    "fetched_at": "2026-12-04",
+    "page_url": "https://www2.town.asahi.mie.jp/www/contents/1705906578525/index.html",
+    "url": "https://www2.town.asahi.mie.jp/www/contents/1705906578525/simple/R06-2giketukekka.pdf"
+   },
+   "members": [],
+   "notes": [],
+   "items": [
+    {
+     "no": "議案第35号",
+     "title": "専決した朝日町税条例の一部を改正する条例の承認について",
+     "date": "令和6年6月3日",
+     "result_orig": "承認",
+     "check": null
+    },
+    {
+     "no": "議案第36号",
+     "title": "朝日町監査委員の選任について",
+     "date": "令和6年6月3日",
+     "result_orig": "同意",
+     "check": null
+    },
+    {
+     "no": "議案第37号",
+     "title": "朝日町職員の特殊勤務手当に関する条例の一部を改正する条例案",
+     "date": "令和6年6月13日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第38号",
+     "title": "朝日町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例案",
+     "date": "令和6年6月13日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第39号",
+     "title": "朝日町指定介護予防支援事業者の指定に関し必要な事項並びに指定介護予防支援等の事業の人員及び運営並びに指定介護予防支援等に係る介護予防のための効果的な支援の方法に関する基準を定める条例の一部を改正する条例案",
+     "date": "令和6年6月13日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第40号",
+     "title": "朝日町下水道条例の一部を改正する条例案",
+     "date": "令和6年6月13日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第41号",
+     "title": "令和6年度朝日町一般会計補正予算(第1号)",
+     "date": "令和6年6月13日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第42号",
+     "title": "令和6年度朝日町国民健康保険特別会計補正予算(第1号)",
+     "date": "令和6年6月13日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第43号",
+     "title": "令和6年度朝日町下水道事業会計補正予算(第1号)",
+     "date": "令和6年6月13日",
+     "result_orig": "可決",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和6年第3回定例会",
+   "year": 2024,
+   "source": {
+    "file": "R06-3giketukekka.pdf",
+    "format": "text-pdf-table",
+    "sha256": "31e6c645940439166c3b7558d45372dda37ddf0b1ae9e76bcd5690a05f4a62bb",
+    "kind": "町公表の年ごとの「議決事件一覧」のページにある会期ごとの議決結果 PDF（議案番号・議案名・議決年月日・結果）",
+    "fetched_at": "2026-12-04",
+    "page_url": "https://www2.town.asahi.mie.jp/www/contents/1705906578525/index.html",
+    "url": "https://www2.town.asahi.mie.jp/www/contents/1705906578525/simple/R06-3giketukekka.pdf"
+   },
+   "members": [],
+   "notes": [],
+   "items": [
+    {
+     "no": "議案第44号",
+     "title": "朝日町公平委員会委員の選任について",
+     "date": "令和6年9月2日",
+     "result_orig": "同意",
+     "check": null
+    },
+    {
+     "no": "議案第45号",
+     "title": "朝日町教育委員会委員の任命について",
+     "date": "令和6年9月2日",
+     "result_orig": "同意",
+     "check": null
+    },
+    {
+     "no": "議案第46号",
+     "title": "朝日町税条例の一部を改正する条例案",
+     "date": "令和6年9月11日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第47号",
+     "title": "朝日町国民健康保険条例の一部を改正する条例案",
+     "date": "令和6年9月11日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第48号",
+     "title": "令和5年度朝日町一般会計歳入歳出決算認定について",
+     "date": "令和6年9月11日",
+     "result_orig": "認定",
+     "check": null
+    },
+    {
+     "no": "議案第49号",
+     "title": "令和5年度朝日町国民健康保険特別会計歳入歳出決算認定について",
+     "date": "令和6年9月11日",
+     "result_orig": "認定",
+     "check": null
+    },
+    {
+     "no": "議案第50号",
+     "title": "令和5年度朝日町介護保険特別会計歳入歳出決算認定について",
+     "date": "令和6年9月11日",
+     "result_orig": "認定",
+     "check": null
+    },
+    {
+     "no": "議案第51号",
+     "title": "令和5年度朝日町墓地公園特いて",
+     "date": "令和6年9月11日",
+     "result_orig": "認定",
+     "check": null
+    },
+    {
+     "no": "議案第52号",
+     "title": "令和5年度朝日町後期高齢者定について",
+     "date": "令和6年9月11日",
+     "result_orig": "認定",
+     "check": null
+    },
+    {
+     "no": "議案第53号",
+     "title": "令和5年度朝日町水道事業会計決算認定について",
+     "date": "令和6年9月11日",
+     "result_orig": "認定",
+     "check": null
+    },
+    {
+     "no": "議案第54号",
+     "title": "令和5年度朝日町下水道事業会計決算認定について",
+     "date": "令和6年9月11日",
+     "result_orig": "認定",
+     "check": null
+    },
+    {
+     "no": "議案第55号",
+     "title": "令和6年度朝日町一般会計補正予算(第2号)",
+     "date": "令和6年9月11日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第56号",
+     "title": "令和6年度朝日町介護保険特別会計補正予算(第1号)",
+     "date": "令和6年9月11日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第57号",
+     "title": "令和6年度朝日町水道事業会計補正予算(第1号)",
+     "date": "令和6年9月11日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第58号",
+     "title": "令和6年度朝日町下水道事業会計補正予算(第2号)",
+     "date": "令和6年9月11日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第59号",
+     "title": "三重県後期高齢者医療広域連合規約の一部変更に関する協議について",
+     "date": "令和6年9月11日",
+     "result_orig": "可決",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和6年第4回定例会",
+   "year": 2024,
+   "source": {
+    "file": "R06-rin4giketukekka.pdf",
+    "format": "text-pdf-table",
+    "sha256": "6cd9ec205a141db7ebff2ca7143e1f117d968d4cc621709d18b84c98a1329393",
+    "kind": "町公表の年ごとの「議決事件一覧」のページにある会期ごとの議決結果 PDF（議案番号・議案名・議決年月日・結果）",
+    "fetched_at": "2026-12-04",
+    "page_url": "https://www2.town.asahi.mie.jp/www/contents/1705906578525/index.html",
+    "url": "https://www2.town.asahi.mie.jp/www/contents/1705906578525/simple/R06-rin4giketukekka.pdf"
+   },
+   "members": [],
+   "notes": [],
+   "items": [
+    {
+     "no": "議案第60号",
+     "title": "専決した令和6年度朝日町一般会計補正予算(第3号)の承認について",
+     "date": "令和6年12月2日",
+     "result_orig": "承認",
+     "check": null
+    },
+    {
+     "no": "議案第61号",
+     "title": "朝日町包括的支援事業の実施に関する基準を定める条例の一部を改正する条例案",
+     "date": "令和6年12月11日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第62号",
+     "title": "朝日町水道事業給水条例の一部を改正する条例案",
+     "date": "令和6年12月11日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第63号",
+     "title": "令和6年度朝日町一般会計補正予算(第4号)",
+     "date": "令和6年12月11日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第64号",
+     "title": "令和6年度朝日町国民健康保険特別会計補正予算(第2号)",
+     "date": "令和6年12月11日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第65号",
+     "title": "令和6年度朝日町介護保険特別会計補正予算(第2号)",
+     "date": "令和6年12月11日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第66号",
+     "title": "令和6年度朝日町墓地公園特別会計補正予算(第1号)",
+     "date": "令和6年12月11日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第67号",
+     "title": "令和6年度朝日町後期高齢者号)",
+     "date": "令和6年12月11日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第68号",
+     "title": "令和6年度朝日町下水道事業会計補正予算(第3号)",
+     "date": "令和6年12月11日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第69号",
+     "title": "朝日町議会の議員の議員報酬及び費用弁償に関する条例の一部を改正する条例案",
+     "date": "令和6年12月11日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第70号",
+     "title": "朝日町町長等の給料及び旅費に関する条例の一部を改正する条例案",
+     "date": "令和6年12月11日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第71号",
+     "title": "朝日町職員の給与に関する条例の一部を改正する条例案",
+     "date": "令和6年12月11日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第72号",
+     "title": "朝日町会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例案",
+     "date": "令和6年12月11日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第73号",
+     "title": "令和6年度朝日町一般会計補正予算(第5号)",
+     "date": "令和6年12月11日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第74号",
+     "title": "令和6年度朝日町水道事業会計補正予算(第2号)",
+     "date": "令和6年12月11日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第75号",
+     "title": "令和6年度朝日町下水道事業会計補正予算(第4号)",
+     "date": "令和6年12月11日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "発議第1号",
+     "title": "子ども医療費助成制度に係る現物給付方式による拡充等を早期に求める決議",
+     "date": "令和6年12月11日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "発議第2号",
+     "title": "朝日町水道事業給水条例の一決議",
+     "date": "令和6年12月11日",
+     "result_orig": "可決",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和5年第1回臨時会",
+   "year": 2023,
+   "source": {
+    "file": "R5-rin1giketukekka.pdf",
+    "format": "text-pdf-table",
+    "sha256": "f4ac73a716d710329e2a0ec281de13fa34a696d891535305b48a0d165b3087c7",
+    "kind": "町公表の年ごとの「議決事件一覧」のページにある会期ごとの議決結果 PDF（議案番号・議案名・議決年月日・結果）",
+    "fetched_at": "2026-12-04",
+    "page_url": "https://www2.town.asahi.mie.jp/www/contents/1674187094684/index.html",
+    "url": "https://www2.town.asahi.mie.jp/www/contents/1674187094684/simple/R5-rin1giketukekka.pdf"
+   },
+   "members": [],
+   "notes": [],
+   "items": [
+    {
+     "no": "議案第1号",
+     "title": "令和4年度朝日町一般会計補正予算(第5号)",
+     "date": "令和5年1月20日",
+     "result_orig": "可決",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和5年第1回定例会",
+   "year": 2023,
+   "source": {
+    "file": "R5-1giketukekka.pdf",
+    "format": "text-pdf-table",
+    "sha256": "9420b0a9283c26cc6ea980ca216f0ac93a4f86011d6440cf6f409b938fd11a32",
+    "kind": "町公表の年ごとの「議決事件一覧」のページにある会期ごとの議決結果 PDF（議案番号・議案名・議決年月日・結果）",
+    "fetched_at": "2026-12-04",
+    "page_url": "https://www2.town.asahi.mie.jp/www/contents/1674187094684/index.html",
+    "url": "https://www2.town.asahi.mie.jp/www/contents/1674187094684/simple/R5-1giketukekka.pdf"
+   },
+   "members": [],
+   "notes": [],
+   "items": [
+    {
+     "no": "議案第2号",
+     "title": "朝日町人権擁護委員の推薦について",
+     "date": "令和5年3月1日",
+     "result_orig": "同意",
+     "check": null
+    },
+    {
+     "no": "議案第3号",
+     "title": "朝日町町道路線の認定について",
+     "date": "令和5年3月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第4号",
+     "title": "朝日町個人情報の保護に関する法律施行条例案",
+     "date": "令和5年3月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第5号",
+     "title": "朝日町情報公開・個人情報保護審査会条例案",
+     "date": "令和5年3月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第6号",
+     "title": "朝日町避難行動要支援者名簿に関する条例案",
+     "date": "令和5年3月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第7号",
+     "title": "朝日町職員の育児休業等に関する条例の一部を改正する条例案",
+     "date": "令和5年3月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第8号",
+     "title": "朝日町職員の給与に関する条例の一部を改正する条例案",
+     "date": "令和5年3月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第9号",
+     "title": "朝日町国民健康保険条例の一部を改正する条例案",
+     "date": "令和5年3月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第10号",
+     "title": "朝日町消防団員の定員、任免、給与、服務等に関する条例の一部を改正する条例案",
+     "date": "令和5年3月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第11号",
+     "title": "令和4年度朝日町一般会計補正予算(第6号)",
+     "date": "令和5年3月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第12号",
+     "title": "令和4年度朝日町国民健康保険特別会計補正予算(第2号)",
+     "date": "令和5年3月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第13号",
+     "title": "令和4年度朝日町介護保険特別会計補正予算(第3号)",
+     "date": "令和5年3月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第14号",
+     "title": "令和4年度朝日町墓地公園特別会計補正予算(第1号)",
+     "date": "令和5年3月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第15号",
+     "title": "令和4年度朝日町後期高齢者医療特別会計補正予算(第2号)",
+     "date": "令和5年3月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第16号",
+     "title": "令和4年度朝日町水道事業会計補正予算(第3号)",
+     "date": "令和5年3月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第17号",
+     "title": "令和4年度朝日町公共下水道事業特別会計補正予算(第2号)",
+     "date": "令和5年3月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第18号",
+     "title": "令和5年度朝日町一般会計予算",
+     "date": "令和5年3月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第19号",
+     "title": "令和5年度朝日町国民健康保険特別会計予算",
+     "date": "令和5年3月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第20号",
+     "title": "令和5年度朝日町介護保険特別会計予算",
+     "date": "令和5年3月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第21号",
+     "title": "令和5年度朝日町墓地公園特別会計予算",
+     "date": "令和5年3月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第22号",
+     "title": "令和5年度朝日町後期高齢者医療特別会計予算",
+     "date": "令和5年3月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第23号",
+     "title": "令和5年度朝日町水道事業会計予算",
+     "date": "令和5年3月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第24号",
+     "title": "令和5年度朝日町下水道事業会計予算",
+     "date": "令和5年3月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "発議第1号",
+     "title": "朝日町議会の個人情報の保護に関する条例案",
+     "date": "令和5年3月17日",
+     "result_orig": "可決",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和5年第2回臨時会",
+   "year": 2023,
+   "source": {
+    "file": "R5-rin2giketukekka.xls.pdf",
+    "format": "text-pdf-table",
+    "sha256": "e370ea8d03d47ca75d4343dfeeb4e80143cfaabec9960934bb26b489faa13e7a",
+    "kind": "町公表の年ごとの「議決事件一覧」のページにある会期ごとの議決結果 PDF（議案番号・議案名・議決年月日・結果）",
+    "fetched_at": "2026-12-04",
+    "page_url": "https://www2.town.asahi.mie.jp/www/contents/1674187094684/index.html",
+    "url": "https://www2.town.asahi.mie.jp/www/contents/1674187094684/simple/R5-rin2giketukekka.xls.pdf"
+   },
+   "members": [],
+   "notes": [],
+   "items": [
+    {
+     "no": "議案第25号",
+     "title": "専決した朝日町税条例の一部を改正する条例の承認について",
+     "date": "令和5年5月2日",
+     "result_orig": "承認",
+     "check": null
+    },
+    {
+     "no": "議案第26号",
+     "title": "専決した令和4年度朝日町墓地公園特別会計補正予算(第2号)の承認について",
+     "date": "令和5年5月2日",
+     "result_orig": "承認",
+     "check": null
+    },
+    {
+     "no": "議案第27号",
+     "title": "朝日町監査委員の選任について",
+     "date": "令和5年5月2日",
+     "result_orig": "同意",
+     "check": null
+    },
+    {
+     "no": "議案第28号",
+     "title": "令和5年度朝日町一般会計補正予算(第1号)",
+     "date": "令和5年5月2日",
+     "result_orig": "可決",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和5年第2回定例会",
+   "year": 2023,
+   "source": {
+    "file": "R5-2giketukekka.xls.pdf",
+    "format": "text-pdf-table",
+    "sha256": "34c5c6e754c3fae660c5986530ea50b87228d943a4e68bd99fa07325710f21d0",
+    "kind": "町公表の年ごとの「議決事件一覧」のページにある会期ごとの議決結果 PDF（議案番号・議案名・議決年月日・結果）",
+    "fetched_at": "2026-12-04",
+    "page_url": "https://www2.town.asahi.mie.jp/www/contents/1674187094684/index.html",
+    "url": "https://www2.town.asahi.mie.jp/www/contents/1674187094684/simple/R5-2giketukekka.xls.pdf"
+   },
+   "members": [],
+   "notes": [],
+   "items": [
+    {
+     "no": "議案第29号",
+     "title": "朝日町公平委員会委員の選任について",
+     "date": "令和5年6月6日",
+     "result_orig": "同意",
+     "check": null
+    },
+    {
+     "no": "議案第30号",
+     "title": "朝日町農業委員会委員の任命について",
+     "date": "令和5年6月6日",
+     "result_orig": "同意",
+     "check": null
+    },
+    {
+     "no": "議案第31号",
+     "title": "朝日町印鑑条例の一部を改正する条例案",
+     "date": "令和5年6月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第32号",
+     "title": "朝日町税条例の一部を改正する条例案",
+     "date": "令和5年6月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第33号",
+     "title": "令和5年度朝日町一般会計補正予算(第2号)",
+     "date": "令和5年6月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第34号",
+     "title": "令和5年度朝日町墓地公園特別会計補正予算(第1号)",
+     "date": "令和5年6月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第35号",
+     "title": "令和5年度朝日町水道事業会計補正予算(第1号)",
+     "date": "令和5年6月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第36号",
+     "title": "令和5年度朝日町下水道事業会計補正予算(第1号)",
+     "date": "令和5年6月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第37号",
+     "title": "工事請負契約の締結について",
+     "date": "令和5年6月16日",
+     "result_orig": "可決",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和5年第3回定例会",
+   "year": 2023,
+   "source": {
+    "file": "R5-3giketukekka.pdf",
+    "format": "text-pdf-table",
+    "sha256": "11a5ce3211c5cc314652f5b1e5356290093d58f0482b3a91e0fd4d0a887e2257",
+    "kind": "町公表の年ごとの「議決事件一覧」のページにある会期ごとの議決結果 PDF（議案番号・議案名・議決年月日・結果）",
+    "fetched_at": "2026-12-04",
+    "page_url": "https://www2.town.asahi.mie.jp/www/contents/1674187094684/index.html",
+    "url": "https://www2.town.asahi.mie.jp/www/contents/1674187094684/simple/R5-3giketukekka.pdf"
+   },
+   "members": [],
+   "notes": [],
+   "items": [
+    {
+     "no": "議案第38号",
+     "title": "朝日町教育委員会委員の任命について",
+     "date": "令和5年9月1日",
+     "result_orig": "同意",
+     "check": null
+    },
+    {
+     "no": "議案第39号",
+     "title": "朝日町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例案",
+     "date": "令和5年9月13日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第40号",
+     "title": "朝日町放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例案",
+     "date": "令和5年9月13日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第41号",
+     "title": "朝日町保育の必要性の認定に関する条例の一部を改正する条例案",
+     "date": "令和5年9月13日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第42号",
+     "title": "朝日町「特定教育・保育施設」及び「特定地域型保育事業」の運営に関する基準を定める条例の一部を改正する条例案",
+     "date": "令和5年9月13日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第43号",
+     "title": "令和4年度朝日町一般会計歳入歳出決算認定について",
+     "date": "令和5年9月13日",
+     "result_orig": "認定",
+     "check": null
+    },
+    {
+     "no": "議案第44号",
+     "title": "令和4年度朝日町国民健康保険特別会計歳入歳出決算認定について",
+     "date": "令和5年9月13日",
+     "result_orig": "認定",
+     "check": null
+    },
+    {
+     "no": "議案第45号",
+     "title": "令和4年度朝日町介護保険特別会計歳入歳出決算認定について",
+     "date": "令和5年9月13日",
+     "result_orig": "認定",
+     "check": null
+    },
+    {
+     "no": "議案第46号",
+     "title": "令和4年度朝日町墓地公園特別会計歳入歳出決算認定について",
+     "date": "令和5年9月13日",
+     "result_orig": "認定",
+     "check": null
+    },
+    {
+     "no": "議案第47号",
+     "title": "令和4年度朝日町後期高齢者医療特別会計歳入歳出決算認定について",
+     "date": "令和5年9月13日",
+     "result_orig": "認定",
+     "check": null
+    },
+    {
+     "no": "議案第48号",
+     "title": "令和4年度朝日町水道事業会計決算認定について",
+     "date": "令和5年9月13日",
+     "result_orig": "認定",
+     "check": null
+    },
+    {
+     "no": "議案第49号",
+     "title": "令和4年度朝日町公共下水道事業特別会計歳入歳出決算認定について",
+     "date": "令和5年9月13日",
+     "result_orig": "認定",
+     "check": null
+    },
+    {
+     "no": "議案第50号",
+     "title": "令和5年度朝日町一般会計補正予算(第3号)",
+     "date": "令和5年9月13日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第51号",
+     "title": "令和5年度朝日町国民健康保険特別会計補正予算(第1号)",
+     "date": "令和5年9月13日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第52号",
+     "title": "令和5年度朝日町介護保険特別会計補正予算(第1号)",
+     "date": "令和5年9月13日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第53号",
+     "title": "令和5年度朝日町水道事業会計補正予算(第2号)",
+     "date": "令和5年9月13日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第54号",
+     "title": "令和5年度朝日町下水道事業会計補正予算(第2号)",
+     "date": "令和5年9月13日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "請願第1号",
+     "title": "義務教育費国庫負担制度の充実を求める請願",
+     "date": "令和5年9月13日",
+     "result_orig": "採択",
+     "check": null
+    },
+    {
+     "no": "請願第2号",
+     "title": "教職員の欠員や不補充を速やかに解消する施策の実行および教職員定数改善計画の策定・実施と教育予算拡充を求める請願",
+     "date": "令和5年9月13日",
+     "result_orig": "採択",
+     "check": null
+    },
+    {
+     "no": "請願第3号",
+     "title": "子どもの貧困対策の推進と就学・修学支援に関わる制度の拡充を求める請願",
+     "date": "令和5年9月13日",
+     "result_orig": "採択",
+     "check": null
+    },
+    {
+     "no": "請願第4号",
+     "title": "防災対策の充実を求める請願",
+     "date": "令和5年9月13日",
+     "result_orig": "採択",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和5年第4回定例会",
+   "year": 2023,
+   "source": {
+    "file": "R05-4giketukekka.pdf",
+    "format": "text-pdf-table",
+    "sha256": "ca272b7561d0d92aaeb7700129929952fa91641614e9b2bacd67967089bc3dbd",
+    "kind": "町公表の年ごとの「議決事件一覧」のページにある会期ごとの議決結果 PDF（議案番号・議案名・議決年月日・結果）",
+    "fetched_at": "2026-12-04",
+    "page_url": "https://www2.town.asahi.mie.jp/www/contents/1674187094684/index.html",
+    "url": "https://www2.town.asahi.mie.jp/www/contents/1674187094684/simple/R05-4giketukekka.pdf"
+   },
+   "members": [],
+   "notes": [],
+   "items": [
+    {
+     "no": "議案第55号",
+     "title": "朝日町固定資産評価審査委員会委員の選任について",
+     "date": "令和5年12月1日",
+     "result_orig": "同意",
+     "check": null
+    },
+    {
+     "no": "議案第56号",
+     "title": "朝日町議会の議員の議員報酬及び費用弁償に関する条例の一部を改正する条例案",
+     "date": "令和5年12月12日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第57号",
+     "title": "朝日町町長等の給料及び旅費に関する条例の一部を改正する条例案",
+     "date": "令和5年12月12日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第58号",
+     "title": "朝日町職員の給与に関する条例の一部を改正する条例案",
+     "date": "令和5年12月12日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第59号",
+     "title": "朝日町会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例案",
+     "date": "令和5年12月12日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第60号",
+     "title": "朝日町学校給食共同調理場設置条例案",
+     "date": "令和5年12月12日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第61号",
+     "title": "朝日町「特定教育・保育施設」及び「特定地域型保育事業」の運営に関する基準を定める条例の一部を改正する条例案",
+     "date": "令和5年12月12日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第62号",
+     "title": "朝日町国民健康保険条例の一部を改正する条例案",
+     "date": "令和5年12月12日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第63号",
+     "title": "朝日町廃棄物の処理及び清掃に関する条例の一部を改正する条例案",
+     "date": "令和5年12月12日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第64号",
+     "title": "朝日町水道事業給水条例の一部を改正する条例案",
+     "date": "令和5年12月12日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第65号",
+     "title": "令和5年度朝日町一般会計補正予算(第4号)",
+     "date": "令和5年12月12日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第66号",
+     "title": "令和5年度朝日町国民健康保険特別会計補正予算(第2号)",
+     "date": "令和5年12月12日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第67号",
+     "title": "令和5年度朝日町介護保険特別会計補正予算(第2号)",
+     "date": "令和5年12月12日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第68号",
+     "title": "令和5年度朝日町後期高齢者医療特別会計補正予算(第1号)",
+     "date": "令和5年12月12日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第69号",
+     "title": "令和5年度朝日町水道事業会計補正予算(第3号)",
+     "date": "令和5年12月12日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第70号",
+     "title": "令和5年度朝日町下水道事業会計補正予算(第3号)",
+     "date": "令和5年12月12日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "請願第5号",
+     "title": "子どものために「保育士配置基準の引き上げ」と「労働条件改善による保育士の増員」を求める意見書の提出を求める請願",
+     "date": "令和5年12月12日",
+     "result_orig": "採択",
+     "check": null
+    },
+    {
+     "no": "議案第71号",
+     "title": "令和5年度朝日町一般会計補正予算(第5号)",
+     "date": "令和5年12月12日",
+     "result_orig": "可決",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和4年第1回臨時会",
+   "year": 2022,
+   "source": {
+    "file": "R4-rin1giketukekka.pdf",
+    "format": "text-pdf-table",
+    "sha256": "9167bcd531b308845a18056aedb80127a42ad0f183e3dbe715020b14ae8f06ce",
+    "kind": "町公表の年ごとの「議決事件一覧」のページにある会期ごとの議決結果 PDF（議案番号・議案名・議決年月日・結果）",
+    "fetched_at": "2026-12-04",
+    "page_url": "https://www2.town.asahi.mie.jp/www/contents/1641874417163/index.html",
+    "url": "https://www2.town.asahi.mie.jp/www/contents/1641874417163/simple/R4-rin1giketukekka.pdf"
+   },
+   "members": [],
+   "notes": [],
+   "items": [
+    {
+     "no": "議案第1号",
+     "title": "令和3年度朝日町一般会計補正予算(第7号)",
+     "date": "令和4年1月14日",
+     "result_orig": "可決",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和4年第1回定例会",
+   "year": 2022,
+   "source": {
+    "file": "R4-1giketukekka.pdf",
+    "format": "text-pdf-table",
+    "sha256": "ce4b19cc7e23b468a50e817c4bf1310388538460f07c9e858a4682b679cd461a",
+    "kind": "町公表の年ごとの「議決事件一覧」のページにある会期ごとの議決結果 PDF（議案番号・議案名・議決年月日・結果）",
+    "fetched_at": "2026-12-04",
+    "page_url": "https://www2.town.asahi.mie.jp/www/contents/1641874417163/index.html",
+    "url": "https://www2.town.asahi.mie.jp/www/contents/1641874417163/simple/R4-1giketukekka.pdf"
+   },
+   "members": [],
+   "notes": [],
+   "items": [
+    {
+     "no": "議案第2号",
+     "title": "朝日町人権擁護委員の推薦について",
+     "date": "令和4年3月1日",
+     "result_orig": "同意",
+     "check": null
+    },
+    {
+     "no": "議案第3号",
+     "title": "朝日町課設置条例の一部を改正する条例案",
+     "date": "令和4年3月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第4号",
+     "title": "朝日町個人情報保護条例の一部を改正する条例案",
+     "date": "令和4年3月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第5号",
+     "title": "朝日町職員の育児休業等に関する条例の一部を改正する条例案",
+     "date": "令和4年3月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第6号",
+     "title": "朝日町国民健康保険条例の一部を改正する条例の一部を改正する条例案",
+     "date": "令和4年3月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第7号",
+     "title": "朝日町国民健康保険条例の一部を改正する条例案",
+     "date": "令和4年3月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第8号",
+     "title": "朝日町水道事業の設置等に関する条例の一部を改正する条例案",
+     "date": "令和4年3月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第9号",
+     "title": "朝日町消防団員等公務災害補償条例の一部を改正する条例案",
+     "date": "令和4年3月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第10号",
+     "title": "令和3年度朝日町一般会計補正予算(第8号)",
+     "date": "令和4年3月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第11号",
+     "title": "令和3年度朝日町国民健康保険特別会計補正予算(第2号)",
+     "date": "令和4年3月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第12号",
+     "title": "令和3年度朝日町介護保険特別会計補正予算(第3号)",
+     "date": "令和4年3月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第13号",
+     "title": "令和3年度朝日町墓地公園特別会計補正予算(第1号)",
+     "date": "令和4年3月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第14号",
+     "title": "令和3年度朝日町後期高齢者医療特別会計補正予算(第2号)",
+     "date": "令和4年3月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第15号",
+     "title": "令和3年度朝日町水道事業会計補正予算(第4号)",
+     "date": "令和4年3月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第16号",
+     "title": "令和3年度朝日町公共下水道事業特別会計補正予算(第3号)",
+     "date": "令和4年3月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第17号",
+     "title": "令和4年度朝日町一般会計予算",
+     "date": "令和4年3月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第18号",
+     "title": "令和4年度朝日町国民健康保険特別会計予算",
+     "date": "令和4年3月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第19号",
+     "title": "令和4年度朝日町介護保険特別会計予算",
+     "date": "令和4年3月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第20号",
+     "title": "令和4年度朝日町墓地公園特別会計予算",
+     "date": "令和4年3月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第21号",
+     "title": "令和4年度朝日町後期高齢者医療特別会計予算",
+     "date": "令和4年3月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第22号",
+     "title": "令和4年度朝日町水道事業会計予算",
+     "date": "令和4年3月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第23号",
+     "title": "令和4年度朝日町公共下水道事業特別会計予算",
+     "date": "令和4年3月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第24号",
+     "title": "朝日町議会の議員の議員報酬及び費用弁償に関する条例の一部を改正する条例案",
+     "date": "令和4年3月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第25号",
+     "title": "朝日町町長等の給料及び旅費に関する条例の一部を改正する条例案",
+     "date": "令和4年3月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第26号",
+     "title": "朝日町職員の給与に関する条例の一部を改正する条例案",
+     "date": "令和4年3月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第27号",
+     "title": "朝日町教育委員会教育長の任命について",
+     "date": "令和4年3月17日",
+     "result_orig": "同意",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和4年第2回定例会",
+   "year": 2022,
+   "source": {
+    "file": "R4-2giketukekka.pdf",
+    "format": "text-pdf-table",
+    "sha256": "99ac9ccaafb04acd9780e688b4519c1cad06dfb431b10c00c562fb73a09898a5",
+    "kind": "町公表の年ごとの「議決事件一覧」のページにある会期ごとの議決結果 PDF（議案番号・議案名・議決年月日・結果）",
+    "fetched_at": "2026-12-04",
+    "page_url": "https://www2.town.asahi.mie.jp/www/contents/1641874417163/index.html",
+    "url": "https://www2.town.asahi.mie.jp/www/contents/1641874417163/simple/R4-2giketukekka.pdf"
+   },
+   "members": [],
+   "notes": [],
+   "items": [
+    {
+     "no": "議案第28号",
+     "title": "専決した朝日町税条例の一部を改正する条例の承認について",
+     "date": "令和4年6月3日",
+     "result_orig": "承認",
+     "check": null
+    },
+    {
+     "no": "議案第29号",
+     "title": "朝日町公平委員会委員の選任について",
+     "date": "令和4年6月3日",
+     "result_orig": "同意",
+     "check": null
+    },
+    {
+     "no": "議案第30号",
+     "title": "物品購入契約の締結について",
+     "date": "令和4年6月3日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第31号",
+     "title": "朝日町町道路線の認定について",
+     "date": "令和4年6月14日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第32号",
+     "title": "朝日町議会議員及び朝日町長の選挙における選挙運動の公営に関する条例の一部を改正する条例案",
+     "date": "令和4年6月14日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第33号",
+     "title": "朝日町税条例等の一部を改正する条例案",
+     "date": "令和4年6月14日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第34号",
+     "title": "令和4年度朝日町一般会計補正予算(第1号)",
+     "date": "令和4年6月14日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第35号",
+     "title": "令和4年度朝日町水道事業会計補正予算(第1号)",
+     "date": "令和4年6月14日",
+     "result_orig": "可決",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和4年第3回定例会",
+   "year": 2022,
+   "source": {
+    "file": "R4-3yoteigian.pdf",
+    "format": "text-pdf-table",
+    "sha256": "34a6127e782a1fb4edb809646efe8cb426e91c6ba56a78f95240e74c9784f51e",
+    "kind": "町公表の年ごとの「議決事件一覧」のページにある会期ごとの議決結果 PDF（議案番号・議案名・議決年月日・結果）",
+    "fetched_at": "2026-12-04",
+    "page_url": "https://www2.town.asahi.mie.jp/www/contents/1641874417163/index.html",
+    "url": "https://www2.town.asahi.mie.jp/www/contents/1641874417163/simple/R4-3yoteigian.pdf"
+   },
+   "members": [],
+   "notes": [],
+   "items": [
+    {
+     "no": "議案第36号",
+     "title": "朝日町教育委員会教育長の任命について",
+     "date": "令和4年9月2日",
+     "result_orig": "同意",
+     "check": null
+    },
+    {
+     "no": "議案第37号",
+     "title": "朝日町教育委員会委員の任命について",
+     "date": "令和4年9月2日",
+     "result_orig": "同意",
+     "check": null
+    },
+    {
+     "no": "議案第38号",
+     "title": "朝日町選挙公報発行条例案",
+     "date": "令和4年9月14日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第39号",
+     "title": "朝日町奨学金条例案",
+     "date": "令和4年9月14日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第40号",
+     "title": "朝日町職員の育児休業等に関する条例の一部を改正する条例案",
+     "date": "令和4年9月14日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第41号",
+     "title": "朝日町教育文化施設の設置及び管理に関する条例の一部を改正する条例案",
+     "date": "令和4年9月14日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第42号",
+     "title": "朝日町青少年問題協議会設置条例の一部を改正する条例案",
+     "date": "令和4年9月14日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第43号",
+     "title": "令和3年度朝日町一般会計歳入歳出決算認定について",
+     "date": "令和4年9月14日",
+     "result_orig": "認定",
+     "check": null
+    },
+    {
+     "no": "議案第44号",
+     "title": "令和3年度朝日町国民健康保険特別会計歳入歳出決算認定について",
+     "date": "令和4年9月14日",
+     "result_orig": "認定",
+     "check": null
+    },
+    {
+     "no": "議案第45号",
+     "title": "令和3年度朝日町介護保険特別会計歳入歳出決算認定について",
+     "date": "令和4年9月14日",
+     "result_orig": "認定",
+     "check": null
+    },
+    {
+     "no": "議案第46号",
+     "title": "令和3年度朝日町墓地公園特別会計歳入歳出決算認定について",
+     "date": "令和4年9月14日",
+     "result_orig": "認定",
+     "check": null
+    },
+    {
+     "no": "議案第47号",
+     "title": "令和3年度朝日町後期高齢者医療特別会計歳入歳出決算認定について",
+     "date": "令和4年9月14日",
+     "result_orig": "認定",
+     "check": null
+    },
+    {
+     "no": "議案第48号",
+     "title": "令和3年度朝日町水道事業会計決算認定について",
+     "date": "令和4年9月14日",
+     "result_orig": "認定",
+     "check": null
+    },
+    {
+     "no": "議案第49号",
+     "title": "令和3年度朝日町公共下水道事業特別会計歳入歳出決算認定について",
+     "date": "令和4年9月14日",
+     "result_orig": "認定",
+     "check": null
+    },
+    {
+     "no": "議案第50号",
+     "title": "令和4年度朝日町一般会計補正予算(第2号)",
+     "date": "令和4年9月14日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第51号",
+     "title": "令和4年度朝日町介護保険特別会計補正予算(第1号)",
+     "date": "令和4年9月14日",
+     "result_orig": "可決",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和4年第2回臨時会",
+   "year": 2022,
+   "source": {
+    "file": "R4-rin2giketukekka.pdf",
+    "format": "text-pdf-table",
+    "sha256": "98336529dbbf4470d13656d35a02b87df2e5d5bd6e80d05db0ded4dca2cfe96e",
+    "kind": "町公表の年ごとの「議決事件一覧」のページにある会期ごとの議決結果 PDF（議案番号・議案名・議決年月日・結果）",
+    "fetched_at": "2026-12-04",
+    "page_url": "https://www2.town.asahi.mie.jp/www/contents/1641874417163/index.html",
+    "url": "https://www2.town.asahi.mie.jp/www/contents/1641874417163/simple/R4-rin2giketukekka.pdf"
+   },
+   "members": [],
+   "notes": [],
+   "items": [
+    {
+     "no": "議案第52号",
+     "title": "令和4年度朝日町一般会計補正予算(第3号)",
+     "date": "令和4年10月14日",
+     "result_orig": "可決",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和4年第4回定例会",
+   "year": 2022,
+   "source": {
+    "file": "R4-4giketukeka.pdf",
+    "format": "text-pdf-table",
+    "sha256": "5367098dc8e2591e8cdf8adfe982426ae4bfc4c13492fb64e3b9a3efbb15dcde",
+    "kind": "町公表の年ごとの「議決事件一覧」のページにある会期ごとの議決結果 PDF（議案番号・議案名・議決年月日・結果）",
+    "fetched_at": "2026-12-04",
+    "page_url": "https://www2.town.asahi.mie.jp/www/contents/1641874417163/index.html",
+    "url": "https://www2.town.asahi.mie.jp/www/contents/1641874417163/simple/R4-4giketukeka.pdf"
+   },
+   "members": [],
+   "notes": [],
+   "items": [
+    {
+     "no": "議案第53号",
+     "title": "朝日町固定資産評価審査委員会委員の選任について",
+     "date": "令和4年12月2日",
+     "result_orig": "同意",
+     "check": null
+    },
+    {
+     "no": "議案第54号",
+     "title": "朝日町職員の定年の引上げ等に伴う関係条例の整備に関する条例案",
+     "date": "令和4年12月13日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第55号",
+     "title": "朝日町職員の降給に関する条例案",
+     "date": "令和4年12月13日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第56号",
+     "title": "朝日町下水道事業の地方公営企業化に伴う関係条例の整備に関する条例案",
+     "date": "令和4年12月13日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第57号",
+     "title": "朝日町印鑑条例及び朝日町手数料徴収条例の一部を改正する条例案",
+     "date": "令和4年12月13日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第58号",
+     "title": "朝日町職員定数条例の一部を改正する条例案",
+     "date": "令和4年12月13日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第59号",
+     "title": "朝日町職員の定年等に関する条例の一部を改正する条例案",
+     "date": "令和4年12月13日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第60号",
+     "title": "朝日町議会の議員の議員報酬及び費用弁償に関する条例の一部を改正する条例案",
+     "date": "令和4年12月13日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第61号",
+     "title": "朝日町職員の給与に関する条例の一部を改正する条例案",
+     "date": "令和4年12月13日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第62号",
+     "title": "朝日町会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例案",
+     "date": "令和4年12月13日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第63号",
+     "title": "朝日町公共下水道建設基金条例及び朝日町公共下水道事業特別会計条例を廃止する条例案",
+     "date": "令和4年12月13日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第64号",
+     "title": "令和4度朝日町一般会計補正予算(第4号)",
+     "date": "令和4年12月13日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第65号",
+     "title": "令和4年度朝日町国民健康保険特別会計補正予算(第1号)",
+     "date": "令和4年12月13日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第66号",
+     "title": "令和4年度朝日町介護保険特別会計補正予算(第2号)",
+     "date": "令和4年12月13日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第67号",
+     "title": "令和4年度朝日町後期高齢者医療特別会計補正予算(第1号)",
+     "date": "令和4年12月13日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第68号",
+     "title": "令和4年度朝日町水道事業会計補正予算(第2号)",
+     "date": "令和4年12月13日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第69号",
+     "title": "令和4年度朝日町公共下水道事業特別会計補正予算(第1号)",
+     "date": "令和4年12月13日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第70号",
+     "title": "三重県市町総合事務組合規約の変更に関する協議について",
+     "date": "令和4年12月2日",
+     "result_orig": "可決",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和3年第1回定例会",
+   "year": 2021,
+   "source": {
+    "file": "R3-1giketukekka.pdf",
+    "format": "text-pdf-table",
+    "sha256": "d6bf384907d18779d77440ebd7d9d40486f135da3a50a51851660556173fb156",
+    "kind": "町公表の年ごとの「議決事件一覧」のページにある会期ごとの議決結果 PDF（議案番号・議案名・議決年月日・結果）",
+    "fetched_at": "2026-12-04",
+    "page_url": "https://www2.town.asahi.mie.jp/www/contents/1614152396157/index.html",
+    "url": "https://www2.town.asahi.mie.jp/www/contents/1614152396157/simple/R3-1giketukekka.pdf"
+   },
+   "members": [],
+   "notes": [],
+   "items": [
+    {
+     "no": "議案第1号",
+     "title": "朝日町人権擁護委員の推薦について",
+     "date": "令和3年3月2日",
+     "result_orig": "同意",
+     "check": null
+    },
+    {
+     "no": "議案第2号",
+     "title": "令和2年度朝日町一般会計補正予算(第6号)",
+     "date": "令和3年3月2日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第3号",
+     "title": "朝日町犯罪被害者等支援条例案",
+     "date": "令和3年3月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第4号",
+     "title": "朝日町石油貯蔵施設立地対策等交付金基金の設置、管理及び処分に関する条例案",
+     "date": "令和3年3月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第5号",
+     "title": "朝日町心身障害者福祉年金の支給に関する条例の一部を改正する条例案",
+     "date": "令和3年3月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第6号",
+     "title": "朝日町国民健康保険条例の一部を改正する条例案",
+     "date": "令和3年3月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第7号",
+     "title": "朝日町介護保険条例の一部を改正する条例案",
+     "date": "令和3年3月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第8号",
+     "title": "朝日町指定居宅介護支援等の事業の人員及び運営に関する基準等を定める条例の一部を改正する条例案",
+     "date": "令和3年3月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第9号",
+     "title": "朝日町指定介護予防支援事業者の指定に関し必要な事項並びに指定介護予防支援等の事業の人員及び運営並びに指定介護予防支援等に係る介護予防のための効果的な支援の方法に関する基準を定める条例の一部を改正する条例案",
+     "date": "令和3年3月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第10号",
+     "title": "朝日町指定地域密着型サービスの事業の人員、設備及び運営に関する基準を定める条例の一部を改正する条例案",
+     "date": "令和3年3月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第11号",
+     "title": "朝日町指定地域密着型介護予防サービスの事業の人員、設備及び運営並びに指定地域密着型介護予防サービスに係る介護予防のための効果的な支援の方法に関する基準を定める条例の一部を改正する条例案",
+     "date": "令和3年3月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第12号",
+     "title": "朝日町水道事業給水条例の一部を改正する条例案",
+     "date": "令和3年3月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第13号",
+     "title": "令和2年度朝日町一般会計補正予算(第7号)",
+     "date": "令和3年3月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第14号",
+     "title": "令和2年度朝日町国民健康保険特別会計補正予算(第4号)",
+     "date": "令和3年3月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第15号",
+     "title": "令和2年度朝日町介護保険特別会計補正予算(第4号)",
+     "date": "令和3年3月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第16号",
+     "title": "令和2年度朝日町墓地公園特別会計補正予算(第1号)",
+     "date": "令和3年3月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第17号",
+     "title": "令和2年度朝日町後期高齢者医療特別会計補正予算(第3号)",
+     "date": "令和3年3月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第18号",
+     "title": "令和2年度朝日町水道事業会計補正予算(第4号)",
+     "date": "令和3年3月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第19号",
+     "title": "令和2年度朝日町公共下水道事業特別会計補正予算(第3号)",
+     "date": "令和3年3月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第20号",
+     "title": "令和3年度朝日町一般会計予算",
+     "date": "令和3年3月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第21号",
+     "title": "令和3年度朝日町国民健康保険特別会計予算",
+     "date": "令和3年3月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第22号",
+     "title": "令和3年度朝日町介護保険特別会計予算",
+     "date": "令和3年3月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第23号",
+     "title": "令和3年度朝日町墓地公園特別会計予算",
+     "date": "令和3年3月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第24号",
+     "title": "令和3年度朝日町後期高齢者医療特別会計予算",
+     "date": "令和3年3月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第25号",
+     "title": "令和3年度朝日町水道事業会計予算",
+     "date": "令和3年3月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第26号",
+     "title": "令和3年度朝日町公共下水道事業特別会計予算",
+     "date": "令和3年3月17日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "発議第1号",
+     "title": "朝日町議会会議規則の一部を改正する規則案",
+     "date": "令和3年3月17日",
+     "result_orig": "可決",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和3年第1回臨時会",
+   "year": 2021,
+   "source": {
+    "file": "R3-rin1giketukekka.pdf",
+    "format": "text-pdf-table",
+    "sha256": "61fd455962388a0163d00a2eb6ea6c3f08749042e3c4f40223fd0ffe1e99ddcc",
+    "kind": "町公表の年ごとの「議決事件一覧」のページにある会期ごとの議決結果 PDF（議案番号・議案名・議決年月日・結果）",
+    "fetched_at": "2026-12-04",
+    "page_url": "https://www2.town.asahi.mie.jp/www/contents/1614152396157/index.html",
+    "url": "https://www2.town.asahi.mie.jp/www/contents/1614152396157/simple/R3-rin1giketukekka.pdf"
+   },
+   "members": [],
+   "notes": [],
+   "items": [
+    {
+     "no": "議案第27号",
+     "title": "専決した朝日町税条例等の一部を改正する条例の承認について",
+     "date": "令和3年4月30日",
+     "result_orig": "承認",
+     "check": null
+    },
+    {
+     "no": "議案第28号",
+     "title": "朝日町監査委員の選任について",
+     "date": "令和3年4月30日",
+     "result_orig": "同意",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和3年第2回定例会",
+   "year": 2021,
+   "source": {
+    "file": "R3-2giketukekka.pdf",
+    "format": "text-pdf-table",
+    "sha256": "75bc8e97b94978deefdafbb28e79f885d7d65eef8f24f7fc1bfdaaf90d44ac1a",
+    "kind": "町公表の年ごとの「議決事件一覧」のページにある会期ごとの議決結果 PDF（議案番号・議案名・議決年月日・結果）",
+    "fetched_at": "2026-12-04",
+    "page_url": "https://www2.town.asahi.mie.jp/www/contents/1614152396157/index.html",
+    "url": "https://www2.town.asahi.mie.jp/www/contents/1614152396157/simple/R3-2giketukekka.pdf"
+   },
+   "members": [],
+   "notes": [],
+   "items": [
+    {
+     "no": "議案第29号",
+     "title": "朝日町町道路線の廃止について",
+     "date": "令和3年6月15日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第30号",
+     "title": "押印の見直しに伴う関係条例の整備に関する条例案",
+     "date": "令和3年6月15日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第31号",
+     "title": "朝日町税条例の一部を改正する条例案",
+     "date": "令和3年6月15日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第32号",
+     "title": "朝日町を美しくする条例の一部を改正する条例案",
+     "date": "令和3年6月15日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第33号",
+     "title": "令和3年度朝日町一般会計補正予算(第1号)",
+     "date": "令和3年6月15日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第34号",
+     "title": "令和3年度朝日町水道事業会計補正予算(第1号)",
+     "date": "令和3年6月15日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第35号",
+     "title": "令和3年度朝日町公共下水道事業特別会計補正予算(第1号)",
+     "date": "令和3年6月15日",
+     "result_orig": "可決",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和3年第3回定例会",
+   "year": 2021,
+   "source": {
+    "file": "R3-3giketukekka.pdf",
+    "format": "text-pdf-table",
+    "sha256": "a33c6cf08142d0a2049a99f7b356d409c4d5bf4307c7f5765b56a568ea6e1464",
+    "kind": "町公表の年ごとの「議決事件一覧」のページにある会期ごとの議決結果 PDF（議案番号・議案名・議決年月日・結果）",
+    "fetched_at": "2026-12-04",
+    "page_url": "https://www2.town.asahi.mie.jp/www/contents/1614152396157/index.html",
+    "url": "https://www2.town.asahi.mie.jp/www/contents/1614152396157/simple/R3-3giketukekka.pdf"
+   },
+   "members": [],
+   "notes": [],
+   "items": [
+    {
+     "no": "議案第36号",
+     "title": "専決した令和3年度朝日町一般会計補正予算(第2号)の承認について",
+     "date": "令和3年9月2日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第37号",
+     "title": "朝日町教育委員会委員の任命について",
+     "date": "令和3年9月2日",
+     "result_orig": "同意",
+     "check": null
+    },
+    {
+     "no": "議案第38号",
+     "title": "デジタル社会の形成を図るための関係法律の整備に関する法律等の施行に伴う関係条例の整理に関する条例案",
+     "date": "令和3年9月14日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第39号",
+     "title": "令和2年度朝日町一般会計歳入歳出決算認定について",
+     "date": "令和3年9月14日",
+     "result_orig": "認定",
+     "check": null
+    },
+    {
+     "no": "議案第40号",
+     "title": "令和2年度朝日町国民健康保険特別会計歳入歳出決算認定について",
+     "date": "令和3年9月14日",
+     "result_orig": "認定",
+     "check": null
+    },
+    {
+     "no": "議案第41号",
+     "title": "令和2年度朝日町介護保険特別会計歳入歳出決算認定について",
+     "date": "令和3年9月14日",
+     "result_orig": "認定",
+     "check": null
+    },
+    {
+     "no": "議案第42号",
+     "title": "令和2年度朝日町墓地公園特別会計歳入歳出決算認定について",
+     "date": "令和3年9月14日",
+     "result_orig": "認定",
+     "check": null
+    },
+    {
+     "no": "議案第43号",
+     "title": "令和2年度朝日町後期高齢者医療特別会計歳入歳出決算認定について",
+     "date": "令和3年9月14日",
+     "result_orig": "認定",
+     "check": null
+    },
+    {
+     "no": "議案第44号",
+     "title": "令和2年度朝日町水道事業会計決算認定について",
+     "date": "令和3年9月14日",
+     "result_orig": "認定",
+     "check": null
+    },
+    {
+     "no": "議案第45号",
+     "title": "令和2年度朝日町公共下水道事業特別会計歳入歳出決算認定について",
+     "date": "令和3年9月14日",
+     "result_orig": "認定",
+     "check": null
+    },
+    {
+     "no": "議案第46号",
+     "title": "令和3年度朝日町一般会計補正予算(第3号)",
+     "date": "令和3年9月14日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第47号",
+     "title": "令和3年度朝日町介護保険特別会計補正予算(第1号)",
+     "date": "令和3年9月14日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第48号",
+     "title": "令和3年度朝日町水道事業会計補正予算(第2号)",
+     "date": "令和3年9月14日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第49号",
+     "title": "令和3年度朝日町公共下水道事業特別会計補正予算(第2号)",
+     "date": "令和3年9月14日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第50号",
+     "title": "工事請負契約の締結について",
+     "date": "令和3年9月2日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第51号",
+     "title": "令和3年度朝日町一般会計補正予算(第4号)",
+     "date": "令和3年9月14日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第52号",
+     "title": "令和3年度朝日町水道事業会計補正予算(第3号)",
+     "date": "令和3年9月14日",
+     "result_orig": "可決",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和3年第4回定例会",
+   "year": 2021,
+   "source": {
+    "file": "R3-4giketukekka.pdf",
+    "format": "text-pdf-table",
+    "sha256": "621790176cf65569420298479c80277d926fa2cb987c3bc9390bed4391a65b80",
+    "kind": "町公表の年ごとの「議決事件一覧」のページにある会期ごとの議決結果 PDF（議案番号・議案名・議決年月日・結果）",
+    "fetched_at": "2026-12-04",
+    "page_url": "https://www2.town.asahi.mie.jp/www/contents/1614152396157/index.html",
+    "url": "https://www2.town.asahi.mie.jp/www/contents/1614152396157/simple/R3-4giketukekka.pdf"
+   },
+   "members": [],
+   "notes": [],
+   "items": [
+    {
+     "no": "議案第53号",
+     "title": "工事請負契約の変更について",
+     "date": "令和3年12月2日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第54号",
+     "title": "朝日町墓地公園の指定管理者の指定について",
+     "date": "令和3年12月14日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第55号",
+     "title": "朝日町国民健康保険条例の一部を改正する条例案",
+     "date": "令和3年12月14日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第56号",
+     "title": "令和3年度朝日町一般会計補正予算(第5号)",
+     "date": "令和3年12月14日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第57号",
+     "title": "令和3年度朝日町国民健康保険特別会計補正予算(第1号)",
+     "date": "令和3年12月14日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第58号",
+     "title": "令和3年度朝日町介護保険特別会計補正予算(第2号)",
+     "date": "令和3年12月14日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第59号",
+     "title": "令和3年度朝日町後期高齢者医療特別会計補正予算(第1号)",
+     "date": "令和3年12月14日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第60号",
+     "title": "令和3年度朝日町一般会計補正予算(第6号)",
+     "date": "令和3年12月14日",
+     "result_orig": "可決",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和2年第1回臨時会",
+   "year": 2020,
+   "source": {
+    "file": "R2-rin1giketukekka.pdf",
+    "format": "text-pdf-table",
+    "sha256": "6f4a9c8fd468f8956209ae7a8ebce1ff6616207b14fa846b7188e2112e140a9c",
+    "kind": "町公表の年ごとの「議決事件一覧」のページにある会期ごとの議決結果 PDF（議案番号・議案名・議決年月日・結果）",
+    "fetched_at": "2026-12-04",
+    "page_url": "https://www2.town.asahi.mie.jp/www/contents/1582623168706/index.html",
+    "url": "https://www2.town.asahi.mie.jp/www/contents/1582623168706/simple/R2-rin1giketukekka.pdf"
+   },
+   "members": [],
+   "notes": [],
+   "items": [
+    {
+     "no": "議案第1号",
+     "title": "令和元年度朝日町一般会計補正予算(第5号)",
+     "date": "令和2年2月21日",
+     "result_orig": "可決",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和2年第2回臨時会",
+   "year": 2020,
+   "source": {
+    "file": "R2-rin2giketukekka.pdf",
+    "format": "text-pdf-table",
+    "sha256": "c94d0a07bea9cd8fd650b3fe49820c57301384f5cdb0e90d474af6f8710c7256",
+    "kind": "町公表の年ごとの「議決事件一覧」のページにある会期ごとの議決結果 PDF（議案番号・議案名・議決年月日・結果）",
+    "fetched_at": "2026-12-04",
+    "page_url": "https://www2.town.asahi.mie.jp/www/contents/1582623168706/index.html",
+    "url": "https://www2.town.asahi.mie.jp/www/contents/1582623168706/simple/R2-rin2giketukekka.pdf"
+   },
+   "members": [],
+   "notes": [],
+   "items": [
+    {
+     "no": "議案第32号",
+     "title": "専決した朝日町税条例等の一部を改正する条例の承認について",
+     "date": "令和2年5月13日",
+     "result_orig": "承認",
+     "check": null
+    },
+    {
+     "no": "議案第33号",
+     "title": "令和2年度朝日町一般会計補正予算(第1号)",
+     "date": "令和2年5月13日",
+     "result_orig": "可決",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和2年第2回定例会",
+   "year": 2020,
+   "source": {
+    "file": "R2-2giketukekka.pdf",
+    "format": "text-pdf-table",
+    "sha256": "6bab66bfae3c28eef272eb879b71b5f6a96b8281d56f73905d80262201cea804",
+    "kind": "町公表の年ごとの「議決事件一覧」のページにある会期ごとの議決結果 PDF（議案番号・議案名・議決年月日・結果）",
+    "fetched_at": "2026-12-04",
+    "page_url": "https://www2.town.asahi.mie.jp/www/contents/1582623168706/index.html",
+    "url": "https://www2.town.asahi.mie.jp/www/contents/1582623168706/simple/R2-2giketukekka.pdf"
+   },
+   "members": [],
+   "notes": [],
+   "items": [
+    {
+     "no": "議案第34号",
+     "title": "朝日町監査委員の選任について",
+     "date": "令和2年6月1日",
+     "result_orig": "同意",
+     "check": null
+    },
+    {
+     "no": "議案第35号",
+     "title": "朝日町固定資産評価員の選任について",
+     "date": "令和2年6月1日",
+     "result_orig": "同意",
+     "check": null
+    },
+    {
+     "no": "議案第36号",
+     "title": "朝日町農業委員会委員の任命について",
+     "date": "令和2年6月1日",
+     "result_orig": "同意",
+     "check": null
+    },
+    {
+     "no": "議案第37号",
+     "title": "朝日町税条例の一部を改正する条例案",
+     "date": "令和2年6月1日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第38号",
+     "title": "朝日町手数料徴収条例の一部を改正する条例案",
+     "date": "令和2年6月1日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第39号",
+     "title": "朝日町みつぎ基金の設置、管理及び処分に関する条例を廃止する条例案",
+     "date": "令和2年6月1日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第40号",
+     "title": "朝日町後期高齢者医療に関する条例の一部を改正する条例案",
+     "date": "令和2年6月1日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第41号",
+     "title": "朝日町国民健康保険条例の一部を改正する条例案",
+     "date": "令和2年6月1日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第42号",
+     "title": "朝日町介護保険条例の一部を改正する条例案",
+     "date": "令和2年6月1日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第43号",
+     "title": "朝日町消防団員等公務災害補償条例の一部を改正する条例案",
+     "date": "令和2年6月1日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第44号",
+     "title": "令和2年度朝日町一般会計補正予算(第2号)",
+     "date": "令和2年6月1日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第45号",
+     "title": "令和2年度朝日町国民健康保険特別会計補正予算(第1号)",
+     "date": "令和2年6月1日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第46号",
+     "title": "令和2年度朝日町介護保険特別会計補正予算(第1号)",
+     "date": "令和2年6月1日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第47号",
+     "title": "令和2年度朝日町水道事業会計補正予算(第1号)",
+     "date": "令和2年6月1日",
+     "result_orig": "可決",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和2年第3回臨時会",
+   "year": 2020,
+   "source": {
+    "file": "R2-rin3giketukekka.pdf",
+    "format": "text-pdf-table",
+    "sha256": "3f9475986019d364b962b728206c1ef9126b3ff757f18887555831c5bb3f8b1e",
+    "kind": "町公表の年ごとの「議決事件一覧」のページにある会期ごとの議決結果 PDF（議案番号・議案名・議決年月日・結果）",
+    "fetched_at": "2026-12-04",
+    "page_url": "https://www2.town.asahi.mie.jp/www/contents/1582623168706/index.html",
+    "url": "https://www2.town.asahi.mie.jp/www/contents/1582623168706/simple/R2-rin3giketukekka.pdf"
+   },
+   "members": [],
+   "notes": [],
+   "items": [
+    {
+     "no": "議案第48号",
+     "title": "令和2年度朝日町一般会計補正予算(第3号)",
+     "date": "令和2年7月30日",
+     "result_orig": "可決",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和2年第3回定例会",
+   "year": 2020,
+   "source": {
+    "file": "R2-3giketukekka.pdf",
+    "format": "text-pdf-table",
+    "sha256": "36c6b737c581efe8cc4f8c690c272b2bd0a3ebd91078c57f9505e571f6faa561",
+    "kind": "町公表の年ごとの「議決事件一覧」のページにある会期ごとの議決結果 PDF（議案番号・議案名・議決年月日・結果）",
+    "fetched_at": "2026-12-04",
+    "page_url": "https://www2.town.asahi.mie.jp/www/contents/1582623168706/index.html",
+    "url": "https://www2.town.asahi.mie.jp/www/contents/1582623168706/simple/R2-3giketukekka.pdf"
+   },
+   "members": [],
+   "notes": [],
+   "items": [
+    {
+     "no": "議案第49号",
+     "title": "朝日町教育委員会委員の任命について",
+     "date": "令和2年9月1日",
+     "result_orig": "同意",
+     "check": null
+    },
+    {
+     "no": "議案第50号",
+     "title": "令和元年度朝日町一般会計歳入歳出決算認定について",
+     "date": "令和2年9月7日",
+     "result_orig": "認定",
+     "check": null
+    },
+    {
+     "no": "議案第51号",
+     "title": "令和元年度朝日町国民健康保険特別会計歳入歳出決算認定について",
+     "date": "令和2年9月7日",
+     "result_orig": "認定",
+     "check": null
+    },
+    {
+     "no": "議案第52号",
+     "title": "令和元年度朝日町介護保険特別会計歳入歳出決算認定について",
+     "date": "令和2年9月7日",
+     "result_orig": "認定",
+     "check": null
+    },
+    {
+     "no": "議案第53号",
+     "title": "令和元年度朝日町墓地公園特別会計歳入歳出決算認定について",
+     "date": "令和2年9月7日",
+     "result_orig": "認定",
+     "check": null
+    },
+    {
+     "no": "議案第54号",
+     "title": "令和元年度朝日町後期高齢者医療特別会計歳入歳出決算認定について",
+     "date": "令和2年9月7日",
+     "result_orig": "認定",
+     "check": null
+    },
+    {
+     "no": "議案第55号",
+     "title": "令和元年度朝日町水道事業会計決算認定について",
+     "date": "令和2年9月7日",
+     "result_orig": "認定",
+     "check": null
+    },
+    {
+     "no": "議案第56号",
+     "title": "令和元年度朝日町公共下水道事業特別会計歳入歳出決算認定について",
+     "date": "令和2年9月7日",
+     "result_orig": "認定",
+     "check": null
+    },
+    {
+     "no": "議案第57号",
+     "title": "令和2年度朝日町一般会計補正予算(第4号)",
+     "date": "令和2年9月7日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第58号",
+     "title": "令和2年度朝日町国民健康保険特別会計補正予算(第2号)",
+     "date": "令和2年9月7日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第59号",
+     "title": "令和2年度朝日町介護保険特別会計補正予算(第2号)",
+     "date": "令和2年9月7日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第60号",
+     "title": "令和2年度朝日町後期高齢者医療特別会計補正予算(第1号)",
+     "date": "令和2年9月7日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第61号",
+     "title": "令和2年度朝日町水道事業会計補正予算(第2号)",
+     "date": "令和2年9月7日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第62号",
+     "title": "令和2年度朝日町公共下水道事業特別会計補正予算(第1号)",
+     "date": "令和2年9月7日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "意見書案第1号",
+     "title": "新型コロナウイルス感染症の影響に伴う地方財政の急激な悪化に対し地方税財源の確保を求める意見書",
+     "date": "令和2年9月7日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "意見書案第2号",
+     "title": "国土強靱化の継続・拡充を求める意見書",
+     "date": "令和2年9月7日",
+     "result_orig": "可決",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和2年第4回臨時会",
+   "year": 2020,
+   "source": {
+    "file": "R2-rin4giketukekka.pdf",
+    "format": "text-pdf-table",
+    "sha256": "916c92969fa44541fe3d27f25c6b105bafecb77bd3b9c374217b37db55e8edeb",
+    "kind": "町公表の年ごとの「議決事件一覧」のページにある会期ごとの議決結果 PDF（議案番号・議案名・議決年月日・結果）",
+    "fetched_at": "2026-12-04",
+    "page_url": "https://www2.town.asahi.mie.jp/www/contents/1582623168706/index.html",
+    "url": "https://www2.town.asahi.mie.jp/www/contents/1582623168706/simple/R2-rin4giketukekka.pdf"
+   },
+   "members": [],
+   "notes": [],
+   "items": [
+    {
+     "no": "議案第63号",
+     "title": "物品購入契約の締結について",
+     "date": "令和2年10月21日",
+     "result_orig": "可決",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和2年第5回臨時会",
+   "year": 2020,
+   "source": {
+    "file": "R2-rin5giketukekka.pdf",
+    "format": "text-pdf-table",
+    "sha256": "ecc48545ce2069b3086b36494346070fcd9971d8505da0bd68856218180a6284",
+    "kind": "町公表の年ごとの「議決事件一覧」のページにある会期ごとの議決結果 PDF（議案番号・議案名・議決年月日・結果）",
+    "fetched_at": "2026-12-04",
+    "page_url": "https://www2.town.asahi.mie.jp/www/contents/1582623168706/index.html",
+    "url": "https://www2.town.asahi.mie.jp/www/contents/1582623168706/simple/R2-rin5giketukekka.pdf"
+   },
+   "members": [],
+   "notes": [],
+   "items": [
+    {
+     "no": "議案第64号",
+     "title": "朝日町議会の議員の議員報酬及び費用弁償に関する条例の一部を改正する条例案",
+     "date": "令和2年11月24日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第65号",
+     "title": "朝日町町長等の給料及び旅費に関する条例の一部を改正する条例案",
+     "date": "令和2年11月24日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第66号",
+     "title": "朝日町職員の給与に関する条例の一部を改正する条例案",
+     "date": "令和2年11月24日",
+     "result_orig": "可決",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和2年第4回定例会",
+   "year": 2020,
+   "source": {
+    "file": "R2-4giketukekka.pdf",
+    "format": "text-pdf-table",
+    "sha256": "415a89cfbd7995f5e529b5197e7d38c8294830a91e2b79e302262c6d7c007a93",
+    "kind": "町公表の年ごとの「議決事件一覧」のページにある会期ごとの議決結果 PDF（議案番号・議案名・議決年月日・結果）",
+    "fetched_at": "2026-12-04",
+    "page_url": "https://www2.town.asahi.mie.jp/www/contents/1582623168706/index.html",
+    "url": "https://www2.town.asahi.mie.jp/www/contents/1582623168706/simple/R2-4giketukekka.pdf"
+   },
+   "members": [],
+   "notes": [],
+   "items": [
+    {
+     "no": "議案第67号",
+     "title": "朝日町固定資産評価審査委員会委員の選任について",
+     "date": "令和2年12月1日",
+     "result_orig": "同意",
+     "check": null
+    },
+    {
+     "no": "議案第68号",
+     "title": "朝日町保健福祉センターの指定管理者の指定について",
+     "date": "令和2年12月11日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第69号",
+     "title": "朝日町児童館の指定管理者の指定について",
+     "date": "令和2年12月11日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第70号",
+     "title": "朝日町町道路線の認定について",
+     "date": "令和2年12月11日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第71号",
+     "title": "朝日町議会議員及び朝日町長の選挙における選挙運動の公営に関する条例案",
+     "date": "令和2年12月11日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第72号",
+     "title": "朝日町後期高齢者医療に関する条例の一部を改正する条例案",
+     "date": "令和2年12月11日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第73号",
+     "title": "朝日町国民健康保険条例の一部を改正する条例案",
+     "date": "令和2年12月11日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第74号",
+     "title": "朝日町国民健康保険条例の一部を改正する条例の一部を改正する条例案",
+     "date": "令和2年12月11日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第75号",
+     "title": "朝日町介護保険条例の一部を改正する条例案",
+     "date": "令和2年12月11日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第76号",
+     "title": "令和2年度朝日町一般会計補正予算(第5号)",
+     "date": "令和2年12月11日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第77号",
+     "title": "令和2年度朝日町国民健康保険特別会計補正予算(第3号)",
+     "date": "令和2年12月11日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第78号",
+     "title": "令和2年度朝日町介護保険特別会計補正予算(第3号)",
+     "date": "令和2年12月11日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第79号",
+     "title": "令和2年度朝日町後期高齢者医療特別会計補正予算(第2号)",
+     "date": "令和2年12月11日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第80号",
+     "title": "令和2年度朝日町水道事業会計補正予算(第3号)",
+     "date": "令和2年12月11日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第81号",
+     "title": "令和2年度朝日町公共下水道事業特別会計補正予算(第2号)",
+     "date": "令和2年12月11日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第82号",
+     "title": "朝日町、川越町組合立環境クリーンセンター規約の変更に関する協議について",
+     "date": "令和2年12月1日",
+     "result_orig": "可決",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和2年第1回定例会",
+   "year": 2020,
+   "source": {
+    "file": "H31-1giketukekka.pdf",
+    "format": "text-pdf-table",
+    "sha256": "41cdc10810555ef304a6854848d3b92de8e0d055005321892941b9c201326053",
+    "kind": "町公表の年ごとの「議決事件一覧」のページにある会期ごとの議決結果 PDF（議案番号・議案名・議決年月日・結果）",
+    "fetched_at": "2026-12-12",
+    "page_url": "https://www2.town.asahi.mie.jp/www/contents/1582623168706/index.html",
+    "url": "https://www2.town.asahi.mie.jp/www/contents/1582623168706/simple/H31-1giketukekka.pdf"
+   },
+   "members": [],
+   "notes": [],
+   "items": [
+    {
+     "no": "議案第2号",
+     "title": "朝日町公平委員会委員の選任について",
+     "date": "令和2年3月2日",
+     "result_orig": "同意",
+     "check": null
+    },
+    {
+     "no": "議案第3号",
+     "title": "朝日町人権擁護委員の推薦について",
+     "date": "令和2年3月2日",
+     "result_orig": "同意",
+     "check": null
+    },
+    {
+     "no": "議案第4号",
+     "title": "朝日町附属機関設置条例案",
+     "date": "令和2年3月18日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第5号",
+     "title": "自治区と自治区長の認定に関する条例の一部を改正する条例案",
+     "date": "令和2年3月18日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第6号",
+     "title": "朝日町印鑑条例の一部を改正する条例案",
+     "date": "令和2年3月18日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第7号",
+     "title": "地方自治法の一部を改正する法律の施行に伴う関係条例の整備に関する条例案",
+     "date": "令和2年3月18日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第8号",
+     "title": "議会の議員その他非常勤の職員の公務災害補償等に関する条例の一部を改正する条例案",
+     "date": "令和2年3月18日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第9号",
+     "title": "朝日町委員会の委員等の報酬及び費用弁償に関する条例の一部を改正する条例案",
+     "date": "令和2年3月18日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第10号",
+     "title": "朝日町職員の給与に関する条例の一部を改正する条例案",
+     "date": "令和2年3月18日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第11号",
+     "title": "朝日町放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例案",
+     "date": "令和2年3月18日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第12号",
+     "title": "朝日町「特定教育・保育施設」及び「特定地域型保育事業」の運営に関する基準を定める条例の一部を改正する条例案",
+     "date": "令和2年3月18日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第13号",
+     "title": "朝日町消防団員の定員、任免、給与、服務等に関する条例の一部を改正する条例案",
+     "date": "令和2年3月18日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第14号",
+     "title": "令和元年度朝日町一般会計補正予算(第6号)",
+     "date": "令和2年3月18日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第15号",
+     "title": "令和元年度朝日町国民健康保険特別会計補正予算(第3号)",
+     "date": "令和2年3月18日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第16号",
+     "title": "令和元年度朝日町介護保険特別会計補正予算(第4号)",
+     "date": "令和2年3月18日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第17号",
+     "title": "令和元年度朝日町墓地公園特別会計補正予算(第1号)",
+     "date": "令和2年3月18日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第18号",
+     "title": "令和元年度朝日町後期高齢者医療特別会計補正予算(第3号)",
+     "date": "令和2年3月18日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第19号",
+     "title": "令和元年度朝日町水道事業会計補正予算(第4号)",
+     "date": "令和2年3月18日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第20号",
+     "title": "令和元年度朝日町公共下水道事業特別会計補正予算(第4号)",
+     "date": "令和2年3月18日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第21号",
+     "title": "令和2年度朝日町一般会計予算",
+     "date": "令和2年3月18日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第22号",
+     "title": "令和2年度朝日町国民健康保険特別会計予算",
+     "date": "令和2年3月18日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第23号",
+     "title": "令和2年度朝日町介護保険特別会計予算",
+     "date": "令和2年3月18日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第24号",
+     "title": "令和2年度朝日町墓地公園特別会計予算",
+     "date": "令和2年3月18日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第25号",
+     "title": "令和2年度朝日町後期高齢者医療特別会計予算",
+     "date": "令和2年3月18日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第26号",
+     "title": "令和2年度朝日町水道事業会計予算",
+     "date": "令和2年3月18日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第27号",
+     "title": "令和2年度朝日町公共下水道事業特別会計予算",
+     "date": "令和2年3月18日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第28号",
+     "title": "三重県三重郡老人福祉施設組合規約の変更に関する協議について",
+     "date": "令和2年3月2日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第29号",
+     "title": "朝日町副町長の選任について",
+     "date": "令和2年3月18日",
+     "result_orig": "同意",
+     "check": null
+    },
+    {
+     "no": "議案第30号",
+     "title": "工事請負契約の締結について",
+     "date": "令和2年3月18日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第31号",
+     "title": "三重県三重郡老人福祉施設組合規約の変更に関する協議について",
+     "date": "令和2年3月18日",
+     "result_orig": "可決",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "平成31年第1回定例会",
+   "year": 2019,
+   "source": {
+    "file": "H31-1giketukekka.pdf",
+    "format": "text-pdf-table",
+    "sha256": "f75164475a0b606c83f5746076a1e5f6e14940e9b95f698bebe93dee1579dd03",
+    "kind": "町公表の年ごとの「議決事件一覧」のページにある会期ごとの議決結果 PDF（議案番号・議案名・議決年月日・結果）",
+    "fetched_at": "2026-12-04",
+    "page_url": "https://www2.town.asahi.mie.jp/www/contents/1551159181841/index.html",
+    "url": "https://www2.town.asahi.mie.jp/www/contents/1551159181841/simple/H31-1giketukekka.pdf"
+   },
+   "members": [],
+   "notes": [
+    "会期名：リンクの文字は「令和元年」だが PDF の見出しは「平成31年」（同じ年）。PDF の見出しの書き方にした（2026-12-07 点検）。"
+   ],
+   "items": [
+    {
+     "no": "議案第1号",
+     "title": "専決した平成30年度朝日町一般会計補正予算(第5号)の承認について",
+     "date": "平成31年3月1日",
+     "result_orig": "承認",
+     "check": null
+    },
+    {
+     "no": "議案第2号",
+     "title": "工事請負契約の締結について",
+     "date": "平成31年3月1日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第3号",
+     "title": "朝日町人権擁護委員の推薦について",
+     "date": "平成31年3月1日",
+     "result_orig": "同意",
+     "check": null
+    },
+    {
+     "no": "議案第4号",
+     "title": "朝日町森林環境譲与税基金条例案",
+     "date": "平成31年3月19日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第5号",
+     "title": "朝日町個人情報保護条例の一部を改正する条例案",
+     "date": "平成31年3月19日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第6号",
+     "title": "朝日町職員定数条例の一部を改正する条例案",
+     "date": "平成31年3月19日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第7号",
+     "title": "朝日町職員の勤務時間、休暇等に関する条例の一部を改正する条例案",
+     "date": "平成31年3月19日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第8号",
+     "title": "朝日町委員会の委員等の報酬及び費用弁償に関する条例の一部を改正する条例案",
+     "date": "平成31年3月19日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第9号",
+     "title": "朝日町災害弔慰金の支給等に関する条例の一部を改正する条例案",
+     "date": "平成31年3月19日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第10号",
+     "title": "朝日町放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例案",
+     "date": "平成31年3月19日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第11号",
+     "title": "朝日町水道事業給水条例の一部を改正する条例案",
+     "date": "平成31年3月19日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第12号",
+     "title": "平成30年度朝日町一般会計補正予算(第6号)",
+     "date": "平成31年3月19日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第13号",
+     "title": "平成30年度朝日町国民健康保険特別会計補正予算(第3号)",
+     "date": "平成31年3月19日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第14号",
+     "title": "平成30年度朝日町介護保険特別会計補正予算(第4号)",
+     "date": "平成31年3月19日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第15号",
+     "title": "平成30年度朝日町墓地公園特別会計補正予算(第1号)",
+     "date": "平成31年3月19日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第16号",
+     "title": "平成30年度朝日町後期高齢者医療特別会計補正予算(第2号)",
+     "date": "平成31年3月19日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第17号",
+     "title": "平成30年度朝日町水道事業会計補正予算(第4号)",
+     "date": "平成31年3月19日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第18号",
+     "title": "平成30年度朝日町公共下水道事業特別会計補正予算(第3号)",
+     "date": "平成31年3月19日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第19号",
+     "title": "平成31年度朝日町一般会計予算",
+     "date": "平成31年3月19日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第20号",
+     "title": "平成31年度朝日町国民健康保険特別会計予算",
+     "date": "平成31年3月19日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第21号",
+     "title": "平成31年度朝日町介護保険特別会計予算",
+     "date": "平成31年3月19日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第22号",
+     "title": "平成31年度朝日町墓地公園特別会計予算",
+     "date": "平成31年3月19日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第23号",
+     "title": "平成31年度朝日町後期高齢者医療特別会計予算",
+     "date": "平成31年3月19日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第24号",
+     "title": "平成31年度朝日町水道事業会計予算",
+     "date": "平成31年3月19日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第25号",
+     "title": "平成31年度朝日町公共下水道事業特別会計予算",
+     "date": "平成31年3月19日",
+     "result_orig": "可決",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和元年第2回定例会",
+   "year": 2019,
+   "source": {
+    "file": "R1-2giketukekka.pdf",
+    "format": "text-pdf-table",
+    "sha256": "96d965860baa4cb4d1482f63fe10d6adb2e32004fd06385d1aa50c869bec1694",
+    "kind": "町公表の年ごとの「議決事件一覧」のページにある会期ごとの議決結果 PDF（議案番号・議案名・議決年月日・結果）",
+    "fetched_at": "2026-12-04",
+    "page_url": "https://www2.town.asahi.mie.jp/www/contents/1551159181841/index.html",
+    "url": "https://www2.town.asahi.mie.jp/www/contents/1551159181841/simple/R1-2giketukekka.pdf"
+   },
+   "members": [],
+   "notes": [],
+   "items": [
+    {
+     "no": "議案第28号",
+     "title": "朝日町税条例の一部を改正する条例案",
+     "date": "令和元年6月28日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第29号",
+     "title": "朝日町国民健康保険条例の一部を改正する条例案",
+     "date": "令和元年6月28日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第30号",
+     "title": "朝日町介護保険条例の一部を改正する条例案",
+     "date": "令和元年6月28日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第31号",
+     "title": "令和元年度朝日町一般会計補正予算(第1号)",
+     "date": "令和元年6月28日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第32号",
+     "title": "令和元年度朝日町介護保険特別会計補正予算(第1号)",
+     "date": "令和元年6月28日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第33号",
+     "title": "令和元年度朝日町水道事業会計補正予算(第1号)",
+     "date": "令和元年6月28日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第34号",
+     "title": "令和元年度朝日町公共下水道事業特別会計補正予算(第1号)",
+     "date": "令和元年6月28日",
+     "result_orig": "可決",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和元年第3回定例会",
+   "year": 2019,
+   "source": {
+    "file": "R1-3jyouteigiann.pdf",
+    "format": "text-pdf-table",
+    "sha256": "e1a37cbbc31489350d7fc21eee78aa9055623e6e5ada82420a858b28ddf0f88b",
+    "kind": "町公表の年ごとの「議決事件一覧」のページにある会期ごとの議決結果 PDF（議案番号・議案名・議決年月日・結果）",
+    "fetched_at": "2026-12-04",
+    "page_url": "https://www2.town.asahi.mie.jp/www/contents/1551159181841/index.html",
+    "url": "https://www2.town.asahi.mie.jp/www/contents/1551159181841/simple/R1-3jyouteigiann.pdf"
+   },
+   "members": [],
+   "notes": [],
+   "items": [
+    {
+     "no": "報告第9号",
+     "title": "平成30年度健全化判断比率の報告について",
+     "date": "-",
+     "result_orig": "-",
+     "check": null
+    },
+    {
+     "no": "報告第10号",
+     "title": "平成30年度資金不足比率の報告について",
+     "date": "-",
+     "result_orig": "-",
+     "check": null
+    },
+    {
+     "no": "議案第35号",
+     "title": "朝日町教育委員会教育長の任命について",
+     "date": "令和元年9月2日",
+     "result_orig": "同意",
+     "check": null
+    },
+    {
+     "no": "議案第36号",
+     "title": "朝日町教育委員会委員の任命について",
+     "date": "令和元年9月2日",
+     "result_orig": "同意",
+     "check": null
+    },
+    {
+     "no": "議案第37号",
+     "title": "朝日町会計年度任用職員の給与及び費用弁償に関する条例案",
+     "date": "令和元年9月13日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第38号",
+     "title": "地方公務員法及び地方自治法の一部を改正する法律の施行に伴う関係条例の整備に関する条例案",
+     "date": "令和元年9月13日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第39号",
+     "title": "朝日町印鑑条例の一部を改正する条例案",
+     "date": "令和元年9月13日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第40号",
+     "title": "朝日町災害弔慰金の支給等に関する条例の一部を改正する条例案",
+     "date": "令和元年9月13日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第41号",
+     "title": "朝日町「特定教育・保育施設」及び「特定地域型保育事業」の運営に関する基準を定める条例の一部を改正する条例案",
+     "date": "令和元年9月13日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第42号",
+     "title": "朝日町廃棄物の処理及び清掃に関する条例の一部を改正する条例案",
+     "date": "令和元年9月13日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第43号",
+     "title": "朝日町水道事業給水条例の一部を改正する条例案",
+     "date": "令和元年9月13日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第44号",
+     "title": "朝日町消防団員の定員、任免、服務等に関する条例の全部を改正する条例案",
+     "date": "令和元年9月13日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第45号",
+     "title": "平成30年度朝日町一般会計歳入歳出決算認定について",
+     "date": "令和元年9月13日",
+     "result_orig": "認定",
+     "check": null
+    },
+    {
+     "no": "議案第46号",
+     "title": "平成30年度朝日町国民健康保険特別会計歳入歳出決算認定について",
+     "date": "令和元年9月13日",
+     "result_orig": "認定",
+     "check": null
+    },
+    {
+     "no": "議案第47号",
+     "title": "平成30年度朝日町介護保険特別会計歳入歳出決算認定について",
+     "date": "令和元年9月13日",
+     "result_orig": "認定",
+     "check": null
+    },
+    {
+     "no": "議案第48号",
+     "title": "平成30年度朝日町墓地公園特別会計歳入歳出決算認定について",
+     "date": "令和元年9月13日",
+     "result_orig": "認定",
+     "check": null
+    },
+    {
+     "no": "議案第49号",
+     "title": "平成30年度朝日町後期高齢者医療特別会計歳入歳出決算認定について",
+     "date": "令和元年9月13日",
+     "result_orig": "認定",
+     "check": null
+    },
+    {
+     "no": "議案第50号",
+     "title": "平成30年度朝日町水道事業会計決算認定について",
+     "date": "令和元年9月13日",
+     "result_orig": "認定",
+     "check": null
+    },
+    {
+     "no": "議案第51号",
+     "title": "平成30年度朝日町公共下水道事業特別会計歳入歳出決算認定について",
+     "date": "令和元年9月13日",
+     "result_orig": "認定",
+     "check": null
+    },
+    {
+     "no": "議案第52号",
+     "title": "令和元年度朝日町一般会計補正予算(第2号)",
+     "date": "令和元年9月13日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第53号",
+     "title": "令和元年度朝日町国民健康保険特別会計補正予算(第1号)",
+     "date": "令和元年9月13日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第54号",
+     "title": "令和元年度朝日町介護保険特別会計補正予算(第2号)",
+     "date": "令和元年9月13日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第55号",
+     "title": "令和元年度朝日町後期高齢者医療特別会計補正予算(第1号)",
+     "date": "令和元年9月13日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第56号",
+     "title": "令和元年度朝日町水道事業会計補正予算(第2号)",
+     "date": "令和元年9月13日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第57号",
+     "title": "令和元年度朝日町公共下水道事業特別会計補正予算(第2号)",
+     "date": "令和元年9月13日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "請願第1号",
+     "title": "義務教育費国庫負担制度の充実を求める請願",
+     "date": "令和元年9月13日",
+     "result_orig": "採択",
+     "check": null
+    },
+    {
+     "no": "請願第2号",
+     "title": "教職員定数改善計画の策定・実施と教育予算拡充を求める請願",
+     "date": "令和元年9月13日",
+     "result_orig": "採択",
+     "check": null
+    },
+    {
+     "no": "請願第3号",
+     "title": "子どもの貧困対策の推進と就学・修学支援に関わる制度の拡充を求める請願",
+     "date": "令和元年9月13日",
+     "result_orig": "採択",
+     "check": null
+    },
+    {
+     "no": "請願第4号",
+     "title": "防災対策の充実を求める請願",
+     "date": "令和元年9月13日",
+     "result_orig": "採択",
+     "check": null
+    },
+    {
+     "no": "議案第58号",
+     "title": "令和元年度朝日町一般会計補正予算(第3号)",
+     "date": "令和元年9月13日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "意見書案第1号",
+     "title": "義務教育費国庫負担制度の充実を求める意見書",
+     "date": "令和元年9月13日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "意見書案第2号",
+     "title": "教職員定数改善計画の策定・実施と教育予算拡充を求める意見書",
+     "date": "令和元年9月13日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "意見書案第3号",
+     "title": "子どもの貧困対策の推進と就学・修学支援に関わる制度の拡充を求める意見書",
+     "date": "令和元年9月13日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "意見書案第4号",
+     "title": "防災対策の充実を求める意見書",
+     "date": "令和元年9月13日",
+     "result_orig": "可決",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和元年第4回定例会",
+   "year": 2019,
+   "source": {
+    "file": "R1-4giketukekka.pdf",
+    "format": "text-pdf-table",
+    "sha256": "994a0acc51402e74b6f697efe8527a1554069c431c93c12d161971b6d665524b",
+    "kind": "町公表の年ごとの「議決事件一覧」のページにある会期ごとの議決結果 PDF（議案番号・議案名・議決年月日・結果）",
+    "fetched_at": "2026-12-04",
+    "page_url": "https://www2.town.asahi.mie.jp/www/contents/1551159181841/index.html",
+    "url": "https://www2.town.asahi.mie.jp/www/contents/1551159181841/simple/R1-4giketukekka.pdf"
+   },
+   "members": [],
+   "notes": [],
+   "items": [
+    {
+     "no": "議案第59号",
+     "title": "朝日町固定資産評価審査委員会委員の選任について",
+     "date": "令和元年12月2日",
+     "result_orig": "同意",
+     "check": null
+    },
+    {
+     "no": "議案第60号",
+     "title": "朝日町町道路線の認定について",
+     "date": "令和元年12月12日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第61号",
+     "title": "朝日町議会の議員の議員報酬及び費用弁償に関する条例の一部を改正する条例案",
+     "date": "令和元年12月12日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第62号",
+     "title": "朝日町職員の給与に関する条例の一部を改正する条例案",
+     "date": "令和元年12月12日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第63号",
+     "title": "朝日町会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例案",
+     "date": "令和元年12月12日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第64号",
+     "title": "朝日町国民健康保険条例の一部を改正する条例案",
+     "date": "令和元年12月12日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第65号",
+     "title": "朝日町農業委員会の委員の定数に関する条例の一部を改正する条例案",
+     "date": "令和元年12月12日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第66号",
+     "title": "令和元年度朝日町一般会計補正予算(第4号)",
+     "date": "令和元年12月12日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第67号",
+     "title": "令和元年度朝日町国民健康保険特別会計補正予算(第2号)",
+     "date": "令和元年12月12日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第68号",
+     "title": "令和元年度朝日町介護保険特別会計補正予算(第3号)",
+     "date": "令和元年12月12日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第69号",
+     "title": "令和元年度朝日町後期高齢者医療特別会計補正予算(第2号)",
+     "date": "令和元年12月12日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第70号",
+     "title": "令和元年度朝日町水道事業会計補正予算(第3号)",
+     "date": "令和元年12月12日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第71号",
+     "title": "令和元年度朝日町公共下水道事業特別会計補正予算(第3号)",
+     "date": "令和元年12月12日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第72号",
+     "title": "三重県三重郡老人福祉施設組合規約の変更に関する協議について",
+     "date": "令和元年12月2日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "報告第13号",
+     "title": "教育に関する事務の管理及び執行の状況の点検及び評価報告について",
+     "date": "―",
+     "result_orig": "―",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "平成30年第1回定例会",
+   "year": 2018,
+   "source": {
+    "file": "H30-1giketukekka.pdf",
+    "format": "text-pdf-table",
+    "sha256": "a10dc84b5719890b47b35500d8ed0d72d5fa6bb0118a412a89a4d72f4e87c203",
+    "kind": "町公表の年ごとの「議決事件一覧」のページにある会期ごとの議決結果 PDF（議案番号・議案名・議決年月日・結果）",
+    "fetched_at": "2026-12-04",
+    "page_url": "https://www2.town.asahi.mie.jp/www/contents/1541142484662/index.html",
+    "url": "https://www2.town.asahi.mie.jp/www/contents/1541142484662/simple/H30-1giketukekka.pdf"
+   },
+   "members": [],
+   "notes": [],
+   "items": [
+    {
+     "no": "議案第1号",
+     "title": "朝日町固定資産評価員の選任について",
+     "date": "平成30年3月2日",
+     "result_orig": "同意",
+     "check": null
+    },
+    {
+     "no": "議案第2号",
+     "title": "朝日町人権擁護委員の推薦について",
+     "date": "平成30年3月2日",
+     "result_orig": "同意",
+     "check": null
+    },
+    {
+     "no": "議案第3号",
+     "title": "朝日町指定居宅介護支援等の事業の人員及び運営に関する基準等を定める条例案",
+     "date": "平成30年3月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第4号",
+     "title": "朝日町課設置条例の一部を改正する条例案",
+     "date": "平成30年3月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第5号",
+     "title": "朝日町委員会の委員等の報酬及び費用弁償に関する条例の一部を改正する条例案",
+     "date": "平成30年3月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第6号",
+     "title": "朝日町職員の給与に関する条例の一部を改正する条例案",
+     "date": "平成30年3月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第7号",
+     "title": "朝日町自治区振興基金の設置、管理及び処分に関する条例の一部を改正する条例案",
+     "date": "平成30年3月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第8号",
+     "title": "朝日町公民館設置及び管理に関する条例の一部を改正する条例案",
+     "date": "平成30年3月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第9号",
+     "title": "朝日町後期高齢者医療に関する条例の一部を改正する条例案",
+     "date": "平成30年3月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第10号",
+     "title": "朝日町国民健康保険条例の一部を改正する条例案",
+     "date": "平成30年3月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第11号",
+     "title": "朝日町介護保険条例の一部を改正する条例案",
+     "date": "平成30年3月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第12号",
+     "title": "朝日町指定介護予防支援事業者の指定に関し必要な事項並びに指定介護予防支援等の事業の人員及び運営並びに指定介護予防支援等に係る介護予防のための効果的な支援の方法に関する基準を定める条例の一部を改正する条例案",
+     "date": "平成30年3月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第13号",
+     "title": "朝日町指定地域密着型サービスの事業の人員、設備及び運営に関する基準を定める条例の一部を改正する条例案",
+     "date": "平成30年3月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第14号",
+     "title": "朝日町指定地域密着型介護予防サービスの事業の人員、設備及び運営並びに指定地域密着型介護予防サービスに係る介護予防のための効果的な支援の方法に関する基準を定める条例の一部を改正する条例案",
+     "date": "平成30年3月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第15号",
+     "title": "朝日町営住宅管理条例の一部を改正する条例案",
+     "date": "平成30年3月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第16号",
+     "title": "朝日町水道事業給水条例の一部を改正する条例案",
+     "date": "平成30年3月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第17号",
+     "title": "朝日町消防団員等公務災害補償条例の一部を改正する条例案",
+     "date": "平成30年3月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第18号",
+     "title": "平成29年度朝日町一般会計補正予算(第6号)",
+     "date": "平成30年3月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第19号",
+     "title": "平成29年度朝日町国民健康保険特別会計補正予算(第3号)",
+     "date": "平成30年3月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第20号",
+     "title": "平成29年度朝日町介護保険特別会計補正予算(第3号)",
+     "date": "平成30年3月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第21号",
+     "title": "平成29年度朝日町墓地公園特別会計補正予算(第2号)",
+     "date": "平成30年3月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第22号",
+     "title": "平成29年度朝日町後期高齢者医療特別会計補正予算(第2号)",
+     "date": "平成30年3月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第23号",
+     "title": "平成29年度朝日町水道事業会計補正予算(第5号)",
+     "date": "平成30年3月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第24号",
+     "title": "平成29年度朝日町公共下水道事業特別会計補正予算(第3号)",
+     "date": "平成30年3月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第25号",
+     "title": "平成30年度朝日町一般会計予算",
+     "date": "平成30年3月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第26号",
+     "title": "平成30年度朝日町国民健康保険特別会計予算",
+     "date": "平成30年3月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第27号",
+     "title": "平成30年度朝日町介護保険特別会計予算",
+     "date": "平成30年3月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第28号",
+     "title": "平成30年度朝日町墓地公園特別会計予算",
+     "date": "平成30年3月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第29号",
+     "title": "平成30年度朝日町後期高齢者医療特別会計予算",
+     "date": "平成30年3月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第30号",
+     "title": "平成30年度朝日町水道事業会計予算",
+     "date": "平成30年3月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第31号",
+     "title": "平成30年度朝日町公共下水道事業特別会計予算",
+     "date": "平成30年3月16日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "報告第1号",
+     "title": "平成29年度三重県三重郡土地開発公社経営状況及び清算報告について",
+     "date": null,
+     "result_orig": null,
+     "check": "結果の欄が空"
+    },
+    {
+     "no": "報告第2号",
+     "title": "議員派遣の報告について",
+     "date": null,
+     "result_orig": null,
+     "check": "結果の欄が空"
+    },
+    {
+     "no": "報告第3号",
+     "title": "例月出納検査結果の報告について",
+     "date": null,
+     "result_orig": null,
+     "check": "結果の欄が空"
+    },
+    {
+     "no": "報告第4号",
+     "title": "定期監査結果の報告について",
+     "date": null,
+     "result_orig": null,
+     "check": "結果の欄が空"
+    }
+   ]
+  },
+  {
+   "label": "平成30年第2回定例会",
+   "year": 2018,
+   "source": {
+    "file": "H30-2giketukekka.pdf",
+    "format": "text-pdf-table",
+    "sha256": "17376c1b382176d871dc433f940d30dcea8f7012f800e2d62b591575078d81bf",
+    "kind": "町公表の年ごとの「議決事件一覧」のページにある会期ごとの議決結果 PDF（議案番号・議案名・議決年月日・結果）",
+    "fetched_at": "2026-12-04",
+    "page_url": "https://www2.town.asahi.mie.jp/www/contents/1541142484662/index.html",
+    "url": "https://www2.town.asahi.mie.jp/www/contents/1541142484662/simple/H30-2giketukekka.pdf"
+   },
+   "members": [],
+   "notes": [],
+   "items": [
+    {
+     "no": "議案第32号",
+     "title": "専決した朝日町税条例の一部を改正する条例の承認について",
+     "date": "平成30年6月4日",
+     "result_orig": "承認",
+     "check": null
+    },
+    {
+     "no": "議案第33号",
+     "title": "工事請負契約の締結について",
+     "date": "平成30年6月4日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第34号",
+     "title": "朝日町税条例の一部を改正する条例案",
+     "date": "平成30年6月15日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第35号",
+     "title": "朝日町放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例案",
+     "date": "平成30年6月15日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第36号",
+     "title": "朝日町国民健康保険条例の一部を改正する条例案",
+     "date": "平成30年6月15日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第37号",
+     "title": "平成30年度朝日町一般会計補正予算(第1号)",
+     "date": "平成30年6月15日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第38号",
+     "title": "平成30年度朝日町介護保険特別会計補正予算(第1号)",
+     "date": "平成30年6月15日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第39号",
+     "title": "平成30年度朝日町水道事業会計補正予算(第1号)",
+     "date": "平成30年6月15日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第40号",
+     "title": "平成30年度朝日町公共下水道事業特別会計補正予算(第1号)",
+     "date": "平成30年6月15日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第41号",
+     "title": "三重県三重郡老人福祉施設組合規約の変更に関する協議について",
+     "date": "平成30年6月4日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "報告第5号",
+     "title": "平成29年度朝日町一般会計繰越明許費について",
+     "date": null,
+     "result_orig": null,
+     "check": "結果の欄が空"
+    },
+    {
+     "no": "報告第6号",
+     "title": "平成29年度朝日町公共下水道事業特別会計繰越明許費について",
+     "date": null,
+     "result_orig": null,
+     "check": "結果の欄が空"
+    },
+    {
+     "no": "報告第7号",
+     "title": "議員派遣の報告について",
+     "date": null,
+     "result_orig": null,
+     "check": "結果の欄が空"
+    },
+    {
+     "no": "報告第8号",
+     "title": "例月出納検査結果の報告について",
+     "date": null,
+     "result_orig": null,
+     "check": "結果の欄が空"
+    }
+   ]
+  },
+  {
+   "label": "平成30年第3回定例会",
+   "year": 2018,
+   "source": {
+    "file": "H30-3giketukekka.pdf",
+    "format": "text-pdf-table",
+    "sha256": "3b37c598bdb936883ab87153e9a0ab0e70b61b99386491c7abf0933a2350cf59",
+    "kind": "町公表の年ごとの「議決事件一覧」のページにある会期ごとの議決結果 PDF（議案番号・議案名・議決年月日・結果）",
+    "fetched_at": "2026-12-04",
+    "page_url": "https://www2.town.asahi.mie.jp/www/contents/1541142484662/index.html",
+    "url": "https://www2.town.asahi.mie.jp/www/contents/1541142484662/simple/H30-3giketukekka.pdf"
+   },
+   "members": [],
+   "notes": [],
+   "items": [
+    {
+     "no": "報告第9号",
+     "title": "平成29年度健全化判断比率の報告について",
+     "date": null,
+     "result_orig": null,
+     "check": "結果の欄が空"
+    },
+    {
+     "no": "報告第10号",
+     "title": "平成29年度資金不足比率の報告について",
+     "date": null,
+     "result_orig": null,
+     "check": "結果の欄が空"
+    },
+    {
+     "no": "議案第42号",
+     "title": "朝日町町道路線の認定について",
+     "date": "平成30年9月14日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第43号",
+     "title": "朝日町税条例の一部を改正する条例案",
+     "date": "平成30年9月14日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第44号",
+     "title": "平成29年度朝日町一般会計歳入歳出決算認定について",
+     "date": "平成30年9月14日",
+     "result_orig": "認定",
+     "check": null
+    },
+    {
+     "no": "議案第45号",
+     "title": "平成29年度朝日町国民健康保険特別会計歳入歳出決算認定について",
+     "date": "平成30年9月14日",
+     "result_orig": "認定",
+     "check": null
+    },
+    {
+     "no": "議案第46号",
+     "title": "平成29年度朝日町介護保険特別会計歳入歳出決算認定について",
+     "date": "平成30年9月14日",
+     "result_orig": "認定",
+     "check": null
+    },
+    {
+     "no": "議案第47号",
+     "title": "平成29年度朝日町墓地公園特別会計歳入歳出決算認定について",
+     "date": "平成30年9月14日",
+     "result_orig": "認定",
+     "check": null
+    },
+    {
+     "no": "議案第48号",
+     "title": "平成29年度朝日町後期高齢者医療特別会計歳入歳出決算認定について",
+     "date": "平成30年9月14日",
+     "result_orig": "認定",
+     "check": null
+    },
+    {
+     "no": "議案第49号",
+     "title": "平成29年度朝日町水道事業会計決算認定について",
+     "date": "平成30年9月14日",
+     "result_orig": "認定",
+     "check": null
+    },
+    {
+     "no": "議案第50号",
+     "title": "平成29年度朝日町公共下水道事業特別会計歳入歳出決算認定について",
+     "date": "平成30年9月14日",
+     "result_orig": "認定",
+     "check": null
+    },
+    {
+     "no": "議案第51号",
+     "title": "平成30年度朝日町一般会計補正予算(第2号)",
+     "date": "平成30年9月14日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第52号",
+     "title": "平成30年度朝日町国民健康保険特別会計補正予算(第1号)",
+     "date": "平成30年9月14日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第53号",
+     "title": "平成30年度朝日町介護保険特別会計補正予算(第2号)",
+     "date": "平成30年9月14日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第54号",
+     "title": "平成30年度朝日町水道事業会計補正予算(第2号)",
+     "date": "平成30年9月14日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "発議第1号",
+     "title": "議員の派遣について",
+     "date": "平成30年9月14日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "報告第11号",
+     "title": "議員派遣の報告について",
+     "date": null,
+     "result_orig": null,
+     "check": "結果の欄が空"
+    },
+    {
+     "no": "報告第12号",
+     "title": "例月出納検査結果の報告について",
+     "date": null,
+     "result_orig": null,
+     "check": "結果の欄が空"
+    }
+   ]
+  },
+  {
+   "label": "平成30年第4回定例会",
+   "year": 2018,
+   "source": {
+    "file": "H30-4giketukekka.pdf",
+    "format": "text-pdf-table",
+    "sha256": "a2e718aecda869190d0b91ecd0f26a76407c705337f25fe3b11ac18c7a474a17",
+    "kind": "町公表の年ごとの「議決事件一覧」のページにある会期ごとの議決結果 PDF（議案番号・議案名・議決年月日・結果）",
+    "fetched_at": "2026-12-04",
+    "page_url": "https://www2.town.asahi.mie.jp/www/contents/1541142484662/index.html",
+    "url": "https://www2.town.asahi.mie.jp/www/contents/1541142484662/simple/H30-4giketukekka.pdf"
+   },
+   "members": [],
+   "notes": [],
+   "items": [
+    {
+     "no": "議案第55号",
+     "title": "専決した平成30年度朝日町一般会計補正予算(第3号)の承認について",
+     "date": "平成30年12月5日",
+     "result_orig": "承認",
+     "check": null
+    },
+    {
+     "no": "議案第56号",
+     "title": "朝日町監査委員の選任について",
+     "date": "平成30年12月5日",
+     "result_orig": "同意",
+     "check": null
+    },
+    {
+     "no": "議案第57号",
+     "title": "朝日町教育委員会委員の任命について",
+     "date": "平成30年12月5日",
+     "result_orig": "同意",
+     "check": null
+    },
+    {
+     "no": "議案第58号",
+     "title": "朝日町議会の議員の議員報酬及び費用弁償に関する条例の一部を改正する条例案",
+     "date": "平成30年12月13日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第59号",
+     "title": "朝日町町長等の給料及び旅費に関する条例の一部を改正する条例案",
+     "date": "平成30年12月13日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第60号",
+     "title": "朝日町職員の給与に関する条例の一部を改正する条例案",
+     "date": "平成30年12月13日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第61号",
+     "title": "朝日町障がい者自立支援センターの設置及び管理に関する条例の一部を改正する条例案",
+     "date": "平成30年12月13日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第62号",
+     "title": "朝日町心身障害者施設の設置及び管理に関する条例を廃止する条例案",
+     "date": "平成30年12月13日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第63号",
+     "title": "朝日町国民健康保険条例の一部を改正する条例案",
+     "date": "平成30年12月13日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第64号",
+     "title": "平成30年度朝日町一般会計補正予算(第4号)",
+     "date": "平成30年12月13日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第65号",
+     "title": "平成30年度朝日町国民健康保険特別会計補正予算(第2号)",
+     "date": "平成30年12月13日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第66号",
+     "title": "平成30年度朝日町介護保険特別会計補正予算(第3号)",
+     "date": "平成30年12月13日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第67号",
+     "title": "平成30年度朝日町後期高齢者医療特別会計補正予算(第1号)",
+     "date": "平成30年12月13日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第68号",
+     "title": "平成30年度朝日町水道事業会計補正予算(第3号)",
+     "date": "平成30年12月13日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第69号",
+     "title": "平成30年度朝日町公共下水道事業特別会計補正予算(第2号)",
+     "date": "平成30年12月13日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "発議第2号",
+     "title": "親子方式による中学校給食の早期実現を求める決議",
+     "date": "平成30年12月13日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "請願第1号",
+     "title": "中学校の完全給食の早期実施を求める請願",
+     "date": "平成30年12月13日",
+     "result_orig": "不採択",
+     "check": null
+    },
+    {
+     "no": "請願第2号",
+     "title": "「若い人も高齢者も安心できる年金制度」を国の責任で創設するための意見書の提出を求める請願",
+     "date": "平成30年12月13日",
+     "result_orig": "採択",
+     "check": null
+    },
+    {
+     "no": "報告第13号",
+     "title": "教育に関する事務の管理及び執行の状況の点検及び評価報告について",
+     "date": null,
+     "result_orig": null,
+     "check": "結果の欄が空"
+    },
+    {
+     "no": "報告第14号",
+     "title": "議員派遣の報告について",
+     "date": null,
+     "result_orig": null,
+     "check": "結果の欄が空"
+    },
+    {
+     "no": "報告第15号",
+     "title": "例月出納検査結果の報告について",
+     "date": null,
+     "result_orig": null,
+     "check": "結果の欄が空"
+    },
+    {
+     "no": "意見書案第1号",
+     "title": "「若い人も高齢者も安心できる年金制度」を求める意見書",
+     "date": "平成30年12月13日",
+     "result_orig": "可決",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "平成29年第1回定例会",
+   "year": 2017,
+   "source": {
+    "file": "H29-1giketukekka.pdf",
+    "format": "text-pdf-table",
+    "sha256": "7912043908f8a451b05cf091e63399630aa27bcccd2eb85ae9cd8746915f9279",
+    "kind": "町公表の年ごとの「議決事件一覧」のページにある会期ごとの議決結果 PDF（議案番号・議案名・議決年月日・結果）",
+    "fetched_at": "2026-12-04",
+    "page_url": "https://www2.town.asahi.mie.jp/www/contents/1540534838124/index.html",
+    "url": "https://www2.town.asahi.mie.jp/www/contents/1540534838124/simple/H29-1giketukekka.pdf"
+   },
+   "members": [],
+   "notes": [],
+   "items": [
+    {
+     "no": "議案第1号",
+     "title": "朝日町副町長の選任について",
+     "date": "平成29年3月3日",
+     "result_orig": "同意",
+     "check": null
+    },
+    {
+     "no": "議案第2号",
+     "title": "朝日町墓地公園の指定管理者の指定について",
+     "date": "平成29年3月21日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第3号",
+     "title": "朝日町個人情報保護条例の一部を改正する条例案",
+     "date": "平成29年3月21日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第4号",
+     "title": "朝日町職員の勤務時間、休暇等に関する条例の一部を改正する条例案",
+     "date": "平成29年3月21日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第5号",
+     "title": "朝日町職員の育児休業等に関する条例の一部を改正する条例案",
+     "date": "平成29年3月21日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第6号",
+     "title": "朝日町委員会の委員等の報酬及び費用弁償に関する条例の一部を改正する条例案",
+     "date": "平成29年3月21日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第7号",
+     "title": "朝日町税条例等の一部を改正する条例案",
+     "date": "平成29年3月21日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第8号",
+     "title": "朝日町国民健康保険条例の一部を改正する条例案",
+     "date": "平成29年3月21日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第9号",
+     "title": "朝日町介護保険条例の一部を改正する条例案",
+     "date": "平成29年3月21日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第10号",
+     "title": "平成28年度朝日町一般会計補正予算(第6号)",
+     "date": "平成29年3月21日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第11号",
+     "title": "平成28年度朝日町国民健康保険特別会計補正予算(第4号)",
+     "date": "平成29年3月21日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第12号",
+     "title": "平成28年度朝日町介護保険特別会計補正予算(第3号)",
+     "date": "平成29年3月21日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第13号",
+     "title": "平成28年度朝日町墓地公園特別会計補正予算(第1号)",
+     "date": "平成29年3月21日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第14号",
+     "title": "平成28年度朝日町後期高齢者医療特別会計補正予算(第2号)",
+     "date": "平成29年3月21日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第15号",
+     "title": "平成28年度朝日町水道事業会計補正予算(第3号)",
+     "date": "平成29年3月21日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第16号",
+     "title": "平成28年度朝日町公共下水道事業特別会計補正予算(第3号)",
+     "date": "平成29年3月21日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第17号",
+     "title": "平成29年度朝日町一般会計予算",
+     "date": "平成29年3月21日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第18号",
+     "title": "平成29年度朝日町国民健康保険特別会計予算",
+     "date": "平成29年3月21日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第19号",
+     "title": "平成29年度朝日町介護保険特別会計予算",
+     "date": "平成29年3月21日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第20号",
+     "title": "平成29年度朝日町墓地公園特別会計予算",
+     "date": "平成29年3月21日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第21号",
+     "title": "平成29年度朝日町後期高齢者医療特別会計予算",
+     "date": "平成29年3月21日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第22号",
+     "title": "平成29年度朝日町水道事業会計予算",
+     "date": "平成29年3月21日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第23号",
+     "title": "平成29年度朝日町公共下水道事業特別会計予算",
+     "date": "平成29年3月21日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "報告第1号",
+     "title": "議員派遣の報告について",
+     "date": null,
+     "result_orig": null,
+     "check": "結果の欄が空"
+    },
+    {
+     "no": "報告第2号",
+     "title": "例月出納検査結果の報告について",
+     "date": null,
+     "result_orig": null,
+     "check": "結果の欄が空"
+    },
+    {
+     "no": "報告第3号",
+     "title": "定期監査結果の報告について",
+     "date": null,
+     "result_orig": null,
+     "check": "結果の欄が空"
+    }
+   ]
+  },
+  {
+   "label": "平成29年第2回定例会",
+   "year": 2017,
+   "source": {
+    "file": "H29-2giketukekka.pdf",
+    "format": "text-pdf-table",
+    "sha256": "f7cf8b4bcfdbe0535c3bf34831393756278d7faa36f0608254bd7ff3af58c819",
+    "kind": "町公表の年ごとの「議決事件一覧」のページにある会期ごとの議決結果 PDF（議案番号・議案名・議決年月日・結果）",
+    "fetched_at": "2026-12-04",
+    "page_url": "https://www2.town.asahi.mie.jp/www/contents/1540534838124/index.html",
+    "url": "https://www2.town.asahi.mie.jp/www/contents/1540534838124/simple/H29-2giketukekka.pdf"
+   },
+   "members": [],
+   "notes": [],
+   "items": [
+    {
+     "no": "議案第28号",
+     "title": "朝日町農業委員会委員の任命について",
+     "date": "平成29年6月2日",
+     "result_orig": "同意",
+     "check": null
+    },
+    {
+     "no": "議案第29号",
+     "title": "朝日町農業委員会委員の任命について",
+     "date": "平成29年6月2日",
+     "result_orig": "同意",
+     "check": null
+    },
+    {
+     "no": "議案第30号",
+     "title": "朝日町職員の育児休業等に関する条例の一部を改正する条例案",
+     "date": "平成29年6月12日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第31号",
+     "title": "朝日町国民健康保険条例の一部を改正する条例案",
+     "date": "平成29年6月12日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第32号",
+     "title": "平成29年度朝日町一般会計補正予算(第1号)",
+     "date": "平成29年6月12日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第33号",
+     "title": "平成29年度朝日町水道事業会計補正予算(第1号)",
+     "date": "平成29年6月12日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第34号",
+     "title": "平成29年度朝日町公共下水道事業特別会計補正予算(第1号)",
+     "date": "平成29年6月12日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第35号",
+     "title": "三重県三重郡土地開発公社の解散について",
+     "date": "平成29年6月2日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "報告第4号",
+     "title": "平成28年度朝日町一般会計繰越明許費について",
+     "date": null,
+     "result_orig": null,
+     "check": "結果の欄が空"
+    },
+    {
+     "no": "報告第5号",
+     "title": "平成28年度朝日町介護保険特別会計繰越明許費について",
+     "date": null,
+     "result_orig": null,
+     "check": "結果の欄が空"
+    },
+    {
+     "no": "報告第6号",
+     "title": "平成28年度朝日町公共下水道事業特別会計繰越明許費について",
+     "date": null,
+     "result_orig": null,
+     "check": "結果の欄が空"
+    },
+    {
+     "no": "報告第7号",
+     "title": "平成28年度三重県三重郡土地開発公社経営状況の報告について",
+     "date": null,
+     "result_orig": null,
+     "check": "結果の欄が空"
+    },
+    {
+     "no": "報告第8号",
+     "title": "議員派遣の報告について",
+     "date": null,
+     "result_orig": null,
+     "check": "結果の欄が空"
+    },
+    {
+     "no": "報告第9号",
+     "title": "例月出納検査結果の報告について",
+     "date": null,
+     "result_orig": null,
+     "check": "結果の欄が空"
+    }
+   ]
+  },
+  {
+   "label": "平成29年第3回定例会",
+   "year": 2017,
+   "source": {
+    "file": "H29-3giketukekka.pdf",
+    "format": "text-pdf-table",
+    "sha256": "91fec03880fc0bcd9635de8421a21bf394f43d6fd5f37ce2f681df0d77b52a74",
+    "kind": "町公表の年ごとの「議決事件一覧」のページにある会期ごとの議決結果 PDF（議案番号・議案名・議決年月日・結果）",
+    "fetched_at": "2026-12-04",
+    "page_url": "https://www2.town.asahi.mie.jp/www/contents/1540534838124/index.html",
+    "url": "https://www2.town.asahi.mie.jp/www/contents/1540534838124/simple/H29-3giketukekka.pdf"
+   },
+   "members": [],
+   "notes": [],
+   "items": [
+    {
+     "no": "報告第10号",
+     "title": "平成28年度健全化判断比率の報告について",
+     "date": null,
+     "result_orig": null,
+     "check": "結果の欄が空"
+    },
+    {
+     "no": "報告第11号",
+     "title": "平成28年度資金不足比率の報告について",
+     "date": null,
+     "result_orig": null,
+     "check": "結果の欄が空"
+    },
+    {
+     "no": "議案第37号",
+     "title": "平成28年度朝日町一般会計歳入歳出決算認定について",
+     "date": "平成29年9月11日",
+     "result_orig": "認定",
+     "check": null
+    },
+    {
+     "no": "議案第38号",
+     "title": "平成28年度朝日町国民健康保険特別会計歳入歳出決算認定について",
+     "date": "平成29年9月11日",
+     "result_orig": "認定",
+     "check": null
+    },
+    {
+     "no": "議案第39号",
+     "title": "平成28年度朝日町介護保険特別会計歳入歳出決算認定について",
+     "date": "平成29年9月11日",
+     "result_orig": "認定",
+     "check": null
+    },
+    {
+     "no": "議案第40号",
+     "title": "平成28年度朝日町墓地公園特別会計歳入歳出決算認定について",
+     "date": "平成29年9月11日",
+     "result_orig": "認定",
+     "check": null
+    },
+    {
+     "no": "議案第41号",
+     "title": "平成28年度朝日町後期高齢者医療特別会計歳入歳出決算認定について",
+     "date": "平成29年9月11日",
+     "result_orig": "認定",
+     "check": null
+    },
+    {
+     "no": "議案第42号",
+     "title": "平成28年度朝日町水道事業会計決算認定について",
+     "date": "平成29年9月11日",
+     "result_orig": "認定",
+     "check": null
+    },
+    {
+     "no": "議案第43号",
+     "title": "平成28年度朝日町公共下水道事業特別会計歳入歳出決算認定について",
+     "date": "平成29年9月11日",
+     "result_orig": "認定",
+     "check": null
+    },
+    {
+     "no": "議案第44号",
+     "title": "平成29年度朝日町一般会計補正予算(第2号)",
+     "date": "平成29年9月11日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第45号",
+     "title": "平成29年度朝日町国民健康保険特別会計補正予算(第1号)",
+     "date": "平成29年9月11日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第46号",
+     "title": "平成29年度朝日町介護保険特別会計補正予算(第1号)",
+     "date": "平成29年9月11日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第47号",
+     "title": "平成29年度朝日町墓地公園特別会計補正予算(第1号)",
+     "date": "平成29年9月11日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第48号",
+     "title": "平成29年度朝日町水道事業会計補正予算(第2号)",
+     "date": "平成29年9月11日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "意見書第1号",
+     "title": "義務教育費国庫負担制度の存続と更なる充実を求める意見書",
+     "date": "平成29年9月11日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "意見書第2号",
+     "title": "教職員定数改善計画の策定・実施と教育予算拡充を求める意見書",
+     "date": "平成29年9月11日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "意見書第3号",
+     "title": "子どもの貧困対策の推進と就学・修学支援に関わる制度の拡充を求める意見書",
+     "date": "平成29年9月11日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "意見書第4号",
+     "title": "防災対策の充実を求める意見書",
+     "date": "平成29年9月11日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "意見書第5号",
+     "title": "道路整備に係る補助率等の嵩上げ措置の継続を求める意見書",
+     "date": "平成29年9月11日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "報告第12号",
+     "title": "議員派遣の報告について",
+     "date": null,
+     "result_orig": null,
+     "check": "結果の欄が空"
+    },
+    {
+     "no": "報告第13号",
+     "title": "例月出納検査結果の報告について",
+     "date": null,
+     "result_orig": null,
+     "check": "結果の欄が空"
+    }
+   ]
+  },
+  {
+   "label": "平成29年第4回定例会",
+   "year": 2017,
+   "source": {
+    "file": "H29-4giketukekka.pdf",
+    "format": "text-pdf-table",
+    "sha256": "1b3bb0e762d650a7098b1d205d0dd39bf1c99502f3a07cfef54a2af04d752a8c",
+    "kind": "町公表の年ごとの「議決事件一覧」のページにある会期ごとの議決結果 PDF（議案番号・議案名・議決年月日・結果）",
+    "fetched_at": "2026-12-04",
+    "page_url": "https://www2.town.asahi.mie.jp/www/contents/1540534838124/index.html",
+    "url": "https://www2.town.asahi.mie.jp/www/contents/1540534838124/simple/H29-4giketukekka.pdf"
+   },
+   "members": [],
+   "notes": [],
+   "items": [
+    {
+     "no": "議案第49号",
+     "title": "専決した平成29年度朝日町一般会計補正予算(第3号)の承認について",
+     "date": "平成29年12月1日",
+     "result_orig": "承認",
+     "check": null
+    },
+    {
+     "no": "議案第50号",
+     "title": "朝日町固定資産評価審査委員会委員の選任について",
+     "date": "平成29年12月1日",
+     "result_orig": "同意",
+     "check": null
+    },
+    {
+     "no": "議案第51号",
+     "title": "朝日町個人情報保護条例の一部を改正する条例案",
+     "date": "平成29年12月11日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第52号",
+     "title": "朝日町職員の育児休業等に関する条例の一部を改正する条例案",
+     "date": "平成29年12月11日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第53号",
+     "title": "平成29年度朝日町一般会計補正予算(第4号)",
+     "date": "平成29年12月11日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第54号",
+     "title": "平成29年度朝日町国民健康保険特別会計補正予算(第2号)",
+     "date": "平成29年12月11日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第55号",
+     "title": "平成29年度朝日町介護保険特別会計補正予算(第2号)",
+     "date": "平成29年12月11日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第56号",
+     "title": "平成29年度朝日町後期高齢者医療特別会計補正予算(第1号)",
+     "date": "平成29年12月11日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第57号",
+     "title": "平成29年度朝日町水道事業会計補正予算(第3号)",
+     "date": "平成29年12月11日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第58号",
+     "title": "朝日町職員の勤務時間、休暇等に関する条例の一部を改正する条例案",
+     "date": "平成29年12月11日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第59号",
+     "title": "朝日町職員の育児休業等に関する条例の一部を改正する条例案",
+     "date": "平成29年12月11日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第60号",
+     "title": "朝日町議会の議員の議員報酬及び費用弁償に関する条例の一部を改正する条例案",
+     "date": "平成29年12月11日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第61号",
+     "title": "朝日町町長等の給料及び旅費に関する条例の一部を改正する条例案",
+     "date": "平成29年12月11日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第62号",
+     "title": "朝日町職員の給与に関する条例の一部を改正する条例案",
+     "date": "平成29年12月11日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第63号",
+     "title": "平成29年度朝日町一般会計補正予算(第5号)",
+     "date": "平成29年12月11日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第64号",
+     "title": "平成29年度朝日町水道事業会計補正予算(第4号)",
+     "date": "平成29年12月11日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "議案第65号",
+     "title": "平成29年度朝日町公共下水道事業特別会計補正予算(第2号)",
+     "date": "平成29年12月11日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "意見書案第6号",
+     "title": "全国森林環境税の創設に関する意見書",
+     "date": "平成29年12月11日",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "報告第14号",
+     "title": "教育に関する事務の管理及び執行の状況の点検及び評価報告について",
+     "date": null,
+     "result_orig": null,
+     "check": "結果の欄が空"
+    },
+    {
+     "no": "報告第15号",
+     "title": "議員派遣の報告について",
+     "date": null,
+     "result_orig": null,
+     "check": "結果の欄が空"
+    },
+    {
+     "no": "報告第16号",
+     "title": "例月出納検査結果の報告について",
+     "date": null,
+     "result_orig": null,
+     "check": "結果の欄が空"
+    }
+   ]
+  },
+  {
+   "label": "平成29年第1回臨時会",
+   "year": 2017,
+   "source": {
+    "file": "H29-rin1kiketukekka.pdf",
+    "format": "text-pdf-table",
+    "sha256": "0fc2789377a3193bd11903fca9dd37c9661b7f02a4a3d5e4858449c8ed9e6ebf",
+    "kind": "町公表の年ごとの「議決事件一覧」のページにある会期ごとの議決結果 PDF（議案番号・議案名・議決年月日・結果）",
+    "fetched_at": "2026-12-04",
+    "page_url": "https://www2.town.asahi.mie.jp/www/contents/1540534838124/index.html",
+    "url": "https://www2.town.asahi.mie.jp/www/contents/1540534838124/simple/H29-rin1kiketukekka.pdf"
+   },
+   "members": [],
+   "notes": [],
+   "items": [
+    {
+     "no": "議案第24号",
+     "title": "専決した朝日町税条例の一部を改正する条例の承認について",
+     "date": "平成29年4月28日",
+     "result_orig": "承認",
+     "check": null
+    },
+    {
+     "no": "議案第25号",
+     "title": "専決した朝日町消防団員等公務災害補償条例の一部を改正する条例の承認について",
+     "date": "平成29年4月28日",
+     "result_orig": "承認",
+     "check": null
+    },
+    {
+     "no": "議案第26号",
+     "title": "朝日町固定資産評価員の選任について",
+     "date": "平成29年4月28日",
+     "result_orig": "同意",
+     "check": null
+    },
+    {
+     "no": "議案第27号",
+     "title": "朝日町監査委員の選任について",
+     "date": "平成29年4月28日",
+     "result_orig": "同意",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "平成29年第2回臨時会",
+   "year": 2017,
+   "source": {
+    "file": "H29-rin2kiketukekka.pdf",
+    "format": "text-pdf-table",
+    "sha256": "fce7e66246b866b6812b43ad2a251bbcc76230e04d8510be3d5fb67aec93ed43",
+    "kind": "町公表の年ごとの「議決事件一覧」のページにある会期ごとの議決結果 PDF（議案番号・議案名・議決年月日・結果）",
+    "fetched_at": "2026-12-04",
+    "page_url": "https://www2.town.asahi.mie.jp/www/contents/1540534838124/index.html",
+    "url": "https://www2.town.asahi.mie.jp/www/contents/1540534838124/simple/H29-rin2kiketukekka.pdf"
+   },
+   "members": [],
+   "notes": [],
+   "items": [
+    {
+     "no": "議案第36号",
+     "title": "工事請負契約の締結について",
+     "date": "平成29年6月29日",
+     "result_orig": "可決",
+     "check": null
+    }
+   ]
+  }
+ ]
+}

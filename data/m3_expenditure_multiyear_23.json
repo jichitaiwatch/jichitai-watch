@@ -1,0 +1,6887 @@
+{
+  "schema_version": "1.0",
+  "title": "住民一人あたり分野別支出（多年度）",
+  "provider": "総務省 市区町村別決算状況調",
+  "period": "FY2015〜FY2024（各年度10月頃公表の決算統計）",
+  "updated": "2026-10-18",
+  "unit_amount": "千円",
+  "unit_percapita": "円/人",
+  "population_source": "住民基本台帳登載人口（各年度概況表・年度により基準日表記が異なる。詳細はsources参照）",
+  "fields": [
+    "民生費",
+    "教育費",
+    "土木費",
+    "普通建設事業費"
+  ],
+  "notes": [
+    "列位置は年度により変わる（現物確認：普通建設事業費の列位置はFY2015=73列目・FY2024=151列目）。固定列インデックスではなく、各年度の見出しテキスト（団体コード/団体名/民生費/教育費/土木費/普通建設事業費/歳入総額/歳出総額/住民基本台帳登載人口）を毎年検出して抽出している。",
+    "national/prefectureは人口加重平均（合計千円÷合計人口×1000）。単純算術平均ではない（m3_expenditure.pyと同じ方式・理由）。",
+    "欠損（ファイルに団体コード自体が見つからない、または見出し検出に失敗した年度）はnullで保持しmissing_codes_by_yearに一覧する。0や前年値で埋めていない。"
+  ],
+  "sources": [
+    {
+      "fy": 2015,
+      "role": "shi_gaikyo",
+      "source_url": "https://www.soumu.go.jp/main_content/000473891.xls",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "ec8ef39eac154b1a7194791384ea92bce570ea91081740283bcc0b1c0121d706",
+      "cache_file": "kessan_fy2015_shi_gaikyo.xls"
+    },
+    {
+      "fy": 2015,
+      "role": "shi_mokuteki",
+      "source_url": "https://www.soumu.go.jp/main_content/000473893.xls",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "6bc7d86c246b473c2bb2ff68e95cc3281c66b8bf1a5fbf64b04329cf2a4ca1a1",
+      "cache_file": "kessan_fy2015_shi_mokuteki.xls"
+    },
+    {
+      "fy": 2015,
+      "role": "shi_seishitsu",
+      "source_url": "https://www.soumu.go.jp/main_content/000473894.xls",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "261ad48e82c3844f1a8e40b1a01273b92a370996be5fdb0d942aff5bc844672c",
+      "cache_file": "kessan_fy2015_shi_seishitsu.xls"
+    },
+    {
+      "fy": 2015,
+      "role": "machi_gaikyo",
+      "source_url": "https://www.soumu.go.jp/main_content/000473896.xls",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "bb3a1cf2e47e7860d3a4694b39f798e9686b7a89981b575e5c73a1dbfb314cbf",
+      "cache_file": "kessan_fy2015_machi_gaikyo.xls"
+    },
+    {
+      "fy": 2015,
+      "role": "machi_mokuteki",
+      "source_url": "https://www.soumu.go.jp/main_content/000473898.xls",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "3d0d164c0a1f2ccd06c0e12fc1f242f6f1459ba3dc9dafcf912ac192915928bf",
+      "cache_file": "kessan_fy2015_machi_mokuteki.xls"
+    },
+    {
+      "fy": 2015,
+      "role": "machi_seishitsu",
+      "source_url": "https://www.soumu.go.jp/main_content/000473899.xls",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "d14c136e8b8f6aaafbc2c5e4b3ca2273e83af74552d26a7e3a23b0d6604abb56",
+      "cache_file": "kessan_fy2015_machi_seishitsu.xls"
+    },
+    {
+      "fy": 2016,
+      "role": "shi_gaikyo",
+      "source_url": "https://www.soumu.go.jp/main_content/000539364.xls",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "44574ba3edf76f71a15727ffdc9af602960962ca3385f401a806186600d03a2e",
+      "cache_file": "kessan_fy2016_shi_gaikyo.xls"
+    },
+    {
+      "fy": 2016,
+      "role": "shi_mokuteki",
+      "source_url": "https://www.soumu.go.jp/main_content/000539366.xls",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "49ecab6e717251125858e20b637ee8a418022790c7bb633b3c315c3e611b28e8",
+      "cache_file": "kessan_fy2016_shi_mokuteki.xls"
+    },
+    {
+      "fy": 2016,
+      "role": "shi_seishitsu",
+      "source_url": "https://www.soumu.go.jp/main_content/000539367.xls",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "ed5cb5df0a06e9469931f2760535299bae3d1065a18e25c9fd748afb36b2f727",
+      "cache_file": "kessan_fy2016_shi_seishitsu.xls"
+    },
+    {
+      "fy": 2016,
+      "role": "machi_gaikyo",
+      "source_url": "https://www.soumu.go.jp/main_content/000539369.xls",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "f478a1eb9cff3db01501f25e361f5b607fa0355d86cab6d2bead82638fd7623b",
+      "cache_file": "kessan_fy2016_machi_gaikyo.xls"
+    },
+    {
+      "fy": 2016,
+      "role": "machi_mokuteki",
+      "source_url": "https://www.soumu.go.jp/main_content/000539371.xls",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "f4d32e03b9a4848b849ad7f74317bae00d1843b5a92e003d0252885a259eb8be",
+      "cache_file": "kessan_fy2016_machi_mokuteki.xls"
+    },
+    {
+      "fy": 2016,
+      "role": "machi_seishitsu",
+      "source_url": "https://www.soumu.go.jp/main_content/000539372.xls",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "97db1e1dfa1439b6540922567165d583d485d02a6613fd43225f800a84665855",
+      "cache_file": "kessan_fy2016_machi_seishitsu.xls"
+    },
+    {
+      "fy": 2017,
+      "role": "shi_gaikyo",
+      "source_url": "https://www.soumu.go.jp/main_content/000607403.xlsx",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "c1d3c455c608fb51fd02c419a600eadcacde4c9f11ef6dca0b1154e0b71df899",
+      "cache_file": "kessan_fy2017_shi_gaikyo.xlsx"
+    },
+    {
+      "fy": 2017,
+      "role": "shi_mokuteki",
+      "source_url": "https://www.soumu.go.jp/main_content/000607405.xlsx",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "ce9b5b15041243b640ab80784a956efa610004dee2f12b461642062ffc366bab",
+      "cache_file": "kessan_fy2017_shi_mokuteki.xlsx"
+    },
+    {
+      "fy": 2017,
+      "role": "shi_seishitsu",
+      "source_url": "https://www.soumu.go.jp/main_content/000607406.xlsx",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "c186361b2200b01e11af02ad2a91b65b2cebc08c5677307fe72d89d95ebbb627",
+      "cache_file": "kessan_fy2017_shi_seishitsu.xlsx"
+    },
+    {
+      "fy": 2017,
+      "role": "machi_gaikyo",
+      "source_url": "https://www.soumu.go.jp/main_content/000607408.xlsx",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "a5c42ce02e13ab174f21fdcb318ab63e18cfb4f6759b8912ddd2f5fa35ae4d63",
+      "cache_file": "kessan_fy2017_machi_gaikyo.xlsx"
+    },
+    {
+      "fy": 2017,
+      "role": "machi_mokuteki",
+      "source_url": "https://www.soumu.go.jp/main_content/000607410.xlsx",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "1a15c5a5a3f92707fa962d357b633cf01d9733b85ee50513d01f24b6bfe0ebe1",
+      "cache_file": "kessan_fy2017_machi_mokuteki.xlsx"
+    },
+    {
+      "fy": 2017,
+      "role": "machi_seishitsu",
+      "source_url": "https://www.soumu.go.jp/main_content/000607411.xlsx",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "ae685b097930a390cbc068168e528695bdf372d4779a55c6a12e0e6b36b1060b",
+      "cache_file": "kessan_fy2017_machi_seishitsu.xlsx"
+    },
+    {
+      "fy": 2018,
+      "role": "shi_gaikyo",
+      "source_url": "https://www.soumu.go.jp/main_content/000676020.xlsx",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "488d76d47232ab378fe15698a55364cf31a6061347fb65d95fcdc4255105bce5",
+      "cache_file": "kessan_fy2018_shi_gaikyo.xlsx"
+    },
+    {
+      "fy": 2018,
+      "role": "shi_mokuteki",
+      "source_url": "https://www.soumu.go.jp/main_content/000676022.xlsx",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "b977e61e9ca44d8bbfb9015ab254ae7425c6a8022b5ac8ca61d6ccf11999901d",
+      "cache_file": "kessan_fy2018_shi_mokuteki.xlsx"
+    },
+    {
+      "fy": 2018,
+      "role": "shi_seishitsu",
+      "source_url": "https://www.soumu.go.jp/main_content/000676023.xlsx",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "9a4638a3cd2dffb1cb8ad342106cb4cda37fca8307c6b4f564de3ecedd00d448",
+      "cache_file": "kessan_fy2018_shi_seishitsu.xlsx"
+    },
+    {
+      "fy": 2018,
+      "role": "machi_gaikyo",
+      "source_url": "https://www.soumu.go.jp/main_content/000676025.xlsx",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "690cc64c26d0bafb3c64a26a19a3445bace3d45d8904b62127dd41903e9183e8",
+      "cache_file": "kessan_fy2018_machi_gaikyo.xlsx"
+    },
+    {
+      "fy": 2018,
+      "role": "machi_mokuteki",
+      "source_url": "https://www.soumu.go.jp/main_content/000676027.xlsx",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "4cd607168824997d5daf41ae8ff4c504e1474d6e2ea4be8b3d9e8d7711631c24",
+      "cache_file": "kessan_fy2018_machi_mokuteki.xlsx"
+    },
+    {
+      "fy": 2018,
+      "role": "machi_seishitsu",
+      "source_url": "https://www.soumu.go.jp/main_content/000676028.xlsx",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "672346376b32658825159cfa960ca221777783f8e60161c16a710b6f15246949",
+      "cache_file": "kessan_fy2018_machi_seishitsu.xlsx"
+    },
+    {
+      "fy": 2019,
+      "role": "shi_gaikyo",
+      "source_url": "https://www.soumu.go.jp/main_content/000738076.xlsx",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "ae479e9f12efaf909ce1dc88d9d7df8f44e3498206d91436c66ef10be84f57ce",
+      "cache_file": "kessan_fy2019_shi_gaikyo.xlsx"
+    },
+    {
+      "fy": 2019,
+      "role": "shi_mokuteki",
+      "source_url": "https://www.soumu.go.jp/main_content/000738078.xlsx",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "8a74352facd032dade8b9ae153d22daaf19c615f9c4bdb1c4547605bb6fd137c",
+      "cache_file": "kessan_fy2019_shi_mokuteki.xlsx"
+    },
+    {
+      "fy": 2019,
+      "role": "shi_seishitsu",
+      "source_url": "https://www.soumu.go.jp/main_content/000738079.xlsx",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "93a1783b151231e60e48c84e12ab2a94b11e0dbaaa5a1b50fd8ed944485fe56d",
+      "cache_file": "kessan_fy2019_shi_seishitsu.xlsx"
+    },
+    {
+      "fy": 2019,
+      "role": "machi_gaikyo",
+      "source_url": "https://www.soumu.go.jp/main_content/000738081.xlsx",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "536ef812740e726692e7dc4b6748f8fbf654d14a58023774ae61480d7ccc393a",
+      "cache_file": "kessan_fy2019_machi_gaikyo.xlsx"
+    },
+    {
+      "fy": 2019,
+      "role": "machi_mokuteki",
+      "source_url": "https://www.soumu.go.jp/main_content/000738083.xlsx",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "15621b169168872fe1fc7f4886e398a2bc9bc5cbd73e6951ca7bee7a93c63549",
+      "cache_file": "kessan_fy2019_machi_mokuteki.xlsx"
+    },
+    {
+      "fy": 2019,
+      "role": "machi_seishitsu",
+      "source_url": "https://www.soumu.go.jp/main_content/000738084.xlsx",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "c7729e721e17f2579f98f000a7adb30c05fdeb57cc97d25396753f1d26c0023a",
+      "cache_file": "kessan_fy2019_machi_seishitsu.xlsx"
+    },
+    {
+      "fy": 2020,
+      "role": "shi_gaikyo",
+      "source_url": "https://www.soumu.go.jp/main_content/000800819.xlsx",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "b2a9dc2dc3f4995df97c6cc42d0078a8b903987aa8f0d9ab1eb6af84c002a9e9",
+      "cache_file": "kessan_fy2020_shi_gaikyo.xlsx"
+    },
+    {
+      "fy": 2020,
+      "role": "shi_mokuteki",
+      "source_url": "https://www.soumu.go.jp/main_content/000800822.xlsx",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "711f1c576b9b7a4b1ff3824eb0f303f602fe070ba4646318ac809ded78c869d4",
+      "cache_file": "kessan_fy2020_shi_mokuteki.xlsx"
+    },
+    {
+      "fy": 2020,
+      "role": "shi_seishitsu",
+      "source_url": "https://www.soumu.go.jp/main_content/000800823.xlsx",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "c74d7ddc9fafc6f2358868e6cfc7ad3ac2369541cb6850bac20b6e8b3200024d",
+      "cache_file": "kessan_fy2020_shi_seishitsu.xlsx"
+    },
+    {
+      "fy": 2020,
+      "role": "machi_gaikyo",
+      "source_url": "https://www.soumu.go.jp/main_content/000800826.xlsx",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "426064dae1358c3fbaabddf6969c52223babec735f91b88f675f1934586240d6",
+      "cache_file": "kessan_fy2020_machi_gaikyo.xlsx"
+    },
+    {
+      "fy": 2020,
+      "role": "machi_mokuteki",
+      "source_url": "https://www.soumu.go.jp/main_content/000800830.xlsx",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "fd4fcf11c7eb7ff13a8e0ae6181654651be3b51fe8b094da7f7dd73e29072485",
+      "cache_file": "kessan_fy2020_machi_mokuteki.xlsx"
+    },
+    {
+      "fy": 2020,
+      "role": "machi_seishitsu",
+      "source_url": "https://www.soumu.go.jp/main_content/000800832.xlsx",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "e98c7271446ee82f6cb3509f11ccd183af2ab838a156a47cd667d792d3147ff1",
+      "cache_file": "kessan_fy2020_machi_seishitsu.xlsx"
+    },
+    {
+      "fy": 2021,
+      "role": "shi_gaikyo",
+      "source_url": "https://www.soumu.go.jp/main_content/000871018.xlsx",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "bb03a28b1aac66337f8d51d34b8593165d618af35ef5f341dca8f25a973c0acb",
+      "cache_file": "kessan_fy2021_shi_gaikyo.xlsx"
+    },
+    {
+      "fy": 2021,
+      "role": "shi_mokuteki",
+      "source_url": "https://www.soumu.go.jp/main_content/000871020.xlsx",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "75fb9b341570ec8928b26688aa24d23ea0a329b4c69de596da10710e9bc61c6b",
+      "cache_file": "kessan_fy2021_shi_mokuteki.xlsx"
+    },
+    {
+      "fy": 2021,
+      "role": "shi_seishitsu",
+      "source_url": "https://www.soumu.go.jp/main_content/000871021.xlsx",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "abeb333a42c923758b96a9b729ede75bc6365598d60ea07dd40fcadf3d36ea39",
+      "cache_file": "kessan_fy2021_shi_seishitsu.xlsx"
+    },
+    {
+      "fy": 2021,
+      "role": "machi_gaikyo",
+      "source_url": "https://www.soumu.go.jp/main_content/000871023.xlsx",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "8cc35c1e946769e00e1dc6bf0ca08e31f73bb9e1acdd1e718c54afebb18e6e7c",
+      "cache_file": "kessan_fy2021_machi_gaikyo.xlsx"
+    },
+    {
+      "fy": 2021,
+      "role": "machi_mokuteki",
+      "source_url": "https://www.soumu.go.jp/main_content/000871025.xlsx",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "18246ccfb29afc45bda162d04211f4a84094a6c9a168fbcaeb284e75ceae196f",
+      "cache_file": "kessan_fy2021_machi_mokuteki.xlsx"
+    },
+    {
+      "fy": 2021,
+      "role": "machi_seishitsu",
+      "source_url": "https://www.soumu.go.jp/main_content/000871026.xlsx",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "fe53ff9550c177bd05b44ccb1feeb8ea4e98991382cd45079e99dcceb7c224e9",
+      "cache_file": "kessan_fy2021_machi_seishitsu.xlsx"
+    },
+    {
+      "fy": 2022,
+      "role": "shi_gaikyo",
+      "source_url": "https://www.soumu.go.jp/main_content/000937287.xlsx",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "ef99b54fe09564e0fe9dccdf502c2814b47281000a2cd82661a872ac857f5fbe",
+      "cache_file": "kessan_fy2022_shi_gaikyo.xlsx"
+    },
+    {
+      "fy": 2022,
+      "role": "shi_mokuteki",
+      "source_url": "https://www.soumu.go.jp/main_content/000937289.xlsx",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "1258b17653882dae594fa2fe72b4a79638969587eb4924e307b3cb01e6ba7c8e",
+      "cache_file": "kessan_fy2022_shi_mokuteki.xlsx"
+    },
+    {
+      "fy": 2022,
+      "role": "shi_seishitsu",
+      "source_url": "https://www.soumu.go.jp/main_content/000937290.xlsx",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "7945df31289cd69781a78dfbc738edda74d5fd84741c3c81691df994d2e78b62",
+      "cache_file": "kessan_fy2022_shi_seishitsu.xlsx"
+    },
+    {
+      "fy": 2022,
+      "role": "machi_gaikyo",
+      "source_url": "https://www.soumu.go.jp/main_content/000937292.xlsx",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "35efd29b58ef8d56c01944e27b51a88c722a28ccb27c1311e2332921ec4f2d8f",
+      "cache_file": "kessan_fy2022_machi_gaikyo.xlsx"
+    },
+    {
+      "fy": 2022,
+      "role": "machi_mokuteki",
+      "source_url": "https://www.soumu.go.jp/main_content/000937294.xlsx",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "0e27938eead1becc77ff3caab18ccd991a9746e791ee873080ff3496808f50d9",
+      "cache_file": "kessan_fy2022_machi_mokuteki.xlsx"
+    },
+    {
+      "fy": 2022,
+      "role": "machi_seishitsu",
+      "source_url": "https://www.soumu.go.jp/main_content/000937295.xlsx",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "948c52309eafa417496498c1137223a217eb90018f49af36a1e181b49fb6902c",
+      "cache_file": "kessan_fy2022_machi_seishitsu.xlsx"
+    },
+    {
+      "fy": 2023,
+      "role": "shi_gaikyo",
+      "source_url": "https://www.soumu.go.jp/main_content/000999900.xlsx",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "fa95397dba35425c8ba7ef6ab71041ebc3ac77578b226be9ac092c5de7bcc240",
+      "cache_file": "kessan_fy2023_shi_gaikyo.xlsx"
+    },
+    {
+      "fy": 2023,
+      "role": "shi_mokuteki",
+      "source_url": "https://www.soumu.go.jp/main_content/000999902.xlsx",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "4961e05a6f8436daa89f96e090f6c1d57abe0fd35469413118c9a960e6bcf3bf",
+      "cache_file": "kessan_fy2023_shi_mokuteki.xlsx"
+    },
+    {
+      "fy": 2023,
+      "role": "shi_seishitsu",
+      "source_url": "https://www.soumu.go.jp/main_content/000999903.xlsx",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "9991c459ca1cf93550b72e4ebf9366a17ebd8fff42d4cce57be2ee69139a9454",
+      "cache_file": "kessan_fy2023_shi_seishitsu.xlsx"
+    },
+    {
+      "fy": 2023,
+      "role": "machi_gaikyo",
+      "source_url": "https://www.soumu.go.jp/main_content/000999905.xlsx",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "e59baacdc93b14c5e262d55405b0e6d1e79826e0746e50343cf5c830fbe9293c",
+      "cache_file": "kessan_fy2023_machi_gaikyo.xlsx"
+    },
+    {
+      "fy": 2023,
+      "role": "machi_mokuteki",
+      "source_url": "https://www.soumu.go.jp/main_content/000999908.xlsx",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "f3dfe992968fb1583261b75f8ff6b05cdd30224162badef6370bf6ebf1c02007",
+      "cache_file": "kessan_fy2023_machi_mokuteki.xlsx"
+    },
+    {
+      "fy": 2023,
+      "role": "machi_seishitsu",
+      "source_url": "https://www.soumu.go.jp/main_content/000999910.xlsx",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "1c41856dc39b9729f93fcc23489966e5aabb66590e40fae3820a5fa9cac77219",
+      "cache_file": "kessan_fy2023_machi_seishitsu.xlsx"
+    },
+    {
+      "fy": 2024,
+      "role": "shi_gaikyo",
+      "source_url": "https://www.soumu.go.jp/main_content/001061669.xlsx",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "700fc73e7547cc7b0afafd597004489f7d9b1472667b7b576188350052eef96f",
+      "cache_file": "kessan_fy2024_shi_gaikyo.xlsx"
+    },
+    {
+      "fy": 2024,
+      "role": "shi_mokuteki",
+      "source_url": "https://www.soumu.go.jp/main_content/001061671.xlsx",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "a5928ea0f8134d93f19273c263ee5baab525caa7db1ef5d1dd7db28327249778",
+      "cache_file": "kessan_fy2024_shi_mokuteki.xlsx"
+    },
+    {
+      "fy": 2024,
+      "role": "shi_seishitsu",
+      "source_url": "https://www.soumu.go.jp/main_content/001061672.xlsx",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "05e6da4e1d2608915c4804fe24e24a6ea49f535247499bf1e85cd093b5d322fc",
+      "cache_file": "kessan_fy2024_shi_seishitsu.xlsx"
+    },
+    {
+      "fy": 2024,
+      "role": "machi_gaikyo",
+      "source_url": "https://www.soumu.go.jp/main_content/001061674.xlsx",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "dbd2306e0814524e3127137001853403e210920aa7446e21db57283b541226dd",
+      "cache_file": "kessan_fy2024_machi_gaikyo.xlsx"
+    },
+    {
+      "fy": 2024,
+      "role": "machi_mokuteki",
+      "source_url": "https://www.soumu.go.jp/main_content/001061676.xlsx",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "b1ecb4af94638244d51b920f37d0d4e4f8312386309d78d0a3f3a8801a44f49a",
+      "cache_file": "kessan_fy2024_machi_mokuteki.xlsx"
+    },
+    {
+      "fy": 2024,
+      "role": "machi_seishitsu",
+      "source_url": "https://www.soumu.go.jp/main_content/001061677.xlsx",
+      "source_page": "https://www.soumu.go.jp/iken/kessan_jokyo_1.html",
+      "fetched_at": "2026-10-18",
+      "source_file_hash_sha256": "f46ffed96050722a92ae37ff7fc8fd51b206a8bbbae09a48aab4c8645d8cd8a8",
+      "cache_file": "kessan_fy2024_machi_seishitsu.xlsx"
+    }
+  ],
+  "data": [
+    {
+      "area_code": "231002",
+      "市区町村名": "名古屋市",
+      "fy2015": {
+        "人口_人": 2269444,
+        "民生費_千円": 400842842,
+        "民生費_円/人": 176626,
+        "教育費_千円": 84672222,
+        "教育費_円/人": 37310,
+        "土木費_千円": 139520356,
+        "土木費_円/人": 61478,
+        "普通建設事業費_千円": 82874024,
+        "普通建設事業費_円/人": 36517
+      },
+      "fy2016": {
+        "人口_人": 2279194,
+        "民生費_千円": 413808475,
+        "民生費_円/人": 181559,
+        "教育費_千円": 86578432,
+        "教育費_円/人": 37986,
+        "土木費_千円": 143501706,
+        "土木費_円/人": 62962,
+        "普通建設事業費_千円": 93557031,
+        "普通建設事業費_円/人": 41048
+      },
+      "fy2017": {
+        "人口_人": 2288240,
+        "民生費_千円": 424160654,
+        "民生費_円/人": 185365,
+        "教育費_千円": 177973002,
+        "教育費_円/人": 77777,
+        "土木費_千円": 137261920,
+        "土木費_円/人": 59986,
+        "普通建設事業費_千円": 94974157,
+        "普通建設事業費_円/人": 41505
+      },
+      "fy2018": {
+        "人口_人": 2294362,
+        "民生費_千円": 425670639,
+        "民生費_円/人": 185529,
+        "教育費_千円": 182213442,
+        "教育費_円/人": 79418,
+        "土木費_千円": 142423961,
+        "土木費_円/人": 62076,
+        "普通建設事業費_千円": 120011378,
+        "普通建設事業費_円/人": 52307
+      },
+      "fy2019": {
+        "人口_人": 2301639,
+        "民生費_千円": 441750894,
+        "民生費_円/人": 191929,
+        "教育費_千円": 187397614,
+        "教育費_円/人": 81419,
+        "土木費_千円": 140864894,
+        "土木費_円/人": 61202,
+        "普通建設事業費_千円": 106186366,
+        "普通建設事業費_円/人": 46135
+      },
+      "fy2020": {
+        "人口_人": 2300949,
+        "民生費_千円": 457528653,
+        "民生費_円/人": 198843,
+        "教育費_千円": 219437320,
+        "教育費_円/人": 95368,
+        "土木費_千円": 145086369,
+        "土木費_円/人": 63055,
+        "普通建設事業費_千円": 117018562,
+        "普通建設事業費_円/人": 50857
+      },
+      "fy2021": {
+        "人口_人": 2293437,
+        "民生費_千円": 525530175,
+        "民生費_円/人": 229145,
+        "教育費_千円": 208191340,
+        "教育費_円/人": 90777,
+        "土木費_千円": 145844179,
+        "土木費_円/人": 63592,
+        "普通建設事業費_千円": 115240094,
+        "普通建設事業費_円/人": 50248
+      },
+      "fy2022": {
+        "人口_人": 2294854,
+        "民生費_千円": 516608413,
+        "民生費_円/人": 225116,
+        "教育費_千円": 217816227,
+        "教育費_円/人": 94915,
+        "土木費_千円": 149110843,
+        "土木費_円/人": 64976,
+        "普通建設事業費_千円": 125039307,
+        "普通建設事業費_円/人": 54487
+      },
+      "fy2023": {
+        "人口_人": 2297745,
+        "民生費_千円": 558794603,
+        "民生費_円/人": 243193,
+        "教育費_千円": 227015657,
+        "教育費_円/人": 98799,
+        "土木費_千円": 145609078,
+        "土木費_円/人": 63370,
+        "普通建設事業費_千円": 120052777,
+        "普通建設事業費_円/人": 52248
+      },
+      "fy2024": {
+        "人口_人": 2303004,
+        "民生費_千円": 589854183,
+        "民生費_円/人": 256124,
+        "教育費_千円": 256876763,
+        "教育費_円/人": 111540,
+        "土木費_千円": 152121993,
+        "土木費_円/人": 66054,
+        "普通建設事業費_千円": 158795631,
+        "普通建設事業費_円/人": 68952
+      }
+    },
+    {
+      "area_code": "232017",
+      "市区町村名": "豊橋市",
+      "fy2015": {
+        "人口_人": 378485,
+        "民生費_千円": 46595639,
+        "民生費_円/人": 123111,
+        "教育費_千円": 13643884,
+        "教育費_円/人": 36049,
+        "土木費_千円": 13083213,
+        "土木費_円/人": 34567,
+        "普通建設事業費_千円": 13720831,
+        "普通建設事業費_円/人": 36252
+      },
+      "fy2016": {
+        "人口_人": 378018,
+        "民生費_千円": 48289456,
+        "民生費_円/人": 127744,
+        "教育費_千円": 13723765,
+        "教育費_円/人": 36305,
+        "土木費_千円": 13300235,
+        "土木費_円/人": 35184,
+        "普通建設事業費_千円": 15435006,
+        "普通建設事業費_円/人": 40831
+      },
+      "fy2017": {
+        "人口_人": 377561,
+        "民生費_千円": 48788265,
+        "民生費_円/人": 129220,
+        "教育費_千円": 18331730,
+        "教育費_円/人": 48553,
+        "土木費_千円": 12909147,
+        "土木費_円/人": 34191,
+        "普通建設事業費_千円": 18763978,
+        "普通建設事業費_円/人": 49698
+      },
+      "fy2018": {
+        "人口_人": 377303,
+        "民生費_千円": 50841461,
+        "民生費_円/人": 134750,
+        "教育費_千円": 16417654,
+        "教育費_円/人": 43513,
+        "土木費_千円": 15217225,
+        "土木費_円/人": 40332,
+        "普通建設事業費_千円": 19953201,
+        "普通建設事業費_円/人": 52884
+      },
+      "fy2019": {
+        "人口_人": 377429,
+        "民生費_千円": 49003974,
+        "民生費_円/人": 129836,
+        "教育費_千円": 21746668,
+        "教育費_円/人": 57618,
+        "土木費_千円": 13401360,
+        "土木費_円/人": 35507,
+        "普通建設事業費_千円": 22473774,
+        "普通建設事業費_円/人": 59544
+      },
+      "fy2020": {
+        "人口_人": 375329,
+        "民生費_千円": 51264323,
+        "民生費_円/人": 136585,
+        "教育費_千円": 20575557,
+        "教育費_円/人": 54820,
+        "土木費_千円": 16223631,
+        "土木費_円/人": 43225,
+        "普通建設事業費_千円": 22539152,
+        "普通建設事業費_円/人": 60052
+      },
+      "fy2021": {
+        "人口_人": 372604,
+        "民生費_千円": 60405493,
+        "民生費_円/人": 162117,
+        "教育費_千円": 23483767,
+        "教育費_円/人": 63026,
+        "土木費_千円": 13202593,
+        "土木費_円/人": 35433,
+        "普通建設事業費_千円": 22273168,
+        "普通建設事業費_円/人": 59777
+      },
+      "fy2022": {
+        "人口_人": 370761,
+        "民生費_千円": 56453242,
+        "民生費_円/人": 152263,
+        "教育費_千円": 20072206,
+        "教育費_円/人": 54138,
+        "土木費_千円": 13264660,
+        "土木費_円/人": 35777,
+        "普通建設事業費_千円": 17959456,
+        "普通建設事業費_円/人": 48439
+      },
+      "fy2023": {
+        "人口_人": 368686,
+        "民生費_千円": 60521162,
+        "民生費_円/人": 164154,
+        "教育費_千円": 22097558,
+        "教育費_円/人": 59936,
+        "土木費_千円": 13475403,
+        "土木費_円/人": 36550,
+        "普通建設事業費_千円": 21669018,
+        "普通建設事業費_円/人": 58774
+      },
+      "fy2024": {
+        "人口_人": 366089,
+        "民生費_千円": 65234731,
+        "民生費_円/人": 178194,
+        "教育費_千円": 21405238,
+        "教育費_円/人": 58470,
+        "土木費_千円": 13843502,
+        "土木費_円/人": 37815,
+        "普通建設事業費_千円": 21856959,
+        "普通建設事業費_円/人": 59704
+      }
+    },
+    {
+      "area_code": "232025",
+      "市区町村名": "岡崎市",
+      "fy2015": {
+        "人口_人": 382784,
+        "民生費_千円": 42471322,
+        "民生費_円/人": 110954,
+        "教育費_千円": 15268521,
+        "教育費_円/人": 39888,
+        "土木費_千円": 16642187,
+        "土木費_円/人": 43477,
+        "普通建設事業費_千円": 18259552,
+        "普通建設事業費_円/人": 47702
+      },
+      "fy2016": {
+        "人口_人": 384659,
+        "民生費_千円": 43372175,
+        "民生費_円/人": 112755,
+        "教育費_千円": 12682805,
+        "教育費_円/人": 32972,
+        "土木費_千円": 16755850,
+        "土木費_円/人": 43560,
+        "普通建設事業費_千円": 18371657,
+        "普通建設事業費_円/人": 47761
+      },
+      "fy2017": {
+        "人口_人": 386763,
+        "民生費_千円": 45581123,
+        "民生費_円/人": 117853,
+        "教育費_千円": 12983111,
+        "教育費_円/人": 33569,
+        "土木費_千円": 19355810,
+        "土木費_円/人": 50046,
+        "普通建設事業費_千円": 19666260,
+        "普通建設事業費_円/人": 50848
+      },
+      "fy2018": {
+        "人口_人": 387842,
+        "民生費_千円": 44803057,
+        "民生費_円/人": 115519,
+        "教育費_千円": 14124901,
+        "教育費_円/人": 36419,
+        "土木費_千円": 20663548,
+        "土木費_円/人": 53278,
+        "普通建設事業費_千円": 19784927,
+        "普通建設事業費_円/人": 51013
+      },
+      "fy2019": {
+        "人口_人": 387791,
+        "民生費_千円": 45707847,
+        "民生費_円/人": 117867,
+        "教育費_千円": 18315153,
+        "教育費_円/人": 47229,
+        "土木費_千円": 21312137,
+        "土木費_円/人": 54958,
+        "普通建設事業費_千円": 28493281,
+        "普通建設事業費_円/人": 73476
+      },
+      "fy2020": {
+        "人口_人": 386252,
+        "民生費_千円": 46742352,
+        "民生費_円/人": 121015,
+        "教育費_千円": 19138379,
+        "教育費_円/人": 49549,
+        "土木費_千円": 18428461,
+        "土木費_円/人": 47711,
+        "普通建設事業費_千円": 18631936,
+        "普通建設事業費_円/人": 48238
+      },
+      "fy2021": {
+        "人口_人": 385355,
+        "民生費_千円": 57527111,
+        "民生費_円/人": 149283,
+        "教育費_千円": 15604817,
+        "教育費_円/人": 40495,
+        "土木費_千円": 17785220,
+        "土木費_円/人": 46153,
+        "普通建設事業費_千円": 14135846,
+        "普通建設事業費_円/人": 36683
+      },
+      "fy2022": {
+        "人口_人": 384422,
+        "民生費_千円": 54448588,
+        "民生費_円/人": 141638,
+        "教育費_千円": 15799491,
+        "教育費_円/人": 41099,
+        "土木費_千円": 16266016,
+        "土木費_円/人": 42313,
+        "普通建設事業費_千円": 12417335,
+        "普通建設事業費_円/人": 32301
+      },
+      "fy2023": {
+        "人口_人": 383915,
+        "民生費_千円": 56874464,
+        "民生費_円/人": 148143,
+        "教育費_千円": 16096966,
+        "教育費_円/人": 41928,
+        "土木費_千円": 18375864,
+        "土木費_円/人": 47864,
+        "普通建設事業費_千円": 14553222,
+        "普通建設事業費_円/人": 37907
+      },
+      "fy2024": {
+        "人口_人": 382656,
+        "民生費_千円": 62138015,
+        "民生費_円/人": 162386,
+        "教育費_千円": 20134572,
+        "教育費_円/人": 52618,
+        "土木費_千円": 19517493,
+        "土木費_円/人": 51005,
+        "普通建設事業費_千円": 19340883,
+        "普通建設事業費_円/人": 50544
+      }
+    },
+    {
+      "area_code": "232033",
+      "市区町村名": "一宮市",
+      "fy2015": {
+        "人口_人": 386343,
+        "民生費_千円": 49096889,
+        "民生費_円/人": 127081,
+        "教育費_千円": 9262114,
+        "教育費_円/人": 23974,
+        "土木費_千円": 12603958,
+        "土木費_円/人": 32624,
+        "普通建設事業費_千円": 16773521,
+        "普通建設事業費_円/人": 43416
+      },
+      "fy2016": {
+        "人口_人": 386208,
+        "民生費_千円": 51604986,
+        "民生費_円/人": 133620,
+        "教育費_千円": 10710612,
+        "教育費_円/人": 27733,
+        "土木費_千円": 12392028,
+        "土木費_円/人": 32086,
+        "普通建設事業費_千円": 14482269,
+        "普通建設事業費_円/人": 37499
+      },
+      "fy2017": {
+        "人口_人": 386161,
+        "民生費_千円": 52721411,
+        "民生費_円/人": 136527,
+        "教育費_千円": 10775915,
+        "教育費_円/人": 27905,
+        "土木費_千円": 11948372,
+        "土木費_円/人": 30941,
+        "普通建設事業費_千円": 13749787,
+        "普通建設事業費_円/人": 35606
+      },
+      "fy2018": {
+        "人口_人": 385609,
+        "民生費_千円": 52442385,
+        "民生費_円/人": 135999,
+        "教育費_千円": 12976821,
+        "教育費_円/人": 33653,
+        "土木費_千円": 12660807,
+        "土木費_円/人": 32833,
+        "普通建設事業費_千円": 13954090,
+        "普通建設事業費_円/人": 36187
+      },
+      "fy2019": {
+        "人口_人": 385228,
+        "民生費_千円": 54510279,
+        "民生費_円/人": 141501,
+        "教育費_千円": 10474921,
+        "教育費_円/人": 27191,
+        "土木費_千円": 11619114,
+        "土木費_円/人": 30162,
+        "普通建設事業費_千円": 9936005,
+        "普通建設事業費_円/人": 25793
+      },
+      "fy2020": {
+        "人口_人": 384233,
+        "民生費_千円": 56678982,
+        "民生費_円/人": 147512,
+        "教育費_千円": 10497849,
+        "教育費_円/人": 27322,
+        "土木費_千円": 11809947,
+        "土木費_円/人": 30736,
+        "普通建設事業費_千円": 9876791,
+        "普通建設事業費_円/人": 25705
+      },
+      "fy2021": {
+        "人口_人": 382349,
+        "民生費_千円": 67447577,
+        "民生費_円/人": 176403,
+        "教育費_千円": 12454908,
+        "教育費_円/人": 32575,
+        "土木費_千円": 11625188,
+        "土木費_円/人": 30405,
+        "普通建設事業費_千円": 9197656,
+        "普通建設事業費_円/人": 24056
+      },
+      "fy2022": {
+        "人口_人": 380201,
+        "民生費_千円": 65495997,
+        "民生費_円/人": 172267,
+        "教育費_千円": 11589780,
+        "教育費_円/人": 30483,
+        "土木費_千円": 11663603,
+        "土木費_円/人": 30677,
+        "普通建設事業費_千円": 9857451,
+        "普通建設事業費_円/人": 25927
+      },
+      "fy2023": {
+        "人口_人": 378496,
+        "民生費_千円": 67442929,
+        "民生費_円/人": 178187,
+        "教育費_千円": 10716782,
+        "教育費_円/人": 28314,
+        "土木費_千円": 12137059,
+        "土木費_円/人": 32067,
+        "普通建設事業費_千円": 9185513,
+        "普通建設事業費_円/人": 24268
+      },
+      "fy2024": {
+        "人口_人": 376861,
+        "民生費_千円": 71569441,
+        "民生費_円/人": 189909,
+        "教育費_千円": 13773689,
+        "教育費_円/人": 36548,
+        "土木費_千円": 13449786,
+        "土木費_円/人": 35689,
+        "普通建設事業費_千円": 14376730,
+        "普通建設事業費_円/人": 38149
+      }
+    },
+    {
+      "area_code": "232041",
+      "市区町村名": "瀬戸市",
+      "fy2015": {
+        "人口_人": 130908,
+        "民生費_千円": 15255852,
+        "民生費_円/人": 116539,
+        "教育費_千円": 2574634,
+        "教育費_円/人": 19668,
+        "土木費_千円": 2618359,
+        "土木費_円/人": 20002,
+        "普通建設事業費_千円": 3393205,
+        "普通建設事業費_円/人": 25921
+      },
+      "fy2016": {
+        "人口_人": 130403,
+        "民生費_千円": 15799970,
+        "民生費_円/人": 121163,
+        "教育費_千円": 2432156,
+        "教育費_円/人": 18651,
+        "土木費_千円": 2604566,
+        "土木費_円/人": 19973,
+        "普通建設事業費_千円": 2387831,
+        "普通建設事業費_円/人": 18311
+      },
+      "fy2017": {
+        "人口_人": 130046,
+        "民生費_千円": 15369350,
+        "民生費_円/人": 118184,
+        "教育費_千円": 3334276,
+        "教育費_円/人": 25639,
+        "土木費_千円": 2706602,
+        "土木費_円/人": 20813,
+        "普通建設事業費_千円": 2105782,
+        "普通建設事業費_円/人": 16193
+      },
+      "fy2018": {
+        "人口_人": 129754,
+        "民生費_千円": 15814084,
+        "民生費_円/人": 121877,
+        "教育費_千円": 4729437,
+        "教育費_円/人": 36449,
+        "土木費_千円": 2650208,
+        "土木費_円/人": 20425,
+        "普通建設事業費_千円": 3526814,
+        "普通建設事業費_円/人": 27181
+      },
+      "fy2019": {
+        "人口_人": 129527,
+        "民生費_千円": 16067460,
+        "民生費_円/人": 124047,
+        "教育費_千円": 9864034,
+        "教育費_円/人": 76154,
+        "土木費_千円": 2982323,
+        "土木費_円/人": 23025,
+        "普通建設事業費_千円": 8731830,
+        "普通建設事業費_円/人": 67413
+      },
+      "fy2020": {
+        "人口_人": 129166,
+        "民生費_千円": 16885015,
+        "民生費_円/人": 130723,
+        "教育費_千円": 5736083,
+        "教育費_円/人": 44409,
+        "土木費_千円": 3270833,
+        "土木費_円/人": 25323,
+        "普通建設事業費_千円": 4682459,
+        "普通建設事業費_円/人": 36251
+      },
+      "fy2021": {
+        "人口_人": 128753,
+        "民生費_千円": 19754729,
+        "民生費_円/人": 153431,
+        "教育費_千円": 4628536,
+        "教育費_円/人": 35949,
+        "土木費_千円": 4010921,
+        "土木費_円/人": 31152,
+        "普通建設事業費_千円": 4176681,
+        "普通建設事業費_円/人": 32439
+      },
+      "fy2022": {
+        "人口_人": 128122,
+        "民生費_千円": 19185424,
+        "民生費_円/人": 149743,
+        "教育費_千円": 4200587,
+        "教育費_円/人": 32786,
+        "土木費_千円": 3208383,
+        "土木費_円/人": 25042,
+        "普通建設事業費_千円": 3366827,
+        "普通建設事業費_円/人": 26278
+      },
+      "fy2023": {
+        "人口_人": 127411,
+        "民生費_千円": 19372130,
+        "民生費_円/人": 152044,
+        "教育費_千円": 5052978,
+        "教育費_円/人": 39659,
+        "土木費_千円": 3657703,
+        "土木費_円/人": 28708,
+        "普通建設事業費_千円": 3600271,
+        "普通建設事業費_円/人": 28257
+      },
+      "fy2024": {
+        "人口_人": 126274,
+        "民生費_千円": 21032158,
+        "民生費_円/人": 166560,
+        "教育費_千円": 6258994,
+        "教育費_円/人": 49567,
+        "土木費_千円": 3171310,
+        "土木費_円/人": 25115,
+        "普通建設事業費_千円": 4733052,
+        "普通建設事業費_円/人": 37482
+      }
+    },
+    {
+      "area_code": "232050",
+      "市区町村名": "半田市",
+      "fy2015": {
+        "人口_人": 118733,
+        "民生費_千円": 14334981,
+        "民生費_円/人": 120733,
+        "教育費_千円": 4262608,
+        "教育費_円/人": 35901,
+        "土木費_千円": 5218401,
+        "土木費_円/人": 43951,
+        "普通建設事業費_千円": 4221839,
+        "普通建設事業費_円/人": 35557
+      },
+      "fy2016": {
+        "人口_人": 118919,
+        "民生費_千円": 14629875,
+        "民生費_円/人": 123024,
+        "教育費_千円": 4648335,
+        "教育費_円/人": 39088,
+        "土木費_千円": 6578516,
+        "土木費_円/人": 55319,
+        "普通建設事業費_千円": 4181441,
+        "普通建設事業費_円/人": 35162
+      },
+      "fy2017": {
+        "人口_人": 119325,
+        "民生費_千円": 14837646,
+        "民生費_円/人": 124346,
+        "教育費_千円": 4717537,
+        "教育費_円/人": 39535,
+        "土木費_千円": 5688973,
+        "土木費_円/人": 47676,
+        "普通建設事業費_千円": 3607297,
+        "普通建設事業費_円/人": 30231
+      },
+      "fy2018": {
+        "人口_人": 119897,
+        "民生費_千円": 14615576,
+        "民生費_円/人": 121901,
+        "教育費_千円": 4965936,
+        "教育費_円/人": 41418,
+        "土木費_千円": 6113426,
+        "土木費_円/人": 50989,
+        "普通建設事業費_千円": 4083439,
+        "普通建設事業費_円/人": 34058
+      },
+      "fy2019": {
+        "人口_人": 120078,
+        "民生費_千円": 15283782,
+        "民生費_円/人": 127282,
+        "教育費_千円": 4745449,
+        "教育費_円/人": 39520,
+        "土木費_千円": 7193588,
+        "土木費_円/人": 59908,
+        "普通建設事業費_千円": 5742252,
+        "普通建設事業費_円/人": 47821
+      },
+      "fy2020": {
+        "人口_人": 119418,
+        "民生費_千円": 15646126,
+        "民生費_円/人": 131020,
+        "教育費_千円": 5502420,
+        "教育費_円/人": 46077,
+        "土木費_千円": 6283056,
+        "土木費_円/人": 52614,
+        "普通建設事業費_千円": 4678483,
+        "普通建設事業費_円/人": 39177
+      },
+      "fy2021": {
+        "人口_人": 118535,
+        "民生費_千円": 18382848,
+        "民生費_円/人": 155084,
+        "教育費_千円": 5195144,
+        "教育費_円/人": 43828,
+        "土木費_千円": 6757910,
+        "土木費_円/人": 57012,
+        "普通建設事業費_千円": 5628664,
+        "普通建設事業費_円/人": 47485
+      },
+      "fy2022": {
+        "人口_人": 117747,
+        "民生費_千円": 17290835,
+        "民生費_円/人": 146847,
+        "教育費_千円": 8061671,
+        "教育費_円/人": 68466,
+        "土木費_千円": 6879512,
+        "土木費_円/人": 58426,
+        "普通建設事業費_千円": 8489894,
+        "普通建設事業費_円/人": 72103
+      },
+      "fy2023": {
+        "人口_人": 117207,
+        "民生費_千円": 18279748,
+        "民生費_円/人": 155961,
+        "教育費_千円": 8207483,
+        "教育費_円/人": 70026,
+        "土木費_千円": 6266957,
+        "土木費_円/人": 53469,
+        "普通建設事業費_千円": 9216406,
+        "普通建設事業費_円/人": 78634
+      },
+      "fy2024": {
+        "人口_人": 116209,
+        "民生費_千円": 19763554,
+        "民生費_円/人": 170069,
+        "教育費_千円": 9311384,
+        "教育費_円/人": 80126,
+        "土木費_千円": 5669516,
+        "土木費_円/人": 48787,
+        "普通建設事業費_千円": 11244000,
+        "普通建設事業費_円/人": 96757
+      }
+    },
+    {
+      "area_code": "232068",
+      "市区町村名": "春日井市",
+      "fy2015": {
+        "人口_人": 311327,
+        "民生費_千円": 37874278,
+        "民生費_円/人": 121654,
+        "教育費_千円": 12205389,
+        "教育費_円/人": 39204,
+        "土木費_千円": 10128124,
+        "土木費_円/人": 32532,
+        "普通建設事業費_千円": 12450263,
+        "普通建設事業費_円/人": 39991
+      },
+      "fy2016": {
+        "人口_人": 311708,
+        "民生費_千円": 39180020,
+        "民生費_円/人": 125695,
+        "教育費_千円": 10242913,
+        "教育費_円/人": 32861,
+        "土木費_千円": 13399254,
+        "土木費_円/人": 42987,
+        "普通建設事業費_千円": 15073862,
+        "普通建設事業費_円/人": 48359
+      },
+      "fy2017": {
+        "人口_人": 311608,
+        "民生費_千円": 41076428,
+        "民生費_円/人": 131821,
+        "教育費_千円": 9677394,
+        "教育費_円/人": 31056,
+        "土木費_千円": 11520325,
+        "土木費_円/人": 36971,
+        "普通建設事業費_千円": 11606280,
+        "普通建設事業費_円/人": 37246
+      },
+      "fy2018": {
+        "人口_人": 312007,
+        "民生費_千円": 40475929,
+        "民生費_円/人": 129728,
+        "教育費_千円": 10563842,
+        "教育費_円/人": 33858,
+        "土木費_千円": 9558420,
+        "土木費_円/人": 30635,
+        "普通建設事業費_千円": 10651491,
+        "普通建設事業費_円/人": 34139
+      },
+      "fy2019": {
+        "人口_人": 311338,
+        "民生費_千円": 41891767,
+        "民生費_円/人": 134554,
+        "教育費_千円": 11397741,
+        "教育費_円/人": 36609,
+        "土木費_千円": 10813688,
+        "土木費_円/人": 34733,
+        "普通建設事業費_千円": 10636911,
+        "普通建設事業費_円/人": 34165
+      },
+      "fy2020": {
+        "人口_人": 310991,
+        "民生費_千円": 44329355,
+        "民生費_円/人": 142542,
+        "教育費_千円": 13260639,
+        "教育費_円/人": 42640,
+        "土木費_千円": 13959156,
+        "土木費_円/人": 44886,
+        "普通建設事業費_千円": 15166012,
+        "普通建設事業費_円/人": 48767
+      },
+      "fy2021": {
+        "人口_人": 309788,
+        "民生費_千円": 52743817,
+        "民生費_円/人": 170258,
+        "教育費_千円": 15010009,
+        "教育費_円/人": 48453,
+        "土木費_千円": 10711430,
+        "土木費_円/人": 34577,
+        "普通建設事業費_千円": 16111331,
+        "普通建設事業費_円/人": 52008
+      },
+      "fy2022": {
+        "人口_人": 308937,
+        "民生費_千円": 53324286,
+        "民生費_円/人": 172606,
+        "教育費_千円": 16057954,
+        "教育費_円/人": 51978,
+        "土木費_千円": 13471262,
+        "土木費_円/人": 43605,
+        "普通建設事業費_千円": 18734257,
+        "普通建設事業費_円/人": 60641
+      },
+      "fy2023": {
+        "人口_人": 307473,
+        "民生費_千円": 54256120,
+        "民生費_円/人": 176458,
+        "教育費_千円": 13585915,
+        "教育費_円/人": 44186,
+        "土木費_千円": 10595816,
+        "土木費_円/人": 34461,
+        "普通建設事業費_千円": 16375262,
+        "普通建設事業費_円/人": 53258
+      },
+      "fy2024": {
+        "人口_人": 305902,
+        "民生費_千円": 57786747,
+        "民生費_円/人": 188906,
+        "教育費_千円": 15705686,
+        "教育費_円/人": 51342,
+        "土木費_千円": 9722598,
+        "土木費_円/人": 31783,
+        "普通建設事業費_千円": 16984631,
+        "普通建設事業費_円/人": 55523
+      }
+    },
+    {
+      "area_code": "232076",
+      "市区町村名": "豊川市",
+      "fy2015": {
+        "人口_人": 185273,
+        "民生費_千円": 23061061,
+        "民生費_円/人": 124471,
+        "教育費_千円": 6372285,
+        "教育費_円/人": 34394,
+        "土木費_千円": 5673857,
+        "土木費_円/人": 30624,
+        "普通建設事業費_千円": 6745531,
+        "普通建設事業費_円/人": 36409
+      },
+      "fy2016": {
+        "人口_人": 185833,
+        "民生費_千円": 24222792,
+        "民生費_円/人": 130347,
+        "教育費_千円": 4938199,
+        "教育費_円/人": 26573,
+        "土木費_千円": 6329460,
+        "土木費_円/人": 34060,
+        "普通建設事業費_千円": 8776869,
+        "普通建設事業費_円/人": 47230
+      },
+      "fy2017": {
+        "人口_人": 186009,
+        "民生費_千円": 24778239,
+        "民生費_円/人": 133210,
+        "教育費_千円": 6115538,
+        "教育費_円/人": 32878,
+        "土木費_千円": 5627863,
+        "土木費_円/人": 30256,
+        "普通建設事業費_千円": 7910598,
+        "普通建設事業費_円/人": 42528
+      },
+      "fy2018": {
+        "人口_人": 186454,
+        "民生費_千円": 25761185,
+        "民生費_円/人": 138164,
+        "教育費_千円": 6443579,
+        "教育費_円/人": 34559,
+        "土木費_千円": 5155589,
+        "土木費_円/人": 27651,
+        "普通建設事業費_千円": 7845702,
+        "普通建設事業費_円/人": 42078
+      },
+      "fy2019": {
+        "人口_人": 186802,
+        "民生費_千円": 26139202,
+        "民生費_円/人": 139930,
+        "教育費_千円": 6251073,
+        "教育費_円/人": 33464,
+        "土木費_千円": 4769641,
+        "土木費_円/人": 25533,
+        "普通建設事業費_千円": 9512904,
+        "普通建設事業費_円/人": 50925
+      },
+      "fy2020": {
+        "人口_人": 186783,
+        "民生費_千円": 26993191,
+        "民生費_円/人": 144516,
+        "教育費_千円": 7120708,
+        "教育費_円/人": 38123,
+        "土木費_千円": 5571649,
+        "土木費_円/人": 29830,
+        "普通建設事業費_千円": 8687571,
+        "普通建設事業費_円/人": 46512
+      },
+      "fy2021": {
+        "人口_人": 186775,
+        "民生費_千円": 32662345,
+        "民生費_円/人": 174875,
+        "教育費_千円": 6937130,
+        "教育費_円/人": 37142,
+        "土木費_千円": 5723751,
+        "土木費_円/人": 30645,
+        "普通建設事業費_千円": 9398001,
+        "普通建設事業費_円/人": 50317
+      },
+      "fy2022": {
+        "人口_人": 186524,
+        "民生費_千円": 30298407,
+        "民生費_円/人": 162437,
+        "教育費_千円": 8002022,
+        "教育費_円/人": 42901,
+        "土木費_千円": 6509148,
+        "土木費_円/人": 34897,
+        "普通建設事業費_千円": 10667856,
+        "普通建設事業費_円/人": 57193
+      },
+      "fy2023": {
+        "人口_人": 186376,
+        "民生費_千円": 31237091,
+        "民生費_円/人": 167603,
+        "教育費_千円": 6924877,
+        "教育費_円/人": 37155,
+        "土木費_千円": 5924981,
+        "土木費_円/人": 31790,
+        "普通建設事業費_千円": 10980917,
+        "普通建設事業費_円/人": 58918
+      },
+      "fy2024": {
+        "人口_人": 185900,
+        "民生費_千円": 34435192,
+        "民生費_円/人": 185235,
+        "教育費_千円": 8157710,
+        "教育費_円/人": 43882,
+        "土木費_千円": 6716883,
+        "土木費_円/人": 36132,
+        "普通建設事業費_千円": 9945008,
+        "普通建設事業費_円/人": 53497
+      }
+    },
+    {
+      "area_code": "232084",
+      "市区町村名": "津島市",
+      "fy2015": {
+        "人口_人": 64074,
+        "民生費_千円": 7905811,
+        "民生費_円/人": 123386,
+        "教育費_千円": 1898825,
+        "教育費_円/人": 29635,
+        "土木費_千円": 1419302,
+        "土木費_円/人": 22151,
+        "普通建設事業費_千円": 1319609,
+        "普通建設事業費_円/人": 20595
+      },
+      "fy2016": {
+        "人口_人": 63702,
+        "民生費_千円": 8057186,
+        "民生費_円/人": 126482,
+        "教育費_千円": 1717483,
+        "教育費_円/人": 26961,
+        "土木費_千円": 1641818,
+        "土木費_円/人": 25773,
+        "普通建設事業費_千円": 1588431,
+        "普通建設事業費_円/人": 24935
+      },
+      "fy2017": {
+        "人口_人": 63233,
+        "民生費_千円": 8080764,
+        "民生費_円/人": 127793,
+        "教育費_千円": 1726082,
+        "教育費_円/人": 27297,
+        "土木費_千円": 1542470,
+        "土木費_円/人": 24393,
+        "普通建設事業費_千円": 1110811,
+        "普通建設事業費_円/人": 17567
+      },
+      "fy2018": {
+        "人口_人": 62734,
+        "民生費_千円": 8013680,
+        "民生費_円/人": 127741,
+        "教育費_千円": 1774125,
+        "教育費_円/人": 28280,
+        "土木費_千円": 1432800,
+        "土木費_円/人": 22839,
+        "普通建設事業費_千円": 1269819,
+        "普通建設事業費_円/人": 20241
+      },
+      "fy2019": {
+        "人口_人": 62346,
+        "民生費_千円": 8389497,
+        "民生費_円/人": 134564,
+        "教育費_千円": 2574220,
+        "教育費_円/人": 41289,
+        "土木費_千円": 1205243,
+        "土木費_円/人": 19332,
+        "普通建設事業費_千円": 1694526,
+        "普通建設事業費_円/人": 27179
+      },
+      "fy2020": {
+        "人口_人": 61724,
+        "民生費_千円": 8685745,
+        "民生費_円/人": 140719,
+        "教育費_千円": 3142242,
+        "教育費_円/人": 50908,
+        "土木費_千円": 1145860,
+        "土木費_円/人": 18564,
+        "普通建設事業費_千円": 1440344,
+        "普通建設事業費_円/人": 23335
+      },
+      "fy2021": {
+        "人口_人": 60977,
+        "民生費_千円": 10205673,
+        "民生費_円/人": 167369,
+        "教育費_千円": 2493886,
+        "教育費_円/人": 40899,
+        "土木費_千円": 1353565,
+        "土木費_円/人": 22198,
+        "普通建設事業費_千円": 1512490,
+        "普通建設事業費_円/人": 24804
+      },
+      "fy2022": {
+        "人口_人": 60623,
+        "民生費_千円": 9849421,
+        "民生費_円/人": 162470,
+        "教育費_千円": 2351630,
+        "教育費_円/人": 38791,
+        "土木費_千円": 2131522,
+        "土木費_円/人": 35160,
+        "普通建設事業費_千円": 2340999,
+        "普通建設事業費_円/人": 38616
+      },
+      "fy2023": {
+        "人口_人": 60129,
+        "民生費_千円": 10031151,
+        "民生費_円/人": 166827,
+        "教育費_千円": 2688016,
+        "教育費_円/人": 44704,
+        "土木費_千円": 2181890,
+        "土木費_円/人": 36287,
+        "普通建設事業費_千円": 2290121,
+        "普通建設事業費_円/人": 38087
+      },
+      "fy2024": {
+        "人口_人": 59566,
+        "民生費_千円": 11608478,
+        "民生費_円/人": 194884,
+        "教育費_千円": 2630369,
+        "教育費_円/人": 44159,
+        "土木費_千円": 2323107,
+        "土木費_円/人": 39001,
+        "普通建設事業費_千円": 3050527,
+        "普通建設事業費_円/人": 51213
+      }
+    },
+    {
+      "area_code": "232092",
+      "市区町村名": "碧南市",
+      "fy2015": {
+        "人口_人": 71673,
+        "民生費_千円": 8531224,
+        "民生費_円/人": 119030,
+        "教育費_千円": 4269749,
+        "教育費_円/人": 59573,
+        "土木費_千円": 4799137,
+        "土木費_円/人": 66959,
+        "普通建設事業費_千円": 4169353,
+        "普通建設事業費_円/人": 58172
+      },
+      "fy2016": {
+        "人口_人": 72082,
+        "民生費_千円": 9720054,
+        "民生費_円/人": 134847,
+        "教育費_千円": 3387044,
+        "教育費_円/人": 46989,
+        "土木費_千円": 4525964,
+        "土木費_円/人": 62789,
+        "普通建設事業費_千円": 3074700,
+        "普通建設事業費_円/人": 42656
+      },
+      "fy2017": {
+        "人口_人": 72530,
+        "民生費_千円": 9381709,
+        "民生費_円/人": 129349,
+        "教育費_千円": 3557734,
+        "教育費_円/人": 49052,
+        "土木費_千円": 4033500,
+        "土木費_円/人": 55611,
+        "普通建設事業費_千円": 2519486,
+        "普通建設事業費_円/人": 34737
+      },
+      "fy2018": {
+        "人口_人": 73083,
+        "民生費_千円": 9596934,
+        "民生費_円/人": 131316,
+        "教育費_千円": 3514559,
+        "教育費_円/人": 48090,
+        "土木費_千円": 3812420,
+        "土木費_円/人": 52166,
+        "普通建設事業費_千円": 2450919,
+        "普通建設事業費_円/人": 33536
+      },
+      "fy2019": {
+        "人口_人": 73277,
+        "民生費_千円": 9628898,
+        "民生費_円/人": 131404,
+        "教育費_千円": 4451569,
+        "教育費_円/人": 60750,
+        "土木費_千円": 3836329,
+        "土木費_円/人": 52354,
+        "普通建設事業費_千円": 3023695,
+        "普通建設事業費_円/人": 41264
+      },
+      "fy2020": {
+        "人口_人": 72822,
+        "民生費_千円": 9772748,
+        "民生費_円/人": 134200,
+        "教育費_千円": 3519644,
+        "教育費_円/人": 48332,
+        "土木費_千円": 4384365,
+        "土木費_円/人": 60207,
+        "普通建設事業費_千円": 2473190,
+        "普通建設事業費_円/人": 33962
+      },
+      "fy2021": {
+        "人口_人": 72727,
+        "民生費_千円": 11645881,
+        "民生費_円/人": 160131,
+        "教育費_千円": 3733224,
+        "教育費_円/人": 51332,
+        "土木費_千円": 3884503,
+        "土木費_円/人": 53412,
+        "普通建設事業費_千円": 2349617,
+        "普通建設事業費_円/人": 32307
+      },
+      "fy2022": {
+        "人口_人": 72645,
+        "民生費_千円": 11189770,
+        "民生費_円/人": 154034,
+        "教育費_千円": 4182021,
+        "教育費_円/人": 57568,
+        "土木費_千円": 3906471,
+        "土木費_円/人": 53775,
+        "普通建設事業費_千円": 2744833,
+        "普通建設事業費_円/人": 37784
+      },
+      "fy2023": {
+        "人口_人": 72534,
+        "民生費_千円": 11602792,
+        "民生費_円/人": 159963,
+        "教育費_千円": 4039178,
+        "教育費_円/人": 55687,
+        "土木費_千円": 3960407,
+        "土木費_円/人": 54601,
+        "普通建設事業費_千円": 2041919,
+        "普通建設事業費_円/人": 28151
+      },
+      "fy2024": {
+        "人口_人": 72242,
+        "民生費_千円": 12356709,
+        "民生費_円/人": 171046,
+        "教育費_千円": 4399756,
+        "教育費_円/人": 60903,
+        "土木費_千円": 4282721,
+        "土木費_円/人": 59283,
+        "普通建設事業費_千円": 2713697,
+        "普通建設事業費_円/人": 37564
+      }
+    },
+    {
+      "area_code": "232106",
+      "市区町村名": "刈谷市",
+      "fy2015": {
+        "人口_人": 149262,
+        "民生費_千円": 17340075,
+        "民生費_円/人": 116172,
+        "教育費_千円": 8232885,
+        "教育費_円/人": 55157,
+        "土木費_千円": 10623247,
+        "土木費_円/人": 71172,
+        "普通建設事業費_千円": 9171601,
+        "普通建設事業費_円/人": 61446
+      },
+      "fy2016": {
+        "人口_人": 150216,
+        "民生費_千円": 18218749,
+        "民生費_円/人": 121284,
+        "教育費_千円": 8915431,
+        "教育費_円/人": 59351,
+        "土木費_千円": 11482282,
+        "土木費_円/人": 76438,
+        "普通建設事業費_千円": 10114323,
+        "普通建設事業費_円/人": 67332
+      },
+      "fy2017": {
+        "人口_人": 150883,
+        "民生費_千円": 18007226,
+        "民生費_円/人": 119346,
+        "教育費_千円": 13820234,
+        "教育費_円/人": 91596,
+        "土木費_千円": 10679482,
+        "土木費_円/人": 70780,
+        "普通建設事業費_千円": 13103078,
+        "普通建設事業費_円/人": 86843
+      },
+      "fy2018": {
+        "人口_人": 151778,
+        "民生費_千円": 17424422,
+        "民生費_円/人": 114802,
+        "教育費_千円": 11933379,
+        "教育費_円/人": 78624,
+        "土木費_千円": 11537184,
+        "土木費_円/人": 76014,
+        "普通建設事業費_千円": 11469767,
+        "普通建設事業費_円/人": 75569
+      },
+      "fy2019": {
+        "人口_人": 152665,
+        "民生費_千円": 18709422,
+        "民生費_円/人": 122552,
+        "教育費_千円": 9090191,
+        "教育費_円/人": 59543,
+        "土木費_千円": 10469985,
+        "土木費_円/人": 68581,
+        "普通建設事業費_千円": 9204503,
+        "普通建設事業費_円/人": 60292
+      },
+      "fy2020": {
+        "人口_人": 152598,
+        "民生費_千円": 20320342,
+        "民生費_円/人": 133163,
+        "教育費_千円": 9745700,
+        "教育費_円/人": 63865,
+        "土木費_千円": 10251974,
+        "土木費_円/人": 67183,
+        "普通建設事業費_千円": 9737003,
+        "普通建設事業費_円/人": 63808
+      },
+      "fy2021": {
+        "人口_人": 152443,
+        "民生費_千円": 24782703,
+        "民生費_円/人": 162570,
+        "教育費_千円": 8604159,
+        "教育費_円/人": 56442,
+        "土木費_千円": 12490904,
+        "土木費_円/人": 81938,
+        "普通建設事業費_千円": 10819924,
+        "普通建設事業費_円/人": 70977
+      },
+      "fy2022": {
+        "人口_人": 152372,
+        "民生費_千円": 23377557,
+        "民生費_円/人": 153424,
+        "教育費_千円": 10324340,
+        "教育費_円/人": 67757,
+        "土木費_千円": 9544924,
+        "土木費_円/人": 62642,
+        "普通建設事業費_千円": 8934754,
+        "普通建設事業費_円/人": 58638
+      },
+      "fy2023": {
+        "人口_人": 152948,
+        "民生費_千円": 24783441,
+        "民生費_円/人": 162038,
+        "教育費_千円": 10228376,
+        "教育費_円/人": 66875,
+        "土木費_千円": 10019246,
+        "土木費_円/人": 65508,
+        "普通建設事業費_千円": 9205622,
+        "普通建設事業費_円/人": 60188
+      },
+      "fy2024": {
+        "人口_人": 152984,
+        "民生費_千円": 28061984,
+        "民生費_円/人": 183431,
+        "教育費_千円": 10712464,
+        "教育費_円/人": 70023,
+        "土木費_千円": 11406879,
+        "土木費_円/人": 74563,
+        "普通建設事業費_千円": 10873852,
+        "普通建設事業費_円/人": 71078
+      }
+    },
+    {
+      "area_code": "232114",
+      "市区町村名": "豊田市",
+      "fy2015": {
+        "人口_人": 422571,
+        "民生費_千円": 49114576,
+        "民生費_円/人": 116228,
+        "教育費_千円": 30066114,
+        "教育費_円/人": 71150,
+        "土木費_千円": 31315510,
+        "土木費_円/人": 74107,
+        "普通建設事業費_千円": 39617002,
+        "普通建設事業費_円/人": 93752
+      },
+      "fy2016": {
+        "人口_人": 424095,
+        "民生費_千円": 50892706,
+        "民生費_円/人": 120003,
+        "教育費_千円": 23979167,
+        "教育費_円/人": 56542,
+        "土木費_千円": 40019204,
+        "土木費_円/人": 94364,
+        "普通建設事業費_千円": 38584514,
+        "普通建設事業費_円/人": 90981
+      },
+      "fy2017": {
+        "人口_人": 425172,
+        "民生費_千円": 53274566,
+        "民生費_円/人": 125301,
+        "教育費_千円": 24880373,
+        "教育費_円/人": 58518,
+        "土木費_千円": 39465429,
+        "土木費_円/人": 92822,
+        "普通建設事業費_千円": 41528996,
+        "普通建設事業費_円/人": 97676
+      },
+      "fy2018": {
+        "人口_人": 425755,
+        "民生費_千円": 52788058,
+        "民生費_円/人": 123987,
+        "教育費_千円": 30172762,
+        "教育費_円/人": 70869,
+        "土木費_千円": 31235641,
+        "土木費_円/人": 73365,
+        "普通建設事業費_千円": 38386677,
+        "普通建設事業費_円/人": 90161
+      },
+      "fy2019": {
+        "人口_人": 425145,
+        "民生費_千円": 55324977,
+        "民生費_円/人": 130132,
+        "教育費_千円": 35284260,
+        "教育費_円/人": 82993,
+        "土木費_千円": 33030701,
+        "土木費_円/人": 77693,
+        "普通建設事業費_千円": 47862217,
+        "普通建設事業費_円/人": 112579
+      },
+      "fy2020": {
+        "人口_人": 422225,
+        "民生費_千円": 57871727,
+        "民生費_円/人": 137064,
+        "教育費_千円": 29931305,
+        "教育費_円/人": 70889,
+        "土木費_千円": 32662872,
+        "土木費_円/人": 77359,
+        "普通建設事業費_千円": 46082535,
+        "普通建設事業費_円/人": 109142
+      },
+      "fy2021": {
+        "人口_人": 419249,
+        "民生費_千円": 70250086,
+        "民生費_円/人": 167562,
+        "教育費_千円": 31182734,
+        "教育費_円/人": 74378,
+        "土木費_千円": 23703248,
+        "土木費_円/人": 56537,
+        "普通建設事業費_千円": 36323685,
+        "普通建設事業費_円/人": 86640
+      },
+      "fy2022": {
+        "人口_人": 417432,
+        "民生費_千円": 65018997,
+        "民生費_円/人": 155759,
+        "教育費_千円": 33387606,
+        "教育費_円/人": 79983,
+        "土木費_千円": 22839510,
+        "土木費_円/人": 54714,
+        "普通建設事業費_千円": 31443420,
+        "普通建設事業費_円/人": 75326
+      },
+      "fy2023": {
+        "人口_人": 416383,
+        "民生費_千円": 67800819,
+        "民生費_円/人": 162833,
+        "教育費_千円": 33575106,
+        "教育費_円/人": 80635,
+        "土木費_千円": 30351432,
+        "土木費_円/人": 72893,
+        "普通建設事業費_千円": 40499243,
+        "普通建設事業費_円/人": 97264
+      },
+      "fy2024": {
+        "人口_人": 414750,
+        "民生費_千円": 73528039,
+        "民生費_円/人": 177283,
+        "教育費_千円": 32907875,
+        "教育費_円/人": 79344,
+        "土木費_千円": 37675019,
+        "土木費_円/人": 90838,
+        "普通建設事業費_千円": 40340331,
+        "普通建設事業費_円/人": 97264
+      }
+    },
+    {
+      "area_code": "232122",
+      "市区町村名": "安城市",
+      "fy2015": {
+        "人口_人": 185818,
+        "民生費_千円": 22572580,
+        "民生費_円/人": 121477,
+        "教育費_千円": 9119357,
+        "教育費_円/人": 49077,
+        "土木費_千円": 10695684,
+        "土木費_円/人": 57560,
+        "普通建設事業費_千円": 11995462,
+        "普通建設事業費_円/人": 64555
+      },
+      "fy2016": {
+        "人口_人": 186837,
+        "民生費_千円": 22869783,
+        "民生費_円/人": 122405,
+        "教育費_千円": 9210585,
+        "教育費_円/人": 49297,
+        "土木費_千円": 15772906,
+        "土木費_円/人": 84421,
+        "普通建設事業費_千円": 17505469,
+        "普通建設事業費_円/人": 93694
+      },
+      "fy2017": {
+        "人口_人": 188071,
+        "民生費_千円": 23548126,
+        "民生費_円/人": 125209,
+        "教育費_千円": 9820021,
+        "教育費_円/人": 52214,
+        "土木費_千円": 12718353,
+        "土木費_円/人": 67625,
+        "普通建設事業費_千円": 14216507,
+        "普通建設事業費_円/人": 75591
+      },
+      "fy2018": {
+        "人口_人": 189157,
+        "民生費_千円": 23804609,
+        "民生費_円/人": 125846,
+        "教育費_千円": 10586593,
+        "教育費_円/人": 55967,
+        "土木費_千円": 11672806,
+        "土木費_円/人": 61710,
+        "普通建設事業費_千円": 14137741,
+        "普通建設事業費_円/人": 74741
+      },
+      "fy2019": {
+        "人口_人": 190228,
+        "民生費_千円": 23531740,
+        "民生費_円/人": 123703,
+        "教育費_千円": 14128751,
+        "教育費_円/人": 74273,
+        "土木費_千円": 12098098,
+        "土木費_円/人": 63598,
+        "普通建設事業費_千円": 16722084,
+        "普通建設事業費_円/人": 87905
+      },
+      "fy2020": {
+        "人口_人": 190143,
+        "民生費_千円": 25068938,
+        "民生費_円/人": 131843,
+        "教育費_千円": 12358408,
+        "教育費_円/人": 64995,
+        "土木費_千円": 12305063,
+        "土木費_円/人": 64715,
+        "普通建設事業費_千円": 14992618,
+        "普通建設事業費_円/人": 78849
+      },
+      "fy2021": {
+        "人口_人": 189334,
+        "民生費_千円": 30618761,
+        "民生費_円/人": 161718,
+        "教育費_千円": 10309511,
+        "教育費_円/人": 54451,
+        "土木費_千円": 9332988,
+        "土木費_円/人": 49294,
+        "普通建設事業費_千円": 8133548,
+        "普通建設事業費_円/人": 42959
+      },
+      "fy2022": {
+        "人口_人": 188843,
+        "民生費_千円": 29377103,
+        "民生費_円/人": 155564,
+        "教育費_千円": 10244116,
+        "教育費_円/人": 54247,
+        "土木費_千円": 7911452,
+        "土木費_円/人": 41894,
+        "普通建設事業費_千円": 8804362,
+        "普通建設事業費_円/人": 46623
+      },
+      "fy2023": {
+        "人口_人": 188418,
+        "民生費_千円": 28985650,
+        "民生費_円/人": 153837,
+        "教育費_千円": 10606090,
+        "教育費_円/人": 56290,
+        "土木費_千円": 8115840,
+        "土木費_円/人": 43074,
+        "普通建設事業費_千円": 7581628,
+        "普通建設事業費_円/人": 40238
+      },
+      "fy2024": {
+        "人口_人": 187665,
+        "民生費_千円": 31739834,
+        "民生費_円/人": 169130,
+        "教育費_千円": 11144303,
+        "教育費_円/人": 59384,
+        "土木費_千円": 11854190,
+        "土木費_円/人": 63167,
+        "普通建設事業費_千円": 7942853,
+        "普通建設事業費_円/人": 42325
+      }
+    },
+    {
+      "area_code": "232131",
+      "市区町村名": "西尾市",
+      "fy2015": {
+        "人口_人": 170734,
+        "民生費_千円": 18979668,
+        "民生費_円/人": 111165,
+        "教育費_千円": 6157361,
+        "教育費_円/人": 36064,
+        "土木費_千円": 5460816,
+        "土木費_円/人": 31984,
+        "普通建設事業費_千円": 4946249,
+        "普通建設事業費_円/人": 28970
+      },
+      "fy2016": {
+        "人口_人": 171212,
+        "民生費_千円": 19610544,
+        "民生費_円/人": 114540,
+        "教育費_千円": 5840451,
+        "教育費_円/人": 34112,
+        "土木費_千円": 5041540,
+        "土木費_円/人": 29446,
+        "普通建設事業費_千円": 4344871,
+        "普通建設事業費_円/人": 25377
+      },
+      "fy2017": {
+        "人口_人": 171899,
+        "民生費_千円": 19791018,
+        "民生費_円/人": 115132,
+        "教育費_千円": 6808601,
+        "教育費_円/人": 39608,
+        "土木費_千円": 4951748,
+        "土木費_円/人": 28806,
+        "普通建設事業費_千円": 5726676,
+        "普通建設事業費_円/人": 33314
+      },
+      "fy2018": {
+        "人口_人": 172278,
+        "民生費_千円": 19395215,
+        "民生費_円/人": 112581,
+        "教育費_千円": 7294209,
+        "教育費_円/人": 42340,
+        "土木費_千円": 5061044,
+        "土木費_円/人": 29377,
+        "普通建設事業費_千円": 6484585,
+        "普通建設事業費_円/人": 37640
+      },
+      "fy2019": {
+        "人口_人": 172350,
+        "民生費_千円": 20085754,
+        "民生費_円/人": 116540,
+        "教育費_千円": 8074379,
+        "教育費_円/人": 46849,
+        "土木費_千円": 4951084,
+        "土木費_円/人": 28727,
+        "普通建設事業費_千円": 7535763,
+        "普通建設事業費_円/人": 43724
+      },
+      "fy2020": {
+        "人口_人": 171423,
+        "民生費_千円": 20849084,
+        "民生費_円/人": 121624,
+        "教育費_千円": 10304361,
+        "教育費_円/人": 60111,
+        "土木費_千円": 5692637,
+        "土木費_円/人": 33208,
+        "普通建設事業費_千円": 8605559,
+        "普通建設事業費_円/人": 50201
+      },
+      "fy2021": {
+        "人口_人": 170868,
+        "民生費_千円": 26361676,
+        "民生費_円/人": 154281,
+        "教育費_千円": 9396578,
+        "教育費_円/人": 54993,
+        "土木費_千円": 5747617,
+        "土木費_円/人": 33638,
+        "普通建設事業費_千円": 8927770,
+        "普通建設事業費_円/人": 52250
+      },
+      "fy2022": {
+        "人口_人": 170332,
+        "民生費_千円": 25101159,
+        "民生費_円/人": 147366,
+        "教育費_千円": 8612858,
+        "教育費_円/人": 50565,
+        "土木費_千円": 4859518,
+        "土木費_円/人": 28530,
+        "普通建設事業費_千円": 7046880,
+        "普通建設事業費_円/人": 41371
+      },
+      "fy2023": {
+        "人口_人": 170258,
+        "民生費_千円": 25031233,
+        "民生費_円/人": 147019,
+        "教育費_千円": 9939369,
+        "教育費_円/人": 58378,
+        "土木費_千円": 5391501,
+        "土木費_円/人": 31667,
+        "普通建設事業費_千円": 7202473,
+        "普通建設事業費_円/人": 42303
+      },
+      "fy2024": {
+        "人口_人": 169528,
+        "民生費_千円": 29461423,
+        "民生費_円/人": 173785,
+        "教育費_千円": 11617128,
+        "教育費_円/人": 68526,
+        "土木費_千円": 4983101,
+        "土木費_円/人": 29394,
+        "普通建設事業費_千円": 15046019,
+        "普通建設事業費_円/人": 88752
+      }
+    },
+    {
+      "area_code": "232149",
+      "市区町村名": "蒲郡市",
+      "fy2015": {
+        "人口_人": 81291,
+        "民生費_千円": 9701177,
+        "民生費_円/人": 119339,
+        "教育費_千円": 2849986,
+        "教育費_円/人": 35059,
+        "土木費_千円": 1732811,
+        "土木費_円/人": 21316,
+        "普通建設事業費_千円": 2900824,
+        "普通建設事業費_円/人": 35684
+      },
+      "fy2016": {
+        "人口_人": 80856,
+        "民生費_千円": 10010923,
+        "民生費_円/人": 123812,
+        "教育費_千円": 2794044,
+        "教育費_円/人": 34556,
+        "土木費_千円": 1983181,
+        "土木費_円/人": 24527,
+        "普通建設事業費_千円": 2667544,
+        "普通建設事業費_円/人": 32991
+      },
+      "fy2017": {
+        "人口_人": 80483,
+        "民生費_千円": 10098196,
+        "民生費_円/人": 125470,
+        "教育費_千円": 3123360,
+        "教育費_円/人": 38808,
+        "土木費_千円": 2232718,
+        "土木費_円/人": 27741,
+        "普通建設事業費_千円": 3150545,
+        "普通建設事業費_円/人": 39145
+      },
+      "fy2018": {
+        "人口_人": 80531,
+        "民生費_千円": 11414221,
+        "民生費_円/人": 141737,
+        "教育費_千円": 3142668,
+        "教育費_円/人": 39024,
+        "土木費_千円": 2139450,
+        "土木費_円/人": 26567,
+        "普通建設事業費_千円": 2706259,
+        "普通建設事業費_円/人": 33605
+      },
+      "fy2019": {
+        "人口_人": 80239,
+        "民生費_千円": 10772856,
+        "民生費_円/人": 134260,
+        "教育費_千円": 4534588,
+        "教育費_円/人": 56514,
+        "土木費_千円": 2223297,
+        "土木費_円/人": 27708,
+        "普通建設事業費_千円": 4607453,
+        "普通建設事業費_円/人": 57422
+      },
+      "fy2020": {
+        "人口_人": 79621,
+        "民生費_千円": 11648976,
+        "民生費_円/人": 146305,
+        "教育費_千円": 4846089,
+        "教育費_円/人": 60864,
+        "土木費_千円": 2145872,
+        "土木費_円/人": 26951,
+        "普通建設事業費_千円": 3709063,
+        "普通建設事業費_円/人": 46584
+      },
+      "fy2021": {
+        "人口_人": 79261,
+        "民生費_千円": 12993462,
+        "民生費_円/人": 163933,
+        "教育費_千円": 4553811,
+        "教育費_円/人": 57453,
+        "土木費_千円": 3669792,
+        "土木費_円/人": 46300,
+        "普通建設事業費_千円": 4911663,
+        "普通建設事業費_円/人": 61968
+      },
+      "fy2022": {
+        "人口_人": 78666,
+        "民生費_千円": 12164490,
+        "民生費_円/人": 154635,
+        "教育費_千円": 4415469,
+        "教育費_円/人": 56129,
+        "土木費_千円": 2210501,
+        "土木費_円/人": 28100,
+        "普通建設事業費_千円": 4533520,
+        "普通建設事業費_円/人": 57630
+      },
+      "fy2023": {
+        "人口_人": 78140,
+        "民生費_千円": 12497652,
+        "民生費_円/人": 159939,
+        "教育費_千円": 3510463,
+        "教育費_円/人": 44925,
+        "土木費_千円": 2376337,
+        "土木費_円/人": 30411,
+        "普通建設事業費_千円": 4221456,
+        "普通建設事業費_円/人": 54024
+      },
+      "fy2024": {
+        "人口_人": 77535,
+        "民生費_千円": 14069016,
+        "民生費_円/人": 181454,
+        "教育費_千円": 4505554,
+        "教育費_円/人": 58110,
+        "土木費_千円": 2841498,
+        "土木費_円/人": 36648,
+        "普通建設事業費_千円": 6743734,
+        "普通建設事業費_円/人": 86977
+      }
+    },
+    {
+      "area_code": "232157",
+      "市区町村名": "犬山市",
+      "fy2015": {
+        "人口_人": 74790,
+        "民生費_千円": 8314068,
+        "民生費_円/人": 111166,
+        "教育費_千円": 2223073,
+        "教育費_円/人": 29724,
+        "土木費_千円": 5294181,
+        "土木費_円/人": 70787,
+        "普通建設事業費_千円": 4620368,
+        "普通建設事業費_円/人": 61778
+      },
+      "fy2016": {
+        "人口_人": 74642,
+        "民生費_千円": 8520534,
+        "民生費_円/人": 114152,
+        "教育費_千円": 2577564,
+        "教育費_円/人": 34532,
+        "土木費_千円": 3338337,
+        "土木費_円/人": 44725,
+        "普通建設事業費_千円": 2577217,
+        "普通建設事業費_円/人": 34528
+      },
+      "fy2017": {
+        "人口_人": 74493,
+        "民生費_千円": 8761520,
+        "民生費_円/人": 117615,
+        "教育費_千円": 2428427,
+        "教育費_円/人": 32599,
+        "土木費_千円": 2648970,
+        "土木費_円/人": 35560,
+        "普通建設事業費_千円": 2039218,
+        "普通建設事業費_円/人": 27375
+      },
+      "fy2018": {
+        "人口_人": 74175,
+        "民生費_千円": 8810235,
+        "民生費_円/人": 118776,
+        "教育費_千円": 3139292,
+        "教育費_円/人": 42323,
+        "土木費_千円": 2047079,
+        "土木費_円/人": 27598,
+        "普通建設事業費_千円": 2363723,
+        "普通建設事業費_円/人": 31867
+      },
+      "fy2019": {
+        "人口_人": 73884,
+        "民生費_千円": 9063728,
+        "民生費_円/人": 122675,
+        "教育費_千円": 4128547,
+        "教育費_円/人": 55879,
+        "土木費_千円": 2273427,
+        "土木費_円/人": 30770,
+        "普通建設事業費_千円": 3593864,
+        "普通建設事業費_円/人": 48642
+      },
+      "fy2020": {
+        "人口_人": 73398,
+        "民生費_千円": 9152272,
+        "民生費_円/人": 124694,
+        "教育費_千円": 3805276,
+        "教育費_円/人": 51844,
+        "土木費_千円": 2727732,
+        "土木費_円/人": 37164,
+        "普通建設事業費_千円": 3057635,
+        "普通建設事業費_円/人": 41658
+      },
+      "fy2021": {
+        "人口_人": 73030,
+        "民生費_千円": 10852569,
+        "民生費_円/人": 148604,
+        "教育費_千円": 2834425,
+        "教育費_円/人": 38812,
+        "土木費_千円": 2570242,
+        "土木費_円/人": 35194,
+        "普通建設事業費_千円": 1773308,
+        "普通建設事業費_円/人": 24282
+      },
+      "fy2022": {
+        "人口_人": 72733,
+        "民生費_千円": 10083641,
+        "民生費_円/人": 138639,
+        "教育費_千円": 3053638,
+        "教育費_円/人": 41984,
+        "土木費_千円": 2537886,
+        "土木費_円/人": 34893,
+        "普通建設事業費_千円": 1812557,
+        "普通建設事業費_円/人": 24921
+      },
+      "fy2023": {
+        "人口_人": 72005,
+        "民生費_千円": 11469520,
+        "民生費_円/人": 159288,
+        "教育費_千円": 3843075,
+        "教育費_円/人": 53372,
+        "土木費_千円": 2246551,
+        "土木費_円/人": 31200,
+        "普通建設事業費_千円": 3120604,
+        "普通建設事業費_円/人": 43339
+      },
+      "fy2024": {
+        "人口_人": 71334,
+        "民生費_千円": 12596360,
+        "民生費_円/人": 176583,
+        "教育費_千円": 3976907,
+        "教育費_円/人": 55751,
+        "土木費_千円": 2305005,
+        "土木費_円/人": 32313,
+        "普通建設事業費_千円": 3687057,
+        "普通建設事業費_円/人": 51687
+      }
+    },
+    {
+      "area_code": "232165",
+      "市区町村名": "常滑市",
+      "fy2015": {
+        "人口_人": 58240,
+        "民生費_千円": 6375387,
+        "民生費_円/人": 109467,
+        "教育費_千円": 1800548,
+        "教育費_円/人": 30916,
+        "土木費_千円": 1664155,
+        "土木費_円/人": 28574,
+        "普通建設事業費_千円": 2732049,
+        "普通建設事業費_円/人": 46910
+      },
+      "fy2016": {
+        "人口_人": 58498,
+        "民生費_千円": 6800447,
+        "民生費_円/人": 116251,
+        "教育費_千円": 1872073,
+        "教育費_円/人": 32002,
+        "土木費_千円": 1839851,
+        "土木費_円/人": 31452,
+        "普通建設事業費_千円": 2756491,
+        "普通建設事業費_円/人": 47121
+      },
+      "fy2017": {
+        "人口_人": 58943,
+        "民生費_千円": 7338519,
+        "民生費_円/人": 124502,
+        "教育費_千円": 2001033,
+        "教育費_円/人": 33949,
+        "土木費_千円": 1981346,
+        "土木費_円/人": 33615,
+        "普通建設事業費_千円": 3496715,
+        "普通建設事業費_円/人": 59324
+      },
+      "fy2018": {
+        "人口_人": 59037,
+        "民生費_千円": 7323349,
+        "民生費_円/人": 124047,
+        "教育費_千円": 2239963,
+        "教育費_円/人": 37942,
+        "土木費_千円": 2236672,
+        "土木費_円/人": 37886,
+        "普通建設事業費_千円": 3069343,
+        "普通建設事業費_円/人": 51990
+      },
+      "fy2019": {
+        "人口_人": 59313,
+        "民生費_千円": 7418567,
+        "民生費_円/人": 125075,
+        "教育費_千円": 3041473,
+        "教育費_円/人": 51278,
+        "土木費_千円": 2285025,
+        "土木費_円/人": 38525,
+        "普通建設事業費_千円": 3800603,
+        "普通建設事業費_円/人": 64077
+      },
+      "fy2020": {
+        "人口_人": 59010,
+        "民生費_千円": 7741357,
+        "民生費_円/人": 131187,
+        "教育費_千円": 3237225,
+        "教育費_円/人": 54859,
+        "土木費_千円": 2316008,
+        "土木費_円/人": 39248,
+        "普通建設事業費_千円": 9181440,
+        "普通建設事業費_円/人": 155591
+      },
+      "fy2021": {
+        "人口_人": 58499,
+        "民生費_千円": 9529610,
+        "民生費_円/人": 162902,
+        "教育費_千円": 2739551,
+        "教育費_円/人": 46831,
+        "土木費_千円": 2416431,
+        "土木費_円/人": 41307,
+        "普通建設事業費_千円": 3831701,
+        "普通建設事業費_円/人": 65500
+      },
+      "fy2022": {
+        "人口_人": 58452,
+        "民生費_千円": 8231098,
+        "民生費_円/人": 140818,
+        "教育費_千円": 3513972,
+        "教育費_円/人": 60117,
+        "土木費_千円": 2380304,
+        "土木費_円/人": 40722,
+        "普通建設事業費_千円": 3945728,
+        "普通建設事業費_円/人": 67504
+      },
+      "fy2023": {
+        "人口_人": 58621,
+        "民生費_千円": 9056928,
+        "民生費_円/人": 154500,
+        "教育費_千円": 4140276,
+        "教育費_円/人": 70628,
+        "土木費_千円": 2352833,
+        "土木費_円/人": 40136,
+        "普通建設事業費_千円": 5117397,
+        "普通建設事業費_円/人": 87296
+      },
+      "fy2024": {
+        "人口_人": 58662,
+        "民生費_千円": 9196315,
+        "民生費_円/人": 156768,
+        "教育費_千円": 5968670,
+        "教育費_円/人": 101747,
+        "土木費_千円": 2592538,
+        "土木費_円/人": 44195,
+        "普通建設事業費_千円": 5343232,
+        "普通建設事業費_円/人": 91085
+      }
+    },
+    {
+      "area_code": "232173",
+      "市区町村名": "江南市",
+      "fy2015": {
+        "人口_人": 101053,
+        "民生費_千円": 11432647,
+        "民生費_円/人": 113135,
+        "教育費_千円": 2479431,
+        "教育費_円/人": 24536,
+        "土木費_千円": 2861376,
+        "土木費_円/人": 28316,
+        "普通建設事業費_千円": 2614727,
+        "普通建設事業費_円/人": 25875
+      },
+      "fy2016": {
+        "人口_人": 101058,
+        "民生費_千円": 12141617,
+        "民生費_円/人": 120145,
+        "教育費_千円": 2404513,
+        "教育費_円/人": 23793,
+        "土木費_千円": 3125696,
+        "土木費_円/人": 30930,
+        "普通建設事業費_千円": 2637858,
+        "普通建設事業費_円/人": 26102
+      },
+      "fy2017": {
+        "人口_人": 100881,
+        "民生費_千円": 11783994,
+        "民生費_円/人": 116811,
+        "教育費_千円": 5317551,
+        "教育費_円/人": 52711,
+        "土木費_千円": 3395560,
+        "土木費_円/人": 33659,
+        "普通建設事業費_千円": 5704909,
+        "普通建設事業費_円/人": 56551
+      },
+      "fy2018": {
+        "人口_人": 100639,
+        "民生費_千円": 11863017,
+        "民生費_円/人": 117877,
+        "教育費_千円": 3315575,
+        "教育費_円/人": 32945,
+        "土木費_千円": 2795578,
+        "土木費_円/人": 27778,
+        "普通建設事業費_千円": 3087632,
+        "普通建設事業費_円/人": 30680
+      },
+      "fy2019": {
+        "人口_人": 100615,
+        "民生費_千円": 12634587,
+        "民生費_円/人": 125574,
+        "教育費_千円": 3552574,
+        "教育費_円/人": 35309,
+        "土木費_千円": 2833861,
+        "土木費_円/人": 28165,
+        "普通建設事業費_千円": 3554846,
+        "普通建設事業費_円/人": 35331
+      },
+      "fy2020": {
+        "人口_人": 100239,
+        "民生費_千円": 13083281,
+        "民生費_円/人": 130521,
+        "教育費_千円": 3814763,
+        "教育費_円/人": 38057,
+        "土木費_千円": 2908700,
+        "土木費_円/人": 29018,
+        "普通建設事業費_千円": 3405513,
+        "普通建設事業費_円/人": 33974
+      },
+      "fy2021": {
+        "人口_人": 99696,
+        "民生費_千円": 15087550,
+        "民生費_円/人": 151336,
+        "教育費_千円": 3414255,
+        "教育費_円/人": 34247,
+        "土木費_千円": 2864967,
+        "土木費_円/人": 28737,
+        "普通建設事業費_千円": 3849248,
+        "普通建設事業費_円/人": 38610
+      },
+      "fy2022": {
+        "人口_人": 99039,
+        "民生費_千円": 14067889,
+        "民生費_円/人": 142044,
+        "教育費_千円": 5083900,
+        "教育費_円/人": 51332,
+        "土木費_千円": 2526076,
+        "土木費_円/人": 25506,
+        "普通建設事業費_千円": 5682601,
+        "普通建設事業費_円/人": 57377
+      },
+      "fy2023": {
+        "人口_人": 98729,
+        "民生費_千円": 15123640,
+        "民生費_円/人": 153183,
+        "教育費_千円": 2879503,
+        "教育費_円/人": 29166,
+        "土木費_千円": 2163666,
+        "土木費_円/人": 21915,
+        "普通建設事業費_千円": 1705293,
+        "普通建設事業費_円/人": 17272
+      },
+      "fy2024": {
+        "人口_人": 98124,
+        "民生費_千円": 16641959,
+        "民生費_円/人": 169601,
+        "教育費_千円": 3189627,
+        "教育費_円/人": 32506,
+        "土木費_千円": 2337092,
+        "土木費_円/人": 23818,
+        "普通建設事業費_千円": 2061685,
+        "普通建設事業費_円/人": 21011
+      }
+    },
+    {
+      "area_code": "232190",
+      "市区町村名": "小牧市",
+      "fy2015": {
+        "人口_人": 153655,
+        "民生費_千円": 17739675,
+        "民生費_円/人": 115451,
+        "教育費_千円": 7414588,
+        "教育費_円/人": 48255,
+        "土木費_千円": 8282088,
+        "土木費_円/人": 53901,
+        "普通建設事業費_千円": 6882713,
+        "普通建設事業費_円/人": 44793
+      },
+      "fy2016": {
+        "人口_人": 153471,
+        "民生費_千円": 18448610,
+        "民生費_円/人": 120209,
+        "教育費_千円": 7029433,
+        "教育費_円/人": 45803,
+        "土木費_千円": 7998705,
+        "土木費_円/人": 52119,
+        "普通建設事業費_千円": 5814162,
+        "普通建設事業費_円/人": 37884
+      },
+      "fy2017": {
+        "人口_人": 153096,
+        "民生費_千円": 19021078,
+        "民生費_円/人": 124243,
+        "教育費_千円": 7741170,
+        "教育費_円/人": 50564,
+        "土木費_千円": 7086990,
+        "土木費_円/人": 46291,
+        "普通建設事業費_千円": 5123087,
+        "普通建設事業費_円/人": 33463
+      },
+      "fy2018": {
+        "人口_人": 152971,
+        "民生費_千円": 21036459,
+        "民生費_円/人": 137519,
+        "教育費_千円": 7708939,
+        "教育費_円/人": 50395,
+        "土木費_千円": 7495522,
+        "土木費_円/人": 49000,
+        "普通建設事業費_千円": 6602088,
+        "普通建設事業費_円/人": 43159
+      },
+      "fy2019": {
+        "人口_人": 153026,
+        "民生費_千円": 20222405,
+        "民生費_円/人": 132150,
+        "教育費_千円": 8505158,
+        "教育費_円/人": 55580,
+        "土木費_千円": 8521277,
+        "土木費_円/人": 55685,
+        "普通建設事業費_千円": 5532777,
+        "普通建設事業費_円/人": 36156
+      },
+      "fy2020": {
+        "人口_人": 152249,
+        "民生費_千円": 22555718,
+        "民生費_円/人": 148150,
+        "教育費_千円": 13043025,
+        "教育費_円/人": 85669,
+        "土木費_千円": 7017565,
+        "土木費_円/人": 46093,
+        "普通建設事業費_千円": 11722589,
+        "普通建設事業費_円/人": 76996
+      },
+      "fy2021": {
+        "人口_人": 150982,
+        "民生費_千円": 25675167,
+        "民生費_円/人": 170054,
+        "教育費_千円": 10027962,
+        "教育費_円/人": 66418,
+        "土木費_千円": 6713001,
+        "土木費_円/人": 44462,
+        "普通建設事業費_千円": 7462706,
+        "普通建設事業費_円/人": 49428
+      },
+      "fy2022": {
+        "人口_人": 150434,
+        "民生費_千円": 25584951,
+        "民生費_円/人": 170074,
+        "教育費_千円": 9688898,
+        "教育費_円/人": 64406,
+        "土木費_千円": 6393114,
+        "土木費_円/人": 42498,
+        "普通建設事業費_千円": 5868797,
+        "普通建設事業費_円/人": 39012
+      },
+      "fy2023": {
+        "人口_人": 149715,
+        "民生費_千円": 25834690,
+        "民生費_円/人": 172559,
+        "教育費_千円": 8081901,
+        "教育費_円/人": 53982,
+        "土木費_千円": 6681869,
+        "土木費_円/人": 44631,
+        "普通建設事業費_千円": 4306090,
+        "普通建設事業費_円/人": 28762
+      },
+      "fy2024": {
+        "人口_人": 149025,
+        "民生費_千円": 28516780,
+        "民生費_円/人": 191356,
+        "教育費_千円": 8811378,
+        "教育費_円/人": 59127,
+        "土木費_千円": 6680962,
+        "土木費_円/人": 44831,
+        "普通建設事業費_千円": 6427727,
+        "普通建設事業費_円/人": 43132
+      }
+    },
+    {
+      "area_code": "232203",
+      "市区町村名": "稲沢市",
+      "fy2015": {
+        "人口_人": 138089,
+        "民生費_千円": 16499087,
+        "民生費_円/人": 119482,
+        "教育費_千円": 6301599,
+        "教育費_円/人": 45634,
+        "土木費_千円": 4944381,
+        "土木費_円/人": 35806,
+        "普通建設事業費_千円": 9520825,
+        "普通建設事業費_円/人": 68947
+      },
+      "fy2016": {
+        "人口_人": 137904,
+        "民生費_千円": 16959636,
+        "民生費_円/人": 122981,
+        "教育費_千円": 5392450,
+        "教育費_円/人": 39103,
+        "土木費_千円": 5065496,
+        "土木費_円/人": 36732,
+        "普通建設事業費_千円": 6501041,
+        "普通建設事業費_円/人": 47142
+      },
+      "fy2017": {
+        "人口_人": 137432,
+        "民生費_千円": 16815700,
+        "民生費_円/人": 122357,
+        "教育費_千円": 3810861,
+        "教育費_円/人": 27729,
+        "土木費_千円": 5847836,
+        "土木費_円/人": 42551,
+        "普通建設事業費_千円": 4037354,
+        "普通建設事業費_円/人": 29377
+      },
+      "fy2018": {
+        "人口_人": 137069,
+        "民生費_千円": 17048680,
+        "民生費_円/人": 124380,
+        "教育費_千円": 4078840,
+        "教育費_円/人": 29758,
+        "土木費_千円": 7665838,
+        "土木費_円/人": 55927,
+        "普通建設事業費_千円": 5745567,
+        "普通建設事業費_円/人": 41917
+      },
+      "fy2019": {
+        "人口_人": 136702,
+        "民生費_千円": 18156913,
+        "民生費_円/人": 132821,
+        "教育費_千円": 5146154,
+        "教育費_円/人": 37645,
+        "土木費_千円": 5166770,
+        "土木費_円/人": 37796,
+        "普通建設事業費_千円": 7166525,
+        "普通建設事業費_円/人": 52424
+      },
+      "fy2020": {
+        "人口_人": 136237,
+        "民生費_千円": 17880348,
+        "民生費_円/人": 131244,
+        "教育費_千円": 8348861,
+        "教育費_円/人": 61282,
+        "土木費_千円": 5358454,
+        "土木費_円/人": 39332,
+        "普通建設事業費_千円": 11162427,
+        "普通建設事業費_円/人": 81934
+      },
+      "fy2021": {
+        "人口_人": 135271,
+        "民生費_千円": 21424803,
+        "民生費_円/人": 158384,
+        "教育費_千円": 4868873,
+        "教育費_円/人": 35993,
+        "土木費_千円": 5336776,
+        "土木費_円/人": 39452,
+        "普通建設事業費_千円": 5445825,
+        "普通建設事業費_円/人": 40259
+      },
+      "fy2022": {
+        "人口_人": 134281,
+        "民生費_千円": 20407322,
+        "民生費_円/人": 151975,
+        "教育費_千円": 5140946,
+        "教育費_円/人": 38285,
+        "土木費_千円": 5147344,
+        "土木費_円/人": 38333,
+        "普通建設事業費_千円": 4741413,
+        "普通建設事業費_円/人": 35310
+      },
+      "fy2023": {
+        "人口_人": 133592,
+        "民生費_千円": 21426850,
+        "民生費_円/人": 160390,
+        "教育費_千円": 6089923,
+        "教育費_円/人": 45586,
+        "土木費_千円": 5090530,
+        "土木費_円/人": 38105,
+        "普通建設事業費_千円": 5285066,
+        "普通建設事業費_円/人": 39561
+      },
+      "fy2024": {
+        "人口_人": 132879,
+        "民生費_千円": 24102420,
+        "民生費_円/人": 181386,
+        "教育費_千円": 9397719,
+        "教育費_円/人": 70724,
+        "土木費_千円": 5644423,
+        "土木費_円/人": 42478,
+        "普通建設事業費_千円": 9899588,
+        "普通建設事業費_円/人": 74501
+      }
+    },
+    {
+      "area_code": "232211",
+      "市区町村名": "新城市",
+      "fy2015": {
+        "人口_人": 48553,
+        "民生費_千円": 6146848,
+        "民生費_円/人": 126601,
+        "教育費_千円": 2447285,
+        "教育費_円/人": 50404,
+        "土木費_千円": 1613732,
+        "土木費_円/人": 33237,
+        "普通建設事業費_千円": 3830613,
+        "普通建設事業費_円/人": 78895
+      },
+      "fy2016": {
+        "人口_人": 47954,
+        "民生費_千円": 6855541,
+        "民生費_円/人": 142961,
+        "教育費_千円": 2919717,
+        "教育費_円/人": 60886,
+        "土木費_千円": 1609130,
+        "土木費_円/人": 33556,
+        "普通建設事業費_千円": 4540820,
+        "普通建設事業費_円/人": 94691
+      },
+      "fy2017": {
+        "人口_人": 47354,
+        "民生費_千円": 6672501,
+        "民生費_円/人": 140907,
+        "教育費_千円": 1627061,
+        "教育費_円/人": 34360,
+        "土木費_千円": 1719836,
+        "土木費_円/人": 36319,
+        "普通建設事業費_千円": 4503219,
+        "普通建設事業費_円/人": 95097
+      },
+      "fy2018": {
+        "人口_人": 46761,
+        "民生費_千円": 6307499,
+        "民生費_円/人": 134888,
+        "教育費_千円": 1502297,
+        "教育費_円/人": 32127,
+        "土木費_千円": 1650861,
+        "土木費_円/人": 35304,
+        "普通建設事業費_千円": 5182633,
+        "普通建設事業費_円/人": 110832
+      },
+      "fy2019": {
+        "人口_人": 46029,
+        "民生費_千円": 6076137,
+        "民生費_円/人": 132007,
+        "教育費_千円": 2647283,
+        "教育費_円/人": 57513,
+        "土木費_千円": 1612534,
+        "土木費_円/人": 35033,
+        "普通建設事業費_千円": 3715301,
+        "普通建設事業費_円/人": 80717
+      },
+      "fy2020": {
+        "人口_人": 45245,
+        "民生費_千円": 6407993,
+        "民生費_円/人": 141629,
+        "教育費_千円": 2680715,
+        "教育費_円/人": 59249,
+        "土木費_千円": 1981467,
+        "土木費_円/人": 43794,
+        "普通建設事業費_千円": 4317835,
+        "普通建設事業費_円/人": 95432
+      },
+      "fy2021": {
+        "人口_人": 44501,
+        "民生費_千円": 7072584,
+        "民生費_円/人": 158931,
+        "教育費_千円": 1850552,
+        "教育費_円/人": 41585,
+        "土木費_千円": 1670301,
+        "土木費_円/人": 37534,
+        "普通建設事業費_千円": 3103305,
+        "普通建設事業費_円/人": 69736
+      },
+      "fy2022": {
+        "人口_人": 43812,
+        "民生費_千円": 6608720,
+        "民生費_円/人": 150843,
+        "教育費_千円": 2324275,
+        "教育費_円/人": 53051,
+        "土木費_千円": 1124617,
+        "土木費_円/人": 25669,
+        "普通建設事業費_千円": 3295278,
+        "普通建設事業費_円/人": 75214
+      },
+      "fy2023": {
+        "人口_人": 43122,
+        "民生費_千円": 7084270,
+        "民生費_円/人": 164284,
+        "教育費_千円": 4008125,
+        "教育費_円/人": 92948,
+        "土木費_千円": 1522104,
+        "土木費_円/人": 35298,
+        "普通建設事業費_千円": 4129744,
+        "普通建設事業費_円/人": 95769
+      },
+      "fy2024": {
+        "人口_人": 42375,
+        "民生費_千円": 7582157,
+        "民生費_円/人": 178930,
+        "教育費_千円": 4344247,
+        "教育費_円/人": 102519,
+        "土木費_千円": 1499075,
+        "土木費_円/人": 35376,
+        "普通建設事業費_千円": 4250448,
+        "普通建設事業費_円/人": 100306
+      }
+    },
+    {
+      "area_code": "232220",
+      "市区町村名": "東海市",
+      "fy2015": {
+        "人口_人": 113535,
+        "民生費_千円": 14592421,
+        "民生費_円/人": 128528,
+        "教育費_千円": 6022108,
+        "教育費_円/人": 53042,
+        "土木費_千円": 9787093,
+        "土木費_円/人": 86203,
+        "普通建設事業費_千円": 8101050,
+        "普通建設事業費_円/人": 71353
+      },
+      "fy2016": {
+        "人口_人": 114271,
+        "民生費_千円": 15304720,
+        "民生費_円/人": 133934,
+        "教育費_千円": 4396889,
+        "教育費_円/人": 38478,
+        "土木費_千円": 8573724,
+        "土木費_円/人": 75030,
+        "普通建設事業費_千円": 5659732,
+        "普通建設事業費_円/人": 49529
+      },
+      "fy2017": {
+        "人口_人": 114409,
+        "民生費_千円": 16353320,
+        "民生費_円/人": 142937,
+        "教育費_千円": 4520914,
+        "教育費_円/人": 39515,
+        "土木費_千円": 9811337,
+        "土木費_円/人": 85757,
+        "普通建設事業費_千円": 6747954,
+        "普通建設事業費_円/人": 58981
+      },
+      "fy2018": {
+        "人口_人": 114955,
+        "民生費_千円": 15748224,
+        "民生費_円/人": 136995,
+        "教育費_千円": 5256149,
+        "教育費_円/人": 45724,
+        "土木費_千円": 8204722,
+        "土木費_円/人": 71373,
+        "普通建設事業費_千円": 6086994,
+        "普通建設事業費_円/人": 52951
+      },
+      "fy2019": {
+        "人口_人": 115058,
+        "民生費_千円": 16307238,
+        "民生費_円/人": 141731,
+        "教育費_千円": 5816239,
+        "教育費_円/人": 50550,
+        "土木費_千円": 8687224,
+        "土木費_円/人": 75503,
+        "普通建設事業費_千円": 7252887,
+        "普通建設事業費_円/人": 63037
+      },
+      "fy2020": {
+        "人口_人": 114672,
+        "民生費_千円": 17068789,
+        "民生費_円/人": 148849,
+        "教育費_千円": 5620864,
+        "教育費_円/人": 49017,
+        "土木費_千円": 9525732,
+        "土木費_円/人": 83069,
+        "普通建設事業費_千円": 5738563,
+        "普通建設事業費_円/人": 50043
+      },
+      "fy2021": {
+        "人口_人": 114107,
+        "民生費_千円": 20290869,
+        "民生費_円/人": 177823,
+        "教育費_千円": 5008480,
+        "教育費_円/人": 43893,
+        "土木費_千円": 8665531,
+        "土木費_円/人": 75942,
+        "普通建設事業費_千円": 6464810,
+        "普通建設事業費_円/人": 56656
+      },
+      "fy2022": {
+        "人口_人": 113625,
+        "民生費_千円": 19334444,
+        "民生費_円/人": 170160,
+        "教育費_千円": 7721057,
+        "教育費_円/人": 67952,
+        "土木費_千円": 11615046,
+        "土木費_円/人": 102223,
+        "普通建設事業費_千円": 9965341,
+        "普通建設事業費_円/人": 87704
+      },
+      "fy2023": {
+        "人口_人": 113354,
+        "民生費_千円": 20077012,
+        "民生費_円/人": 177118,
+        "教育費_千円": 7075249,
+        "教育費_円/人": 62417,
+        "土木費_千円": 11532740,
+        "土木費_円/人": 101741,
+        "普通建設事業費_千円": 9886955,
+        "普通建設事業費_円/人": 87222
+      },
+      "fy2024": {
+        "人口_人": 113352,
+        "民生費_千円": 20707003,
+        "民生費_円/人": 182679,
+        "教育費_千円": 10905803,
+        "教育費_円/人": 96212,
+        "土木費_千円": 12831575,
+        "土木費_円/人": 113201,
+        "普通建設事業費_千円": 14704816,
+        "普通建設事業費_円/人": 129727
+      }
+    },
+    {
+      "area_code": "232238",
+      "市区町村名": "大府市",
+      "fy2015": {
+        "人口_人": 89788,
+        "民生費_千円": 10573797,
+        "民生費_円/人": 117764,
+        "教育費_千円": 3596013,
+        "教育費_円/人": 40050,
+        "土木費_千円": 3749316,
+        "土木費_円/人": 41757,
+        "普通建設事業費_千円": 2267692,
+        "普通建設事業費_円/人": 25256
+      },
+      "fy2016": {
+        "人口_人": 91040,
+        "民生費_千円": 10930714,
+        "民生費_円/人": 120065,
+        "教育費_千円": 4582603,
+        "教育費_円/人": 50336,
+        "土木費_千円": 3150875,
+        "土木費_円/人": 34610,
+        "普通建設事業費_千円": 3266605,
+        "普通建設事業費_円/人": 35881
+      },
+      "fy2017": {
+        "人口_人": 91913,
+        "民生費_千円": 11130063,
+        "民生費_円/人": 121093,
+        "教育費_千円": 3886481,
+        "教育費_円/人": 42284,
+        "土木費_千円": 3695059,
+        "土木費_円/人": 40202,
+        "普通建設事業費_千円": 3188794,
+        "普通建設事業費_円/人": 34694
+      },
+      "fy2018": {
+        "人口_人": 92356,
+        "民生費_千円": 13107071,
+        "民生費_円/人": 141919,
+        "教育費_千円": 4067503,
+        "教育費_円/人": 44042,
+        "土木費_千円": 4198186,
+        "土木費_円/人": 45457,
+        "普通建設事業費_千円": 5640270,
+        "普通建設事業費_円/人": 61071
+      },
+      "fy2019": {
+        "人口_人": 92761,
+        "民生費_千円": 12598534,
+        "民生費_円/人": 135817,
+        "教育費_千円": 4696062,
+        "教育費_円/人": 50625,
+        "土木費_千円": 4244836,
+        "土木費_円/人": 45761,
+        "普通建設事業費_千円": 4890272,
+        "普通建設事業費_円/人": 52719
+      },
+      "fy2020": {
+        "人口_人": 92986,
+        "民生費_千円": 12348808,
+        "民生費_円/人": 132803,
+        "教育費_千円": 5105901,
+        "教育費_円/人": 54910,
+        "土木費_千円": 4800130,
+        "土木費_円/人": 51622,
+        "普通建設事業費_千円": 4577236,
+        "普通建設事業費_円/人": 49225
+      },
+      "fy2021": {
+        "人口_人": 92698,
+        "民生費_千円": 15037347,
+        "民生費_円/人": 162219,
+        "教育費_千円": 4951196,
+        "教育費_円/人": 53412,
+        "土木費_千円": 4343864,
+        "土木費_円/人": 46860,
+        "普通建設事業費_千円": 4683724,
+        "普通建設事業費_円/人": 50527
+      },
+      "fy2022": {
+        "人口_人": 92828,
+        "民生費_千円": 14932626,
+        "民生費_円/人": 160863,
+        "教育費_千円": 4465683,
+        "教育費_円/人": 48107,
+        "土木費_千円": 4738763,
+        "土木費_円/人": 51049,
+        "普通建設事業費_千円": 4882026,
+        "普通建設事業費_円/人": 52592
+      },
+      "fy2023": {
+        "人口_人": 93016,
+        "民生費_千円": 14683488,
+        "民生費_円/人": 157860,
+        "教育費_千円": 5598892,
+        "教育費_円/人": 60193,
+        "土木費_千円": 3720092,
+        "土木費_円/人": 39994,
+        "普通建設事業費_千円": 4574546,
+        "普通建設事業費_円/人": 49180
+      },
+      "fy2024": {
+        "人口_人": 93014,
+        "民生費_千円": 15779120,
+        "民生費_円/人": 169642,
+        "教育費_千円": 6060155,
+        "教育費_円/人": 65153,
+        "土木費_千円": 4657082,
+        "土木費_円/人": 50069,
+        "普通建設事業費_千円": 4489497,
+        "普通建設事業費_円/人": 48267
+      }
+    },
+    {
+      "area_code": "232246",
+      "市区町村名": "知多市",
+      "fy2015": {
+        "人口_人": 86084,
+        "民生費_千円": 9574352,
+        "民生費_円/人": 111221,
+        "教育費_千円": 2573511,
+        "教育費_円/人": 29895,
+        "土木費_千円": 2239851,
+        "土木費_円/人": 26019,
+        "普通建設事業費_千円": 1807508,
+        "普通建設事業費_円/人": 20997
+      },
+      "fy2016": {
+        "人口_人": 86076,
+        "民生費_千円": 10208219,
+        "民生費_円/人": 118595,
+        "教育費_千円": 2669592,
+        "教育費_円/人": 31014,
+        "土木費_千円": 1996393,
+        "土木費_円/人": 23193,
+        "普通建設事業費_千円": 1576943,
+        "普通建設事業費_円/人": 18320
+      },
+      "fy2017": {
+        "人口_人": 85748,
+        "民生費_千円": 10669360,
+        "民生費_円/人": 124427,
+        "教育費_千円": 2713620,
+        "教育費_円/人": 31646,
+        "土木費_千円": 2073268,
+        "土木費_円/人": 24179,
+        "普通建設事業費_千円": 1351173,
+        "普通建設事業費_円/人": 15757
+      },
+      "fy2018": {
+        "人口_人": 85380,
+        "民生費_千円": 10521015,
+        "民生費_円/人": 123226,
+        "教育費_千円": 2815663,
+        "教育費_円/人": 32978,
+        "土木費_千円": 2210071,
+        "土木費_円/人": 25885,
+        "普通建設事業費_千円": 1747525,
+        "普通建設事業費_円/人": 20468
+      },
+      "fy2019": {
+        "人口_人": 85331,
+        "民生費_千円": 11084820,
+        "民生費_円/人": 129904,
+        "教育費_千円": 3696249,
+        "教育費_円/人": 43317,
+        "土木費_千円": 2229320,
+        "土木費_円/人": 26126,
+        "普通建設事業費_千円": 2711836,
+        "普通建設事業費_円/人": 31780
+      },
+      "fy2020": {
+        "人口_人": 85302,
+        "民生費_千円": 10977360,
+        "民生費_円/人": 128688,
+        "教育費_千円": 3996494,
+        "教育費_円/人": 46851,
+        "土木費_千円": 2416519,
+        "土木費_円/人": 28329,
+        "普通建設事業費_千円": 2438431,
+        "普通建設事業費_円/人": 28586
+      },
+      "fy2021": {
+        "人口_人": 84719,
+        "民生費_千円": 13130342,
+        "民生費_円/人": 154987,
+        "教育費_千円": 2816092,
+        "教育費_円/人": 33240,
+        "土木費_千円": 2614479,
+        "土木費_円/人": 30861,
+        "普通建設事業費_千円": 2251740,
+        "普通建設事業費_円/人": 26579
+      },
+      "fy2022": {
+        "人口_人": 84002,
+        "民生費_千円": 13030065,
+        "民生費_円/人": 155116,
+        "教育費_千円": 3239811,
+        "教育費_円/人": 38568,
+        "土木費_千円": 2428733,
+        "土木費_円/人": 28913,
+        "普通建設事業費_千円": 1916639,
+        "普通建設事業費_円/人": 22817
+      },
+      "fy2023": {
+        "人口_人": 83610,
+        "民生費_千円": 13455934,
+        "民生費_円/人": 160937,
+        "教育費_千円": 3167057,
+        "教育費_円/人": 37879,
+        "土木費_千円": 2262802,
+        "土木費_円/人": 27064,
+        "普通建設事業費_千円": 1960848,
+        "普通建設事業費_円/人": 23452
+      },
+      "fy2024": {
+        "人口_人": 83017,
+        "民生費_千円": 14917867,
+        "民生費_円/人": 179697,
+        "教育費_千円": 4034575,
+        "教育費_円/人": 48599,
+        "土木費_千円": 2246991,
+        "土木費_円/人": 27067,
+        "普通建設事業費_千円": 3308521,
+        "普通建設事業費_円/人": 39854
+      }
+    },
+    {
+      "area_code": "232254",
+      "市区町村名": "知立市",
+      "fy2015": {
+        "人口_人": 71010,
+        "民生費_千円": 8329180,
+        "民生費_円/人": 117296,
+        "教育費_千円": 2382625,
+        "教育費_円/人": 33553,
+        "土木費_千円": 4254952,
+        "土木費_円/人": 59920,
+        "普通建設事業費_千円": 3368116,
+        "普通建設事業費_円/人": 47432
+      },
+      "fy2016": {
+        "人口_人": 71323,
+        "民生費_千円": 8248241,
+        "民生費_円/人": 115646,
+        "教育費_千円": 2351128,
+        "教育費_円/人": 32965,
+        "土木費_千円": 4662144,
+        "土木費_円/人": 65367,
+        "普通建設事業費_千円": 3784127,
+        "普通建設事業費_円/人": 53056
+      },
+      "fy2017": {
+        "人口_人": 71823,
+        "民生費_千円": 8529642,
+        "民生費_円/人": 118759,
+        "教育費_千円": 2292329,
+        "教育費_円/人": 31916,
+        "土木費_千円": 4210240,
+        "土木費_円/人": 58620,
+        "普通建設事業費_千円": 3410408,
+        "普通建設事業費_円/人": 47484
+      },
+      "fy2018": {
+        "人口_人": 72459,
+        "民生費_千円": 8234868,
+        "民生費_円/人": 113649,
+        "教育費_千円": 2002315,
+        "教育費_円/人": 27634,
+        "土木費_千円": 4587164,
+        "土木費_円/人": 63307,
+        "普通建設事業費_千円": 3237945,
+        "普通建設事業費_円/人": 44687
+      },
+      "fy2019": {
+        "人口_人": 72363,
+        "民生費_千円": 8548100,
+        "民生費_円/人": 118128,
+        "教育費_千円": 2959063,
+        "教育費_円/人": 40892,
+        "土木費_千円": 4659882,
+        "土木費_円/人": 64396,
+        "普通建設事業費_千円": 4065015,
+        "普通建設事業費_円/人": 56175
+      },
+      "fy2020": {
+        "人口_人": 72322,
+        "民生費_千円": 8703042,
+        "民生費_円/人": 120337,
+        "教育費_千円": 3054556,
+        "教育費_円/人": 42236,
+        "土木費_千円": 3661167,
+        "土木費_円/人": 50623,
+        "普通建設事業費_千円": 3173215,
+        "普通建設事業費_円/人": 43876
+      },
+      "fy2021": {
+        "人口_人": 72087,
+        "民生費_千円": 10371225,
+        "民生費_円/人": 143871,
+        "教育費_千円": 2402803,
+        "教育費_円/人": 33332,
+        "土木費_千円": 3358432,
+        "土木費_円/人": 46589,
+        "普通建設事業費_千円": 1943046,
+        "普通建設事業費_円/人": 26954
+      },
+      "fy2022": {
+        "人口_人": 72030,
+        "民生費_千円": 9814904,
+        "民生費_円/人": 136261,
+        "教育費_千円": 2786636,
+        "教育費_円/人": 38687,
+        "土木費_千円": 3418706,
+        "土木費_円/人": 47462,
+        "普通建設事業費_千円": 2092556,
+        "普通建設事業費_円/人": 29051
+      },
+      "fy2023": {
+        "人口_人": 72214,
+        "民生費_千円": 10107854,
+        "民生費_円/人": 139971,
+        "教育費_千円": 3273052,
+        "教育費_円/人": 45324,
+        "土木費_千円": 3006069,
+        "土木費_円/人": 41627,
+        "普通建設事業費_千円": 2426954,
+        "普通建設事業費_円/人": 33608
+      },
+      "fy2024": {
+        "人口_人": 72646,
+        "民生費_千円": 11885745,
+        "民生費_円/人": 163612,
+        "教育費_千円": 3059222,
+        "教育費_円/人": 42111,
+        "土木費_千円": 3428803,
+        "土木費_円/人": 47199,
+        "普通建設事業費_千円": 3181608,
+        "普通建設事業費_円/人": 43796
+      }
+    },
+    {
+      "area_code": "232262",
+      "市区町村名": "尾張旭市",
+      "fy2015": {
+        "人口_人": 82605,
+        "民生費_千円": 8873202,
+        "民生費_円/人": 107417,
+        "教育費_千円": 2438060,
+        "教育費_円/人": 29515,
+        "土木費_千円": 2666749,
+        "土木費_円/人": 32283,
+        "普通建設事業費_千円": 2660738,
+        "普通建設事業費_円/人": 32210
+      },
+      "fy2016": {
+        "人口_人": 83033,
+        "民生費_千円": 9317691,
+        "民生費_円/人": 112217,
+        "教育費_千円": 2468553,
+        "教育費_円/人": 29730,
+        "土木費_千円": 2830621,
+        "土木費_円/人": 34090,
+        "普通建設事業費_千円": 2449170,
+        "普通建設事業費_円/人": 29496
+      },
+      "fy2017": {
+        "人口_人": 83437,
+        "民生費_千円": 9470707,
+        "民生費_円/人": 113507,
+        "教育費_千円": 2849839,
+        "教育費_円/人": 34156,
+        "土木費_千円": 3449121,
+        "土木費_円/人": 41338,
+        "普通建設事業費_千円": 3315390,
+        "普通建設事業費_円/人": 39735
+      },
+      "fy2018": {
+        "人口_人": 83504,
+        "民生費_千円": 9484808,
+        "民生費_円/人": 113585,
+        "教育費_千円": 4106215,
+        "教育費_円/人": 49174,
+        "土木費_千円": 3069993,
+        "土木費_円/人": 36765,
+        "普通建設事業費_千円": 4478050,
+        "普通建設事業費_円/人": 53627
+      },
+      "fy2019": {
+        "人口_人": 83822,
+        "民生費_千円": 9795472,
+        "民生費_円/人": 116860,
+        "教育費_千円": 3089626,
+        "教育費_円/人": 36859,
+        "土木費_千円": 2700101,
+        "土木費_円/人": 32212,
+        "普通建設事業費_千円": 3048288,
+        "普通建設事業費_円/人": 36366
+      },
+      "fy2020": {
+        "人口_人": 84054,
+        "民生費_千円": 10207290,
+        "民生費_円/人": 121437,
+        "教育費_千円": 3736435,
+        "教育費_円/人": 44453,
+        "土木費_千円": 2421188,
+        "土木費_円/人": 28805,
+        "普通建設事業費_千円": 3213692,
+        "普通建設事業費_円/人": 38234
+      },
+      "fy2021": {
+        "人口_人": 84034,
+        "民生費_千円": 12244118,
+        "民生費_円/人": 145704,
+        "教育費_千円": 3229360,
+        "教育費_円/人": 38429,
+        "土木費_千円": 2447612,
+        "土木費_円/人": 29126,
+        "普通建設事業費_千円": 2754775,
+        "普通建設事業費_円/人": 32782
+      },
+      "fy2022": {
+        "人口_人": 83986,
+        "民生費_千円": 11427098,
+        "民生費_円/人": 136060,
+        "教育費_千円": 3257655,
+        "教育費_円/人": 38788,
+        "土木費_千円": 3118774,
+        "土木費_円/人": 37134,
+        "普通建設事業費_千円": 2916588,
+        "普通建設事業費_円/人": 34727
+      },
+      "fy2023": {
+        "人口_人": 83947,
+        "民生費_千円": 11773404,
+        "民生費_円/人": 140248,
+        "教育費_千円": 3713756,
+        "教育費_円/人": 44239,
+        "土木費_千円": 2776708,
+        "土木費_円/人": 33077,
+        "普通建設事業費_千円": 2993311,
+        "普通建設事業費_円/人": 35657
+      },
+      "fy2024": {
+        "人口_人": 83782,
+        "民生費_千円": 13450791,
+        "民生費_円/人": 160545,
+        "教育費_千円": 3172233,
+        "教育費_円/人": 37863,
+        "土木費_千円": 2492616,
+        "土木費_円/人": 29751,
+        "普通建設事業費_千円": 2334863,
+        "普通建設事業費_円/人": 27868
+      }
+    },
+    {
+      "area_code": "232271",
+      "市区町村名": "高浜市",
+      "fy2015": {
+        "人口_人": 46756,
+        "民生費_千円": 5707965,
+        "民生費_円/人": 122080,
+        "教育費_千円": 1492407,
+        "教育費_円/人": 31919,
+        "土木費_千円": 1229013,
+        "土木費_円/人": 26286,
+        "普通建設事業費_千円": 668810,
+        "普通建設事業費_円/人": 14304
+      },
+      "fy2016": {
+        "人口_人": 47472,
+        "民生費_千円": 6081075,
+        "民生費_円/人": 128098,
+        "教育費_千円": 1493396,
+        "教育費_円/人": 31458,
+        "土木費_千円": 1183627,
+        "土木費_円/人": 24933,
+        "普通建設事業費_千円": 786861,
+        "普通建設事業費_円/人": 16575
+      },
+      "fy2017": {
+        "人口_人": 48154,
+        "民生費_千円": 5915402,
+        "民生費_円/人": 122843,
+        "教育費_千円": 1700977,
+        "教育費_円/人": 35324,
+        "土木費_千円": 1113528,
+        "土木費_円/人": 23124,
+        "普通建設事業費_千円": 1057940,
+        "普通建設事業費_円/人": 21970
+      },
+      "fy2018": {
+        "人口_人": 48579,
+        "民生費_千円": 6379663,
+        "民生費_円/人": 131326,
+        "教育費_千円": 3761703,
+        "教育費_円/人": 77435,
+        "土木費_千円": 1265028,
+        "土木費_円/人": 26041,
+        "普通建設事業費_千円": 3588123,
+        "普通建設事業費_円/人": 73862
+      },
+      "fy2019": {
+        "人口_人": 49155,
+        "民生費_千円": 6598652,
+        "民生費_円/人": 134242,
+        "教育費_千円": 2909576,
+        "教育費_円/人": 59192,
+        "土木費_千円": 1295551,
+        "土木費_円/人": 26356,
+        "普通建設事業費_千円": 2120099,
+        "普通建設事業費_円/人": 43131
+      },
+      "fy2020": {
+        "人口_人": 49088,
+        "民生費_千円": 6692521,
+        "民生費_円/人": 136337,
+        "教育費_千円": 3628529,
+        "教育費_円/人": 73919,
+        "土木費_千円": 1304482,
+        "土木費_円/人": 26574,
+        "普通建設事業費_千円": 2495201,
+        "普通建設事業費_円/人": 50831
+      },
+      "fy2021": {
+        "人口_人": 49280,
+        "民生費_千円": 7864334,
+        "民生費_円/人": 159585,
+        "教育費_千円": 2116322,
+        "教育費_円/人": 42945,
+        "土木費_千円": 1364644,
+        "土木費_円/人": 27692,
+        "普通建設事業費_千円": 1062044,
+        "普通建設事業費_円/人": 21551
+      },
+      "fy2022": {
+        "人口_人": 49154,
+        "民生費_千円": 7468354,
+        "民生費_円/人": 151938,
+        "教育費_千円": 2181027,
+        "教育費_円/人": 44371,
+        "土木費_千円": 1433534,
+        "土木費_円/人": 29164,
+        "普通建設事業費_千円": 1260751,
+        "普通建設事業費_円/人": 25649
+      },
+      "fy2023": {
+        "人口_人": 49249,
+        "民生費_千円": 7724809,
+        "民生費_円/人": 156852,
+        "教育費_千円": 3348857,
+        "教育費_円/人": 67998,
+        "土木費_千円": 1542619,
+        "土木費_円/人": 31323,
+        "普通建設事業費_千円": 2401345,
+        "普通建設事業費_円/人": 48759
+      },
+      "fy2024": {
+        "人口_人": 49041,
+        "民生費_千円": 8660143,
+        "民生費_円/人": 176590,
+        "教育費_千円": 3228184,
+        "教育費_円/人": 65826,
+        "土木費_千円": 1830367,
+        "土木費_円/人": 37323,
+        "普通建設事業費_千円": 2508034,
+        "普通建設事業費_円/人": 51142
+      }
+    },
+    {
+      "area_code": "232289",
+      "市区町村名": "岩倉市",
+      "fy2015": {
+        "人口_人": 47758,
+        "民生費_千円": 5592669,
+        "民生費_円/人": 117104,
+        "教育費_千円": 1931646,
+        "教育費_円/人": 40447,
+        "土木費_千円": 2006338,
+        "土木費_円/人": 42011,
+        "普通建設事業費_千円": 2149767,
+        "普通建設事業費_円/人": 45014
+      },
+      "fy2016": {
+        "人口_人": 47949,
+        "民生費_千円": 5772499,
+        "民生費_円/人": 120388,
+        "教育費_千円": 2505084,
+        "教育費_円/人": 52245,
+        "土木費_千円": 1746212,
+        "土木費_円/人": 36418,
+        "普通建設事業費_千円": 2433977,
+        "普通建設事業費_円/人": 50762
+      },
+      "fy2017": {
+        "人口_人": 48052,
+        "民生費_千円": 5934780,
+        "民生費_円/人": 123507,
+        "教育費_千円": 1786483,
+        "教育費_円/人": 37178,
+        "土木費_千円": 1401363,
+        "土木費_円/人": 29163,
+        "普通建設事業費_千円": 847099,
+        "普通建設事業費_円/人": 17629
+      },
+      "fy2018": {
+        "人口_人": 48058,
+        "民生費_千円": 5927936,
+        "民生費_円/人": 123350,
+        "教育費_千円": 1714086,
+        "教育費_円/人": 35667,
+        "土木費_千円": 1589782,
+        "土木費_円/人": 33080,
+        "普通建設事業費_千円": 1158295,
+        "普通建設事業費_円/人": 24102
+      },
+      "fy2019": {
+        "人口_人": 48092,
+        "民生費_千円": 6137001,
+        "民生費_円/人": 127610,
+        "教育費_千円": 2334815,
+        "教育費_円/人": 48549,
+        "土木費_千円": 1512419,
+        "土木費_円/人": 31448,
+        "普通建設事業費_千円": 1572336,
+        "普通建設事業費_円/人": 32694
+      },
+      "fy2020": {
+        "人口_人": 48075,
+        "民生費_千円": 6298799,
+        "民生費_円/人": 131020,
+        "教育費_千円": 2660839,
+        "教育費_円/人": 55348,
+        "土木費_千円": 1599600,
+        "土木費_円/人": 33273,
+        "普通建設事業費_千円": 1503553,
+        "普通建設事業費_円/人": 31275
+      },
+      "fy2021": {
+        "人口_人": 47838,
+        "民生費_千円": 7773735,
+        "民生費_円/人": 162501,
+        "教育費_千円": 2747754,
+        "教育費_円/人": 57439,
+        "土木費_千円": 1317005,
+        "土木費_円/人": 27531,
+        "普通建設事業費_千円": 1607734,
+        "普通建設事業費_円/人": 33608
+      },
+      "fy2022": {
+        "人口_人": 47821,
+        "民生費_千円": 7196114,
+        "民生費_円/人": 150480,
+        "教育費_千円": 2240257,
+        "教育費_円/人": 46847,
+        "土木費_千円": 1376861,
+        "土木費_円/人": 28792,
+        "普通建設事業費_千円": 1149795,
+        "普通建設事業費_円/人": 24044
+      },
+      "fy2023": {
+        "人口_人": 47839,
+        "民生費_千円": 8039723,
+        "民生費_円/人": 168058,
+        "教育費_千円": 1975755,
+        "教育費_円/人": 41300,
+        "土木費_千円": 1287776,
+        "土木費_円/人": 26919,
+        "普通建設事業費_千円": 1251824,
+        "普通建設事業費_円/人": 26167
+      },
+      "fy2024": {
+        "人口_人": 47761,
+        "民生費_千円": 8556422,
+        "民生費_円/人": 179151,
+        "教育費_千円": 1916089,
+        "教育費_円/人": 40118,
+        "土木費_千円": 1597881,
+        "土木費_円/人": 33456,
+        "普通建設事業費_千円": 981143,
+        "普通建設事業費_円/人": 20543
+      }
+    },
+    {
+      "area_code": "232297",
+      "市区町村名": "豊明市",
+      "fy2015": {
+        "人口_人": 68706,
+        "民生費_千円": 7917720,
+        "民生費_円/人": 115241,
+        "教育費_千円": 2006715,
+        "教育費_円/人": 29207,
+        "土木費_千円": 2417319,
+        "土木費_円/人": 35184,
+        "普通建設事業費_千円": 2204392,
+        "普通建設事業費_円/人": 32084
+      },
+      "fy2016": {
+        "人口_人": 68869,
+        "民生費_千円": 8502078,
+        "民生費_円/人": 123453,
+        "教育費_千円": 2188000,
+        "教育費_円/人": 31770,
+        "土木費_千円": 2402319,
+        "土木費_円/人": 34882,
+        "普通建設事業費_千円": 1811261,
+        "普通建設事業費_円/人": 26300
+      },
+      "fy2017": {
+        "人口_人": 68773,
+        "民生費_千円": 8553446,
+        "民生費_円/人": 124372,
+        "教育費_千円": 2142538,
+        "教育費_円/人": 31154,
+        "土木費_千円": 2106604,
+        "土木費_円/人": 30631,
+        "普通建設事業費_千円": 2093368,
+        "普通建設事業費_円/人": 30439
+      },
+      "fy2018": {
+        "人口_人": 68828,
+        "民生費_千円": 8814022,
+        "民生費_円/人": 128059,
+        "教育費_千円": 2317372,
+        "教育費_円/人": 33669,
+        "土木費_千円": 2027746,
+        "土木費_円/人": 29461,
+        "普通建設事業費_千円": 1661894,
+        "普通建設事業費_円/人": 24146
+      },
+      "fy2019": {
+        "人口_人": 69009,
+        "民生費_千円": 9323975,
+        "民生費_円/人": 135112,
+        "教育費_千円": 3057097,
+        "教育費_円/人": 44300,
+        "土木費_千円": 1753449,
+        "土木費_円/人": 25409,
+        "普通建設事業費_千円": 2457382,
+        "普通建設事業費_円/人": 35610
+      },
+      "fy2020": {
+        "人口_人": 68827,
+        "民生費_千円": 10487757,
+        "民生費_円/人": 152379,
+        "教育費_千円": 3310320,
+        "教育費_円/人": 48096,
+        "土木費_千円": 1412118,
+        "土木費_円/人": 20517,
+        "普通建設事業費_千円": 1969071,
+        "普通建設事業費_円/人": 28609
+      },
+      "fy2021": {
+        "人口_人": 68511,
+        "民生費_千円": 11388342,
+        "民生費_円/人": 166226,
+        "教育費_千円": 3200139,
+        "教育費_円/人": 46710,
+        "土木費_千円": 1559675,
+        "土木費_円/人": 22765,
+        "普通建設事業費_千円": 2656271,
+        "普通建設事業費_円/人": 38771
+      },
+      "fy2022": {
+        "人口_人": 68325,
+        "民生費_千円": 11798673,
+        "民生費_円/人": 172685,
+        "教育費_千円": 2790330,
+        "教育費_円/人": 40839,
+        "土木費_千円": 1590833,
+        "土木費_円/人": 23283,
+        "普通建設事業費_千円": 2222858,
+        "普通建設事業費_円/人": 32534
+      },
+      "fy2023": {
+        "人口_人": 68038,
+        "民生費_千円": 11636513,
+        "民生費_円/人": 171030,
+        "教育費_千円": 2694236,
+        "教育費_円/人": 39599,
+        "土木費_千円": 1861762,
+        "土木費_円/人": 27364,
+        "普通建設事業費_千円": 2386033,
+        "普通建設事業費_円/人": 35069
+      },
+      "fy2024": {
+        "人口_人": 67902,
+        "民生費_千円": 12436247,
+        "民生費_円/人": 183150,
+        "教育費_千円": 2860813,
+        "教育費_円/人": 42131,
+        "土木費_千円": 2259483,
+        "土木費_円/人": 33276,
+        "普通建設事業費_千円": 2384629,
+        "普通建設事業費_円/人": 35119
+      }
+    },
+    {
+      "area_code": "232301",
+      "市区町村名": "日進市",
+      "fy2015": {
+        "人口_人": 88024,
+        "民生費_千円": 9505929,
+        "民生費_円/人": 107992,
+        "教育費_千円": 3362654,
+        "教育費_円/人": 38202,
+        "土木費_千円": 2034595,
+        "土木費_円/人": 23114,
+        "普通建設事業費_千円": 1468839,
+        "普通建設事業費_円/人": 16687
+      },
+      "fy2016": {
+        "人口_人": 89009,
+        "民生費_千円": 9865580,
+        "民生費_円/人": 110838,
+        "教育費_千円": 3094342,
+        "教育費_円/人": 34764,
+        "土木費_千円": 2021276,
+        "土木費_円/人": 22709,
+        "普通建設事業費_千円": 1410330,
+        "普通建設事業費_円/人": 15845
+      },
+      "fy2017": {
+        "人口_人": 89850,
+        "民生費_千円": 10281147,
+        "民生費_円/人": 114426,
+        "教育費_千円": 3532757,
+        "教育費_円/人": 39318,
+        "土木費_千円": 2158989,
+        "土木費_円/人": 24029,
+        "普通建設事業費_千円": 2240881,
+        "普通建設事業費_円/人": 24940
+      },
+      "fy2018": {
+        "人口_人": 90772,
+        "民生費_千円": 10560140,
+        "民生費_円/人": 116337,
+        "教育費_千円": 3411554,
+        "教育費_円/人": 37584,
+        "土木費_千円": 2427692,
+        "土木費_円/人": 26745,
+        "普通建設事業費_千円": 1708588,
+        "普通建設事業費_円/人": 18823
+      },
+      "fy2019": {
+        "人口_人": 91539,
+        "民生費_千円": 11924700,
+        "民生費_円/人": 130269,
+        "教育費_千円": 3300304,
+        "教育費_円/人": 36054,
+        "土木費_千円": 2529339,
+        "土木費_円/人": 27631,
+        "普通建設事業費_千円": 2410485,
+        "普通建設事業費_円/人": 26333
+      },
+      "fy2020": {
+        "人口_人": 92390,
+        "民生費_千円": 12082789,
+        "民生費_円/人": 130780,
+        "教育費_千円": 3878699,
+        "教育費_円/人": 41982,
+        "土木費_千円": 2203307,
+        "土木費_円/人": 23848,
+        "普通建設事業費_千円": 1558058,
+        "普通建設事業費_円/人": 16864
+      },
+      "fy2021": {
+        "人口_人": 93017,
+        "民生費_千円": 14109491,
+        "民生費_円/人": 151687,
+        "教育費_千円": 3559122,
+        "教育費_円/人": 38263,
+        "土木費_千円": 2048382,
+        "土木費_円/人": 22022,
+        "普通建設事業費_千円": 1447562,
+        "普通建設事業費_円/人": 15562
+      },
+      "fy2022": {
+        "人口_人": 93774,
+        "民生費_千円": 13826748,
+        "民生費_円/人": 147448,
+        "教育費_千円": 4203874,
+        "教育費_円/人": 44830,
+        "土木費_千円": 2778110,
+        "土木費_円/人": 29626,
+        "普通建設事業費_千円": 2406512,
+        "普通建設事業費_円/人": 25663
+      },
+      "fy2023": {
+        "人口_人": 94033,
+        "民生費_千円": 13719882,
+        "民生費_円/人": 145905,
+        "教育費_千円": 4291494,
+        "教育費_円/人": 45638,
+        "土木費_千円": 2362548,
+        "土木費_円/人": 25125,
+        "普通建設事業費_千円": 1765113,
+        "普通建設事業費_円/人": 18771
+      },
+      "fy2024": {
+        "人口_人": 94207,
+        "民生費_千円": 15298563,
+        "民生費_円/人": 162393,
+        "教育費_千円": 4253260,
+        "教育費_円/人": 45148,
+        "土木費_千円": 4317209,
+        "土木費_円/人": 45827,
+        "普通建設事業費_千円": 3910575,
+        "普通建設事業費_円/人": 41510
+      }
+    },
+    {
+      "area_code": "232319",
+      "市区町村名": "田原市",
+      "fy2015": {
+        "人口_人": 64078,
+        "民生費_千円": 7759164,
+        "民生費_円/人": 121089,
+        "教育費_千円": 3561443,
+        "教育費_円/人": 55580,
+        "土木費_千円": 3960999,
+        "土木費_円/人": 61815,
+        "普通建設事業費_千円": 6178066,
+        "普通建設事業費_円/人": 96415
+      },
+      "fy2016": {
+        "人口_人": 63431,
+        "民生費_千円": 7876502,
+        "民生費_円/人": 124174,
+        "教育費_千円": 3710417,
+        "教育費_円/人": 58495,
+        "土木費_千円": 3860738,
+        "土木費_円/人": 60865,
+        "普通建設事業費_千円": 5030546,
+        "普通建設事業費_円/人": 79307
+      },
+      "fy2017": {
+        "人口_人": 63159,
+        "民生費_千円": 7727566,
+        "民生費_円/人": 122351,
+        "教育費_千円": 3478834,
+        "教育費_円/人": 55081,
+        "土木費_千円": 2744256,
+        "土木費_円/人": 43450,
+        "普通建設事業費_千円": 3968853,
+        "普通建設事業費_円/人": 62839
+      },
+      "fy2018": {
+        "人口_人": 62452,
+        "民生費_千円": 8407585,
+        "民生費_円/人": 134625,
+        "教育費_千円": 3478618,
+        "教育費_円/人": 55701,
+        "土木費_千円": 3416460,
+        "土木費_円/人": 54705,
+        "普通建設事業費_千円": 5248596,
+        "普通建設事業費_円/人": 84042
+      },
+      "fy2019": {
+        "人口_人": 61860,
+        "民生費_千円": 8348149,
+        "民生費_円/人": 134952,
+        "教育費_千円": 4873133,
+        "教育費_円/人": 78777,
+        "土木費_千円": 2624880,
+        "土木費_円/人": 42433,
+        "普通建設事業費_千円": 6518337,
+        "普通建設事業費_円/人": 105372
+      },
+      "fy2020": {
+        "人口_人": 60895,
+        "民生費_千円": 8231081,
+        "民生費_円/人": 135168,
+        "教育費_千円": 4597462,
+        "教育費_円/人": 75498,
+        "土木費_千円": 2942629,
+        "土木費_円/人": 48323,
+        "普通建設事業費_千円": 6005243,
+        "普通建設事業費_円/人": 98616
+      },
+      "fy2021": {
+        "人口_人": 60082,
+        "民生費_千円": 9828008,
+        "民生費_円/人": 163577,
+        "教育費_千円": 3228064,
+        "教育費_円/人": 53728,
+        "土木費_千円": 2672714,
+        "土木費_円/人": 44484,
+        "普通建設事業費_千円": 3675167,
+        "普通建設事業費_円/人": 61169
+      },
+      "fy2022": {
+        "人口_人": 59596,
+        "民生費_千円": 9205849,
+        "民生費_円/人": 154471,
+        "教育費_千円": 3527491,
+        "教育費_円/人": 59190,
+        "土木費_千円": 2898520,
+        "土木費_円/人": 48636,
+        "普通建設事業費_千円": 3546083,
+        "普通建設事業費_円/人": 59502
+      },
+      "fy2023": {
+        "人口_人": 58855,
+        "民生費_千円": 10636464,
+        "民生費_円/人": 180723,
+        "教育費_千円": 5351712,
+        "教育費_円/人": 90930,
+        "土木費_千円": 3121694,
+        "土木費_円/人": 53040,
+        "普通建設事業費_千円": 7442796,
+        "普通建設事業費_円/人": 126460
+      },
+      "fy2024": {
+        "人口_人": 58270,
+        "民生費_千円": 9410524,
+        "民生費_円/人": 161499,
+        "教育費_千円": 4805363,
+        "教育費_円/人": 82467,
+        "土木費_千円": 3444700,
+        "土木費_円/人": 59116,
+        "普通建設事業費_千円": 5955797,
+        "普通建設事業費_円/人": 102210
+      }
+    },
+    {
+      "area_code": "232327",
+      "市区町村名": "愛西市",
+      "fy2015": {
+        "人口_人": 64699,
+        "民生費_千円": 8280499,
+        "民生費_円/人": 127985,
+        "教育費_千円": 2161129,
+        "教育費_円/人": 33403,
+        "土木費_千円": 844070,
+        "土木費_円/人": 13046,
+        "普通建設事業費_千円": 2280434,
+        "普通建設事業費_円/人": 35247
+      },
+      "fy2016": {
+        "人口_人": 64239,
+        "民生費_千円": 8211875,
+        "民生費_円/人": 127833,
+        "教育費_千円": 2215043,
+        "教育費_円/人": 34481,
+        "土木費_千円": 958133,
+        "土木費_円/人": 14915,
+        "普通建設事業費_千円": 1741146,
+        "普通建設事業費_円/人": 27104
+      },
+      "fy2017": {
+        "人口_人": 63795,
+        "民生費_千円": 8440627,
+        "民生費_円/人": 132309,
+        "教育費_千円": 2050607,
+        "教育費_円/人": 32144,
+        "土木費_千円": 1222254,
+        "土木費_円/人": 19159,
+        "普通建設事業費_千円": 1853928,
+        "普通建設事業費_円/人": 29061
+      },
+      "fy2018": {
+        "人口_人": 63247,
+        "民生費_千円": 8351120,
+        "民生費_円/人": 132040,
+        "教育費_千円": 2400130,
+        "教育費_円/人": 37949,
+        "土木費_千円": 941301,
+        "土木費_円/人": 14883,
+        "普通建設事業費_千円": 1675110,
+        "普通建設事業費_円/人": 26485
+      },
+      "fy2019": {
+        "人口_人": 63040,
+        "民生費_千円": 8670694,
+        "民生費_円/人": 137543,
+        "教育費_千円": 2695704,
+        "教育費_円/人": 42762,
+        "土木費_千円": 1419966,
+        "土木費_円/人": 22525,
+        "普通建設事業費_千円": 2089782,
+        "普通建設事業費_円/人": 33150
+      },
+      "fy2020": {
+        "人口_人": 62648,
+        "民生費_千円": 9300045,
+        "民生費_円/人": 148449,
+        "教育費_千円": 3204287,
+        "教育費_円/人": 51147,
+        "土木費_千円": 1385211,
+        "土木費_円/人": 22111,
+        "普通建設事業費_千円": 2436611,
+        "普通建設事業費_円/人": 38894
+      },
+      "fy2021": {
+        "人口_人": 62112,
+        "民生費_千円": 10884029,
+        "民生費_円/人": 175232,
+        "教育費_千円": 2455523,
+        "教育費_円/人": 39534,
+        "土木費_千円": 1601758,
+        "土木費_円/人": 25788,
+        "普通建設事業費_千円": 1996955,
+        "普通建設事業費_円/人": 32151
+      },
+      "fy2022": {
+        "人口_人": 61618,
+        "民生費_千円": 10468502,
+        "民生費_円/人": 169894,
+        "教育費_千円": 2288477,
+        "教育費_円/人": 37140,
+        "土木費_千円": 1872366,
+        "土木費_円/人": 30387,
+        "普通建設事業費_千円": 2102978,
+        "普通建設事業費_円/人": 34129
+      },
+      "fy2023": {
+        "人口_人": 61128,
+        "民生費_千円": 11243661,
+        "民生費_円/人": 183936,
+        "教育費_千円": 2360027,
+        "教育費_円/人": 38608,
+        "土木費_千円": 2035734,
+        "土木費_円/人": 33303,
+        "普通建設事業費_千円": 2612717,
+        "普通建設事業費_円/人": 42742
+      },
+      "fy2024": {
+        "人口_人": 60457,
+        "民生費_千円": 12862852,
+        "民生費_円/人": 212760,
+        "教育費_千円": 2477153,
+        "教育費_円/人": 40974,
+        "土木費_千円": 2352225,
+        "土木費_円/人": 38907,
+        "普通建設事業費_千円": 3729724,
+        "普通建設事業費_円/人": 61692
+      }
+    },
+    {
+      "area_code": "232335",
+      "市区町村名": "清須市",
+      "fy2015": {
+        "人口_人": 67118,
+        "民生費_千円": 9537676,
+        "民生費_円/人": 142103,
+        "教育費_千円": 3373992,
+        "教育費_円/人": 50270,
+        "土木費_千円": 2377562,
+        "土木費_円/人": 35424,
+        "普通建設事業費_千円": 3063177,
+        "普通建設事業費_円/人": 45639
+      },
+      "fy2016": {
+        "人口_人": 67538,
+        "民生費_千円": 9372857,
+        "民生費_円/人": 138779,
+        "教育費_千円": 2488795,
+        "教育費_円/人": 36850,
+        "土木費_千円": 2662348,
+        "土木費_円/人": 39420,
+        "普通建設事業費_千円": 4443425,
+        "普通建設事業費_円/人": 65791
+      },
+      "fy2017": {
+        "人口_人": 68842,
+        "民生費_千円": 9470056,
+        "民生費_円/人": 137562,
+        "教育費_千円": 3599929,
+        "教育費_円/人": 52293,
+        "土木費_千円": 2809165,
+        "土木費_円/人": 40806,
+        "普通建設事業費_千円": 2946895,
+        "普通建設事業費_円/人": 42807
+      },
+      "fy2018": {
+        "人口_人": 69064,
+        "民生費_千円": 9526893,
+        "民生費_円/人": 137943,
+        "教育費_千円": 3568748,
+        "教育費_円/人": 51673,
+        "土木費_千円": 3094373,
+        "土木費_円/人": 44804,
+        "普通建設事業費_千円": 3614791,
+        "普通建設事業費_円/人": 52340
+      },
+      "fy2019": {
+        "人口_人": 69453,
+        "民生費_千円": 10464741,
+        "民生費_円/人": 150674,
+        "教育費_千円": 3589049,
+        "教育費_円/人": 51676,
+        "土木費_千円": 4089722,
+        "土木費_円/人": 58885,
+        "普通建設事業費_千円": 4059764,
+        "普通建設事業費_円/人": 58453
+      },
+      "fy2020": {
+        "人口_人": 69422,
+        "民生費_千円": 10544561,
+        "民生費_円/人": 151891,
+        "教育費_千円": 4354752,
+        "教育費_円/人": 62729,
+        "土木費_千円": 4267583,
+        "土木費_円/人": 61473,
+        "普通建設事業費_千円": 5574167,
+        "普通建設事業費_円/人": 80294
+      },
+      "fy2021": {
+        "人口_人": 69300,
+        "民生費_千円": 12941941,
+        "民生費_円/人": 186752,
+        "教育費_千円": 3625852,
+        "教育費_円/人": 52321,
+        "土木費_千円": 4949752,
+        "土木費_円/人": 71425,
+        "普通建設事業費_千円": 4629835,
+        "普通建設事業費_円/人": 66809
+      },
+      "fy2022": {
+        "人口_人": 69194,
+        "民生費_千円": 12041548,
+        "民生費_円/人": 174026,
+        "教育費_千円": 4179134,
+        "教育費_円/人": 60397,
+        "土木費_千円": 4008900,
+        "土木費_円/人": 57937,
+        "普通建設事業費_千円": 4052053,
+        "普通建設事業費_円/人": 58561
+      },
+      "fy2023": {
+        "人口_人": 68891,
+        "民生費_千円": 12696386,
+        "民生費_円/人": 184297,
+        "教育費_千円": 3387369,
+        "教育費_円/人": 49170,
+        "土木費_千円": 4026369,
+        "土木費_円/人": 58446,
+        "普通建設事業費_千円": 4015123,
+        "普通建設事業費_円/人": 58282
+      },
+      "fy2024": {
+        "人口_人": 68707,
+        "民生費_千円": 13312228,
+        "民生費_円/人": 193754,
+        "教育費_千円": 3889706,
+        "教育費_円/人": 56613,
+        "土木費_千円": 3345059,
+        "土木費_円/人": 48686,
+        "普通建設事業費_千円": 3606518,
+        "普通建設事業費_円/人": 52491
+      }
+    },
+    {
+      "area_code": "232343",
+      "市区町村名": "北名古屋市",
+      "fy2015": {
+        "人口_人": 84433,
+        "民生費_千円": 11214436,
+        "民生費_円/人": 132821,
+        "教育費_千円": 5655373,
+        "教育費_円/人": 66981,
+        "土木費_千円": 2443608,
+        "土木費_円/人": 28941,
+        "普通建設事業費_千円": 6344681,
+        "普通建設事業費_円/人": 75145
+      },
+      "fy2016": {
+        "人口_人": 85251,
+        "民生費_千円": 11448656,
+        "民生費_円/人": 134294,
+        "教育費_千円": 3738621,
+        "教育費_円/人": 43854,
+        "土木費_千円": 2842314,
+        "土木費_円/人": 33341,
+        "普通建設事業費_千円": 3615188,
+        "普通建設事業費_円/人": 42406
+      },
+      "fy2017": {
+        "人口_人": 85673,
+        "民生費_千円": 11837362,
+        "民生費_円/人": 138169,
+        "教育費_千円": 3670680,
+        "教育費_円/人": 42845,
+        "土木費_千円": 2504747,
+        "土木費_円/人": 29236,
+        "普通建設事業費_千円": 3971037,
+        "普通建設事業費_円/人": 46351
+      },
+      "fy2018": {
+        "人口_人": 86142,
+        "民生費_千円": 11068038,
+        "民生費_円/人": 128486,
+        "教育費_千円": 3338777,
+        "教育費_円/人": 38759,
+        "土木費_千円": 2628270,
+        "土木費_円/人": 30511,
+        "普通建設事業費_千円": 2507685,
+        "普通建設事業費_円/人": 29111
+      },
+      "fy2019": {
+        "人口_人": 86297,
+        "民生費_千円": 12076257,
+        "民生費_円/人": 139938,
+        "教育費_千円": 3453410,
+        "教育費_円/人": 40018,
+        "土木費_千円": 2403868,
+        "土木費_円/人": 27856,
+        "普通建設事業費_千円": 2841067,
+        "普通建設事業費_円/人": 32922
+      },
+      "fy2020": {
+        "人口_人": 86295,
+        "民生費_千円": 12505021,
+        "民生費_円/人": 144910,
+        "教育費_千円": 3761607,
+        "教育費_円/人": 43590,
+        "土木費_千円": 2824479,
+        "土木費_円/人": 32731,
+        "普通建設事業費_千円": 2178272,
+        "普通建設事業費_円/人": 25242
+      },
+      "fy2021": {
+        "人口_人": 86213,
+        "民生費_千円": 14129772,
+        "民生費_円/人": 163894,
+        "教育費_千円": 3366779,
+        "教育費_円/人": 39052,
+        "土木費_千円": 2194565,
+        "土木費_円/人": 25455,
+        "普通建設事業費_千円": 1844629,
+        "普通建設事業費_円/人": 21396
+      },
+      "fy2022": {
+        "人口_人": 86271,
+        "民生費_千円": 13252782,
+        "民生費_円/人": 153618,
+        "教育費_千円": 3695492,
+        "教育費_円/人": 42836,
+        "土木費_千円": 2299931,
+        "土木費_円/人": 26659,
+        "普通建設事業費_千円": 2079552,
+        "普通建設事業費_円/人": 24105
+      },
+      "fy2023": {
+        "人口_人": 86168,
+        "民生費_千円": 14187370,
+        "民生費_円/人": 164648,
+        "教育費_千円": 3951543,
+        "教育費_円/人": 45859,
+        "土木費_千円": 2480818,
+        "土木費_円/人": 28790,
+        "普通建設事業費_千円": 2334240,
+        "普通建設事業費_円/人": 27089
+      },
+      "fy2024": {
+        "人口_人": 85843,
+        "民生費_千円": 15338845,
+        "民生費_円/人": 178685,
+        "教育費_千円": 3525527,
+        "教育費_円/人": 41069,
+        "土木費_千円": 2570576,
+        "土木費_円/人": 29945,
+        "普通建設事業費_千円": 2178345,
+        "普通建設事業費_円/人": 25376
+      }
+    },
+    {
+      "area_code": "232351",
+      "市区町村名": "弥富市",
+      "fy2015": {
+        "人口_人": 44399,
+        "民生費_千円": 5932356,
+        "民生費_円/人": 133615,
+        "教育費_千円": 1457745,
+        "教育費_円/人": 32833,
+        "土木費_千円": 936928,
+        "土木費_円/人": 21102,
+        "普通建設事業費_千円": 1725024,
+        "普通建設事業費_円/人": 38853
+      },
+      "fy2016": {
+        "人口_人": 44277,
+        "民生費_千円": 5802811,
+        "民生費_円/人": 131057,
+        "教育費_千円": 1307710,
+        "教育費_円/人": 29535,
+        "土木費_千円": 997841,
+        "土木費_円/人": 22536,
+        "普通建設事業費_千円": 1603419,
+        "普通建設事業費_円/人": 36213
+      },
+      "fy2017": {
+        "人口_人": 44433,
+        "民生費_千円": 5902394,
+        "民生費_円/人": 132838,
+        "教育費_千円": 1375322,
+        "教育費_円/人": 30953,
+        "土木費_千円": 929028,
+        "土木費_円/人": 20909,
+        "普通建設事業費_千円": 1473708,
+        "普通建設事業費_円/人": 33167
+      },
+      "fy2018": {
+        "人口_人": 44449,
+        "民生費_千円": 5894271,
+        "民生費_円/人": 132608,
+        "教育費_千円": 1370288,
+        "教育費_円/人": 30828,
+        "土木費_千円": 971407,
+        "土木費_円/人": 21854,
+        "普通建設事業費_千円": 3192065,
+        "普通建設事業費_円/人": 71814
+      },
+      "fy2019": {
+        "人口_人": 44616,
+        "民生費_千円": 5981836,
+        "民生費_円/人": 134074,
+        "教育費_千円": 2157877,
+        "教育費_円/人": 48366,
+        "土木費_千円": 1120561,
+        "土木費_円/人": 25116,
+        "普通建設事業費_千円": 5262541,
+        "普通建設事業費_円/人": 117952
+      },
+      "fy2020": {
+        "人口_人": 44300,
+        "民生費_千円": 6294822,
+        "民生費_円/人": 142095,
+        "教育費_千円": 1728681,
+        "教育費_円/人": 39022,
+        "土木費_千円": 1028369,
+        "土木費_円/人": 23214,
+        "普通建設事業費_千円": 1186215,
+        "普通建設事業費_円/人": 26777
+      },
+      "fy2021": {
+        "人口_人": 44060,
+        "民生費_千円": 7456453,
+        "民生費_円/人": 169234,
+        "教育費_千円": 1479875,
+        "教育費_円/人": 33588,
+        "土木費_千円": 956771,
+        "土木費_円/人": 21715,
+        "普通建設事業費_千円": 1652310,
+        "普通建設事業費_円/人": 37501
+      },
+      "fy2022": {
+        "人口_人": 43861,
+        "民生費_千円": 7187824,
+        "民生費_円/人": 163877,
+        "教育費_千円": 2272420,
+        "教育費_円/人": 51810,
+        "土木費_千円": 1375827,
+        "土木費_円/人": 31368,
+        "普通建設事業費_千円": 2259755,
+        "普通建設事業費_円/人": 51521
+      },
+      "fy2023": {
+        "人口_人": 43722,
+        "民生費_千円": 7553866,
+        "民生費_円/人": 172770,
+        "教育費_千円": 2272743,
+        "教育費_円/人": 51982,
+        "土木費_千円": 999464,
+        "土木費_円/人": 22860,
+        "普通建設事業費_千円": 1805347,
+        "普通建設事業費_円/人": 41292
+      },
+      "fy2024": {
+        "人口_人": 43534,
+        "民生費_千円": 8083484,
+        "民生費_円/人": 185682,
+        "教育費_千円": 2260647,
+        "教育費_円/人": 51928,
+        "土木費_千円": 1048468,
+        "土木費_円/人": 24084,
+        "普通建設事業費_千円": 1582300,
+        "普通建設事業費_円/人": 36346
+      }
+    },
+    {
+      "area_code": "232360",
+      "市区町村名": "みよし市",
+      "fy2015": {
+        "人口_人": 60383,
+        "民生費_千円": 6443798,
+        "民生費_円/人": 106715,
+        "教育費_千円": 6191922,
+        "教育費_円/人": 102544,
+        "土木費_千円": 3151244,
+        "土木費_円/人": 52188,
+        "普通建設事業費_千円": 5487598,
+        "普通建設事業費_円/人": 90880
+      },
+      "fy2016": {
+        "人口_人": 60761,
+        "民生費_千円": 7188167,
+        "民生費_円/人": 118302,
+        "教育費_千円": 4473263,
+        "教育費_円/人": 73621,
+        "土木費_千円": 3243660,
+        "土木費_円/人": 53384,
+        "普通建設事業費_千円": 4170952,
+        "普通建設事業費_円/人": 68645
+      },
+      "fy2017": {
+        "人口_人": 61081,
+        "民生費_千円": 6712045,
+        "民生費_円/人": 109888,
+        "教育費_千円": 3775630,
+        "教育費_円/人": 61813,
+        "土木費_千円": 2781816,
+        "土木費_円/人": 45543,
+        "普通建設事業費_千円": 3212759,
+        "普通建設事業費_円/人": 52598
+      },
+      "fy2018": {
+        "人口_人": 61272,
+        "民生費_千円": 6834074,
+        "民生費_円/人": 111537,
+        "教育費_千円": 3419587,
+        "教育費_円/人": 55810,
+        "土木費_千円": 3655605,
+        "土木費_円/人": 59662,
+        "普通建設事業費_千円": 3911827,
+        "普通建設事業費_円/人": 63844
+      },
+      "fy2019": {
+        "人口_人": 61145,
+        "民生費_千円": 6970727,
+        "民生費_円/人": 114003,
+        "教育費_千円": 5825716,
+        "教育費_円/人": 95277,
+        "土木費_千円": 3893531,
+        "土木費_円/人": 63677,
+        "普通建設事業費_千円": 4009927,
+        "普通建設事業費_円/人": 65581
+      },
+      "fy2020": {
+        "人口_人": 61277,
+        "民生費_千円": 7524616,
+        "民生費_円/人": 122797,
+        "教育費_千円": 4245496,
+        "教育費_円/人": 69284,
+        "土木費_千円": 3794395,
+        "土木費_円/人": 61922,
+        "普通建設事業費_千円": 3672089,
+        "普通建設事業費_円/人": 59926
+      },
+      "fy2021": {
+        "人口_人": 61245,
+        "民生費_千円": 9162728,
+        "民生費_円/人": 149608,
+        "教育費_千円": 6269686,
+        "教育費_円/人": 102371,
+        "土木費_千円": 3108736,
+        "土木費_円/人": 50759,
+        "普通建設事業費_千円": 5062971,
+        "普通建設事業費_円/人": 82667
+      },
+      "fy2022": {
+        "人口_人": 61485,
+        "民生費_千円": 8564106,
+        "民生費_円/人": 139288,
+        "教育費_千円": 5418776,
+        "教育費_円/人": 88132,
+        "土木費_千円": 3375798,
+        "土木費_円/人": 54904,
+        "普通建設事業費_千円": 4403781,
+        "普通建設事業費_円/人": 71624
+      },
+      "fy2023": {
+        "人口_人": 61427,
+        "民生費_千円": 9128291,
+        "民生費_円/人": 148604,
+        "教育費_千円": 4789406,
+        "教育費_円/人": 77969,
+        "土木費_千円": 3461884,
+        "土木費_円/人": 56358,
+        "普通建設事業費_千円": 3237690,
+        "普通建設事業費_円/人": 52708
+      },
+      "fy2024": {
+        "人口_人": 61408,
+        "民生費_千円": 10080963,
+        "民生費_円/人": 164164,
+        "教育費_千円": 5021549,
+        "教育費_円/人": 81774,
+        "土木費_千円": 3383703,
+        "土木費_円/人": 55102,
+        "普通建設事業費_千円": 4720295,
+        "普通建設事業費_円/人": 76868
+      }
+    },
+    {
+      "area_code": "232378",
+      "市区町村名": "あま市",
+      "fy2015": {
+        "人口_人": 88527,
+        "民生費_千円": 11149194,
+        "民生費_円/人": 125941,
+        "教育費_千円": 2505545,
+        "教育費_円/人": 28303,
+        "土木費_千円": 1829382,
+        "土木費_円/人": 20665,
+        "普通建設事業費_千円": 1355712,
+        "普通建設事業費_円/人": 15314
+      },
+      "fy2016": {
+        "人口_人": 88662,
+        "民生費_千円": 12061853,
+        "民生費_円/人": 136043,
+        "教育費_千円": 2795077,
+        "教育費_円/人": 31525,
+        "土木費_千円": 1900409,
+        "土木費_円/人": 21434,
+        "普通建設事業費_千円": 1698294,
+        "普通建設事業費_円/人": 19155
+      },
+      "fy2017": {
+        "人口_人": 88872,
+        "民生費_千円": 11842271,
+        "民生費_円/人": 133251,
+        "教育費_千円": 2844759,
+        "教育費_円/人": 32010,
+        "土木費_千円": 2132702,
+        "土木費_円/人": 23997,
+        "普通建設事業費_千円": 1988644,
+        "普通建設事業費_円/人": 22376
+      },
+      "fy2018": {
+        "人口_人": 88913,
+        "民生費_千円": 11813854,
+        "民生費_円/人": 132870,
+        "教育費_千円": 3934726,
+        "教育費_円/人": 44254,
+        "土木費_千円": 2455803,
+        "土木費_円/人": 27620,
+        "普通建設事業費_千円": 4044127,
+        "普通建設事業費_円/人": 45484
+      },
+      "fy2019": {
+        "人口_人": 89225,
+        "民生費_千円": 12587295,
+        "民生費_円/人": 141074,
+        "教育費_千円": 5401600,
+        "教育費_円/人": 60539,
+        "土木費_千円": 2368943,
+        "土木費_円/人": 26550,
+        "普通建設事業費_千円": 5018056,
+        "普通建設事業費_円/人": 56240
+      },
+      "fy2020": {
+        "人口_人": 89092,
+        "民生費_千円": 13322657,
+        "民生費_円/人": 149538,
+        "教育費_千円": 3540166,
+        "教育費_円/人": 39736,
+        "土木費_千円": 2462878,
+        "土木費_円/人": 27644,
+        "普通建設事業費_千円": 3750362,
+        "普通建設事業費_円/人": 42095
+      },
+      "fy2021": {
+        "人口_人": 88885,
+        "民生費_千円": 15748039,
+        "民生費_円/人": 177173,
+        "教育費_千円": 3066889,
+        "教育費_円/人": 34504,
+        "土木費_千円": 2343383,
+        "土木費_円/人": 26364,
+        "普通建設事業費_千円": 3728923,
+        "普通建設事業費_円/人": 41952
+      },
+      "fy2022": {
+        "人口_人": 88787,
+        "民生費_千円": 14664553,
+        "民生費_円/人": 165166,
+        "教育費_千円": 3185242,
+        "教育費_円/人": 35875,
+        "土木費_千円": 2373850,
+        "土木費_円/人": 26736,
+        "普通建設事業費_千円": 7164090,
+        "普通建設事業費_円/人": 80689
+      },
+      "fy2023": {
+        "人口_人": 88756,
+        "民生費_千円": 16070350,
+        "民生費_円/人": 181062,
+        "教育費_千円": 3421151,
+        "教育費_円/人": 38546,
+        "土木費_千円": 2306405,
+        "土木費_円/人": 25986,
+        "普通建設事業費_千円": 3172811,
+        "普通建設事業費_円/人": 35748
+      },
+      "fy2024": {
+        "人口_人": 88393,
+        "民生費_千円": 17854436,
+        "民生費_円/人": 201989,
+        "教育費_千円": 3398708,
+        "教育費_円/人": 38450,
+        "土木費_千円": 2670468,
+        "土木費_円/人": 30211,
+        "普通建設事業費_千円": 3893238,
+        "普通建設事業費_円/人": 44045
+      }
+    },
+    {
+      "area_code": "232386",
+      "市区町村名": "長久手市",
+      "fy2015": {
+        "人口_人": 55555,
+        "民生費_千円": 6350278,
+        "民生費_円/人": 114306,
+        "教育費_千円": 2737242,
+        "教育費_円/人": 49271,
+        "土木費_千円": 3243785,
+        "土木費_円/人": 58389,
+        "普通建設事業費_千円": 2683584,
+        "普通建設事業費_円/人": 48305
+      },
+      "fy2016": {
+        "人口_人": 56448,
+        "民生費_千円": 6977728,
+        "民生費_円/人": 123613,
+        "教育費_千円": 2648537,
+        "教育費_円/人": 46920,
+        "土木費_千円": 3801929,
+        "土木費_円/人": 67353,
+        "普通建設事業費_千円": 4070133,
+        "普通建設事業費_円/人": 72104
+      },
+      "fy2017": {
+        "人口_人": 57394,
+        "民生費_千円": 6800347,
+        "民生費_円/人": 118485,
+        "教育費_千円": 3412855,
+        "教育費_円/人": 59464,
+        "土木費_千円": 2401951,
+        "土木費_円/人": 41850,
+        "普通建設事業費_千円": 2298589,
+        "普通建設事業費_円/人": 40049
+      },
+      "fy2018": {
+        "人口_人": 58452,
+        "民生費_千円": 7498118,
+        "民生費_円/人": 128278,
+        "教育費_千円": 3593965,
+        "教育費_円/人": 61486,
+        "土木費_千円": 1891404,
+        "土木費_円/人": 32358,
+        "普通建設事業費_千円": 2233135,
+        "普通建設事業費_円/人": 38205
+      },
+      "fy2019": {
+        "人口_人": 59480,
+        "民生費_千円": 8289868,
+        "民生費_円/人": 139372,
+        "教育費_千円": 3626382,
+        "教育費_円/人": 60968,
+        "土木費_千円": 2115072,
+        "土木費_円/人": 35559,
+        "普通建設事業費_千円": 2683339,
+        "普通建設事業費_円/人": 45113
+      },
+      "fy2020": {
+        "人口_人": 60183,
+        "民生費_千円": 9092422,
+        "民生費_円/人": 151080,
+        "教育費_千円": 3373055,
+        "教育費_円/人": 56047,
+        "土木費_千円": 1819341,
+        "土木費_円/人": 30230,
+        "普通建設事業費_千円": 3026282,
+        "普通建設事業費_円/人": 50285
+      },
+      "fy2021": {
+        "人口_人": 60517,
+        "民生費_千円": 9762947,
+        "民生費_円/人": 161326,
+        "教育費_千円": 3070169,
+        "教育費_円/人": 50732,
+        "土木費_千円": 1732490,
+        "土木費_円/人": 28628,
+        "普通建設事業費_千円": 1386447,
+        "普通建設事業費_円/人": 22910
+      },
+      "fy2022": {
+        "人口_人": 60985,
+        "民生費_千円": 9426881,
+        "民生費_円/人": 154577,
+        "教育費_千円": 3989094,
+        "教育費_円/人": 65411,
+        "土木費_千円": 1481554,
+        "土木費_円/人": 24294,
+        "普通建設事業費_千円": 1354106,
+        "普通建設事業費_円/人": 22204
+      },
+      "fy2023": {
+        "人口_人": 61113,
+        "民生費_千円": 9952362,
+        "民生費_円/人": 162852,
+        "教育費_千円": 3570870,
+        "教育費_円/人": 58431,
+        "土木費_千円": 2077630,
+        "土木費_円/人": 33997,
+        "普通建設事業費_千円": 1916511,
+        "普通建設事業費_円/人": 31360
+      },
+      "fy2024": {
+        "人口_人": 61512,
+        "民生費_千円": 10927713,
+        "民生費_円/人": 177652,
+        "教育費_千円": 4362675,
+        "教育費_円/人": 70924,
+        "土木費_千円": 1732170,
+        "土木費_円/人": 28160,
+        "普通建設事業費_千円": 2180760,
+        "普通建設事業費_円/人": 35453
+      }
+    },
+    {
+      "area_code": "233021",
+      "市区町村名": "東郷町",
+      "fy2015": {
+        "人口_人": 42802,
+        "民生費_千円": 4216119,
+        "民生費_円/人": 98503,
+        "教育費_千円": 1830760,
+        "教育費_円/人": 42773,
+        "土木費_千円": 922103,
+        "土木費_円/人": 21543,
+        "普通建設事業費_千円": 1047733,
+        "普通建設事業費_円/人": 24479
+      },
+      "fy2016": {
+        "人口_人": 43249,
+        "民生費_千円": 4741942,
+        "民生費_円/人": 109643,
+        "教育費_千円": 1456057,
+        "教育費_円/人": 33667,
+        "土木費_千円": 1057366,
+        "土木費_円/人": 24448,
+        "普通建設事業費_千円": 1143477,
+        "普通建設事業費_円/人": 26439
+      },
+      "fy2017": {
+        "人口_人": 43401,
+        "民生費_千円": 4685690,
+        "民生費_円/人": 107963,
+        "教育費_千円": 1530281,
+        "教育費_円/人": 35259,
+        "土木費_千円": 1428531,
+        "土木費_円/人": 32915,
+        "普通建設事業費_千円": 1223586,
+        "普通建設事業費_円/人": 28193
+      },
+      "fy2018": {
+        "人口_人": 43722,
+        "民生費_千円": 4549518,
+        "民生費_円/人": 104056,
+        "教育費_千円": 1601531,
+        "教育費_円/人": 36630,
+        "土木費_千円": 1637743,
+        "土木費_円/人": 37458,
+        "普通建設事業費_千円": 1314439,
+        "普通建設事業費_円/人": 30064
+      },
+      "fy2019": {
+        "人口_人": 44085,
+        "民生費_千円": 4923339,
+        "民生費_円/人": 111678,
+        "教育費_千円": 1898813,
+        "教育費_円/人": 43072,
+        "土木費_千円": 1684464,
+        "土木費_円/人": 38209,
+        "普通建設事業費_千円": 1899947,
+        "普通建設事業費_円/人": 43097
+      },
+      "fy2020": {
+        "人口_人": 44014,
+        "民生費_千円": 5115174,
+        "民生費_円/人": 116217,
+        "教育費_千円": 2233319,
+        "教育費_円/人": 50741,
+        "土木費_千円": 1483332,
+        "土木費_円/人": 33701,
+        "普通建設事業費_千円": 1463435,
+        "普通建設事業費_円/人": 33249
+      },
+      "fy2021": {
+        "人口_人": 43757,
+        "民生費_千円": 6447851,
+        "民生費_円/人": 147356,
+        "教育費_千円": 1578763,
+        "教育費_円/人": 36080,
+        "土木費_千円": 1389908,
+        "土木費_円/人": 31764,
+        "普通建設事業費_千円": 1167766,
+        "普通建設事業費_円/人": 26688
+      },
+      "fy2022": {
+        "人口_人": 43784,
+        "民生費_千円": 6095716,
+        "民生費_円/人": 139222,
+        "教育費_千円": 1667631,
+        "教育費_円/人": 38088,
+        "土木費_千円": 957668,
+        "土木費_円/人": 21873,
+        "普通建設事業費_千円": 973696,
+        "普通建設事業費_円/人": 22239
+      },
+      "fy2023": {
+        "人口_人": 43973,
+        "民生費_千円": 6048948,
+        "民生費_円/人": 137561,
+        "教育費_千円": 2131335,
+        "教育費_円/人": 48469,
+        "土木費_千円": 1147900,
+        "土木費_円/人": 26105,
+        "普通建設事業費_千円": 915135,
+        "普通建設事業費_円/人": 20811
+      },
+      "fy2024": {
+        "人口_人": 43928,
+        "民生費_千円": 6804065,
+        "民生費_円/人": 154891,
+        "教育費_千円": 2797440,
+        "教育費_円/人": 63682,
+        "土木費_千円": 1157325,
+        "土木費_円/人": 26346,
+        "普通建設事業費_千円": 1469014,
+        "普通建設事業費_円/人": 33441
+      }
+    },
+    {
+      "area_code": "233421",
+      "市区町村名": "豊山町",
+      "fy2015": {
+        "人口_人": 15360,
+        "民生費_千円": 1937184,
+        "民生費_円/人": 126119,
+        "教育費_千円": 864005,
+        "教育費_円/人": 56250,
+        "土木費_千円": 549233,
+        "土木費_円/人": 35757,
+        "普通建設事業費_千円": 556630,
+        "普通建設事業費_円/人": 36239
+      },
+      "fy2016": {
+        "人口_人": 15519,
+        "民生費_千円": 1966873,
+        "民生費_円/人": 126740,
+        "教育費_千円": 927904,
+        "教育費_円/人": 59791,
+        "土木費_千円": 565429,
+        "土木費_円/人": 36435,
+        "普通建設事業費_千円": 395362,
+        "普通建設事業費_円/人": 25476
+      },
+      "fy2017": {
+        "人口_人": 15694,
+        "民生費_千円": 2023286,
+        "民生費_円/人": 128921,
+        "教育費_千円": 1205897,
+        "教育費_円/人": 76838,
+        "土木費_千円": 520555,
+        "土木費_円/人": 33169,
+        "普通建設事業費_千円": 509701,
+        "普通建設事業費_円/人": 32477
+      },
+      "fy2018": {
+        "人口_人": 15776,
+        "民生費_千円": 2010504,
+        "民生費_円/人": 127441,
+        "教育費_千円": 1061284,
+        "教育費_円/人": 67272,
+        "土木費_千円": 659393,
+        "土木費_円/人": 41797,
+        "普通建設事業費_千円": 770252,
+        "普通建設事業費_円/人": 48824
+      },
+      "fy2019": {
+        "人口_人": 15762,
+        "民生費_千円": 1992888,
+        "民生費_円/人": 126436,
+        "教育費_千円": 1380418,
+        "教育費_円/人": 87579,
+        "土木費_千円": 539875,
+        "土木費_円/人": 34252,
+        "普通建設事業費_千円": 1044250,
+        "普通建設事業費_円/人": 66251
+      },
+      "fy2020": {
+        "人口_人": 15839,
+        "民生費_千円": 2223336,
+        "民生費_円/人": 140371,
+        "教育費_千円": 2214722,
+        "教育費_円/人": 139827,
+        "土木費_千円": 656648,
+        "土木費_円/人": 41458,
+        "普通建設事業費_千円": 2025550,
+        "普通建設事業費_円/人": 127884
+      },
+      "fy2021": {
+        "人口_人": 15831,
+        "民生費_千円": 2591271,
+        "民生費_円/人": 163683,
+        "教育費_千円": 1017307,
+        "教育費_円/人": 64260,
+        "土木費_千円": 817575,
+        "土木費_円/人": 51644,
+        "普通建設事業費_千円": 899763,
+        "普通建設事業費_円/人": 56836
+      },
+      "fy2022": {
+        "人口_人": 15929,
+        "民生費_千円": 2512678,
+        "民生費_円/人": 157742,
+        "教育費_千円": 1092066,
+        "教育費_円/人": 68558,
+        "土木費_千円": 895276,
+        "土木費_円/人": 56204,
+        "普通建設事業費_千円": 1031286,
+        "普通建設事業費_円/人": 64743
+      },
+      "fy2023": {
+        "人口_人": 15917,
+        "民生費_千円": 2709925,
+        "民生費_円/人": 170254,
+        "教育費_千円": 951107,
+        "教育費_円/人": 59754,
+        "土木費_千円": 1968133,
+        "土木費_円/人": 123650,
+        "普通建設事業費_千円": 1909159,
+        "普通建設事業費_円/人": 119945
+      },
+      "fy2024": {
+        "人口_人": 15984,
+        "民生費_千円": 2909669,
+        "民生費_円/人": 182036,
+        "教育費_千円": 1094115,
+        "教育費_円/人": 68451,
+        "土木費_千円": 1865412,
+        "土木費_円/人": 116705,
+        "普通建設事業費_千円": 1631774,
+        "普通建設事業費_円/人": 102088
+      }
+    },
+    {
+      "area_code": "233617",
+      "市区町村名": "大口町",
+      "fy2015": {
+        "人口_人": 23422,
+        "民生費_千円": 3093133,
+        "民生費_円/人": 132061,
+        "教育費_千円": 856974,
+        "教育費_円/人": 36588,
+        "土木費_千円": 977748,
+        "土木費_円/人": 41745,
+        "普通建設事業費_千円": 1460004,
+        "普通建設事業費_円/人": 62335
+      },
+      "fy2016": {
+        "人口_人": 23725,
+        "民生費_千円": 3018441,
+        "民生費_円/人": 127226,
+        "教育費_千円": 822170,
+        "教育費_円/人": 34654,
+        "土木費_千円": 1136761,
+        "土木費_円/人": 47914,
+        "普通建設事業費_千円": 1205092,
+        "普通建設事業費_円/人": 50794
+      },
+      "fy2017": {
+        "人口_人": 23966,
+        "民生費_千円": 2594729,
+        "民生費_円/人": 108267,
+        "教育費_千円": 833269,
+        "教育費_円/人": 34769,
+        "土木費_千円": 1274391,
+        "土木費_円/人": 53175,
+        "普通建設事業費_千円": 805198,
+        "普通建設事業費_円/人": 33598
+      },
+      "fy2018": {
+        "人口_人": 24120,
+        "民生費_千円": 2614794,
+        "民生費_円/人": 108408,
+        "教育費_千円": 1174069,
+        "教育費_円/人": 48676,
+        "土木費_千円": 1642190,
+        "土木費_円/人": 68084,
+        "普通建設事業費_千円": 1720969,
+        "普通建設事業費_円/人": 71350
+      },
+      "fy2019": {
+        "人口_人": 24217,
+        "民生費_千円": 2862201,
+        "民生費_円/人": 118190,
+        "教育費_千円": 1014332,
+        "教育費_円/人": 41885,
+        "土木費_千円": 1553261,
+        "土木費_円/人": 64139,
+        "普通建設事業費_千円": 1609892,
+        "普通建設事業費_円/人": 66478
+      },
+      "fy2020": {
+        "人口_人": 24322,
+        "民生費_千円": 2974754,
+        "民生費_円/人": 122307,
+        "教育費_千円": 1402894,
+        "教育費_円/人": 57680,
+        "土木費_千円": 1963220,
+        "土木費_円/人": 80718,
+        "普通建設事業費_千円": 1850727,
+        "普通建設事業費_円/人": 76093
+      },
+      "fy2021": {
+        "人口_人": 24282,
+        "民生費_千円": 3489173,
+        "民生費_円/人": 143694,
+        "教育費_千円": 1085206,
+        "教育費_円/人": 44692,
+        "土木費_千円": 1655917,
+        "土木費_円/人": 68195,
+        "普通建設事業費_千円": 1346356,
+        "普通建設事業費_円/人": 55447
+      },
+      "fy2022": {
+        "人口_人": 24234,
+        "民生費_千円": 3196830,
+        "民生費_円/人": 131915,
+        "教育費_千円": 2271948,
+        "教育費_円/人": 93750,
+        "土木費_千円": 1486645,
+        "土木費_円/人": 61345,
+        "普通建設事業費_千円": 2260038,
+        "普通建設事業費_円/人": 93259
+      },
+      "fy2023": {
+        "人口_人": 24212,
+        "民生費_千円": 3403048,
+        "民生費_円/人": 140552,
+        "教育費_千円": 1711605,
+        "教育費_円/人": 70692,
+        "土木費_千円": 1542251,
+        "土木費_円/人": 63698,
+        "普通建設事業費_千円": 2741217,
+        "普通建設事業費_円/人": 113217
+      },
+      "fy2024": {
+        "人口_人": 24004,
+        "民生費_千円": 3932808,
+        "民生費_円/人": 163840,
+        "教育費_千円": 1259048,
+        "教育費_円/人": 52452,
+        "土木費_千円": 1594335,
+        "土木費_円/人": 66420,
+        "普通建設事業費_千円": 1459191,
+        "普通建設事業費_円/人": 60789
+      }
+    },
+    {
+      "area_code": "233625",
+      "市区町村名": "扶桑町",
+      "fy2015": {
+        "人口_人": 34511,
+        "民生費_千円": 3577165,
+        "民生費_円/人": 103653,
+        "教育費_千円": 1119083,
+        "教育費_円/人": 32427,
+        "土木費_千円": 856130,
+        "土木費_円/人": 24807,
+        "普通建設事業費_千円": 534521,
+        "普通建設事業費_円/人": 15488
+      },
+      "fy2016": {
+        "人口_人": 34672,
+        "民生費_千円": 3791115,
+        "民生費_円/人": 109342,
+        "教育費_千円": 1294059,
+        "教育費_円/人": 37323,
+        "土木費_千円": 754923,
+        "土木費_円/人": 21773,
+        "普通建設事業費_千円": 709042,
+        "普通建設事業費_円/人": 20450
+      },
+      "fy2017": {
+        "人口_人": 34643,
+        "民生費_千円": 3872158,
+        "民生費_円/人": 111773,
+        "教育費_千円": 1216889,
+        "教育費_円/人": 35127,
+        "土木費_千円": 938439,
+        "土木費_円/人": 27089,
+        "普通建設事業費_千円": 492598,
+        "普通建設事業費_円/人": 14219
+      },
+      "fy2018": {
+        "人口_人": 34783,
+        "民生費_千円": 4520798,
+        "民生費_円/人": 129971,
+        "教育費_千円": 1338497,
+        "教育費_円/人": 38481,
+        "土木費_千円": 998366,
+        "土木費_円/人": 28703,
+        "普通建設事業費_千円": 1440934,
+        "普通建設事業費_円/人": 41426
+      },
+      "fy2019": {
+        "人口_人": 34798,
+        "民生費_千円": 3968659,
+        "民生費_円/人": 114048,
+        "教育費_千円": 1369541,
+        "教育費_円/人": 39357,
+        "土木費_千円": 975751,
+        "土木費_円/人": 28040,
+        "普通建設事業費_千円": 838199,
+        "普通建設事業費_円/人": 24088
+      },
+      "fy2020": {
+        "人口_人": 34924,
+        "民生費_千円": 4124542,
+        "民生費_円/人": 118101,
+        "教育費_千円": 1466288,
+        "教育費_円/人": 41985,
+        "土木費_千円": 941491,
+        "土木費_円/人": 26958,
+        "普通建設事業費_千円": 577688,
+        "普通建設事業費_円/人": 16541
+      },
+      "fy2021": {
+        "人口_人": 34999,
+        "民生費_千円": 5030924,
+        "民生費_円/人": 143745,
+        "教育費_千円": 1398085,
+        "教育費_円/人": 39946,
+        "土木費_千円": 882102,
+        "土木費_円/人": 25204,
+        "普通建設事業費_千円": 651205,
+        "普通建設事業費_円/人": 18606
+      },
+      "fy2022": {
+        "人口_人": 35026,
+        "民生費_千円": 5044007,
+        "民生費_円/人": 144008,
+        "教育費_千円": 1265338,
+        "教育費_円/人": 36126,
+        "土木費_千円": 1086345,
+        "土木費_円/人": 31015,
+        "普通建設事業費_千円": 1065063,
+        "普通建設事業費_円/人": 30408
+      },
+      "fy2023": {
+        "人口_人": 35104,
+        "民生費_千円": 5009502,
+        "民生費_円/人": 142705,
+        "教育費_千円": 1363984,
+        "教育費_円/人": 38856,
+        "土木費_千円": 1042303,
+        "土木費_円/人": 29692,
+        "普通建設事業費_千円": 732332,
+        "普通建設事業費_円/人": 20862
+      },
+      "fy2024": {
+        "人口_人": 35043,
+        "民生費_千円": 5679995,
+        "民生費_円/人": 162086,
+        "教育費_千円": 1258640,
+        "教育費_円/人": 35917,
+        "土木費_千円": 1040792,
+        "土木費_円/人": 29700,
+        "普通建設事業費_千円": 762532,
+        "普通建設事業費_円/人": 21760
+      }
+    },
+    {
+      "area_code": "234249",
+      "市区町村名": "大治町",
+      "fy2015": {
+        "人口_人": 31536,
+        "民生費_千円": 3279031,
+        "民生費_円/人": 103977,
+        "教育費_千円": 813143,
+        "教育費_円/人": 25785,
+        "土木費_千円": 556098,
+        "土木費_円/人": 17634,
+        "普通建設事業費_千円": 813874,
+        "普通建設事業費_円/人": 25808
+      },
+      "fy2016": {
+        "人口_人": 32032,
+        "民生費_千円": 3443552,
+        "民生費_円/人": 107503,
+        "教育費_千円": 686836,
+        "教育費_円/人": 21442,
+        "土木費_千円": 599279,
+        "土木費_円/人": 18709,
+        "普通建設事業費_千円": 630234,
+        "普通建設事業費_円/人": 19675
+      },
+      "fy2017": {
+        "人口_人": 32447,
+        "民生費_千円": 3887637,
+        "民生費_円/人": 119815,
+        "教育費_千円": 1023383,
+        "教育費_円/人": 31540,
+        "土木費_千円": 668084,
+        "土木費_円/人": 20590,
+        "普通建設事業費_千円": 1153559,
+        "普通建設事業費_円/人": 35552
+      },
+      "fy2018": {
+        "人口_人": 32636,
+        "民生費_千円": 3787297,
+        "民生費_円/人": 116047,
+        "教育費_千円": 1312637,
+        "教育費_円/人": 40221,
+        "土木費_千円": 825452,
+        "土木費_円/人": 25293,
+        "普通建設事業費_千円": 1270000,
+        "普通建設事業費_円/人": 38914
+      },
+      "fy2019": {
+        "人口_人": 32768,
+        "民生費_千円": 3947265,
+        "民生費_円/人": 120461,
+        "教育費_千円": 1660904,
+        "教育費_円/人": 50687,
+        "土木費_千円": 798421,
+        "土木費_円/人": 24366,
+        "普通建設事業費_千円": 1403829,
+        "普通建設事業費_円/人": 42841
+      },
+      "fy2020": {
+        "人口_人": 33024,
+        "民生費_千円": 4149348,
+        "民生費_円/人": 125646,
+        "教育費_千円": 1301763,
+        "教育費_円/人": 39419,
+        "土木費_千円": 848432,
+        "土木費_円/人": 25691,
+        "普通建設事業費_千円": 987695,
+        "普通建設事業費_円/人": 29908
+      },
+      "fy2021": {
+        "人口_人": 33167,
+        "民生費_千円": 5089122,
+        "民生費_円/人": 153439,
+        "教育費_千円": 1144575,
+        "教育費_円/人": 34509,
+        "土木費_千円": 612718,
+        "土木費_円/人": 18474,
+        "普通建設事業費_千円": 687122,
+        "普通建設事業費_円/人": 20717
+      },
+      "fy2022": {
+        "人口_人": 33356,
+        "民生費_千円": 4731633,
+        "民生費_円/人": 141853,
+        "教育費_千円": 1092533,
+        "教育費_円/人": 32754,
+        "土木費_千円": 700729,
+        "土木費_円/人": 21008,
+        "普通建設事業費_千円": 699205,
+        "普通建設事業費_円/人": 20962
+      },
+      "fy2023": {
+        "人口_人": 33567,
+        "民生費_千円": 5138689,
+        "民生費_円/人": 153088,
+        "教育費_千円": 1099259,
+        "教育費_円/人": 32748,
+        "土木費_千円": 693954,
+        "土木費_円/人": 20674,
+        "普通建設事業費_千円": 668398,
+        "普通建設事業費_円/人": 19912
+      },
+      "fy2024": {
+        "人口_人": 33566,
+        "民生費_千円": 5986498,
+        "民生費_円/人": 178350,
+        "教育費_千円": 1474435,
+        "教育費_円/人": 43926,
+        "土木費_千円": 895072,
+        "土木費_円/人": 26666,
+        "普通建設事業費_千円": 1393870,
+        "普通建設事業費_円/人": 41526
+      }
+    },
+    {
+      "area_code": "234257",
+      "市区町村名": "蟹江町",
+      "fy2015": {
+        "人口_人": 37755,
+        "民生費_千円": 3586894,
+        "民生費_円/人": 95004,
+        "教育費_千円": 1091243,
+        "教育費_円/人": 28903,
+        "土木費_千円": 885221,
+        "土木費_円/人": 23446,
+        "普通建設事業費_千円": 658891,
+        "普通建設事業費_円/人": 17452
+      },
+      "fy2016": {
+        "人口_人": 37848,
+        "民生費_千円": 3900607,
+        "民生費_円/人": 103060,
+        "教育費_千円": 1216724,
+        "教育費_円/人": 32148,
+        "土木費_千円": 841816,
+        "土木費_円/人": 22242,
+        "普通建設事業費_千円": 965050,
+        "普通建設事業費_円/人": 25498
+      },
+      "fy2017": {
+        "人口_人": 37772,
+        "民生費_千円": 4190850,
+        "民生費_円/人": 110951,
+        "教育費_千円": 1051507,
+        "教育費_円/人": 27838,
+        "土木費_千円": 1669794,
+        "土木費_円/人": 44207,
+        "普通建設事業費_千円": 1173349,
+        "普通建設事業費_円/人": 31064
+      },
+      "fy2018": {
+        "人口_人": 37700,
+        "民生費_千円": 4478901,
+        "民生費_円/人": 118804,
+        "教育費_千円": 956844,
+        "教育費_円/人": 25380,
+        "土木費_千円": 1520748,
+        "土木費_円/人": 40338,
+        "普通建設事業費_千円": 1617119,
+        "普通建設事業費_円/人": 42894
+      },
+      "fy2019": {
+        "人口_人": 37811,
+        "民生費_千円": 4121072,
+        "民生費_円/人": 108991,
+        "教育費_千円": 1152585,
+        "教育費_円/人": 30483,
+        "土木費_千円": 1651809,
+        "土木費_円/人": 43686,
+        "普通建設事業費_千円": 1168028,
+        "普通建設事業費_円/人": 30891
+      },
+      "fy2020": {
+        "人口_人": 37433,
+        "民生費_千円": 4383543,
+        "民生費_円/人": 117104,
+        "教育費_千円": 1358369,
+        "教育費_円/人": 36288,
+        "土木費_千円": 2468695,
+        "土木費_円/人": 65950,
+        "普通建設事業費_千円": 1720698,
+        "普通建設事業費_円/人": 45967
+      },
+      "fy2021": {
+        "人口_人": 37214,
+        "民生費_千円": 5275148,
+        "民生費_円/人": 141752,
+        "教育費_千円": 1419942,
+        "教育費_円/人": 38156,
+        "土木費_千円": 1502849,
+        "土木費_円/人": 40384,
+        "普通建設事業費_千円": 742761,
+        "普通建設事業費_円/人": 19959
+      },
+      "fy2022": {
+        "人口_人": 37144,
+        "民生費_千円": 5004176,
+        "民生費_円/人": 134724,
+        "教育費_千円": 1545685,
+        "教育費_円/人": 41613,
+        "土木費_千円": 1385113,
+        "土木費_円/人": 37290,
+        "普通建設事業費_千円": 750003,
+        "普通建設事業費_円/人": 20192
+      },
+      "fy2023": {
+        "人口_人": 37098,
+        "民生費_千円": 5095588,
+        "民生費_円/人": 137355,
+        "教育費_千円": 1549862,
+        "教育費_円/人": 41778,
+        "土木費_千円": 1260083,
+        "土木費_円/人": 33966,
+        "普通建設事業費_千円": 804399,
+        "普通建設事業費_円/人": 21683
+      },
+      "fy2024": {
+        "人口_人": 36824,
+        "民生費_千円": 5584649,
+        "民生費_円/人": 151658,
+        "教育費_千円": 1693182,
+        "教育費_円/人": 45980,
+        "土木費_千円": 1469977,
+        "土木費_円/人": 39919,
+        "普通建設事業費_千円": 1001880,
+        "普通建設事業費_円/人": 27207
+      }
+    },
+    {
+      "area_code": "234273",
+      "市区町村名": "飛島村",
+      "fy2015": {
+        "人口_人": 4579,
+        "民生費_千円": 946902,
+        "民生費_円/人": 206792,
+        "教育費_千円": 759907,
+        "教育費_円/人": 165955,
+        "土木費_千円": 586183,
+        "土木費_円/人": 128016,
+        "普通建設事業費_千円": 1931169,
+        "普通建設事業費_円/人": 421745
+      },
+      "fy2016": {
+        "人口_人": 4615,
+        "民生費_千円": 982731,
+        "民生費_円/人": 212943,
+        "教育費_千円": 537415,
+        "教育費_円/人": 116450,
+        "土木費_千円": 451078,
+        "土木費_円/人": 97742,
+        "普通建設事業費_千円": 1467415,
+        "普通建設事業費_円/人": 317966
+      },
+      "fy2017": {
+        "人口_人": 4705,
+        "民生費_千円": 1174051,
+        "民生費_円/人": 249533,
+        "教育費_千円": 517533,
+        "教育費_円/人": 109996,
+        "土木費_千円": 434809,
+        "土木費_円/人": 92414,
+        "普通建設事業費_千円": 2390114,
+        "普通建設事業費_円/人": 507994
+      },
+      "fy2018": {
+        "人口_人": 4764,
+        "民生費_千円": 1127396,
+        "民生費_円/人": 236649,
+        "教育費_千円": 1122963,
+        "教育費_円/人": 235719,
+        "土木費_千円": 540571,
+        "土木費_円/人": 113470,
+        "普通建設事業費_千円": 1803010,
+        "普通建設事業費_円/人": 378466
+      },
+      "fy2019": {
+        "人口_人": 4824,
+        "民生費_千円": 1085603,
+        "民生費_円/人": 225042,
+        "教育費_千円": 554883,
+        "教育費_円/人": 115025,
+        "土木費_千円": 379784,
+        "土木費_円/人": 78728,
+        "普通建設事業費_千円": 1382236,
+        "普通建設事業費_円/人": 286533
+      },
+      "fy2020": {
+        "人口_人": 4791,
+        "民生費_千円": 1213245,
+        "民生費_円/人": 253234,
+        "教育費_千円": 512068,
+        "教育費_円/人": 106881,
+        "土木費_千円": 602616,
+        "土木費_円/人": 125781,
+        "普通建設事業費_千円": 1270102,
+        "普通建設事業費_円/人": 265102
+      },
+      "fy2021": {
+        "人口_人": 4706,
+        "民生費_千円": 1671653,
+        "民生費_円/人": 355217,
+        "教育費_千円": 625179,
+        "教育費_円/人": 132847,
+        "土木費_千円": 588244,
+        "土木費_円/人": 124999,
+        "普通建設事業費_千円": 1397791,
+        "普通建設事業費_円/人": 297023
+      },
+      "fy2022": {
+        "人口_人": 4657,
+        "民生費_千円": 1169441,
+        "民生費_円/人": 251115,
+        "教育費_千円": 1780598,
+        "教育費_円/人": 382349,
+        "土木費_千円": 345345,
+        "土木費_円/人": 74156,
+        "普通建設事業費_千円": 2036306,
+        "普通建設事業費_円/人": 437257
+      },
+      "fy2023": {
+        "人口_人": 4711,
+        "民生費_千円": 1217667,
+        "民生費_円/人": 258473,
+        "教育費_千円": 645478,
+        "教育費_円/人": 137015,
+        "土木費_千円": 344447,
+        "土木費_円/人": 73115,
+        "普通建設事業費_千円": 463965,
+        "普通建設事業費_円/人": 98485
+      },
+      "fy2024": {
+        "人口_人": 4713,
+        "民生費_千円": 1385937,
+        "民生費_円/人": 294067,
+        "教育費_千円": 650351,
+        "教育費_円/人": 137991,
+        "土木費_千円": 522128,
+        "土木費_円/人": 110785,
+        "普通建設事業費_千円": 863843,
+        "普通建設事業費_円/人": 183289
+      }
+    },
+    {
+      "area_code": "234419",
+      "市区町村名": "阿久比町",
+      "fy2015": {
+        "人口_人": 28231,
+        "民生費_千円": 3175072,
+        "民生費_円/人": 112468,
+        "教育費_千円": 1067281,
+        "教育費_円/人": 37805,
+        "土木費_千円": 783302,
+        "土木費_円/人": 27746,
+        "普通建設事業費_千円": 2472531,
+        "普通建設事業費_円/人": 87582
+      },
+      "fy2016": {
+        "人口_人": 28596,
+        "民生費_千円": 3328865,
+        "民生費_円/人": 116410,
+        "教育費_千円": 1191887,
+        "教育費_円/人": 41680,
+        "土木費_千円": 762846,
+        "土木費_円/人": 26677,
+        "普通建設事業費_千円": 2889921,
+        "普通建設事業費_円/人": 101060
+      },
+      "fy2017": {
+        "人口_人": 28733,
+        "民生費_千円": 3380728,
+        "民生費_円/人": 117660,
+        "教育費_千円": 1390630,
+        "教育費_円/人": 48398,
+        "土木費_千円": 675163,
+        "土木費_円/人": 23498,
+        "普通建設事業費_千円": 527112,
+        "普通建設事業費_円/人": 18345
+      },
+      "fy2018": {
+        "人口_人": 28767,
+        "民生費_千円": 3513560,
+        "民生費_円/人": 122139,
+        "教育費_千円": 1633053,
+        "教育費_円/人": 56768,
+        "土木費_千円": 773712,
+        "土木費_円/人": 26896,
+        "普通建設事業費_千円": 716930,
+        "普通建設事業費_円/人": 24922
+      },
+      "fy2019": {
+        "人口_人": 28698,
+        "民生費_千円": 3848900,
+        "民生費_円/人": 134117,
+        "教育費_千円": 1470437,
+        "教育費_円/人": 51238,
+        "土木費_千円": 649211,
+        "土木費_円/人": 22622,
+        "普通建設事業費_千円": 1164618,
+        "普通建設事業費_円/人": 40582
+      },
+      "fy2020": {
+        "人口_人": 28597,
+        "民生費_千円": 3633592,
+        "民生費_円/人": 127062,
+        "教育費_千円": 2979929,
+        "教育費_円/人": 104204,
+        "土木費_千円": 661262,
+        "土木費_円/人": 23123,
+        "普通建設事業費_千円": 2239604,
+        "普通建設事業費_円/人": 78316
+      },
+      "fy2021": {
+        "人口_人": 28556,
+        "民生費_千円": 4403938,
+        "民生費_円/人": 154221,
+        "教育費_千円": 1617617,
+        "教育費_円/人": 56647,
+        "土木費_千円": 712694,
+        "土木費_円/人": 24958,
+        "普通建設事業費_千円": 644132,
+        "普通建設事業費_円/人": 22557
+      },
+      "fy2022": {
+        "人口_人": 28438,
+        "民生費_千円": 4204186,
+        "民生費_円/人": 147837,
+        "教育費_千円": 3175249,
+        "教育費_円/人": 111655,
+        "土木費_千円": 792040,
+        "土木費_円/人": 27851,
+        "普通建設事業費_千円": 1136184,
+        "普通建設事業費_円/人": 39953
+      },
+      "fy2023": {
+        "人口_人": 28318,
+        "民生費_千円": 3936872,
+        "民生費_円/人": 139024,
+        "教育費_千円": 1408075,
+        "教育費_円/人": 49724,
+        "土木費_千円": 887547,
+        "土木費_円/人": 31342,
+        "普通建設事業費_千円": 897071,
+        "普通建設事業費_円/人": 31678
+      },
+      "fy2024": {
+        "人口_人": 28083,
+        "民生費_千円": 4541755,
+        "民生費_円/人": 161726,
+        "教育費_千円": 1665731,
+        "教育費_円/人": 59315,
+        "土木費_千円": 906814,
+        "土木費_円/人": 32290,
+        "普通建設事業費_千円": 1017113,
+        "普通建設事業費_円/人": 36218
+      }
+    },
+    {
+      "area_code": "234427",
+      "市区町村名": "東浦町",
+      "fy2015": {
+        "人口_人": 50234,
+        "民生費_千円": 5211645,
+        "民生費_円/人": 103747,
+        "教育費_千円": 1691317,
+        "教育費_円/人": 33669,
+        "土木費_千円": 1568654,
+        "土木費_円/人": 31227,
+        "普通建設事業費_千円": 1390686,
+        "普通建設事業費_円/人": 27684
+      },
+      "fy2016": {
+        "人口_人": 50321,
+        "民生費_千円": 5734338,
+        "民生費_円/人": 113955,
+        "教育費_千円": 1487983,
+        "教育費_円/人": 29570,
+        "土木費_千円": 1520024,
+        "土木費_円/人": 30207,
+        "普通建設事業費_千円": 1452474,
+        "普通建設事業費_円/人": 28864
+      },
+      "fy2017": {
+        "人口_人": 50403,
+        "民生費_千円": 5413673,
+        "民生費_円/人": 107408,
+        "教育費_千円": 1698723,
+        "教育費_円/人": 33703,
+        "土木費_千円": 1617358,
+        "土木費_円/人": 32089,
+        "普通建設事業費_千円": 1273178,
+        "普通建設事業費_円/人": 25260
+      },
+      "fy2018": {
+        "人口_人": 50075,
+        "民生費_千円": 5526371,
+        "民生費_円/人": 110362,
+        "教育費_千円": 1733995,
+        "教育費_円/人": 34628,
+        "土木費_千円": 1911715,
+        "土木費_円/人": 38177,
+        "普通建設事業費_千円": 1299748,
+        "普通建設事業費_円/人": 25956
+      },
+      "fy2019": {
+        "人口_人": 50168,
+        "民生費_千円": 5742960,
+        "民生費_円/人": 114475,
+        "教育費_千円": 1892456,
+        "教育費_円/人": 37722,
+        "土木費_千円": 1885715,
+        "土木費_円/人": 37588,
+        "普通建設事業費_千円": 1881231,
+        "普通建設事業費_円/人": 37499
+      },
+      "fy2020": {
+        "人口_人": 50342,
+        "民生費_千円": 5952303,
+        "民生費_円/人": 118237,
+        "教育費_千円": 1934783,
+        "教育費_円/人": 38433,
+        "土木費_千円": 1862359,
+        "土木費_円/人": 36994,
+        "普通建設事業費_千円": 1753609,
+        "普通建設事業費_円/人": 34834
+      },
+      "fy2021": {
+        "人口_人": 50415,
+        "民生費_千円": 7141781,
+        "民生費_円/人": 141660,
+        "教育費_千円": 1730759,
+        "教育費_円/人": 34330,
+        "土木費_千円": 1979616,
+        "土木費_円/人": 39266,
+        "普通建設事業費_千円": 1614262,
+        "普通建設事業費_円/人": 32019
+      },
+      "fy2022": {
+        "人口_人": 50283,
+        "民生費_千円": 7266723,
+        "民生費_円/人": 144516,
+        "教育費_千円": 1910956,
+        "教育費_円/人": 38004,
+        "土木費_千円": 2509833,
+        "土木費_円/人": 49914,
+        "普通建設事業費_千円": 2176412,
+        "普通建設事業費_円/人": 43283
+      },
+      "fy2023": {
+        "人口_人": 50204,
+        "民生費_千円": 7363308,
+        "民生費_円/人": 146668,
+        "教育費_千円": 1927937,
+        "教育費_円/人": 38402,
+        "土木費_千円": 2271243,
+        "土木費_円/人": 45240,
+        "普通建設事業費_千円": 1930912,
+        "普通建設事業費_円/人": 38461
+      },
+      "fy2024": {
+        "人口_人": 50029,
+        "民生費_千円": 7667371,
+        "民生費_円/人": 153259,
+        "教育費_千円": 2095523,
+        "教育費_円/人": 41886,
+        "土木費_千円": 2053120,
+        "土木費_円/人": 41039,
+        "普通建設事業費_千円": 1935950,
+        "普通建設事業費_円/人": 38697
+      }
+    },
+    {
+      "area_code": "234451",
+      "市区町村名": "南知多町",
+      "fy2015": {
+        "人口_人": 18997,
+        "民生費_千円": 2163777,
+        "民生費_円/人": 113901,
+        "教育費_千円": 909689,
+        "教育費_円/人": 47886,
+        "土木費_千円": 265551,
+        "土木費_円/人": 13979,
+        "普通建設事業費_千円": 1247005,
+        "普通建設事業費_円/人": 65642
+      },
+      "fy2016": {
+        "人口_人": 18726,
+        "民生費_千円": 2263166,
+        "民生費_円/人": 120857,
+        "教育費_千円": 685193,
+        "教育費_円/人": 36590,
+        "土木費_千円": 238579,
+        "土木費_円/人": 12741,
+        "普通建設事業費_千円": 941283,
+        "普通建設事業費_円/人": 50266
+      },
+      "fy2017": {
+        "人口_人": 18338,
+        "民生費_千円": 2213458,
+        "民生費_円/人": 120703,
+        "教育費_千円": 699977,
+        "教育費_円/人": 38171,
+        "土木費_千円": 233561,
+        "土木費_円/人": 12736,
+        "普通建設事業費_千円": 955619,
+        "普通建設事業費_円/人": 52111
+      },
+      "fy2018": {
+        "人口_人": 18126,
+        "民生費_千円": 2233984,
+        "民生費_円/人": 123247,
+        "教育費_千円": 751683,
+        "教育費_円/人": 41470,
+        "土木費_千円": 272581,
+        "土木費_円/人": 15038,
+        "普通建設事業費_千円": 816642,
+        "普通建設事業費_円/人": 45054
+      },
+      "fy2019": {
+        "人口_人": 17693,
+        "民生費_千円": 2184858,
+        "民生費_円/人": 123487,
+        "教育費_千円": 928070,
+        "教育費_円/人": 52454,
+        "土木費_千円": 252333,
+        "土木費_円/人": 14262,
+        "普通建設事業費_千円": 786496,
+        "普通建設事業費_円/人": 44452
+      },
+      "fy2020": {
+        "人口_人": 17126,
+        "民生費_千円": 2363911,
+        "民生費_円/人": 138031,
+        "教育費_千円": 1409292,
+        "教育費_円/人": 82290,
+        "土木費_千円": 296272,
+        "土木費_円/人": 17300,
+        "普通建設事業費_千円": 1289085,
+        "普通建設事業費_円/人": 75271
+      },
+      "fy2021": {
+        "人口_人": 16660,
+        "民生費_千円": 2543504,
+        "民生費_円/人": 152671,
+        "教育費_千円": 1401514,
+        "教育費_円/人": 84124,
+        "土木費_千円": 193906,
+        "土木費_円/人": 11639,
+        "普通建設事業費_千円": 1321131,
+        "普通建設事業費_円/人": 79300
+      },
+      "fy2022": {
+        "人口_人": 16322,
+        "民生費_千円": 2401115,
+        "民生費_円/人": 147109,
+        "教育費_千円": 753413,
+        "教育費_円/人": 46159,
+        "土木費_千円": 172828,
+        "土木費_円/人": 10589,
+        "普通建設事業費_千円": 832352,
+        "普通建設事業費_円/人": 50996
+      },
+      "fy2023": {
+        "人口_人": 16017,
+        "民生費_千円": 2479305,
+        "民生費_円/人": 154792,
+        "教育費_千円": 739156,
+        "教育費_円/人": 46148,
+        "土木費_千円": 247343,
+        "土木費_円/人": 15443,
+        "普通建設事業費_千円": 642581,
+        "普通建設事業費_円/人": 40119
+      },
+      "fy2024": {
+        "人口_人": 15506,
+        "民生費_千円": 2670337,
+        "民生費_円/人": 172213,
+        "教育費_千円": 729158,
+        "教育費_円/人": 47024,
+        "土木費_千円": 217102,
+        "土木費_円/人": 14001,
+        "普通建設事業費_千円": 1172546,
+        "普通建設事業費_円/人": 75619
+      }
+    },
+    {
+      "area_code": "234460",
+      "市区町村名": "美浜町",
+      "fy2015": {
+        "人口_人": 22757,
+        "民生費_千円": 2460834,
+        "民生費_円/人": 108135,
+        "教育費_千円": 692994,
+        "教育費_円/人": 30452,
+        "土木費_千円": 411471,
+        "土木費_円/人": 18081,
+        "普通建設事業費_千円": 378877,
+        "普通建設事業費_円/人": 16649
+      },
+      "fy2016": {
+        "人口_人": 22512,
+        "民生費_千円": 2667234,
+        "民生費_円/人": 118481,
+        "教育費_千円": 748729,
+        "教育費_円/人": 33259,
+        "土木費_千円": 536782,
+        "土木費_円/人": 23844,
+        "普通建設事業費_千円": 696049,
+        "普通建設事業費_円/人": 30919
+      },
+      "fy2017": {
+        "人口_人": 22310,
+        "民生費_千円": 2581110,
+        "民生費_円/人": 115693,
+        "教育費_千円": 753045,
+        "教育費_円/人": 33754,
+        "土木費_千円": 926726,
+        "土木費_円/人": 41539,
+        "普通建設事業費_千円": 1423889,
+        "普通建設事業費_円/人": 63823
+      },
+      "fy2018": {
+        "人口_人": 22114,
+        "民生費_千円": 2536139,
+        "民生費_円/人": 114685,
+        "教育費_千円": 809819,
+        "教育費_円/人": 36620,
+        "土木費_千円": 853595,
+        "土木費_円/人": 38600,
+        "普通建設事業費_千円": 972539,
+        "普通建設事業費_円/人": 43978
+      },
+      "fy2019": {
+        "人口_人": 21841,
+        "民生費_千円": 2546050,
+        "民生費_円/人": 116572,
+        "教育費_千円": 974051,
+        "教育費_円/人": 44597,
+        "土木費_千円": 676540,
+        "土木費_円/人": 30976,
+        "普通建設事業費_千円": 907555,
+        "普通建設事業費_円/人": 41553
+      },
+      "fy2020": {
+        "人口_人": 21681,
+        "民生費_千円": 2613117,
+        "民生費_円/人": 120526,
+        "教育費_千円": 954191,
+        "教育費_円/人": 44010,
+        "土木費_千円": 617496,
+        "土木費_円/人": 28481,
+        "普通建設事業費_千円": 754367,
+        "普通建設事業費_円/人": 34794
+      },
+      "fy2021": {
+        "人口_人": 21367,
+        "民生費_千円": 3019922,
+        "民生費_円/人": 141336,
+        "教育費_千円": 768721,
+        "教育費_円/人": 35977,
+        "土木費_千円": 1235555,
+        "土木費_円/人": 57825,
+        "普通建設事業費_千円": 959048,
+        "普通建設事業費_円/人": 44885
+      },
+      "fy2022": {
+        "人口_人": 21131,
+        "民生費_千円": 2889390,
+        "民生費_円/人": 136737,
+        "教育費_千円": 712986,
+        "教育費_円/人": 33741,
+        "土木費_千円": 1775870,
+        "土木費_円/人": 84041,
+        "普通建設事業費_千円": 1832703,
+        "普通建設事業費_円/人": 86731
+      },
+      "fy2023": {
+        "人口_人": 20903,
+        "民生費_千円": 2955378,
+        "民生費_円/人": 141385,
+        "教育費_千円": 739924,
+        "教育費_円/人": 35398,
+        "土木費_千円": 2059227,
+        "土木費_円/人": 98513,
+        "普通建設事業費_千円": 1894029,
+        "普通建設事業費_円/人": 90610
+      },
+      "fy2024": {
+        "人口_人": 20560,
+        "民生費_千円": 3289046,
+        "民生費_円/人": 159973,
+        "教育費_千円": 863491,
+        "教育費_円/人": 41999,
+        "土木費_千円": 968596,
+        "土木費_円/人": 47111,
+        "普通建設事業費_千円": 1095445,
+        "普通建設事業費_円/人": 53280
+      }
+    },
+    {
+      "area_code": "234478",
+      "市区町村名": "武豊町",
+      "fy2015": {
+        "人口_人": 43042,
+        "民生費_千円": 4683798,
+        "民生費_円/人": 108819,
+        "教育費_千円": 1568432,
+        "教育費_円/人": 36440,
+        "土木費_千円": 2609472,
+        "土木費_円/人": 60626,
+        "普通建設事業費_千円": 1767815,
+        "普通建設事業費_円/人": 41072
+      },
+      "fy2016": {
+        "人口_人": 43053,
+        "民生費_千円": 4806222,
+        "民生費_円/人": 111635,
+        "教育費_千円": 1569923,
+        "教育費_円/人": 36465,
+        "土木費_千円": 1587732,
+        "土木費_円/人": 36879,
+        "普通建設事業費_千円": 688352,
+        "普通建設事業費_円/人": 15988
+      },
+      "fy2017": {
+        "人口_人": 43261,
+        "民生費_千円": 4925226,
+        "民生費_円/人": 113849,
+        "教育費_千円": 1490218,
+        "教育費_円/人": 34447,
+        "土木費_千円": 1796399,
+        "土木費_円/人": 41525,
+        "普通建設事業費_千円": 1301861,
+        "普通建設事業費_円/人": 30093
+      },
+      "fy2018": {
+        "人口_人": 43530,
+        "民生費_千円": 5183039,
+        "民生費_円/人": 119068,
+        "教育費_千円": 1805006,
+        "教育費_円/人": 41466,
+        "土木費_千円": 1685185,
+        "土木費_円/人": 38713,
+        "普通建設事業費_千円": 1177990,
+        "普通建設事業費_円/人": 27062
+      },
+      "fy2019": {
+        "人口_人": 43639,
+        "民生費_千円": 5117369,
+        "民生費_円/人": 117266,
+        "教育費_千円": 2499435,
+        "教育費_円/人": 57275,
+        "土木費_千円": 1730285,
+        "土木費_円/人": 39650,
+        "普通建設事業費_千円": 1970765,
+        "普通建設事業費_円/人": 45161
+      },
+      "fy2020": {
+        "人口_人": 43588,
+        "民生費_千円": 5399442,
+        "民生費_円/人": 123875,
+        "教育費_千円": 2570651,
+        "教育費_円/人": 58976,
+        "土木費_千円": 1956414,
+        "土木費_円/人": 44884,
+        "普通建設事業費_千円": 1611709,
+        "普通建設事業費_円/人": 36976
+      },
+      "fy2021": {
+        "人口_人": 43401,
+        "民生費_千円": 6308841,
+        "民生費_円/人": 145362,
+        "教育費_千円": 4513146,
+        "教育費_円/人": 103987,
+        "土木費_千円": 1640280,
+        "土木費_円/人": 37794,
+        "普通建設事業費_千円": 3802476,
+        "普通建設事業費_円/人": 87613
+      },
+      "fy2022": {
+        "人口_人": 43363,
+        "民生費_千円": 5852744,
+        "民生費_円/人": 134971,
+        "教育費_千円": 1822501,
+        "教育費_円/人": 42029,
+        "土木費_千円": 1819192,
+        "土木費_円/人": 41953,
+        "普通建設事業費_千円": 1137770,
+        "普通建設事業費_円/人": 26238
+      },
+      "fy2023": {
+        "人口_人": 43374,
+        "民生費_千円": 6480308,
+        "民生費_円/人": 149405,
+        "教育費_千円": 2909637,
+        "教育費_円/人": 67083,
+        "土木費_千円": 1963117,
+        "土木費_円/人": 45260,
+        "普通建設事業費_千円": 2419698,
+        "普通建設事業費_円/人": 55787
+      },
+      "fy2024": {
+        "人口_人": 43399,
+        "民生費_千円": 8845638,
+        "民生費_円/人": 203821,
+        "教育費_千円": 2590213,
+        "教育費_円/人": 59684,
+        "土木費_千円": 1803465,
+        "土木費_円/人": 41555,
+        "普通建設事業費_千円": 3558011,
+        "普通建設事業費_円/人": 81984
+      }
+    },
+    {
+      "area_code": "235016",
+      "市区町村名": "幸田町",
+      "fy2015": {
+        "人口_人": 39852,
+        "民生費_千円": 4289449,
+        "民生費_円/人": 107634,
+        "教育費_千円": 1827609,
+        "教育費_円/人": 45860,
+        "土木費_千円": 1541660,
+        "土木費_円/人": 38685,
+        "普通建設事業費_千円": 1462619,
+        "普通建設事業費_円/人": 36701
+      },
+      "fy2016": {
+        "人口_人": 40545,
+        "民生費_千円": 4784109,
+        "民生費_円/人": 117995,
+        "教育費_千円": 2574978,
+        "教育費_円/人": 63509,
+        "土木費_千円": 1510826,
+        "土木費_円/人": 37263,
+        "普通建設事業費_千円": 2085573,
+        "普通建設事業費_円/人": 51438
+      },
+      "fy2017": {
+        "人口_人": 41180,
+        "民生費_千円": 4981409,
+        "民生費_円/人": 120967,
+        "教育費_千円": 2253852,
+        "教育費_円/人": 54732,
+        "土木費_千円": 1199908,
+        "土木費_円/人": 29138,
+        "普通建設事業費_千円": 2017997,
+        "普通建設事業費_円/人": 49004
+      },
+      "fy2018": {
+        "人口_人": 41947,
+        "民生費_千円": 4884011,
+        "民生費_円/人": 116433,
+        "教育費_千円": 2624907,
+        "教育費_円/人": 62577,
+        "土木費_千円": 1115606,
+        "土木費_円/人": 26596,
+        "普通建設事業費_千円": 1643308,
+        "普通建設事業費_円/人": 39176
+      },
+      "fy2019": {
+        "人口_人": 42378,
+        "民生費_千円": 5205582,
+        "民生費_円/人": 122837,
+        "教育費_千円": 3599828,
+        "教育費_円/人": 84946,
+        "土木費_千円": 1119515,
+        "土木費_円/人": 26417,
+        "普通建設事業費_千円": 3549029,
+        "普通建設事業費_円/人": 83747
+      },
+      "fy2020": {
+        "人口_人": 42581,
+        "民生費_千円": 5795258,
+        "民生費_円/人": 136100,
+        "教育費_千円": 3661093,
+        "教育費_円/人": 85979,
+        "土木費_千円": 1568986,
+        "土木費_円/人": 36847,
+        "普通建設事業費_千円": 3063765,
+        "普通建設事業費_円/人": 71951
+      },
+      "fy2021": {
+        "人口_人": 42532,
+        "民生費_千円": 7077618,
+        "民生費_円/人": 166407,
+        "教育費_千円": 2604710,
+        "教育費_円/人": 61241,
+        "土木費_千円": 1615338,
+        "土木費_円/人": 37979,
+        "普通建設事業費_千円": 2915603,
+        "普通建設事業費_円/人": 68551
+      },
+      "fy2022": {
+        "人口_人": 42283,
+        "民生費_千円": 6636029,
+        "民生費_円/人": 156943,
+        "教育費_千円": 2702870,
+        "教育費_円/人": 63923,
+        "土木費_千円": 1701587,
+        "土木費_円/人": 40243,
+        "普通建設事業費_千円": 2496145,
+        "普通建設事業費_円/人": 59034
+      },
+      "fy2023": {
+        "人口_人": 42296,
+        "民生費_千円": 6894489,
+        "民生費_円/人": 163006,
+        "教育費_千円": 2911731,
+        "教育費_円/人": 68842,
+        "土木費_千円": 1863193,
+        "土木費_円/人": 44051,
+        "普通建設事業費_千円": 2707964,
+        "普通建設事業費_円/人": 64024
+      },
+      "fy2024": {
+        "人口_人": 42023,
+        "民生費_千円": 7444416,
+        "民生費_円/人": 177151,
+        "教育費_千円": 3355956,
+        "教育費_円/人": 79860,
+        "土木費_千円": 1976754,
+        "土木費_円/人": 47040,
+        "普通建設事業費_千円": 2750703,
+        "普通建設事業費_円/人": 65457
+      }
+    },
+    {
+      "area_code": "235610",
+      "市区町村名": "設楽町",
+      "fy2015": {
+        "人口_人": 5274,
+        "民生費_千円": 1081834,
+        "民生費_円/人": 205126,
+        "教育費_千円": 521154,
+        "教育費_円/人": 98816,
+        "土木費_千円": 943430,
+        "土木費_円/人": 178883,
+        "普通建設事業費_千円": 1425154,
+        "普通建設事業費_円/人": 270223
+      },
+      "fy2016": {
+        "人口_人": 5104,
+        "民生費_千円": 913900,
+        "民生費_円/人": 179056,
+        "教育費_千円": 416490,
+        "教育費_円/人": 81601,
+        "土木費_千円": 610668,
+        "土木費_円/人": 119645,
+        "普通建設事業費_千円": 755516,
+        "普通建設事業費_円/人": 148024
+      },
+      "fy2017": {
+        "人口_人": 4948,
+        "民生費_千円": 1083583,
+        "民生費_円/人": 218994,
+        "教育費_千円": 489589,
+        "教育費_円/人": 98947,
+        "土木費_千円": 650157,
+        "土木費_円/人": 131398,
+        "普通建設事業費_千円": 985872,
+        "普通建設事業費_円/人": 199247
+      },
+      "fy2018": {
+        "人口_人": 4838,
+        "民生費_千円": 936726,
+        "民生費_円/人": 193618,
+        "教育費_千円": 800097,
+        "教育費_円/人": 165378,
+        "土木費_千円": 919067,
+        "土木費_円/人": 189968,
+        "普通建設事業費_千円": 1473171,
+        "普通建設事業費_円/人": 304500
+      },
+      "fy2019": {
+        "人口_人": 4727,
+        "民生費_千円": 860246,
+        "民生費_円/人": 181986,
+        "教育費_千円": 940426,
+        "教育費_円/人": 198948,
+        "土木費_千円": 790473,
+        "土木費_円/人": 167225,
+        "普通建設事業費_千円": 2031795,
+        "普通建設事業費_円/人": 429828
+      },
+      "fy2020": {
+        "人口_人": 4618,
+        "民生費_千円": 881151,
+        "民生費_円/人": 190808,
+        "教育費_千円": 1091217,
+        "教育費_円/人": 236296,
+        "土木費_千円": 832172,
+        "土木費_円/人": 180202,
+        "普通建設事業費_千円": 2104270,
+        "普通建設事業費_円/人": 455667
+      },
+      "fy2021": {
+        "人口_人": 4528,
+        "民生費_千円": 978407,
+        "民生費_円/人": 216079,
+        "教育費_千円": 464437,
+        "教育費_円/人": 102570,
+        "土木費_千円": 626111,
+        "土木費_円/人": 138275,
+        "普通建設事業費_千円": 883222,
+        "普通建設事業費_円/人": 195058
+      },
+      "fy2022": {
+        "人口_人": 4342,
+        "民生費_千円": 964946,
+        "民生費_円/人": 222235,
+        "教育費_千円": 474543,
+        "教育費_円/人": 109291,
+        "土木費_千円": 1001532,
+        "土木費_円/人": 230661,
+        "普通建設事業費_千円": 909168,
+        "普通建設事業費_円/人": 209389
+      },
+      "fy2023": {
+        "人口_人": 4188,
+        "民生費_千円": 1090596,
+        "民生費_円/人": 260410,
+        "教育費_千円": 525243,
+        "教育費_円/人": 125416,
+        "土木費_千円": 660443,
+        "土木費_円/人": 157699,
+        "普通建設事業費_千円": 819062,
+        "普通建設事業費_円/人": 195574
+      },
+      "fy2024": {
+        "人口_人": 4051,
+        "民生費_千円": 1143467,
+        "民生費_円/人": 282268,
+        "教育費_千円": 439768,
+        "教育費_円/人": 108558,
+        "土木費_千円": 865763,
+        "土木費_円/人": 213716,
+        "普通建設事業費_千円": 737870,
+        "普通建設事業費_円/人": 182145
+      }
+    },
+    {
+      "area_code": "235628",
+      "市区町村名": "東栄町",
+      "fy2015": {
+        "人口_人": 3539,
+        "民生費_千円": 548393,
+        "民生費_円/人": 154957,
+        "教育費_千円": 204249,
+        "教育費_円/人": 57714,
+        "土木費_千円": 363440,
+        "土木費_円/人": 102696,
+        "普通建設事業費_千円": 358720,
+        "普通建設事業費_円/人": 101362
+      },
+      "fy2016": {
+        "人口_人": 3413,
+        "民生費_千円": 636067,
+        "民生費_円/人": 186366,
+        "教育費_千円": 228632,
+        "教育費_円/人": 66989,
+        "土木費_千円": 238791,
+        "土木費_円/人": 69965,
+        "普通建設事業費_千円": 239881,
+        "普通建設事業費_円/人": 70285
+      },
+      "fy2017": {
+        "人口_人": 3292,
+        "民生費_千円": 548900,
+        "民生費_円/人": 166738,
+        "教育費_千円": 230263,
+        "教育費_円/人": 69946,
+        "土木費_千円": 220754,
+        "土木費_円/人": 67058,
+        "普通建設事業費_千円": 219002,
+        "普通建設事業費_円/人": 66526
+      },
+      "fy2018": {
+        "人口_人": 3214,
+        "民生費_千円": 1078061,
+        "民生費_円/人": 335427,
+        "教育費_千円": 279781,
+        "教育費_円/人": 87051,
+        "土木費_千円": 219527,
+        "土木費_円/人": 68303,
+        "普通建設事業費_千円": 726908,
+        "普通建設事業費_円/人": 226169
+      },
+      "fy2019": {
+        "人口_人": 3134,
+        "民生費_千円": 633608,
+        "民生費_円/人": 202172,
+        "教育費_千円": 210911,
+        "教育費_円/人": 67298,
+        "土木費_千円": 207185,
+        "土木費_円/人": 66109,
+        "普通建設事業費_千円": 591695,
+        "普通建設事業費_円/人": 188799
+      },
+      "fy2020": {
+        "人口_人": 3052,
+        "民生費_千円": 576493,
+        "民生費_円/人": 188890,
+        "教育費_千円": 261171,
+        "教育費_円/人": 85574,
+        "土木費_千円": 202777,
+        "土木費_円/人": 66441,
+        "普通建設事業費_千円": 528099,
+        "普通建設事業費_円/人": 173034
+      },
+      "fy2021": {
+        "人口_人": 2935,
+        "民生費_千円": 849174,
+        "民生費_円/人": 289327,
+        "教育費_千円": 192384,
+        "教育費_円/人": 65548,
+        "土木費_千円": 186997,
+        "土木費_円/人": 63713,
+        "普通建設事業費_千円": 383479,
+        "普通建設事業費_円/人": 130657
+      },
+      "fy2022": {
+        "人口_人": 2850,
+        "民生費_千円": 732793,
+        "民生費_円/人": 257120,
+        "教育費_千円": 208640,
+        "教育費_円/人": 73207,
+        "土木費_千円": 280303,
+        "土木費_円/人": 98352,
+        "普通建設事業費_千円": 251886,
+        "普通建設事業費_円/人": 88381
+      },
+      "fy2023": {
+        "人口_人": 2774,
+        "民生費_千円": 656270,
+        "民生費_円/人": 236579,
+        "教育費_千円": 216978,
+        "教育費_円/人": 78218,
+        "土木費_千円": 402755,
+        "土木費_円/人": 145189,
+        "普通建設事業費_千円": 326684,
+        "普通建設事業費_円/人": 117766
+      },
+      "fy2024": {
+        "人口_人": 2703,
+        "民生費_千円": 722755,
+        "民生費_円/人": 267390,
+        "教育費_千円": 273376,
+        "教育費_円/人": 101138,
+        "土木費_千円": 339791,
+        "土木費_円/人": 125709,
+        "普通建設事業費_千円": 466316,
+        "普通建設事業費_円/人": 172518
+      }
+    },
+    {
+      "area_code": "235636",
+      "市区町村名": "豊根村",
+      "fy2015": {
+        "人口_人": 1187,
+        "民生費_千円": 267525,
+        "民生費_円/人": 225379,
+        "教育費_千円": 214697,
+        "教育費_円/人": 180874,
+        "土木費_千円": 139530,
+        "土木費_円/人": 117548,
+        "普通建設事業費_千円": 493685,
+        "普通建設事業費_円/人": 415910
+      },
+      "fy2016": {
+        "人口_人": 1183,
+        "民生費_千円": 275229,
+        "民生費_円/人": 232653,
+        "教育費_千円": 154631,
+        "教育費_円/人": 130711,
+        "土木費_千円": 148861,
+        "土木費_円/人": 125833,
+        "普通建設事業費_千円": 413495,
+        "普通建設事業費_円/人": 349531
+      },
+      "fy2017": {
+        "人口_人": 1156,
+        "民生費_千円": 285123,
+        "民生費_円/人": 246646,
+        "教育費_千円": 153715,
+        "教育費_円/人": 132971,
+        "土木費_千円": 204675,
+        "土木費_円/人": 177054,
+        "普通建設事業費_千円": 472873,
+        "普通建設事業費_円/人": 409060
+      },
+      "fy2018": {
+        "人口_人": 1119,
+        "民生費_千円": 281982,
+        "民生費_円/人": 251995,
+        "教育費_千円": 369032,
+        "教育費_円/人": 329787,
+        "土木費_千円": 96775,
+        "土木費_円/人": 86483,
+        "普通建設事業費_千円": 477286,
+        "普通建設事業費_円/人": 426529
+      },
+      "fy2019": {
+        "人口_人": 1090,
+        "民生費_千円": 277064,
+        "民生費_円/人": 254187,
+        "教育費_千円": 138991,
+        "教育費_円/人": 127515,
+        "土木費_千円": 80256,
+        "土木費_円/人": 73629,
+        "普通建設事業費_千円": 284384,
+        "普通建設事業費_円/人": 260903
+      },
+      "fy2020": {
+        "人口_人": 1057,
+        "民生費_千円": 279690,
+        "民生費_円/人": 264607,
+        "教育費_千円": 162134,
+        "教育費_円/人": 153391,
+        "土木費_千円": 56588,
+        "土木費_円/人": 53536,
+        "普通建設事業費_千円": 222646,
+        "普通建設事業費_円/人": 210640
+      },
+      "fy2021": {
+        "人口_人": 1030,
+        "民生費_千円": 295640,
+        "民生費_円/人": 287029,
+        "教育費_千円": 122150,
+        "教育費_円/人": 118592,
+        "土木費_千円": 66419,
+        "土木費_円/人": 64484,
+        "普通建設事業費_千円": 353853,
+        "普通建設事業費_円/人": 343547
+      },
+      "fy2022": {
+        "人口_人": 987,
+        "民生費_千円": 313144,
+        "民生費_円/人": 317268,
+        "教育費_千円": 135887,
+        "教育費_円/人": 137677,
+        "土木費_千円": 63507,
+        "土木費_円/人": 64343,
+        "普通建設事業費_千円": 318577,
+        "普通建設事業費_円/人": 322773
+      },
+      "fy2023": {
+        "人口_人": 963,
+        "民生費_千円": 291531,
+        "民生費_円/人": 302732,
+        "教育費_千円": 120560,
+        "教育費_円/人": 125192,
+        "土木費_千円": 80714,
+        "土木費_円/人": 83815,
+        "普通建設事業費_千円": 310765,
+        "普通建設事業費_円/人": 322705
+      },
+      "fy2024": {
+        "人口_人": 929,
+        "民生費_千円": 298388,
+        "民生費_円/人": 321193,
+        "教育費_千円": 137116,
+        "教育費_円/人": 147595,
+        "土木費_千円": 91362,
+        "土木費_円/人": 98344,
+        "普通建設事業費_千円": 704963,
+        "普通建設事業費_円/人": 758841
+      }
+    }
+  ],
+  "averages_by_year": {
+    "fy2015": {
+      "national": {
+        "municipality_count": 1741,
+        "民生費_円/人": 157846,
+        "教育費_円/人": 46178,
+        "土木費_円/人": 51885,
+        "普通建設事業費_円/人": 60150
+      },
+      "prefecture": {
+        "municipality_count": 54,
+        "民生費_円/人": 136097,
+        "教育費_円/人": 40349,
+        "土木費_円/人": 47849,
+        "普通建設事業費_円/人": 44553
+      }
+    },
+    "fy2016": {
+      "national": {
+        "municipality_count": 1741,
+        "民生費_円/人": 163808,
+        "教育費_円/人": 45262,
+        "土木費_円/人": 51842,
+        "普通建設事業費_円/人": 58677
+      },
+      "prefecture": {
+        "municipality_count": 54,
+        "民生費_円/人": 140787,
+        "教育費_円/人": 38385,
+        "土木費_円/人": 50410,
+        "普通建設事業費_円/人": 45299
+      }
+    },
+    "fy2017": {
+      "national": {
+        "municipality_count": 1741,
+        "民生費_円/人": 165375,
+        "教育費_円/人": 55480,
+        "土木費_円/人": 51751,
+        "普通建設事業費_円/人": 59467
+      },
+      "prefecture": {
+        "municipality_count": 54,
+        "民生費_円/人": 143449,
+        "教育費_円/人": 52536,
+        "土木費_円/人": 48641,
+        "普通建設事業費_円/人": 45226
+      }
+    },
+    "fy2018": {
+      "national": {
+        "municipality_count": 1741,
+        "民生費_円/人": 165097,
+        "教育費_円/人": 55389,
+        "土木費_円/人": 50970,
+        "普通建設事業費_円/人": 57772
+      },
+      "prefecture": {
+        "municipality_count": 54,
+        "民生費_円/人": 144434,
+        "教育費_円/人": 55090,
+        "土木費_円/人": 48846,
+        "普通建設事業費_円/人": 49931
+      }
+    },
+    "fy2019": {
+      "national": {
+        "municipality_count": 1741,
+        "民生費_円/人": 171106,
+        "教育費_円/人": 59313,
+        "土木費_円/人": 50374,
+        "普通建設事業費_円/人": 61819
+      },
+      "prefecture": {
+        "municipality_count": 54,
+        "民生費_円/人": 148557,
+        "教育費_円/人": 60790,
+        "土木費_円/人": 48589,
+        "普通建設事業費_円/人": 53495
+      }
+    },
+    "fy2020": {
+      "national": {
+        "municipality_count": 1741,
+        "民生費_円/人": 177387,
+        "教育費_円/人": 63987,
+        "土木費_円/人": 51660,
+        "普通建設事業費_円/人": 62569
+      },
+      "prefecture": {
+        "municipality_count": 54,
+        "民生費_円/人": 154847,
+        "教育費_円/人": 66063,
+        "土木費_円/人": 50063,
+        "普通建設事業費_円/人": 54126
+      }
+    },
+    "fy2021": {
+      "national": {
+        "municipality_count": 1741,
+        "民生費_円/人": 202885,
+        "教育費_円/人": 61338,
+        "土木費_円/人": 51726,
+        "普通建設事業費_円/人": 59068
+      },
+      "prefecture": {
+        "municipality_count": 54,
+        "民生費_円/人": 182678,
+        "教育費_円/人": 61871,
+        "土木費_円/人": 47872,
+        "普通建設事業費_円/人": 48247
+      }
+    },
+    "fy2022": {
+      "national": {
+        "municipality_count": 1741,
+        "民生費_円/人": 196866,
+        "教育費_円/人": 63140,
+        "土木費_円/人": 51564,
+        "普通建設事業費_円/人": 56679
+      },
+      "prefecture": {
+        "municipality_count": 54,
+        "民生費_円/人": 176611,
+        "教育費_円/人": 64954,
+        "土木費_円/人": 48324,
+        "普通建設事業費_円/人": 49704
+      }
+    },
+    "fy2023": {
+      "national": {
+        "municipality_count": 1741,
+        "民生費_円/人": 207189,
+        "教育費_円/人": 65502,
+        "土木費_円/人": 51628,
+        "普通建設事業費_円/人": 60753
+      },
+      "prefecture": {
+        "municipality_count": 54,
+        "民生費_円/人": 186773,
+        "教育費_円/人": 66462,
+        "土木費_円/人": 49034,
+        "普通建設事業費_円/人": 50488
+      }
+    },
+    "fy2024": {
+      "national": {
+        "municipality_count": 1741,
+        "民生費_円/人": 217943,
+        "教育費_円/人": 71954,
+        "土木費_円/人": 53512,
+        "普通建設事業費_円/人": 65020
+      },
+      "prefecture": {
+        "municipality_count": 54,
+        "民生費_円/人": 201736,
+        "教育費_円/人": 74406,
+        "土木費_円/人": 52730,
+        "普通建設事業費_円/人": 61911
+      }
+    }
+  },
+  "data_check_log": {
+    "extraction_issues": [],
+    "missing_codes_by_year": {}
+  }
+}

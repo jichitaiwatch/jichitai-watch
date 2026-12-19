@@ -1,0 +1,16 @@
+{
+ "area_code": "232262",
+ "council": "尾張旭市議会",
+ "pdf_dir": "_ai-out/giketsu-batch/aichi/232262/pdf",
+ "out": "data/giketsu/23/232262.json",
+ "fetched_at": "2026-12-03",
+ "page_url": "https://www.city.owariasahi.lg.jp/site/gikai/9771.html",
+ "kind": "「賛否が分かれた議案等に対する各議員の賛否の状況」（市のサイトのPDF。運営者が手で保存）",
+ "granularity": "賛否が分かれた議案のみの議員別賛否（令和8年第5回定例会のみ。それより前の会期は資料が無い）",
+ "legend_note": "凡例は資料の文のとおり（各会期の notes）。",
+ "label_by_file": {
+  "42712.pdf": "令和8年第5回（9月）定例会"
+ },
+ "label_note": "PDFの題「令和８年第５回（９月）尾張旭市議会定例会」から",
+ "no_groups": true
+}

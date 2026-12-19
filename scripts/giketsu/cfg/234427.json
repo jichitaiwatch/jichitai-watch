@@ -1,0 +1,49 @@
+{
+ "pref_dir": "23",
+ "fetched_at": "2026-11-30",
+ "flex": true,
+ "area_code": "234427",
+ "council": "東浦町議会",
+ "manifest": "_ai-out/giketsu-batch/aichi/234427/manifest.tsv",
+ "pdf_dir": "_ai-out/giketsu-batch/aichi/234427/pdf",
+ "out": "data/giketsu/23/234427.json",
+ "report": "_ai-out/giketsu-batch/aichi/234427/report.txt",
+ "kind": "議案の議決結果・議員別賛否（運営者側で取得したPDF）",
+ "layouts": [
+  {
+   "col0": [
+    ""
+   ],
+   "no_col": 0,
+   "title_col": 1,
+   "member_start": 2,
+   "result_col": null,
+   "names_rows": [
+    0
+   ],
+   "group_row": -1,
+   "data_start": 1,
+   "tail_row": -1
+  }
+ ],
+ "tail_regex": "議決",
+ "legend": {
+  "●": "反対",
+  "議": "議長",
+  "－": "欠席",
+  "―": "欠席",
+  "※": null
+ },
+ "legend_note": "東浦町議会の議員別審議結果一覧表の凡例：「議は議長（採決に加わらない）、○は賛成議員、●は反対議員、－は欠席議員、※は本人に関する事案のため採決に加わらない」。「※」は除斥に当たる語が無いので統一語を付けていない。",
+ "granularity": "全議案の議員別賛否",
+ "label_sub": [
+  [
+   "東浦町議会",
+   ""
+  ],
+  [
+   "(令和|平成)元第",
+   "\\1元年第"
+  ]
+ ]
+}

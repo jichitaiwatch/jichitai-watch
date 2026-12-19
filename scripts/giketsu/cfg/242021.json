@@ -1,0 +1,26 @@
+{
+ "pref_dir": "24",
+ "fetched_at": "2026-12-01",
+ "type": "dayori",
+ "area_code": "242021",
+ "council": "四日市市議会",
+ "manifest": "_ai-out/giketsu-batch/mie/242021/manifest_dayori.tsv",
+ "pdf_dir": "_ai-out/giketsu-batch/mie/242021/pdf",
+ "out": "data/giketsu/24/242021.json",
+ "report": "_ai-out/giketsu-batch/mie/242021/report.txt",
+ "kind": "議会だよりの議決結果（賛否が分かれた議案の議員別賛否）",
+ "merge_same_label": true,
+ "cols": {
+  "no": 0,
+  "result": 1,
+  "tally": 2
+ },
+ "merge_down": [],
+ "legend": {
+  "×": "反対",
+  "－": null,
+  "-": null
+ },
+ "legend_note": "四日市市議会の議会だよりの議決結果の表：「〇」賛成、「×」反対（賛成：反対の人数が印字され、読んだ記号の数と照合した）。**賛否が分かれた議案だけ**の表（全会一致の議案は載らない）。件名は表に無く議案番号のみ。「－」は議長か欠席かが誌面の表に無く統一語を付けていない。令和5年以降の号のうち取り込めた表のみ。",
+ "granularity": "賛否が分かれた議案のみの議員別賛否（議会だより）"
+}

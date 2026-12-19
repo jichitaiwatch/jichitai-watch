@@ -1,0 +1,67 @@
+{
+ "pref_dir": "24",
+ "fetched_at": "2026-11-30",
+ "flex": true,
+ "area_code": "242101",
+ "council": "亀山市議会",
+ "manifest": "_ai-out/giketsu-batch/mie/242101/manifest.tsv",
+ "pdf_dir": "_ai-out/giketsu-batch/mie/242101/pdf",
+ "out": "data/giketsu/24/242101.json",
+ "report": "_ai-out/giketsu-batch/mie/242101/report.txt",
+ "kind": "議員別表決結果一覧表（全議案）",
+ "layouts": [
+  {
+   "col0": [
+    "議員名議案名"
+   ],
+   "no_col": 0,
+   "title_col": 1,
+   "member_start": 2,
+   "result_col": null,
+   "names_rows": [
+    0
+   ],
+   "group_row": null,
+   "data_start": 1
+  },
+  {
+   "col0": [
+    "議員名請願名"
+   ],
+   "no_col": 0,
+   "title_col": 1,
+   "member_start": 2,
+   "result_col": null,
+   "names_rows": [
+    0
+   ],
+   "group_row": null,
+   "data_start": 1
+  }
+ ],
+ "label_sub": [
+  [
+   " *議員別表決結果一覧表?$",
+   ""
+  ],
+  [
+   " *議員別表決結果一覧$",
+   ""
+  ],
+  [
+   "^令和元１２月",
+   "令和元年12月"
+  ]
+ ],
+ "legend": {
+  "賛": "賛成",
+  "反": "反対",
+  "欠": "欠席",
+  "除": "除斥"
+ },
+ "legend_note": "亀山市議会の議員別表決結果一覧表の凡例：「賛は賛成 反は反対 欠は欠席」。議長は「－」（注記：なお、○○議長は採決に加わっていません）。除斥は注記（議案ごと）。",
+ "granularity": "全議案の議員別賛否",
+ "skip_numbers": [
+  "議席番号"
+ ]
+}

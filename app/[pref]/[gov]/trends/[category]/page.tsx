@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
-import { Breadcrumb } from "@/components/Breadcrumb";
+import { GovPageHead } from "@/components/GovPageHead";
+import { govChange, govTabLinks } from "@/lib/gov-head";
 import Link from "@/components/SiteLink";
 import { notFound } from "next/navigation";
 import { MUNICIPALITIES, getMunicipalityBySlug } from "@/lib/municipalities";
@@ -110,34 +111,29 @@ export default async function TrendsPage({
     : false;
 
   return (
-    <main id="main" tabIndex={-1} className="focus:outline-none min-h-screen bg-stone-100 px-3 py-6 sm:px-8 sm:py-10 type-large">
-      <div className="mx-auto max-w-5xl">
-        {/* パンくず（§0.8.4）: 日本＞県＞市＞入口名＞カテゴリ名 */}
-        {/* 各段リンク（ui-vi §2.5・C-2 N-3：従来は文字のみで <a> 0件） */}
-        <Breadcrumb
-          items={[
-            { label: t("crumb-japan"), href: "/" },
+    <main id="main" tabIndex={-1} className="ui type-large focus:outline-none min-h-screen">
+      <div className="ui-wrap">
+        {/* 2026-12-14 UI改修：ほかのページと同じ頭（パンくず・名前・市町村を変更・4つのタブ）。戻り先＝当該入口の情報画面（§0.8.4） */}
+        <GovPageHead
+          titleAs="p"
+          breadcrumb={[
+            { label: t("crumb-top"), href: "/" },
             { label: municipality.prefectureLabel, href: `/${municipality.prefSlug}` },
             { label: municipality.label, href: `/${municipality.prefSlug}/${municipality.slug}` },
             { label: cat.tabLabel, href: `/${municipality.prefSlug}/${municipality.slug}/${cat.tab}` },
             { label: tf("p-trends", { card: cat.cardTitle }) },
           ]}
+          name={municipality.label}
+          {...govChange(municipality.prefSlug, false)}
+          tabs={govTabLinks(`/${municipality.prefSlug}/${municipality.slug}`, municipality)}
+          currentTab={cat.tab}
         />
+        <div className="ui-tlead">
+          <h1>{tf("p-trends-h1", { city: municipality.label, card: cat.cardTitle })}</h1>
+          <p>{trends.lead}</p>
+        </div>
 
-        {/* 戻り先＝当該入口の情報画面（§0.8.4） */}
-        <Link
-          href={`/${municipality.prefSlug}/${municipality.slug}/${cat.tab}`}
-          className="mt-1 inline-block py-1.5 fs-back text-teal-700 hover:underline"
-        >
-          {tf("p-back-to-tab", { tab: cat.tabLabel })}
-        </Link>
-
-        <h1 className="mt-2 text-xl font-bold text-teal-950 sm:text-2xl">
-          {tf("p-trends-h1", { city: municipality.label, card: cat.cardTitle })}
-        </h1>
-        <p className="mt-1 fs-label text-stone-600">{trends.lead}</p>
-
-        <section className="mt-5 overflow-hidden rounded-xl border border-teal-900/10 bg-white p-3 shadow-sm sm:p-6">
+        <section className="ui-tcard">
           {suppressTrends ? (
             <p className="fs-label text-stone-600">
               {t("tr-suppressed")}
@@ -147,14 +143,14 @@ export default async function TrendsPage({
           )}
         </section>
 
-        <footer className="mt-3 fs-note text-stone-600">
+        <footer className="ui-tnote !block">
           {t("frame-source")}{" "}
           {rendered.sourceUrl ? (
             <a
               href={rendered.sourceUrl}
               target="_blank"
               rel="noreferrer"
-              className="underline decoration-dotted underline-offset-2 hover:text-teal-800"
+
             >
               {trends.sourceLabel}
             </a>
@@ -170,6 +166,9 @@ export default async function TrendsPage({
           </span>
           {trends.note}
         </footer>
+        <div className="ui-under">
+          <Link href={`/${municipality.prefSlug}/${municipality.slug}/${cat.tab}`}>{tf("p-back-to-tab", { tab: cat.tabLabel })}</Link>
+        </div>
       </div>
     </main>
   );
@@ -185,36 +184,35 @@ function TabTrendView({ municipality, prefecture, tab }: { municipality?: NonNul
   const tabHref = prefecture ? `/${prefecture.prefSlug}/${prefecture.govSlug}/${tab}` : `/${municipality!.prefSlug}/${municipality!.slug}/${tab}`;
   const crumbs = prefecture
     ? [
-        { label: t("crumb-japan"), href: "/" },
+        { label: t("crumb-top"), href: "/" },
         { label: subjectName, href: `/${prefecture.prefSlug}` },
         { label: tf("p-pref-gov", { pref: subjectName }), href: `/${prefecture.prefSlug}/${prefecture.govSlug}` },
       ]
     : [
-        { label: t("crumb-japan"), href: "/" },
+        { label: t("crumb-top"), href: "/" },
         { label: municipality!.prefectureLabel, href: `/${municipality!.prefSlug}` },
         { label: municipality!.label, href: `/${municipality!.prefSlug}/${municipality!.slug}` },
       ];
   const noteIds = [...new Set(page.sections.flatMap((s) => s.noteIds)), "tn-nodata-years"];
   return (
-    <main id="main" tabIndex={-1} className={`focus:outline-none min-h-screen bg-stone-100 px-3 py-6 sm:px-8 sm:py-10 type-large${prefecture ? " gov-pref" : ""}`}>
-      <div className="mx-auto max-w-5xl">
-        <Breadcrumb
-          items={[
-            ...crumbs,
-            { label: tabLabel, href: tabHref },
-            { label: tf("p-trends", { card: tabLabel }) },
-          ]}
+    <main id="main" tabIndex={-1} className={`ui type-large focus:outline-none min-h-screen${prefecture ? " gov-pref" : ""}`}>
+      <div className="ui-wrap">
+        {/* 2026-12-14 UI改修：ほかのページと同じ頭（県のページは青） */}
+        <GovPageHead
+          titleAs="p"
+          breadcrumb={[...crumbs, { label: tabLabel, href: tabHref }, { label: tf("p-trends", { card: tabLabel }) }]}
+          name={subjectName}
+          {...govChange(prefecture ? prefecture.prefSlug : municipality!.prefSlug, Boolean(prefecture))}
+          tabs={prefecture ? govTabLinks(`/${prefecture.prefSlug}/${prefecture.govSlug}`) : govTabLinks(`/${municipality!.prefSlug}/${municipality!.slug}`, municipality)}
+          currentTab={tab}
         />
-        <Link href={tabHref} className="mt-1 inline-block py-1.5 fs-back text-teal-700 hover:underline">
-          {tf("p-back-to-tab", { tab: tabLabel })}
-        </Link>
-        <h1 className="mt-2 text-xl font-bold text-teal-950 sm:text-2xl">
-          {tf("p-trends-h1", { city: subjectName, card: tabLabel })}
-        </h1>
-        <p className="mt-1 fs-label text-stone-600">{t(page.leadId)}</p>
-        <div className="mt-5 flex flex-col gap-4">
+        <div className="ui-tlead">
+          <h1>{tf("p-trends-h1", { city: subjectName, card: tabLabel })}</h1>
+          <p>{t(page.leadId)}</p>
+        </div>
+        <div className="ui-tgrid">
           {page.sections.map((s) => (
-            <section key={s.id} className="overflow-hidden rounded-xl border border-teal-900/10 bg-white p-3 shadow-sm sm:p-6">
+            <section key={s.id} className="ui-tcard">
               <TabTrendChart
                 {...s.chart}
                 unitNote={tf("p-unit-note", { u: s.chart.unit.trim() })}
@@ -227,7 +225,7 @@ function TabTrendView({ municipality, prefecture, tab }: { municipality?: NonNul
             </section>
           ))}
         </div>
-        <footer className="mt-3 flex flex-col gap-1 fs-note text-stone-600">
+        <footer className="ui-tnote">
           <p>
             {t("frame-source")} {page.sourceIds.map((id) => t(id)).join(t("ui-dot-sep"))}
             {page.updated && (
@@ -241,6 +239,9 @@ function TabTrendView({ municipality, prefecture, tab }: { municipality?: NonNul
             <p key={id}>{t(id)}</p>
           ))}
         </footer>
+        <div className="ui-under">
+          <Link href={tabHref}>{tf("p-back-to-tab", { tab: tabLabel })}</Link>
+        </div>
       </div>
     </main>
   );
@@ -253,34 +254,37 @@ function GyoseiTrendView({ municipality }: { municipality: NonNullable<ReturnTyp
   const tabLabel = ENTRANCE_TABS.find((et) => et.tab === "gyosei")?.label ?? "";
   const tabHref = `/${municipality.prefSlug}/${municipality.slug}/gyosei`;
   return (
-    <main id="main" tabIndex={-1} className="focus:outline-none min-h-screen bg-stone-100 px-3 py-6 sm:px-8 sm:py-10 type-large">
-      <div className="mx-auto max-w-5xl">
-        <Breadcrumb
-          items={[
-            { label: t("crumb-japan"), href: "/" },
+    <main id="main" tabIndex={-1} className="ui type-large focus:outline-none min-h-screen">
+      <div className="ui-wrap">
+        {/* 2026-12-14 UI改修：ほかのページと同じ頭 */}
+        <GovPageHead
+          titleAs="p"
+          breadcrumb={[
+            { label: t("crumb-top"), href: "/" },
             { label: municipality.prefectureLabel, href: `/${municipality.prefSlug}` },
             { label: municipality.label, href: `/${municipality.prefSlug}/${municipality.slug}` },
             { label: tabLabel, href: tabHref },
             { label: tf("p-trends", { card: tabLabel }) },
           ]}
+          name={municipality.label}
+          {...govChange(municipality.prefSlug, false)}
+          tabs={govTabLinks(`/${municipality.prefSlug}/${municipality.slug}`, municipality)}
+          currentTab="gyosei"
         />
-        <Link href={tabHref} className="mt-1 inline-block py-1.5 fs-back text-teal-700 hover:underline">
-          {tf("p-back-to-tab", { tab: tabLabel })}
-        </Link>
-        <h1 className="mt-2 text-xl font-bold text-teal-950 sm:text-2xl">
-          {tf("p-trends-h1", { city: municipality.label, card: tabLabel })}
-        </h1>
-        <p className="mt-1 fs-label text-stone-600">{t("tr-lead-gyosei")}</p>
-        <div className="mt-5 flex flex-col gap-4">
+        <div className="ui-tlead">
+          <h1>{tf("p-trends-h1", { city: municipality.label, card: tabLabel })}</h1>
+          <p>{t("tr-lead-gyosei")}</p>
+        </div>
+        <div className="ui-tgrid is-one">
           {sections.map((s) => (
-            <section key={s.category} className="overflow-hidden rounded-xl border border-teal-900/10 bg-white p-3 shadow-sm sm:p-6">
-              <h2 className="text-base font-bold text-teal-950">{s.title}</h2>
-              <p className="mt-1 fs-label text-stone-600">{s.lead}</p>
+            <section key={s.category} className="ui-tcard">
+              <h2>{s.title}</h2>
+              <p>{s.lead}</p>
               <div className="mt-3">{s.suppressed ? <p className="fs-label text-stone-600">{t("tr-suppressed")}</p> : s.chart}</div>
-              <p className="mt-3 fs-note text-stone-600">
+              <p className="!mt-3">
                 {t("frame-source")}{" "}
                 {s.sourceUrl ? (
-                  <a href={s.sourceUrl} target="_blank" rel="noreferrer" className="underline decoration-dotted underline-offset-2 hover:text-teal-800">
+                  <a href={s.sourceUrl} target="_blank" rel="noreferrer">
                     {s.sourceLabel}
                   </a>
                 ) : (
@@ -293,6 +297,9 @@ function GyoseiTrendView({ municipality }: { municipality: NonNullable<ReturnTyp
               </p>
             </section>
           ))}
+        </div>
+        <div className="ui-under">
+          <Link href={tabHref}>{tf("p-back-to-tab", { tab: tabLabel })}</Link>
         </div>
       </div>
     </main>

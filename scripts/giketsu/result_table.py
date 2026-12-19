@@ -18,14 +18,17 @@ def build(path,kind):
         for t in pg.extract_tables():
             for r in t:
                 if len(r)<4: continue
+                if len(r)>=5 and re.fullmatch(r'\d*',n(r[0])): r=r[1:]   # 先頭に通し番号の列がある表（関ケ原町 令和6年第8回臨時会以降）
                 no=n(r[0])
-                if not re.match(r'(承|議|市議|発議|諮|報|選|認|請|陳|同|諸|諮)',no) or no.startswith('議案番号'): continue
+                if not re.match(r'(承|議|市議|町議|発議|諮|報|選|認|請|陳|同|諸|諮)',no) or no.startswith('議案番号'): continue
                 d=n(r[-2])
-                if '年' not in d: d=f'{era}{"元" if y==1 else y}年'+d
-                items.append({'no':no,'title':n(r[1]),'date':d,'result_orig':n(r[-1]),'check':None})
+                if d in ('','-','―','－','—'): d=None                     # 報告で日付の欄が「-」の行
+                elif '年' not in d: d=f'{era}{"元" if y==1 else y}年'+d
+                title=next((x for x in r[1:-2] if x),'')                  # 件名の列が結合で3つに割れる表（瑞浪市）
+                items.append({'no':no,'title':n(title),'date':d,'result_orig':n(r[-1]),'check':None})
     yy=(2018 if era=='令和' else 1988)+y
     lab=f'{era}{"元" if y==1 else y}年第{m.group(3)}回{m.group(4)}'
-    return {'label':lab,'year':yy,'source':{'file':os.path.basename(path),'format':'text-pdf-table','sha256':hashlib.sha256(open(path,'rb').read()).hexdigest(),'kind':kind,'fetched_at':'2026-11-27'},'members':[],'items':items}
+    return {'label':lab,'year':yy,'source':{'file':os.path.basename(path),'format':'text-pdf-table','sha256':hashlib.sha256(open(path,'rb').read()).hexdigest(),'kind':kind,'fetched_at':os.environ.get('FETCHED_AT','2026-11-27')},'members':[],'items':items}
 if __name__=='__main__':
     ss=[build(p,sys.argv[2]) for p in sys.argv[3:]]
     json.dump(ss,open(sys.argv[1],'w'),ensure_ascii=False,indent=1)

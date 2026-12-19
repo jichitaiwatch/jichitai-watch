@@ -1,0 +1,34 @@
+{
+ "updated": "2026-10-17",
+ "fiscal_year": "令和6年度",
+ "unit": "円",
+ "notes": "都道府県版（県自身が受け取った譲与税）。area_code は都道府県2桁。各県の令和6年度の使途公表を読み取った値。基金残高・未執行額は載せない。main_usesは金額の大きい順に最大3件で、基金への積立も使途として含める。",
+ "data": [
+  {
+   "area_code": "23",
+   "city_name": "愛知県",
+   "jouyo_yen": 175787000,
+   "katsuyo_yen": 202626663,
+   "katsuyo_basis": "譲与税充当額",
+   "kikin_tsumitate_yen": 175787000,
+   "main_uses": [
+    {
+     "name": "基金への積立",
+     "yen": 175787000
+    },
+    {
+     "name": "森林環境譲与税活用事業（人材育成事業）",
+     "yen": 98344369
+    },
+    {
+     "name": "森林環境譲与税活用事業（木材利用拡大事業）",
+     "yen": 64654444
+    }
+   ],
+   "source_url": "https://www.pref.aichi.jp/uploaded/attachment/595140.pdf",
+   "check": "不一致（資料の値のまま）",
+   "note": "資料の活用額202,626,663円（詳細表の合計「うち森林環境譲与税」。基金資料の事業費取崩額と同額）。基金資料の譲与金積立額175,787,000円。全体像の譲与額176,139,621円は基金積立利子を含む旨の注記があり、積立額と異なる。外部AI2系統が確認",
+   "source_page_url": "https://www.pref.aichi.jp/soshiki/rinmu/r6jyouyozeisito.html"
+  }
+ ]
+}

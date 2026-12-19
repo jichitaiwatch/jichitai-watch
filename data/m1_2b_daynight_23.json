@@ -1,0 +1,1319 @@
+{
+  "sources": [
+    {
+      "source_url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032214141&fileKind=0",
+      "source_page": "https://www.e-stat.go.jp/stat-search/files?page=1&layout=dataset&toukei=00200521&tstat=000001136464&tclass1=000001136469&stat_infid=000032214141",
+      "stat_name": "令和2年国勢調査 従業地・通学地による人口・就業状態等集計",
+      "table_title": "第１－１表　男女，年齢（5歳階級），常住地又は従業地・通学地別人口及び昼夜間人口比率－全国，都道府県，市区町村",
+      "statInfId": "000032214141",
+      "fetched_at": "2026-08-28T20:03:48+09:00",
+      "source_file_hash": "8c1a3b731617c421ddae723439531985308332d8941849e8a9b6dfa6b72b37a5"
+    }
+  ],
+  "period": "令和2年(2020)国勢調査",
+  "updated": "2026-10-17",
+  "notes": [
+    "昼夜間人口比率は統計表に算出済みの値（男女=『0_総数』・年齢=『00_総数』の行）をそのまま格納した。自前計算していない。",
+    "100が昼夜均衡。単位表記は原表にも無い。全国は100。",
+    "対象は愛知県内の市区町村54件（自治体マスタ data/municipality_master_23.json の団体。政令指定都市の区の行は含めない）。都道府県行・全国行は含まない。D-24 の試作（公開しない）。",
+    "地域コードは国勢調査の5桁（例 21201=岐阜市、21000=岐阜県、00000=全国）。住民基本台帳の6桁体系（例 212016）とは別体系であり、data/m1_1a_population_timeseries.json の 市区町村コード と直接結合できない（先頭5桁での結合が必要）。",
+    "入力は取得済みのローカルファイルのみを使用し、本ファイル生成時に再ダウンロードはしていない。",
+    "comparison（全国平均・類似団体平均・全国順位・百分位）は2026-09-26追加（F-5・A-14）。docs/similar-group-aggregation-design.md §3・§4の集計段の定義に従う。母集団M = 区分マスタ（総務省 類似団体別市町村財政指数表・1741団体）∩ 全国集約ファイル（本ファイル冒頭sourcesと同一の統計表ID000032214141）に数値がある団体 = 1740団体。national_average は母集団Mの単純算術平均、group_average は束ね後区分ごとの単純算術平均（average_method=\"unweighted_mean\"）。束ね写像：政令指定都市・中核市・施行時特例市・特別区は『大都市』に統合。それ以外は類団区分の原ラベルをそのまま使う（一般市・町村で同一ラベルの区分は同一グループとして束ねる）。content-spec-v1.md §7.2の定義どおり本指標の主比較は類似団体平均（比較=類団）。rank は母集団M内での値の降順順位（1=最大値。同値は同順位・次の順位を飛ばすcompetition ranking）。percentile = (rank_out_of − rank + 1) / rank_out_of × 100（小数第1位）。評価語・評価色・複合スコアは付与していない（20260808_decisions.md D-4／D-6／D-18）。"
+  ],
+  "data": [
+    {
+      "area_code": "231002",
+      "市区町村コード": "23100",
+      "都道府県": "愛知県",
+      "市区町村名": "名古屋市",
+      "昼夜間人口比率": 111.22737,
+      "comparison": {
+        "value": 111.22737,
+        "national_average": 98.4,
+        "group_code": "大都市",
+        "group_average": 115.8,
+        "rank": 82,
+        "rank_out_of": 1740,
+        "percentile": 95.3,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1740市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、本統計に数値がある団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。"
+      }
+    },
+    {
+      "area_code": "232017",
+      "市区町村コード": "23201",
+      "都道府県": "愛知県",
+      "市区町村名": "豊橋市",
+      "昼夜間人口比率": 97.14912,
+      "comparison": {
+        "value": 97.14912,
+        "national_average": 98.4,
+        "group_code": "大都市",
+        "group_average": 115.8,
+        "rank": 856,
+        "rank_out_of": 1740,
+        "percentile": 50.9,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1740市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、本統計に数値がある団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。"
+      }
+    },
+    {
+      "area_code": "232025",
+      "市区町村コード": "23202",
+      "都道府県": "愛知県",
+      "市区町村名": "岡崎市",
+      "昼夜間人口比率": 94.91257,
+      "comparison": {
+        "value": 94.91257,
+        "national_average": 98.4,
+        "group_code": "大都市",
+        "group_average": 115.8,
+        "rank": 1030,
+        "rank_out_of": 1740,
+        "percentile": 40.9,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1740市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、本統計に数値がある団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。"
+      }
+    },
+    {
+      "area_code": "232033",
+      "市区町村コード": "23203",
+      "都道府県": "愛知県",
+      "市区町村名": "一宮市",
+      "昼夜間人口比率": 87.91337,
+      "comparison": {
+        "value": 87.91337,
+        "national_average": 98.4,
+        "group_code": "大都市",
+        "group_average": 115.8,
+        "rank": 1432,
+        "rank_out_of": 1740,
+        "percentile": 17.8,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1740市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、本統計に数値がある団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。"
+      }
+    },
+    {
+      "area_code": "232041",
+      "市区町村コード": "23204",
+      "都道府県": "愛知県",
+      "市区町村名": "瀬戸市",
+      "昼夜間人口比率": 90.79442,
+      "comparison": {
+        "value": 90.79442,
+        "national_average": 98.4,
+        "group_code": "Ⅲ－２",
+        "group_average": 95.3,
+        "rank": 1289,
+        "rank_out_of": 1740,
+        "percentile": 26.0,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1740市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、本統計に数値がある団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。"
+      }
+    },
+    {
+      "area_code": "232050",
+      "市区町村コード": "23205",
+      "都道府県": "愛知県",
+      "市区町村名": "半田市",
+      "昼夜間人口比率": 100.20189,
+      "comparison": {
+        "value": 100.20189,
+        "national_average": 98.4,
+        "group_code": "Ⅲ－２",
+        "group_average": 95.3,
+        "rank": 559,
+        "rank_out_of": 1740,
+        "percentile": 67.9,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1740市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、本統計に数値がある団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。"
+      }
+    },
+    {
+      "area_code": "232068",
+      "市区町村コード": "23206",
+      "都道府県": "愛知県",
+      "市区町村名": "春日井市",
+      "昼夜間人口比率": 91.15883,
+      "comparison": {
+        "value": 91.15883,
+        "national_average": 98.4,
+        "group_code": "大都市",
+        "group_average": 115.8,
+        "rank": 1270,
+        "rank_out_of": 1740,
+        "percentile": 27.1,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1740市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、本統計に数値がある団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。"
+      }
+    },
+    {
+      "area_code": "232076",
+      "市区町村コード": "23207",
+      "都道府県": "愛知県",
+      "市区町村名": "豊川市",
+      "昼夜間人口比率": 93.39384,
+      "comparison": {
+        "value": 93.39384,
+        "national_average": 98.4,
+        "group_code": "Ⅳ－２",
+        "group_average": 95.5,
+        "rank": 1146,
+        "rank_out_of": 1740,
+        "percentile": 34.2,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1740市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、本統計に数値がある団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。"
+      }
+    },
+    {
+      "area_code": "232084",
+      "市区町村コード": "23208",
+      "都道府県": "愛知県",
+      "市区町村名": "津島市",
+      "昼夜間人口比率": 94.17807,
+      "comparison": {
+        "value": 94.17807,
+        "national_average": 98.4,
+        "group_code": "Ⅱ－３",
+        "group_average": 91.4,
+        "rank": 1089,
+        "rank_out_of": 1740,
+        "percentile": 37.5,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1740市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、本統計に数値がある団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。"
+      }
+    },
+    {
+      "area_code": "232092",
+      "市区町村コード": "23209",
+      "都道府県": "愛知県",
+      "市区町村名": "碧南市",
+      "昼夜間人口比率": 98.46808,
+      "comparison": {
+        "value": 98.46808,
+        "national_average": 98.4,
+        "group_code": "Ⅱ－２",
+        "group_average": 97.3,
+        "rank": 739,
+        "rank_out_of": 1740,
+        "percentile": 57.6,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1740市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、本統計に数値がある団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。"
+      }
+    },
+    {
+      "area_code": "232106",
+      "市区町村コード": "23210",
+      "都道府県": "愛知県",
+      "市区町村名": "刈谷市",
+      "昼夜間人口比率": 121.14032,
+      "comparison": {
+        "value": 121.14032,
+        "national_average": 98.4,
+        "group_code": "Ⅳ－２",
+        "group_average": 95.5,
+        "rank": 44,
+        "rank_out_of": 1740,
+        "percentile": 97.5,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1740市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、本統計に数値がある団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。"
+      }
+    },
+    {
+      "area_code": "232114",
+      "市区町村コード": "23211",
+      "都道府県": "愛知県",
+      "市区町村名": "豊田市",
+      "昼夜間人口比率": 111.07262,
+      "comparison": {
+        "value": 111.07262,
+        "national_average": 98.4,
+        "group_code": "大都市",
+        "group_average": 115.8,
+        "rank": 86,
+        "rank_out_of": 1740,
+        "percentile": 95.1,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1740市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、本統計に数値がある団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。"
+      }
+    },
+    {
+      "area_code": "232122",
+      "市区町村コード": "23212",
+      "都道府県": "愛知県",
+      "市区町村名": "安城市",
+      "昼夜間人口比率": 106.06468,
+      "comparison": {
+        "value": 106.06468,
+        "national_average": 98.4,
+        "group_code": "Ⅳ－２",
+        "group_average": 95.5,
+        "rank": 177,
+        "rank_out_of": 1740,
+        "percentile": 89.9,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1740市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、本統計に数値がある団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。"
+      }
+    },
+    {
+      "area_code": "232131",
+      "市区町村コード": "23213",
+      "都道府県": "愛知県",
+      "市区町村名": "西尾市",
+      "昼夜間人口比率": 97.14338,
+      "comparison": {
+        "value": 97.14338,
+        "national_average": 98.4,
+        "group_code": "Ⅳ－２",
+        "group_average": 95.5,
+        "rank": 857,
+        "rank_out_of": 1740,
+        "percentile": 50.8,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1740市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、本統計に数値がある団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。"
+      }
+    },
+    {
+      "area_code": "232149",
+      "市区町村コード": "23214",
+      "都道府県": "愛知県",
+      "市区町村名": "蒲郡市",
+      "昼夜間人口比率": 93.54522,
+      "comparison": {
+        "value": 93.54522,
+        "national_average": 98.4,
+        "group_code": "Ⅱ－２",
+        "group_average": 97.3,
+        "rank": 1132,
+        "rank_out_of": 1740,
+        "percentile": 35.0,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1740市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、本統計に数値がある団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。"
+      }
+    },
+    {
+      "area_code": "232157",
+      "市区町村コード": "23215",
+      "都道府県": "愛知県",
+      "市区町村名": "犬山市",
+      "昼夜間人口比率": 96.14174,
+      "comparison": {
+        "value": 96.14174,
+        "national_average": 98.4,
+        "group_code": "Ⅱ－２",
+        "group_average": 97.3,
+        "rank": 930,
+        "rank_out_of": 1740,
+        "percentile": 46.6,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1740市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、本統計に数値がある団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。"
+      }
+    },
+    {
+      "area_code": "232165",
+      "市区町村コード": "23216",
+      "都道府県": "愛知県",
+      "市区町村名": "常滑市",
+      "昼夜間人口比率": 104.47794,
+      "comparison": {
+        "value": 104.47794,
+        "national_average": 98.4,
+        "group_code": "Ⅱ－２",
+        "group_average": 97.3,
+        "rank": 231,
+        "rank_out_of": 1740,
+        "percentile": 86.8,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1740市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、本統計に数値がある団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。"
+      }
+    },
+    {
+      "area_code": "232173",
+      "市区町村コード": "23217",
+      "都道府県": "愛知県",
+      "市区町村名": "江南市",
+      "昼夜間人口比率": 83.76164,
+      "comparison": {
+        "value": 83.76164,
+        "national_average": 98.4,
+        "group_code": "Ⅱ－２",
+        "group_average": 97.3,
+        "rank": 1589,
+        "rank_out_of": 1740,
+        "percentile": 8.7,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1740市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、本統計に数値がある団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。"
+      }
+    },
+    {
+      "area_code": "232190",
+      "市区町村コード": "23219",
+      "都道府県": "愛知県",
+      "市区町村名": "小牧市",
+      "昼夜間人口比率": 118.42627,
+      "comparison": {
+        "value": 118.42627,
+        "national_average": 98.4,
+        "group_code": "Ⅲ－２",
+        "group_average": 95.3,
+        "rank": 49,
+        "rank_out_of": 1740,
+        "percentile": 97.2,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1740市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、本統計に数値がある団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。"
+      }
+    },
+    {
+      "area_code": "232203",
+      "市区町村コード": "23220",
+      "都道府県": "愛知県",
+      "市区町村名": "稲沢市",
+      "昼夜間人口比率": 95.81895,
+      "comparison": {
+        "value": 95.81895,
+        "national_average": 98.4,
+        "group_code": "Ⅲ－２",
+        "group_average": 95.3,
+        "rank": 953,
+        "rank_out_of": 1740,
+        "percentile": 45.3,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1740市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、本統計に数値がある団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。"
+      }
+    },
+    {
+      "area_code": "232211",
+      "市区町村コード": "23221",
+      "都道府県": "愛知県",
+      "市区町村名": "新城市",
+      "昼夜間人口比率": 97.94612,
+      "comparison": {
+        "value": 97.94612,
+        "national_average": 98.4,
+        "group_code": "Ⅰ－０",
+        "group_average": 99.8,
+        "rank": 783,
+        "rank_out_of": 1740,
+        "percentile": 55.1,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1740市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、本統計に数値がある団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。"
+      }
+    },
+    {
+      "area_code": "232220",
+      "市区町村コード": "23222",
+      "都道府県": "愛知県",
+      "市区町村名": "東海市",
+      "昼夜間人口比率": 101.76031,
+      "comparison": {
+        "value": 101.76031,
+        "national_average": 98.4,
+        "group_code": "Ⅲ－２",
+        "group_average": 95.3,
+        "rank": 420,
+        "rank_out_of": 1740,
+        "percentile": 75.9,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1740市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、本統計に数値がある団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。"
+      }
+    },
+    {
+      "area_code": "232238",
+      "市区町村コード": "23223",
+      "都道府県": "愛知県",
+      "市区町村名": "大府市",
+      "昼夜間人口比率": 102.9402,
+      "comparison": {
+        "value": 102.9402,
+        "national_average": 98.4,
+        "group_code": "Ⅱ－２",
+        "group_average": 97.3,
+        "rank": 325,
+        "rank_out_of": 1740,
+        "percentile": 81.4,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1740市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、本統計に数値がある団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。"
+      }
+    },
+    {
+      "area_code": "232246",
+      "市区町村コード": "23224",
+      "都道府県": "愛知県",
+      "市区町村名": "知多市",
+      "昼夜間人口比率": 78.05936,
+      "comparison": {
+        "value": 78.05936,
+        "national_average": 98.4,
+        "group_code": "Ⅱ－２",
+        "group_average": 97.3,
+        "rank": 1713,
+        "rank_out_of": 1740,
+        "percentile": 1.6,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1740市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、本統計に数値がある団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。"
+      }
+    },
+    {
+      "area_code": "232254",
+      "市区町村コード": "23225",
+      "都道府県": "愛知県",
+      "市区町村名": "知立市",
+      "昼夜間人口比率": 83.01913,
+      "comparison": {
+        "value": 83.01913,
+        "national_average": 98.4,
+        "group_code": "Ⅱ－２",
+        "group_average": 97.3,
+        "rank": 1616,
+        "rank_out_of": 1740,
+        "percentile": 7.2,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1740市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、本統計に数値がある団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。"
+      }
+    },
+    {
+      "area_code": "232262",
+      "市区町村コード": "23226",
+      "都道府県": "愛知県",
+      "市区町村名": "尾張旭市",
+      "昼夜間人口比率": 80.46642,
+      "comparison": {
+        "value": 80.46642,
+        "national_average": 98.4,
+        "group_code": "Ⅱ－３",
+        "group_average": 91.4,
+        "rank": 1681,
+        "rank_out_of": 1740,
+        "percentile": 3.4,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1740市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、本統計に数値がある団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。"
+      }
+    },
+    {
+      "area_code": "232271",
+      "市区町村コード": "23227",
+      "都道府県": "愛知県",
+      "市区町村名": "高浜市",
+      "昼夜間人口比率": 92.28951,
+      "comparison": {
+        "value": 92.28951,
+        "national_average": 98.4,
+        "group_code": "Ⅰ－２",
+        "group_average": 102.2,
+        "rank": 1211,
+        "rank_out_of": 1740,
+        "percentile": 30.5,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1740市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、本統計に数値がある団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。"
+      }
+    },
+    {
+      "area_code": "232289",
+      "市区町村コード": "23228",
+      "都道府県": "愛知県",
+      "市区町村名": "岩倉市",
+      "昼夜間人口比率": 81.37882,
+      "comparison": {
+        "value": 81.37882,
+        "national_average": 98.4,
+        "group_code": "Ⅰ－３",
+        "group_average": 97.4,
+        "rank": 1662,
+        "rank_out_of": 1740,
+        "percentile": 4.5,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1740市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、本統計に数値がある団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。"
+      }
+    },
+    {
+      "area_code": "232297",
+      "市区町村コード": "23229",
+      "都道府県": "愛知県",
+      "市区町村名": "豊明市",
+      "昼夜間人口比率": 95.08911,
+      "comparison": {
+        "value": 95.08911,
+        "national_average": 98.4,
+        "group_code": "Ⅱ－２",
+        "group_average": 97.3,
+        "rank": 1015,
+        "rank_out_of": 1740,
+        "percentile": 41.7,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1740市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、本統計に数値がある団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。"
+      }
+    },
+    {
+      "area_code": "232301",
+      "市区町村コード": "23230",
+      "都道府県": "愛知県",
+      "市区町村名": "日進市",
+      "昼夜間人口比率": 91.77666,
+      "comparison": {
+        "value": 91.77666,
+        "national_average": 98.4,
+        "group_code": "Ⅱ－３",
+        "group_average": 91.4,
+        "rank": 1239,
+        "rank_out_of": 1740,
+        "percentile": 28.9,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1740市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、本統計に数値がある団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。"
+      }
+    },
+    {
+      "area_code": "232319",
+      "市区町村コード": "23231",
+      "都道府県": "愛知県",
+      "市区町村名": "田原市",
+      "昼夜間人口比率": 108.28504,
+      "comparison": {
+        "value": 108.28504,
+        "national_average": 98.4,
+        "group_code": "Ⅱ－０",
+        "group_average": 98.7,
+        "rank": 126,
+        "rank_out_of": 1740,
+        "percentile": 92.8,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1740市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、本統計に数値がある団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。"
+      }
+    },
+    {
+      "area_code": "232327",
+      "市区町村コード": "23232",
+      "都道府県": "愛知県",
+      "市区町村名": "愛西市",
+      "昼夜間人口比率": 80.93344,
+      "comparison": {
+        "value": 80.93344,
+        "national_average": 98.4,
+        "group_code": "Ⅱ－２",
+        "group_average": 97.3,
+        "rank": 1674,
+        "rank_out_of": 1740,
+        "percentile": 3.9,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1740市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、本統計に数値がある団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。"
+      }
+    },
+    {
+      "area_code": "232335",
+      "市区町村コード": "23233",
+      "都道府県": "愛知県",
+      "市区町村名": "清須市",
+      "昼夜間人口比率": 92.49169,
+      "comparison": {
+        "value": 92.49169,
+        "national_average": 98.4,
+        "group_code": "Ⅱ－３",
+        "group_average": 91.4,
+        "rank": 1198,
+        "rank_out_of": 1740,
+        "percentile": 31.2,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1740市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、本統計に数値がある団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。"
+      }
+    },
+    {
+      "area_code": "232343",
+      "市区町村コード": "23234",
+      "都道府県": "愛知県",
+      "市区町村名": "北名古屋市",
+      "昼夜間人口比率": 89.85588,
+      "comparison": {
+        "value": 89.85588,
+        "national_average": 98.4,
+        "group_code": "Ⅱ－３",
+        "group_average": 91.4,
+        "rank": 1328,
+        "rank_out_of": 1740,
+        "percentile": 23.7,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1740市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、本統計に数値がある団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。"
+      }
+    },
+    {
+      "area_code": "232351",
+      "市区町村コード": "23235",
+      "都道府県": "愛知県",
+      "市区町村名": "弥富市",
+      "昼夜間人口比率": 99.13539,
+      "comparison": {
+        "value": 99.13539,
+        "national_average": 98.4,
+        "group_code": "Ⅰ－３",
+        "group_average": 97.4,
+        "rank": 664,
+        "rank_out_of": 1740,
+        "percentile": 61.9,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1740市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、本統計に数値がある団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。"
+      }
+    },
+    {
+      "area_code": "232360",
+      "市区町村コード": "23236",
+      "都道府県": "愛知県",
+      "市区町村名": "みよし市",
+      "昼夜間人口比率": 101.10731,
+      "comparison": {
+        "value": 101.10731,
+        "national_average": 98.4,
+        "group_code": "Ⅱ－２",
+        "group_average": 97.3,
+        "rank": 474,
+        "rank_out_of": 1740,
+        "percentile": 72.8,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1740市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、本統計に数値がある団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。"
+      }
+    },
+    {
+      "area_code": "232378",
+      "市区町村コード": "23237",
+      "都道府県": "愛知県",
+      "市区町村名": "あま市",
+      "昼夜間人口比率": 83.59264,
+      "comparison": {
+        "value": 83.59264,
+        "national_average": 98.4,
+        "group_code": "Ⅱ－２",
+        "group_average": 97.3,
+        "rank": 1597,
+        "rank_out_of": 1740,
+        "percentile": 8.3,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1740市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、本統計に数値がある団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。"
+      }
+    },
+    {
+      "area_code": "232386",
+      "市区町村コード": "23238",
+      "都道府県": "愛知県",
+      "市区町村名": "長久手市",
+      "昼夜間人口比率": 105.53007,
+      "comparison": {
+        "value": 105.53007,
+        "national_average": 98.4,
+        "group_code": "Ⅱ－３",
+        "group_average": 91.4,
+        "rank": 197,
+        "rank_out_of": 1740,
+        "percentile": 88.7,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1740市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、本統計に数値がある団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。"
+      }
+    },
+    {
+      "area_code": "233021",
+      "市区町村コード": "23302",
+      "都道府県": "愛知県",
+      "市区町村名": "東郷町",
+      "昼夜間人口比率": 82.62533,
+      "comparison": {
+        "value": 82.62533,
+        "national_average": 98.4,
+        "group_code": "Ⅴ－２",
+        "group_average": 89.4,
+        "rank": 1628,
+        "rank_out_of": 1740,
+        "percentile": 6.5,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1740市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、本統計に数値がある団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。"
+      }
+    },
+    {
+      "area_code": "233421",
+      "市区町村コード": "23342",
+      "都道府県": "愛知県",
+      "市区町村名": "豊山町",
+      "昼夜間人口比率": 127.36822,
+      "comparison": {
+        "value": 127.36822,
+        "national_average": 98.4,
+        "group_code": "Ⅳ－２",
+        "group_average": 95.5,
+        "rank": 33,
+        "rank_out_of": 1740,
+        "percentile": 98.2,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1740市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、本統計に数値がある団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。"
+      }
+    },
+    {
+      "area_code": "233617",
+      "市区町村コード": "23361",
+      "都道府県": "愛知県",
+      "市区町村名": "大口町",
+      "昼夜間人口比率": 137.21868,
+      "comparison": {
+        "value": 137.21868,
+        "national_average": 98.4,
+        "group_code": "Ⅴ－１",
+        "group_average": 94.6,
+        "rank": 25,
+        "rank_out_of": 1740,
+        "percentile": 98.6,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1740市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、本統計に数値がある団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。"
+      }
+    },
+    {
+      "area_code": "233625",
+      "市区町村コード": "23362",
+      "都道府県": "愛知県",
+      "市区町村名": "扶桑町",
+      "昼夜間人口比率": 78.36405,
+      "comparison": {
+        "value": 78.36405,
+        "national_average": 98.4,
+        "group_code": "Ⅴ－２",
+        "group_average": 89.4,
+        "rank": 1709,
+        "rank_out_of": 1740,
+        "percentile": 1.8,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1740市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、本統計に数値がある団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。"
+      }
+    },
+    {
+      "area_code": "234249",
+      "市区町村コード": "23424",
+      "都道府県": "愛知県",
+      "市区町村名": "大治町",
+      "昼夜間人口比率": 75.90358,
+      "comparison": {
+        "value": 75.90358,
+        "national_average": 98.4,
+        "group_code": "Ⅴ－２",
+        "group_average": 89.4,
+        "rank": 1727,
+        "rank_out_of": 1740,
+        "percentile": 0.8,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1740市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、本統計に数値がある団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。"
+      }
+    },
+    {
+      "area_code": "234257",
+      "市区町村コード": "23425",
+      "都道府県": "愛知県",
+      "市区町村名": "蟹江町",
+      "昼夜間人口比率": 81.4425,
+      "comparison": {
+        "value": 81.4425,
+        "national_average": 98.4,
+        "group_code": "Ⅴ－２",
+        "group_average": 89.4,
+        "rank": 1659,
+        "rank_out_of": 1740,
+        "percentile": 4.7,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1740市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、本統計に数値がある団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。"
+      }
+    },
+    {
+      "area_code": "234273",
+      "市区町村コード": "23427",
+      "都道府県": "愛知県",
+      "市区町村名": "飛島村",
+      "昼夜間人口比率": 282.46995,
+      "comparison": {
+        "value": 282.46995,
+        "national_average": 98.4,
+        "group_code": "Ⅰ－１",
+        "group_average": 99.5,
+        "rank": 5,
+        "rank_out_of": 1740,
+        "percentile": 99.8,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1740市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、本統計に数値がある団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。"
+      }
+    },
+    {
+      "area_code": "234419",
+      "市区町村コード": "23441",
+      "都道府県": "愛知県",
+      "市区町村名": "阿久比町",
+      "昼夜間人口比率": 86.94993,
+      "comparison": {
+        "value": 86.94993,
+        "national_average": 98.4,
+        "group_code": "Ⅴ－２",
+        "group_average": 89.4,
+        "rank": 1480,
+        "rank_out_of": 1740,
+        "percentile": 15.0,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1740市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、本統計に数値がある団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。"
+      }
+    },
+    {
+      "area_code": "234427",
+      "市区町村コード": "23442",
+      "都道府県": "愛知県",
+      "市区町村名": "東浦町",
+      "昼夜間人口比率": 83.03694,
+      "comparison": {
+        "value": 83.03694,
+        "national_average": 98.4,
+        "group_code": "Ⅴ－１",
+        "group_average": 94.6,
+        "rank": 1614,
+        "rank_out_of": 1740,
+        "percentile": 7.3,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1740市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、本統計に数値がある団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。"
+      }
+    },
+    {
+      "area_code": "234451",
+      "市区町村コード": "23445",
+      "都道府県": "愛知県",
+      "市区町村名": "南知多町",
+      "昼夜間人口比率": 94.74634,
+      "comparison": {
+        "value": 94.74634,
+        "national_average": 98.4,
+        "group_code": "Ⅳ－０",
+        "group_average": 94.3,
+        "rank": 1040,
+        "rank_out_of": 1740,
+        "percentile": 40.3,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1740市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、本統計に数値がある団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。"
+      }
+    },
+    {
+      "area_code": "234460",
+      "市区町村コード": "23446",
+      "都道府県": "愛知県",
+      "市区町村名": "美浜町",
+      "昼夜間人口比率": 90.93172,
+      "comparison": {
+        "value": 90.93172,
+        "national_average": 98.4,
+        "group_code": "Ⅴ－２",
+        "group_average": 89.4,
+        "rank": 1280,
+        "rank_out_of": 1740,
+        "percentile": 26.5,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1740市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、本統計に数値がある団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。"
+      }
+    },
+    {
+      "area_code": "234478",
+      "市区町村コード": "23447",
+      "都道府県": "愛知県",
+      "市区町村名": "武豊町",
+      "昼夜間人口比率": 86.20191,
+      "comparison": {
+        "value": 86.20191,
+        "national_average": 98.4,
+        "group_code": "Ⅴ－１",
+        "group_average": 94.6,
+        "rank": 1508,
+        "rank_out_of": 1740,
+        "percentile": 13.4,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1740市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、本統計に数値がある団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。"
+      }
+    },
+    {
+      "area_code": "235016",
+      "市区町村コード": "23501",
+      "都道府県": "愛知県",
+      "市区町村名": "幸田町",
+      "昼夜間人口比率": 93.44861,
+      "comparison": {
+        "value": 93.44861,
+        "national_average": 98.4,
+        "group_code": "Ⅴ－１",
+        "group_average": 94.6,
+        "rank": 1141,
+        "rank_out_of": 1740,
+        "percentile": 34.5,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1740市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、本統計に数値がある団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。"
+      }
+    },
+    {
+      "area_code": "235610",
+      "市区町村コード": "23561",
+      "都道府県": "愛知県",
+      "市区町村名": "設楽町",
+      "昼夜間人口比率": 108.69957,
+      "comparison": {
+        "value": 108.69957,
+        "national_average": 98.4,
+        "group_code": "Ⅰ－１",
+        "group_average": 99.5,
+        "rank": 118,
+        "rank_out_of": 1740,
+        "percentile": 93.3,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1740市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、本統計に数値がある団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。"
+      }
+    },
+    {
+      "area_code": "235628",
+      "市区町村コード": "23562",
+      "都道府県": "愛知県",
+      "市区町村名": "東栄町",
+      "昼夜間人口比率": 97.38273,
+      "comparison": {
+        "value": 97.38273,
+        "national_average": 98.4,
+        "group_code": "Ⅰ－２",
+        "group_average": 102.2,
+        "rank": 832,
+        "rank_out_of": 1740,
+        "percentile": 52.2,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1740市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、本統計に数値がある団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。"
+      }
+    },
+    {
+      "area_code": "235636",
+      "市区町村コード": "23563",
+      "都道府県": "愛知県",
+      "市区町村名": "豊根村",
+      "昼夜間人口比率": 106.29302,
+      "comparison": {
+        "value": 106.29302,
+        "national_average": 98.4,
+        "group_code": "Ⅰ－２",
+        "group_average": 102.2,
+        "rank": 172,
+        "rank_out_of": 1740,
+        "percentile": 90.2,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1740市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、本統計に数値がある団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。"
+      }
+    }
+  ],
+  "wards": [
+    {
+      "area_code": "231011",
+      "市区町村コード": "23101",
+      "都道府県": "愛知県",
+      "市区町村名": "名古屋市千種区",
+      "parent_area_code": "231002",
+      "昼夜間人口比率": 107.35211,
+      "comparison": {
+        "value": 107.35211,
+        "national_average": 98.4,
+        "group_code": "大都市",
+        "group_average": 115.8,
+        "rank": 145,
+        "rank_out_of": 1740,
+        "percentile": 91.7,
+        "average_method": "unweighted_mean",
+        "is_ward": true,
+        "source_note": "区は全国1,740市区町村に含まれないため、順位は区の値を1,740団体の値と並べたときの位置（区の値より大きい値の団体数+1）。類似団体平均は親の市の区分（大都市）の単純算術平均。順位は値の大きい順であり、大小の望ましさを含意しない。"
+      }
+    },
+    {
+      "area_code": "231029",
+      "市区町村コード": "23102",
+      "都道府県": "愛知県",
+      "市区町村名": "名古屋市東区",
+      "parent_area_code": "231002",
+      "昼夜間人口比率": 149.77605,
+      "comparison": {
+        "value": 149.77605,
+        "national_average": 98.4,
+        "group_code": "大都市",
+        "group_average": 115.8,
+        "rank": 20,
+        "rank_out_of": 1740,
+        "percentile": 98.9,
+        "average_method": "unweighted_mean",
+        "is_ward": true,
+        "source_note": "区は全国1,740市区町村に含まれないため、順位は区の値を1,740団体の値と並べたときの位置（区の値より大きい値の団体数+1）。類似団体平均は親の市の区分（大都市）の単純算術平均。順位は値の大きい順であり、大小の望ましさを含意しない。"
+      }
+    },
+    {
+      "area_code": "231037",
+      "市区町村コード": "23103",
+      "都道府県": "愛知県",
+      "市区町村名": "名古屋市北区",
+      "parent_area_code": "231002",
+      "昼夜間人口比率": 91.02212,
+      "comparison": {
+        "value": 91.02212,
+        "national_average": 98.4,
+        "group_code": "大都市",
+        "group_average": 115.8,
+        "rank": 1279,
+        "rank_out_of": 1740,
+        "percentile": 26.6,
+        "average_method": "unweighted_mean",
+        "is_ward": true,
+        "source_note": "区は全国1,740市区町村に含まれないため、順位は区の値を1,740団体の値と並べたときの位置（区の値より大きい値の団体数+1）。類似団体平均は親の市の区分（大都市）の単純算術平均。順位は値の大きい順であり、大小の望ましさを含意しない。"
+      }
+    },
+    {
+      "area_code": "231045",
+      "市区町村コード": "23104",
+      "都道府県": "愛知県",
+      "市区町村名": "名古屋市西区",
+      "parent_area_code": "231002",
+      "昼夜間人口比率": 104.2189,
+      "comparison": {
+        "value": 104.2189,
+        "national_average": 98.4,
+        "group_code": "大都市",
+        "group_average": 115.8,
+        "rank": 247,
+        "rank_out_of": 1740,
+        "percentile": 85.9,
+        "average_method": "unweighted_mean",
+        "is_ward": true,
+        "source_note": "区は全国1,740市区町村に含まれないため、順位は区の値を1,740団体の値と並べたときの位置（区の値より大きい値の団体数+1）。類似団体平均は親の市の区分（大都市）の単純算術平均。順位は値の大きい順であり、大小の望ましさを含意しない。"
+      }
+    },
+    {
+      "area_code": "231053",
+      "市区町村コード": "23105",
+      "都道府県": "愛知県",
+      "市区町村名": "名古屋市中村区",
+      "parent_area_code": "231002",
+      "昼夜間人口比率": 173.05175,
+      "comparison": {
+        "value": 173.05175,
+        "national_average": 98.4,
+        "group_code": "大都市",
+        "group_average": 115.8,
+        "rank": 14,
+        "rank_out_of": 1740,
+        "percentile": 99.3,
+        "average_method": "unweighted_mean",
+        "is_ward": true,
+        "source_note": "区は全国1,740市区町村に含まれないため、順位は区の値を1,740団体の値と並べたときの位置（区の値より大きい値の団体数+1）。類似団体平均は親の市の区分（大都市）の単純算術平均。順位は値の大きい順であり、大小の望ましさを含意しない。"
+      }
+    },
+    {
+      "area_code": "231061",
+      "市区町村コード": "23106",
+      "都道府県": "愛知県",
+      "市区町村名": "名古屋市中区",
+      "parent_area_code": "231002",
+      "昼夜間人口比率": 316.44253,
+      "comparison": {
+        "value": 316.44253,
+        "national_average": 98.4,
+        "group_code": "大都市",
+        "group_average": 115.8,
+        "rank": 5,
+        "rank_out_of": 1740,
+        "percentile": 99.8,
+        "average_method": "unweighted_mean",
+        "is_ward": true,
+        "source_note": "区は全国1,740市区町村に含まれないため、順位は区の値を1,740団体の値と並べたときの位置（区の値より大きい値の団体数+1）。類似団体平均は親の市の区分（大都市）の単純算術平均。順位は値の大きい順であり、大小の望ましさを含意しない。"
+      }
+    },
+    {
+      "area_code": "231070",
+      "市区町村コード": "23107",
+      "都道府県": "愛知県",
+      "市区町村名": "名古屋市昭和区",
+      "parent_area_code": "231002",
+      "昼夜間人口比率": 113.34213,
+      "comparison": {
+        "value": 113.34213,
+        "national_average": 98.4,
+        "group_code": "大都市",
+        "group_average": 115.8,
+        "rank": 70,
+        "rank_out_of": 1740,
+        "percentile": 96.0,
+        "average_method": "unweighted_mean",
+        "is_ward": true,
+        "source_note": "区は全国1,740市区町村に含まれないため、順位は区の値を1,740団体の値と並べたときの位置（区の値より大きい値の団体数+1）。類似団体平均は親の市の区分（大都市）の単純算術平均。順位は値の大きい順であり、大小の望ましさを含意しない。"
+      }
+    },
+    {
+      "area_code": "231088",
+      "市区町村コード": "23108",
+      "都道府県": "愛知県",
+      "市区町村名": "名古屋市瑞穂区",
+      "parent_area_code": "231002",
+      "昼夜間人口比率": 99.68615,
+      "comparison": {
+        "value": 99.68615,
+        "national_average": 98.4,
+        "group_code": "大都市",
+        "group_average": 115.8,
+        "rank": 617,
+        "rank_out_of": 1740,
+        "percentile": 64.6,
+        "average_method": "unweighted_mean",
+        "is_ward": true,
+        "source_note": "区は全国1,740市区町村に含まれないため、順位は区の値を1,740団体の値と並べたときの位置（区の値より大きい値の団体数+1）。類似団体平均は親の市の区分（大都市）の単純算術平均。順位は値の大きい順であり、大小の望ましさを含意しない。"
+      }
+    },
+    {
+      "area_code": "231096",
+      "市区町村コード": "23109",
+      "都道府県": "愛知県",
+      "市区町村名": "名古屋市熱田区",
+      "parent_area_code": "231002",
+      "昼夜間人口比率": 131.17374,
+      "comparison": {
+        "value": 131.17374,
+        "national_average": 98.4,
+        "group_code": "大都市",
+        "group_average": 115.8,
+        "rank": 29,
+        "rank_out_of": 1740,
+        "percentile": 98.4,
+        "average_method": "unweighted_mean",
+        "is_ward": true,
+        "source_note": "区は全国1,740市区町村に含まれないため、順位は区の値を1,740団体の値と並べたときの位置（区の値より大きい値の団体数+1）。類似団体平均は親の市の区分（大都市）の単純算術平均。順位は値の大きい順であり、大小の望ましさを含意しない。"
+      }
+    },
+    {
+      "area_code": "231100",
+      "市区町村コード": "23110",
+      "都道府県": "愛知県",
+      "市区町村名": "名古屋市中川区",
+      "parent_area_code": "231002",
+      "昼夜間人口比率": 88.15012,
+      "comparison": {
+        "value": 88.15012,
+        "national_average": 98.4,
+        "group_code": "大都市",
+        "group_average": 115.8,
+        "rank": 1417,
+        "rank_out_of": 1740,
+        "percentile": 18.6,
+        "average_method": "unweighted_mean",
+        "is_ward": true,
+        "source_note": "区は全国1,740市区町村に含まれないため、順位は区の値を1,740団体の値と並べたときの位置（区の値より大きい値の団体数+1）。類似団体平均は親の市の区分（大都市）の単純算術平均。順位は値の大きい順であり、大小の望ましさを含意しない。"
+      }
+    },
+    {
+      "area_code": "231118",
+      "市区町村コード": "23111",
+      "都道府県": "愛知県",
+      "市区町村名": "名古屋市港区",
+      "parent_area_code": "231002",
+      "昼夜間人口比率": 114.59903,
+      "comparison": {
+        "value": 114.59903,
+        "national_average": 98.4,
+        "group_code": "大都市",
+        "group_average": 115.8,
+        "rank": 63,
+        "rank_out_of": 1740,
+        "percentile": 96.4,
+        "average_method": "unweighted_mean",
+        "is_ward": true,
+        "source_note": "区は全国1,740市区町村に含まれないため、順位は区の値を1,740団体の値と並べたときの位置（区の値より大きい値の団体数+1）。類似団体平均は親の市の区分（大都市）の単純算術平均。順位は値の大きい順であり、大小の望ましさを含意しない。"
+      }
+    },
+    {
+      "area_code": "231126",
+      "市区町村コード": "23112",
+      "都道府県": "愛知県",
+      "市区町村名": "名古屋市南区",
+      "parent_area_code": "231002",
+      "昼夜間人口比率": 101.09955,
+      "comparison": {
+        "value": 101.09955,
+        "national_average": 98.4,
+        "group_code": "大都市",
+        "group_average": 115.8,
+        "rank": 475,
+        "rank_out_of": 1740,
+        "percentile": 72.8,
+        "average_method": "unweighted_mean",
+        "is_ward": true,
+        "source_note": "区は全国1,740市区町村に含まれないため、順位は区の値を1,740団体の値と並べたときの位置（区の値より大きい値の団体数+1）。類似団体平均は親の市の区分（大都市）の単純算術平均。順位は値の大きい順であり、大小の望ましさを含意しない。"
+      }
+    },
+    {
+      "area_code": "231134",
+      "市区町村コード": "23113",
+      "都道府県": "愛知県",
+      "市区町村名": "名古屋市守山区",
+      "parent_area_code": "231002",
+      "昼夜間人口比率": 86.77026,
+      "comparison": {
+        "value": 86.77026,
+        "national_average": 98.4,
+        "group_code": "大都市",
+        "group_average": 115.8,
+        "rank": 1491,
+        "rank_out_of": 1740,
+        "percentile": 14.4,
+        "average_method": "unweighted_mean",
+        "is_ward": true,
+        "source_note": "区は全国1,740市区町村に含まれないため、順位は区の値を1,740団体の値と並べたときの位置（区の値より大きい値の団体数+1）。類似団体平均は親の市の区分（大都市）の単純算術平均。順位は値の大きい順であり、大小の望ましさを含意しない。"
+      }
+    },
+    {
+      "area_code": "231142",
+      "市区町村コード": "23114",
+      "都道府県": "愛知県",
+      "市区町村名": "名古屋市緑区",
+      "parent_area_code": "231002",
+      "昼夜間人口比率": 79.65973,
+      "comparison": {
+        "value": 79.65973,
+        "national_average": 98.4,
+        "group_code": "大都市",
+        "group_average": 115.8,
+        "rank": 1690,
+        "rank_out_of": 1740,
+        "percentile": 2.9,
+        "average_method": "unweighted_mean",
+        "is_ward": true,
+        "source_note": "区は全国1,740市区町村に含まれないため、順位は区の値を1,740団体の値と並べたときの位置（区の値より大きい値の団体数+1）。類似団体平均は親の市の区分（大都市）の単純算術平均。順位は値の大きい順であり、大小の望ましさを含意しない。"
+      }
+    },
+    {
+      "area_code": "231151",
+      "市区町村コード": "23115",
+      "都道府県": "愛知県",
+      "市区町村名": "名古屋市名東区",
+      "parent_area_code": "231002",
+      "昼夜間人口比率": 85.67934,
+      "comparison": {
+        "value": 85.67934,
+        "national_average": 98.4,
+        "group_code": "大都市",
+        "group_average": 115.8,
+        "rank": 1532,
+        "rank_out_of": 1740,
+        "percentile": 12.0,
+        "average_method": "unweighted_mean",
+        "is_ward": true,
+        "source_note": "区は全国1,740市区町村に含まれないため、順位は区の値を1,740団体の値と並べたときの位置（区の値より大きい値の団体数+1）。類似団体平均は親の市の区分（大都市）の単純算術平均。順位は値の大きい順であり、大小の望ましさを含意しない。"
+      }
+    },
+    {
+      "area_code": "231169",
+      "市区町村コード": "23116",
+      "都道府県": "愛知県",
+      "市区町村名": "名古屋市天白区",
+      "parent_area_code": "231002",
+      "昼夜間人口比率": 87.59533,
+      "comparison": {
+        "value": 87.59533,
+        "national_average": 98.4,
+        "group_code": "大都市",
+        "group_average": 115.8,
+        "rank": 1450,
+        "rank_out_of": 1740,
+        "percentile": 16.7,
+        "average_method": "unweighted_mean",
+        "is_ward": true,
+        "source_note": "区は全国1,740市区町村に含まれないため、順位は区の値を1,740団体の値と並べたときの位置（区の値より大きい値の団体数+1）。類似団体平均は親の市の区分（大都市）の単純算術平均。順位は値の大きい順であり、大小の望ましさを含意しない。"
+      }
+    }
+  ]
+}

@@ -55,7 +55,7 @@ export function RegionPicker({
       {/* 日本地図（広い画面だけ。スマホは地方タブと県の一覧が主導線＝§2.6）。地図は補助で、操作はタブでも同じにできる */}
       <div
         aria-hidden="true"
-        className="relative hidden rounded-xl border bg-white p-3 lg:block"
+        className="relative hidden rounded-xl border bg-[var(--surface)] p-3 lg:block"
         style={{ borderColor: LINE }}
       >
         <svg viewBox={`0 0 ${REGION_MAP_VIEWBOX.width} ${REGION_MAP_VIEWBOX.height}`} className="block w-full" focusable="false">
@@ -103,7 +103,7 @@ export function RegionPicker({
       </div>
 
     <div
-      className="rounded-xl border bg-white"
+      className="rounded-xl border bg-[var(--surface)]"
       style={{ borderColor: LINE, boxShadow: "0 2px 8px rgba(21,49,86,.04)" }}
     >
       <div role="tablist" aria-label={m(msgs, "rp-tablist")} className="flex overflow-x-auto border-b px-2" style={{ borderColor: LINE }}>
@@ -149,7 +149,7 @@ export function RegionPicker({
                 {a ? (
                   <Link
                     href={a.href}
-                    className="flex min-h-[48px] items-center justify-between gap-2 rounded-lg border-2 bg-white px-4 py-2 text-base font-bold"
+                    className="flex min-h-[48px] items-center justify-between gap-2 rounded-lg border-2 bg-[var(--surface)] px-4 py-2 text-base font-bold"
                     style={{ borderColor: TEAL, color: TEAL_DARK, background: TEAL_PALE }}
                   >
                     <span>

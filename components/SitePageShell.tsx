@@ -1,7 +1,6 @@
-import Link from "@/components/SiteLink";
 import { noBreakAfterDot } from "@/lib/text";
-import { Brand, SITE_NAV, SiteFooter } from "@/components/SiteFooter";
-import { t } from "@/lib/i18n";
+import { SiteFooter } from "@/components/SiteFooter";
+import { SiteHeader } from "@/components/SiteHeader";
 
 // components/SitePageShell.tsx
 // 文書ページ（about/data/corrections）の共通の器。トップ（app/page.tsx）と同じ
@@ -9,7 +8,7 @@ import { t } from "@/lib/i18n";
 // フッターは components/SiteFooter.tsx（自治体ページ・検索と共通）。「訂正・お問い合わせ」導線を
 // 置く（Gate 4・spec B-1）。
 
-const NAVY = "#062657";
+const INK = "#173737"; // UIプロトタイプの見出しの色
 
 export function SitePageShell({
   title,
@@ -19,18 +18,11 @@ export function SitePageShell({
   children: React.ReactNode;
 }) {
   return (
-    <div style={{ background: "#fff" }}>
-      <header className="mx-auto flex w-full max-w-6xl flex-col items-start gap-2 px-5 py-5 sm:flex-row sm:items-center sm:justify-between sm:px-10">
-        <Link href="/"><Brand /></Link>
-        <nav aria-label={t("ui-aria-main-nav")} className="flex flex-wrap items-center gap-x-4 text-base font-bold sm:gap-x-10 sm:text-base" style={{ color: NAVY }}>
-          {SITE_NAV.map((n) => (
-            <Link key={n.href} href={n.href} className="inline-block py-1.5 hover:opacity-70">{n.label}</Link>
-          ))}
-        </nav>
-      </header>
+    <div>
+      <SiteHeader />
 
-      <main id="main" tabIndex={-1} className="focus:outline-none mx-auto w-full max-w-3xl px-5 pb-16 pt-2 sm:px-10">
-        <h1 className="text-3xl font-extrabold tracking-wide sm:text-4xl" style={{ color: NAVY }}>{title}</h1>
+      <main id="main" tabIndex={-1} className="focus:outline-none ui mx-auto w-[90%] max-w-3xl pb-8 pt-10">
+        <h1 className="text-[26px] font-bold sm:text-[36px]" style={{ color: INK }}>{title}</h1>
         <div className="mt-8">{children}</div>
       </main>
 
@@ -44,9 +36,9 @@ export function DocSection({ heading, id, children }: { heading?: string; id?: s
   return (
     <section id={id} className="mt-10 scroll-mt-6 first:mt-0">
       {heading && (
-        <h2 className="text-xl font-bold sm:text-2xl" style={{ color: NAVY }}>{heading}</h2>
+        <h2 className="text-xl font-bold sm:text-2xl" style={{ color: INK }}>{heading}</h2>
       )}
-      <div className="mt-4 space-y-4 text-base leading-relaxed" style={{ color: "#1f3350" }}>
+      <div className="mt-4 space-y-4 text-base leading-relaxed" style={{ color: "#182f39" }}>
         {noBreakAfterDot(children)}
       </div>
     </section>

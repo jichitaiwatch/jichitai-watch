@@ -323,6 +323,8 @@ export interface GikaiChoFukucho {
   副議長就任日_出典?: string | null;
   /** 就任日を確認した日（YYYY-MM-DD）。画面に「○年○月○日現在」で併記する */
   就任日_基準日?: string;
+  /** 正副議長が載っている議会の公式ページ */
+  出典?: string;
   /** 改選後の正副議長が未公表の間、直前の正副議長を任期つきで掲示する（美濃加茂市・L-14） */
   直前?: GikaiChoFukuchoPrevious;
 }
@@ -339,6 +341,13 @@ export interface GikaiChoFukuchoPrevious {
   注記: string;
 }
 
+/** いつの人数か。種別「時点」＝資料に書かれた日付、「確認」＝資料に日付の記載が無く、公式ページを見て確かめた日 */
+export interface AsOf {
+  日付: string;
+  種別: "時点" | "確認";
+  出典?: string;
+}
+
 export interface KaihaEntry {
   会派名: string;
   人数: number;
@@ -348,6 +357,9 @@ export interface KaihaEntry {
 export interface GikaiKaiha {
   status: "有" | "無" | "確認できず";
   会派一覧: KaihaEntry[] | null;
+  時点?: AsOf | null;
+  /** 会派を調べた公式ページ（時点が無いとき） */
+  出典?: string;
   /** 会派としては未確定だが判明している参考情報（例：党派別内訳）。集計には用いない注記 */
   参考メモ?: string;
 }
@@ -357,6 +369,7 @@ export interface GikaiGijiroku {
   status: "有" | "無";
   公開形式: string | null;
   url: string | string[] | null;
+  出典?: string;
 }
 
 export interface GikaiAssemblyRow {
@@ -365,6 +378,8 @@ export interface GikaiAssemblyRow {
   正副議長: GikaiChoFukucho;
   議員定数: number;
   現員数: number;
+  /** 現員がいつの人数か。null・無し＝総務省の資料（令和7年4月1日現在） */
+  現員_時点?: AsOf | null;
   会派: GikaiKaiha;
   議事録公開: GikaiGijiroku;
   data_correction_log?: string[];
@@ -378,7 +393,7 @@ export interface GikaiAssemblyRow {
 /** 議員定数カードに要る分だけ（条例定数・現員・比較値）。試作県（D-24）はこの形で持つ。GikaiAssemblyRow はこれを満たす */
 export type GikaiTeiinRow = Pick<
   GikaiAssemblyRow,
-  "area_code" | "市区町村名" | "議員定数" | "現員数" | "comparison"
+  "area_code" | "市区町村名" | "議員定数" | "現員数" | "現員_時点" | "comparison"
 >;
 
 /**
@@ -574,12 +589,15 @@ export function pickSourceUrl(
     entry.download_page,
   ];
   for (const c of candidates) {
-    if (isUrl(c)) return c;
+    // e-Stat のファイルの直リンク（押すとすぐ Excel が落ちてくる）は、そのファイルの説明と保存ボタンのあるページに替える（2026-12-16 運営者指示）
+    if (isUrl(c)) return c.replace(/^(https:\/\/www\.e-stat\.go\.jp\/stat-search\/)file-download\?statInfId=(\d+).*$/, "$1files?stat_infid=$2");
   }
   return undefined;
 }
 
 export interface DataMeta {
+  /** 出典の名前とリンク（1つのカードに複数のことがある。lib/source-links.ts）。無ければカードの出典名と sourceUrl */
+  links?: { label: string; url?: string }[];
   /** 人間可読な出典表記に使う元データ側のURL（存在する場合のみ） */
   sourceUrl?: string;
   /** データ更新日（YYYY-MM-DD） */

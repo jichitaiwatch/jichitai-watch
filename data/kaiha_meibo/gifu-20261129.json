@@ -1,0 +1,1595 @@
+{
+ "schema": "kaiha-meibo-v0-draft",
+ "note": "議会の公式サイトに載っている「現在の会派と所属議員」を、その時点で記録したもの（過去の会期の所属ではない。D-25）。時点ごとに積み上げ、上書きしない。2系統（Gemini 4 Hydrogen high／Grok 4.7 Medium。依頼文の担当AI表記は ChatGPT だが実際の利用モデルは Grok）が独立に集め、機械で突き合わせた。原本は raw/。",
+ "snapshots": [
+  {
+   "area_code": "210005",
+   "council": "岐阜県議会",
+   "status": "有",
+   "as_of": [
+    "令和8年5月1日現在"
+   ],
+   "confirmed_at": "2026-11-29",
+   "sources": [
+    "https://www.pref.gifu.lg.jp/site/gikai/13308.html"
+   ],
+   "cross_check": "一致",
+   "groups": [
+    {
+     "group": "県政自民クラブ",
+     "members": [
+      "長谷川泰幸",
+      "国枝慎太郎",
+      "和田直也",
+      "長屋光征",
+      "今井瑠々",
+      "高殿尚",
+      "牧田秀憲",
+      "田中勝士",
+      "黒田芳弘",
+      "松岡正人",
+      "森治久",
+      "小原尚",
+      "山内房壽",
+      "水野正敏",
+      "森益基",
+      "野島征夫",
+      "小川祐輝",
+      "川上哲也",
+      "平野祐也",
+      "伊藤秀光",
+      "所竜也",
+      "平岩正光",
+      "今井政嘉",
+      "佐藤武彦",
+      "藤本恵司",
+      "森正弘",
+      "安井忠",
+      "村下貴夫",
+      "恩田佳幸",
+      "尾藤義昭",
+      "広瀬修",
+      "岩井豊太郎",
+      "布俣正也",
+      "猫田孝"
+     ]
+    },
+    {
+     "group": "県民クラブ",
+     "members": [
+      "辻󠄀井俊貴",
+      "渡辺嘉山",
+      "判治康信",
+      "伊藤正博",
+      "伊藤英生"
+     ]
+    },
+    {
+     "group": "岐阜県議会公明党",
+     "members": [
+      "澄川寿之",
+      "水野吉近"
+     ]
+    },
+    {
+     "group": "日本共産党",
+     "members": [
+      "中川裕子"
+     ]
+    },
+    {
+     "group": "無所属",
+     "members": [
+      "木村千秋",
+      "酒向薫",
+      "平野恭子"
+     ]
+    }
+   ]
+  },
+  {
+   "area_code": "212016",
+   "council": "岐阜市議会",
+   "status": "有",
+   "as_of": [
+    "令和8年9月24日"
+   ],
+   "confirmed_at": "2026-11-29",
+   "sources": [
+    "https://www.city.gifu.lg.jp/info/shigikai/1009372/1015351.html"
+   ],
+   "cross_check": "一致",
+   "groups": [
+    {
+     "group": "自民岐阜",
+     "members": [
+      "谷藤 錦司",
+      "須田 眞",
+      "熊田 由弘",
+      "石井 浩二",
+      "橋爪 大",
+      "浅野 雅樹",
+      "浅野 裕司",
+      "大野 一生",
+      "黒田 育宏",
+      "佐藤 幸太",
+      "杉山 利夫",
+      "高橋 正",
+      "竹市 勲",
+      "野本 琢磨",
+      "日比野 浩之",
+      "若山 貴嗣"
+     ]
+    },
+    {
+     "group": "岐阜市議会公明党",
+     "members": [
+      "小堀 将大",
+      "江崎 洋子",
+      "河合 智美",
+      "辻󠄀 孝子",
+      "西垣 信康"
+     ]
+    },
+    {
+     "group": "岐阜市民クラブ",
+     "members": [
+      "富田 耕二",
+      "石原 宏基",
+      "小森 忠良",
+      "松原 和生"
+     ]
+    },
+    {
+     "group": "健やか緑政",
+     "members": [
+      "可児 隆",
+      "田中 成佳",
+      "服部 勝弘"
+     ]
+    },
+    {
+     "group": "日本共産党岐阜市議会議員団",
+     "members": [
+      "堀田 信夫",
+      "森下 満寿美"
+     ]
+    },
+    {
+     "group": "にじいろ",
+     "members": [
+      "原 菜穂子"
+     ]
+    },
+    {
+     "group": "日本維新の会岐阜市議会",
+     "members": [
+      "林 大貴"
+     ]
+    },
+    {
+     "group": "会派に属さない議員",
+     "members": [
+      "石川 宗一郎",
+      "大塚 翔太",
+      "道家 康生",
+      "披田 麻衣"
+     ]
+    }
+   ]
+  },
+  {
+   "area_code": "212024",
+   "council": "大垣市議会",
+   "status": "有",
+   "as_of": [
+    "2026年9月11日"
+   ],
+   "confirmed_at": "2026-11-29",
+   "sources": [
+    "https://www.city.ogaki.lg.jp/gikai/0000070969.html"
+   ],
+   "cross_check": "一致",
+   "groups": [
+    {
+     "group": "大垣市議会自由民主党緑風会",
+     "members": [
+      "空 英明",
+      "種田 昌克",
+      "林 新太郎",
+      "石川 まさと",
+      "日比野 芳幸",
+      "田中 孝典",
+      "長谷川 つよし",
+      "関谷 和彦",
+      "近沢 正",
+      "不破 光司",
+      "安藤 よしひろ"
+     ]
+    },
+    {
+     "group": "自民クラブ",
+     "members": [
+      "川上 孝浩",
+      "岩井 哲二"
+     ]
+    },
+    {
+     "group": "市議会公明党",
+     "members": [
+      "梅崎 げんいち",
+      "宮脇 ちえ"
+     ]
+    },
+    {
+     "group": "日本共産党",
+     "members": [
+      "はんざわ 多美",
+      "中田 としや"
+     ]
+    },
+    {
+     "group": "市民ネットワーク",
+     "members": [
+      "本田 ゆみこ"
+     ]
+    },
+    {
+     "group": "民主クラブ",
+     "members": [
+      "粥川 加奈子"
+     ]
+    },
+    {
+     "group": "無所属の会",
+     "members": [
+      "小田 環"
+     ]
+    },
+    {
+     "group": "大垣の風",
+     "members": [
+      "小原 一喜"
+     ]
+    }
+   ]
+  },
+  {
+   "area_code": "212032",
+   "council": "高山市議会",
+   "status": "有",
+   "as_of": [
+    "令和8年10月14日現在"
+   ],
+   "confirmed_at": "2026-11-29",
+   "sources": [
+    "https://www.city.takayama.lg.jp/_res/projects/default_project/_page_/001/004/700/081014kaihameibo.pdf"
+   ],
+   "cross_check": "一致",
+   "groups": [
+    {
+     "group": "あかつき",
+     "members": [
+      "中村匠郎",
+      "戸田柳平",
+      "水野千惠子",
+      "石原正裕",
+      "西本泰輝"
+     ]
+    },
+    {
+     "group": "新政たかやま",
+     "members": [
+      "伊東寿充",
+      "西田 稔",
+      "水門義昭"
+     ]
+    },
+    {
+     "group": "創政クラブ",
+     "members": [
+      "片野晶子",
+      "岩垣和彦",
+      "倉田博之"
+     ]
+    },
+    {
+     "group": "市政クラブ",
+     "members": [
+      "平戸芳文",
+      "沼津光夫",
+      "渡辺甚一"
+     ]
+    },
+    {
+     "group": "未来",
+     "members": [
+      "松山篤夫",
+      "車戸明良"
+     ]
+    },
+    {
+     "group": "高山市議会公明党",
+     "members": [
+      "山腰恵一",
+      "中筬博之"
+     ]
+    },
+    {
+     "group": "日本共産党高山市議団",
+     "members": [
+      "坂下美千代",
+      "上嶋希代子"
+     ]
+    },
+    {
+     "group": "無会派",
+     "members": [
+      "丸山純平",
+      "小井戸真人",
+      "榎 隆司"
+     ]
+    }
+   ]
+  },
+  {
+   "area_code": "212041",
+   "council": "多治見市議会",
+   "status": "有",
+   "as_of": [
+    "令和8年5月29日"
+   ],
+   "confirmed_at": "2026-11-29",
+   "sources": [
+    "https://www.city.tajimi.lg.jp/shisei/gikai/1008158/1008160.html"
+   ],
+   "cross_check": "一致",
+   "groups": [
+    {
+     "group": "市民の会",
+     "members": [
+      "仙石 三喜男"
+     ]
+    },
+    {
+     "group": "新生自民",
+     "members": [
+      "葉狩 拓也",
+      "獅子野 真人",
+      "亀井 芳樹"
+     ]
+    },
+    {
+     "group": "オールたじみ",
+     "members": [
+      "黒川 昭治",
+      "成田 康弘",
+      "奥村 孝宏",
+      "石田 浩司"
+     ]
+    },
+    {
+     "group": "自民クラブ",
+     "members": [
+      "加藤 智章",
+      "玉置 真一",
+      "城處 裕二",
+      "柴田 雅也",
+      "嶋内 九一"
+     ]
+    },
+    {
+     "group": "公明党",
+     "members": [
+      "片山 竜美",
+      "寺島 芳枝"
+     ]
+    },
+    {
+     "group": "市民クラブ",
+     "members": [
+      "若尾 敏之"
+     ]
+    },
+    {
+     "group": "日本共産党",
+     "members": [
+      "三輪 寿子"
+     ]
+    },
+    {
+     "group": "共生",
+     "members": [
+      "林 美行"
+     ]
+    },
+    {
+     "group": "市民ネットワーク",
+     "members": [
+      "井上 あけみ"
+     ]
+    }
+   ]
+  },
+  {
+   "area_code": "212059",
+   "council": "関市議会",
+   "status": "有",
+   "as_of": [
+    "2026年5月8日"
+   ],
+   "confirmed_at": "2026-11-29",
+   "sources": [
+    "https://www.city.seki.lg.jp/0000001565.html"
+   ],
+   "cross_check": "一致",
+   "groups": [
+    {
+     "group": "新政クラブ",
+     "members": [
+      "浅野 典之",
+      "村井 芙美加",
+      "岩出 和也",
+      "北村 隆幸",
+      "長瀬 敦久",
+      "池村 真一郎",
+      "林  裕之",
+      "武藤 記子",
+      "長尾 一郎",
+      "渡辺 英人",
+      "三輪 正善"
+     ]
+    },
+    {
+     "group": "市議会公明党",
+     "members": [
+      "幅 永典",
+      "足立 将裕",
+      "市川 隆也"
+     ]
+    },
+    {
+     "group": "日本共産党関市議員団",
+     "members": [
+      "猿渡 直樹",
+      "小森 敬直"
+     ]
+    },
+    {
+     "group": "若草クラブ",
+     "members": [
+      "土屋 雅義",
+      "栗山 守"
+     ]
+    },
+    {
+     "group": "清流クラブ",
+     "members": [
+      "田中 巧",
+      "安達 克也"
+     ]
+    },
+    {
+     "group": "無会派",
+     "members": [
+      "石原 教雅",
+      "川合 治義"
+     ]
+    }
+   ]
+  },
+  {
+   "area_code": "212067",
+   "council": "中津川市議会",
+   "status": "有",
+   "as_of": [
+    "令和8年5月18日現在"
+   ],
+   "confirmed_at": "2026-11-29",
+   "sources": [
+    "https://www.city.nakatsugawa.lg.jp/material/files/group/64/20260518gikiyakusyokumeibo.pdf"
+   ],
+   "cross_check": "一致",
+   "groups": [
+    {
+     "group": "中津川自民クラブ",
+     "members": [
+      "島﨑 保人",
+      "吉村 浩平",
+      "宮嶋 寿明",
+      "林 友義",
+      "鷹見 憲三",
+      "勝 彰",
+      "岡﨑 隆彦",
+      "吉村 俊廣",
+      "吉村 孝志",
+      "長谷川 透"
+     ]
+    },
+    {
+     "group": "市議会公明党",
+     "members": [
+      "田口 文数",
+      "糸魚川 伸一"
+     ]
+    },
+    {
+     "group": "市民クラブ",
+     "members": [
+      "松﨑 誠",
+      "櫛松 直子"
+     ]
+    },
+    {
+     "group": "日本共産党",
+     "members": [
+      "田中 愛子",
+      "木下 律子"
+     ]
+    },
+    {
+     "group": "中津川９の会",
+     "members": [
+      "鷹見 信義"
+     ]
+    },
+    {
+     "group": "地域コネクト",
+     "members": [
+      "牛田 敬一"
+     ]
+    },
+    {
+     "group": "市民ネット",
+     "members": [
+      "黒田 ところ"
+     ]
+    },
+    {
+     "group": "なかつがわ無派閥の会",
+     "members": [
+      "小池 菜摘"
+     ]
+    }
+   ]
+  },
+  {
+   "area_code": "212075",
+   "council": "美濃市議会",
+   "status": "有",
+   "as_of": [
+    "令和8年5月1日現在"
+   ],
+   "confirmed_at": "2026-11-29",
+   "sources": [
+    "https://www.city.mino.gifu.jp/docs/1715.html"
+   ],
+   "cross_check": "一致",
+   "groups": [
+    {
+     "group": "新しい風",
+     "members": [
+      "豊澤 正信",
+      "山口 育男",
+      "古田 優",
+      "古田 伸享"
+     ]
+    },
+    {
+     "group": "しんし",
+     "members": [
+      "辻 文男",
+      "須田 盛也",
+      "池村 周二"
+     ]
+    },
+    {
+     "group": "日本共産党美濃市議員団",
+     "members": [
+      "後藤 研也"
+     ]
+    },
+    {
+     "group": "公明党美濃市議員",
+     "members": [
+      "井川 竜徳"
+     ]
+    },
+    {
+     "group": "まちづくり政策ラボ",
+     "members": [
+      "古田 秀文",
+      "鈴木美智子",
+      "小椋 唯"
+     ]
+    },
+    {
+     "group": "無会派",
+     "members": [
+      "土本 英典"
+     ]
+    }
+   ]
+  },
+  {
+   "area_code": "212083",
+   "council": "瑞浪市議会",
+   "status": "有",
+   "as_of": [
+    "令和8年4月1日現在"
+   ],
+   "confirmed_at": "2026-11-29",
+   "sources": [
+    "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/008/377/r8kaiha.pdf"
+   ],
+   "cross_check": "一致",
+   "groups": [
+    {
+     "group": "新政みずなみ",
+     "members": [
+      "福永 泰子",
+      "奥村 一仁",
+      "棚町 潤",
+      "柴田 幸一郎",
+      "三輪田 幸泰",
+      "辻 正之",
+      "樋田 翔太",
+      "渡邉 康弘",
+      "大久保 京子",
+      "小木曽 光佐子",
+      "成瀬 徳夫",
+      "熊谷 隆男",
+      "加藤 輔之",
+      "柴田 増三"
+     ]
+    },
+    {
+     "group": "公明党",
+     "members": [
+      "榛葉 利広"
+     ]
+    },
+    {
+     "group": "日本共産党",
+     "members": [
+      "犬塚 利彦"
+     ]
+    }
+   ]
+  },
+  {
+   "area_code": "212091",
+   "council": "羽島市議会",
+   "status": "有",
+   "as_of": [
+    "令和8年10月19日現在"
+   ],
+   "confirmed_at": "2026-11-29",
+   "sources": [
+    "https://www.city.hashima.lg.jp/2642.html"
+   ],
+   "cross_check": "一致",
+   "groups": [
+    {
+     "group": "清和クラブ",
+     "members": [
+      "河﨑 周平",
+      "安井 智子",
+      "藤川 貴雄"
+     ]
+    },
+    {
+     "group": "清風クラブ",
+     "members": [
+      "安藤 誠",
+      "南谷 清司",
+      "南谷 佳寛"
+     ]
+    },
+    {
+     "group": "公明党",
+     "members": [
+      "後藤 徹",
+      "原 一郎"
+     ]
+    },
+    {
+     "group": "正統派・減税日本",
+     "members": [
+      "佐藤 健",
+      "堀 隆和"
+     ]
+    },
+    {
+     "group": "自由クラブ",
+     "members": [
+      "粟津 明",
+      "山田 紘治"
+     ]
+    },
+    {
+     "group": "元気・羽島クラブ",
+     "members": [
+      "川柳 雅裕",
+      "豊島 保夫"
+     ]
+    },
+    {
+     "group": "清流政策研究会",
+     "members": [
+      "野口 佳宏",
+      "後藤 國弘"
+     ]
+    },
+    {
+     "group": "日本共産党羽島市議団",
+     "members": [
+      "花村 隆"
+     ]
+    },
+    {
+     "group": "新伸会",
+     "members": [
+      "近藤 伸二"
+     ]
+    }
+   ]
+  },
+  {
+   "area_code": "212105",
+   "council": "恵那市議会",
+   "status": "有",
+   "as_of": [
+    "2025年11月26日"
+   ],
+   "confirmed_at": "2026-11-29",
+   "sources": [
+    "https://www.city.ena.lg.jp/gikai/kosei/13415.html"
+   ],
+   "cross_check": "一致",
+   "groups": [
+    {
+     "group": "無所属",
+     "members": [
+      "各務 美穂",
+      "千賀 丈史",
+      "秋山 佳寛"
+     ]
+    },
+    {
+     "group": "新政会",
+     "members": [
+      "高橋 隼人",
+      "渡辺 武彦",
+      "林 貴光",
+      "太田 敦之",
+      "服部 紀史",
+      "伊藤 勝彦",
+      "柘植 孝彦",
+      "西尾 努",
+      "千藤 安雄",
+      "鵜飼 伸幸",
+      "後藤 康司"
+     ]
+    },
+    {
+     "group": "日本共産党",
+     "members": [
+      "平林 多津子",
+      "猿渡 南江"
+     ]
+    },
+    {
+     "group": "無所属（リベラルえな）",
+     "members": [
+      "佐々木 透"
+     ]
+    },
+    {
+     "group": "無所属（公明党）",
+     "members": [
+      "町野 道明"
+     ]
+    }
+   ]
+  },
+  {
+   "area_code": "212113",
+   "council": "美濃加茂市議会",
+   "status": "有",
+   "as_of": null,
+   "confirmed_at": "2026-11-29",
+   "sources": [
+    "https://www.city.minokamo.lg.jp/uploaded/attachment/22913.pdf"
+   ],
+   "cross_check": "一致",
+   "groups": [
+    {
+     "group": "結いの会",
+     "members": [
+      "尾関 雅宣",
+      "髙井 実枝",
+      "田口 智子",
+      "森 弓子",
+      "山田 栄"
+     ]
+    },
+    {
+     "group": "―",
+     "members": [
+      "福地 芳郎",
+      "堀部 芳章",
+      "髙井 強",
+      "井戸 真希",
+      "田井 良信",
+      "堀部 益男",
+      "渡邉 一子",
+      "纐纈 源太",
+      "柘植 宏一"
+     ]
+    },
+    {
+     "group": "共創みのかも",
+     "members": [
+      "出口 峻佑",
+      "渡辺 孝男"
+     ]
+    }
+   ]
+  },
+  {
+   "area_code": "212121",
+   "council": "土岐市議会",
+   "status": "有",
+   "as_of": [
+    "2026年11月25日"
+   ],
+   "confirmed_at": "2026-11-29",
+   "sources": [
+    "https://www.city.toki.lg.jp/shisei/gikai/1004937/1002195.html"
+   ],
+   "cross_check": "一致",
+   "groups": [
+    {
+     "group": "新世クラブ",
+     "members": [
+      "後藤正樹",
+      "渡邉豪",
+      "大久保一夫",
+      "山内健",
+      "水野哲男",
+      "鈴木正義",
+      "加藤淳一",
+      "西尾隆久"
+     ]
+    },
+    {
+     "group": "公明党",
+     "members": [
+      "水石玲子",
+      "伊藤公男"
+     ]
+    },
+    {
+     "group": "新生織部",
+     "members": [
+      "安藤勝彦"
+     ]
+    },
+    {
+     "group": "飛鳥",
+     "members": [
+      "木股英明",
+      "杉浦司美"
+     ]
+    },
+    {
+     "group": "無所属",
+     "members": [
+      "安藤学"
+     ]
+    },
+    {
+     "group": "日本共産党",
+     "members": [
+      "小関篤司"
+     ]
+    },
+    {
+     "group": "ききょうクラブ",
+     "members": [
+      "北谷峰二"
+     ]
+    },
+    {
+     "group": "市民ライフ",
+     "members": [
+      "小栗恒雄"
+     ]
+    },
+    {
+     "group": "かけはしみんなの声",
+     "members": [
+      "塚本俊一"
+     ]
+    }
+   ]
+  },
+  {
+   "area_code": "212130",
+   "council": "各務原市議会",
+   "status": "有",
+   "as_of": [
+    "令和8年9月18日"
+   ],
+   "confirmed_at": "2026-11-29",
+   "sources": [
+    "https://www.city.kakamigahara.lg.jp/shisei/shigikai/1005977/1005979.html"
+   ],
+   "cross_check": "一致",
+   "groups": [
+    {
+     "group": "無会派",
+     "members": [
+      "谷川 昌義",
+      "水野 浩幸",
+      "吉岡 健",
+      "小川 麻実",
+      "古川 明美",
+      "水野 岳男"
+     ]
+    },
+    {
+     "group": "市議会公明党",
+     "members": [
+      "遠藤 雄一",
+      "黒田 昌弘",
+      "五十川 玲子"
+     ]
+    },
+    {
+     "group": "日本共産党各務原市議会議員団",
+     "members": [
+      "城戸 隆志",
+      "波多野 優子"
+     ]
+    },
+    {
+     "group": "政和クラブ",
+     "members": [
+      "鈴木 豪朗",
+      "安村 亮",
+      "井戸田 直人",
+      "塚原 甫",
+      "小島 博彦",
+      "指宿 真弓",
+      "瀬川 利生",
+      "仙石 浅善",
+      "水野 盛俊",
+      "川嶋 一生"
+     ]
+    },
+    {
+     "group": "颯清会",
+     "members": [
+      "大竹 大輔",
+      "岩田 紀正",
+      "池戸 一成"
+     ]
+    }
+   ]
+  },
+  {
+   "area_code": "212148",
+   "council": "可児市議会",
+   "status": "有",
+   "as_of": [
+    "令和8年7月15日現在"
+   ],
+   "confirmed_at": "2026-11-29",
+   "sources": [
+    "https://gikai-kani.lg.jp/gikaiwp/wp-content/uploads/2023/07/kaihakousei%EF%BC%88R8.7.15-.pdf"
+   ],
+   "cross_check": "一致",
+   "groups": [
+    {
+     "group": "会派きずな",
+     "members": [
+      "澤野 伸",
+      "前川 一平",
+      "川合 敏己",
+      "伊藤 壽",
+      "髙木 将延",
+      "酒向 さやか"
+     ]
+    },
+    {
+     "group": "可児未来",
+     "members": [
+      "天羽 良明",
+      "渡辺 仁美",
+      "川上 文浩",
+      "田口 豊和"
+     ]
+    },
+    {
+     "group": "自由民主クラブ",
+     "members": [
+      "亀谷 光",
+      "奥村 新五",
+      "林 則夫"
+     ]
+    },
+    {
+     "group": "日本共産党可児市議団",
+     "members": [
+      "伊藤 健二",
+      "冨田 牧子"
+     ]
+    },
+    {
+     "group": "可児市議会公明党",
+     "members": [
+      "山田 喜弘",
+      "野呂 和久"
+     ]
+    },
+    {
+     "group": "白い会派",
+     "members": [
+      "松尾 和樹",
+      "酒井 正司"
+     ]
+    },
+    {
+     "group": "やろまい・可児",
+     "members": [
+      "大平 伸二",
+      "板津 博之"
+     ]
+    },
+    {
+     "group": "会派に属さない議員",
+     "members": [
+      "田上 元一"
+     ]
+    }
+   ]
+  },
+  {
+   "area_code": "212156",
+   "council": "山県市議会",
+   "status": "確認できず",
+   "as_of": [
+    "2024年5月13日更新"
+   ],
+   "confirmed_at": "2026-11-29",
+   "sources": [
+    "https://www.city.yamagata.gifu.jp/site/gikai/1804.html"
+   ],
+   "cross_check": null,
+   "reason": "担当AI：Gemini。開いたページ：https://www.city.yamagata.gifu.jp/site/gikai/1804.html（山県市議員名簿）、https://www.city.yamagata.gifu.jp/site/gikai/4003.html（山県市議会構成）、https://www.city.yamagata.gifu.jp/uploaded/attachment/19991.pdf（山県市議会構成名簿）、https://www.city.yamagata.gifu.jp/site/gikai/24114.html（政務活動費）。理由：議員名簿は「党派」のみの記載で「会派」欄がなく、議会構成等にも会派と所属議員の対応を示す掲載がないため。"
+  },
+  {
+   "area_code": "212164",
+   "council": "瑞穂市議会",
+   "status": "有",
+   "as_of": [
+    "2026年4月3日"
+   ],
+   "confirmed_at": "2026-11-29",
+   "sources": [
+    "https://www.city.mizuho.lg.jp/1913.htm"
+   ],
+   "cross_check": "一致",
+   "groups": [
+    {
+     "group": "創緑会",
+     "members": [
+      "宮川 頌健",
+      "横田 真澄",
+      "今井 充子",
+      "広瀬 守克",
+      "藤橋 直樹",
+      "若原 達夫",
+      "森 清一"
+     ]
+    },
+    {
+     "group": "無会派",
+     "members": [
+      "北村 彰敏",
+      "関谷 英樹",
+      "馬渕 ひろし",
+      "棚橋 敏明"
+     ]
+    },
+    {
+     "group": "市民の会",
+     "members": [
+      "鳥居 佳史"
+     ]
+    },
+    {
+     "group": "日本共産党",
+     "members": [
+      "関谷 守彦"
+     ]
+    },
+    {
+     "group": "有隣クラブ",
+     "members": [
+      "今木 啓一郎",
+      "庄田 昭人"
+     ]
+    },
+    {
+     "group": "みずほ令和の会",
+     "members": [
+      "杉原 克巳"
+     ]
+    },
+    {
+     "group": "公明党",
+     "members": [
+      "若井 千尋"
+     ]
+    },
+    {
+     "group": "新生クラブ",
+     "members": [
+      "若園 五朗"
+     ]
+    }
+   ]
+  },
+  {
+   "area_code": "212172",
+   "council": "飛騨市議会",
+   "status": "有",
+   "as_of": [
+    "令和6年3月6日現在"
+   ],
+   "confirmed_at": "2026-11-29",
+   "sources": [
+    "https://www.city.hida.gifu.jp/site/gikai/59116.html"
+   ],
+   "cross_check": "一致",
+   "groups": [
+    {
+     "group": "会派はございません",
+     "members": [
+      "佐藤 克成",
+      "中田 利昭",
+      "小笠原 美保子",
+      "水上 雅廣",
+      "上ケ吹 豊孝",
+      "森 要",
+      "井端 浩二",
+      "澤 史朗",
+      "住田 清美",
+      "前川 文博",
+      "野村 勝憲",
+      "籠山 恵美子",
+      "高原 邦子"
+     ]
+    }
+   ]
+  },
+  {
+   "area_code": "212181",
+   "council": "本巣市議会",
+   "status": "有",
+   "as_of": [
+    "2026年9月28日"
+   ],
+   "confirmed_at": "2026-11-29",
+   "sources": [
+    "https://www.city.motosu.lg.jp/0000000363.html"
+   ],
+   "cross_check": "一致",
+   "groups": [
+    {
+     "group": "無所属",
+     "members": [
+      "坂下 裕久",
+      "堀田 靖則",
+      "翠 昭博",
+      "髙橋 知子",
+      "瀬川 照司",
+      "飯尾 龍也",
+      "片岡 孝一",
+      "澤村 均",
+      "髙橋 勇樹",
+      "今枝 和子",
+      "河村 志信",
+      "臼井 悦子"
+     ]
+    },
+    {
+     "group": "本巣自由の会",
+     "members": [
+      "髙橋 時男",
+      "髙田 浩視",
+      "大西 德三郎"
+     ]
+    }
+   ]
+  },
+  {
+   "area_code": "212199",
+   "council": "郡上市議会",
+   "status": "確認できず",
+   "as_of": [
+    "2025年05月26日"
+   ],
+   "confirmed_at": "2026-11-29",
+   "sources": [
+    "https://www.city.gujo.gifu.jp/admin/detail/11324.html"
+   ],
+   "cross_check": null,
+   "reason": "担当AI：Gemini。開いたページ：https://www.city.gujo.gifu.jp/admin/detail/11324.html（議員一覧）、https://www.city.gujo.gifu.jp/admin/detail/11328.html（議会構成）、https://www.city.gujo.gifu.jp/admin/docs/b03cee4a4a16aa51b71ec78bb47c1fe5d7d2fa1b.pdf（郡上市議会役員・各委員会委員名簿）。理由：議員一覧は「党派」のみの記載で「会派」欄がなく、議会構成等にも会派と所属議員の対応を示す掲載がないため。"
+  },
+  {
+   "area_code": "212202",
+   "council": "下呂市議会",
+   "status": "確認できず",
+   "as_of": [
+    "令和6年4月18日現在"
+   ],
+   "confirmed_at": "2026-11-29",
+   "sources": [
+    "https://www.city.gero.lg.jp/site/gikai/1950.html"
+   ],
+   "cross_check": null,
+   "reason": "担当AI：Gemini。開いたページ：https://www.city.gero.lg.jp/site/gikai/1950.html（議員一覧）、https://www.city.gero.lg.jp/site/gikai/1952.html（各種委員会）、https://www.city.gero.lg.jp/uploaded/attachment/24783.pdf（令和8年度委員会構成表）、https://www.city.gero.lg.jp/site/gikai/41043.html（令和8年度政務活動費実績）。理由：議員一覧は「所属党派」のみの記載で「会派」欄がなく、公式サイト内にも会派と所属議員の対応を示す掲載がないため。"
+  },
+  {
+   "area_code": "212211",
+   "council": "海津市議会",
+   "status": "有",
+   "as_of": null,
+   "confirmed_at": "2026-11-29",
+   "sources": [
+    "https://www.city.kaizu.lg.jp/shisei/cmsfiles/contents/0000000/707/giinmeiboR8.5.15.pdf"
+   ],
+   "cross_check": "一致",
+   "groups": [
+    {
+     "group": "日本保守党",
+     "members": [
+      "近澤 美佳子"
+     ]
+    },
+    {
+     "group": "無",
+     "members": [
+      "寺村 典久",
+      "片野 治樹",
+      "小粥 努",
+      "古川 理沙",
+      "北村 富男",
+      "川瀬 厚美",
+      "里雄 淳意"
+     ]
+    },
+    {
+     "group": "政和会・清流くらぶ",
+     "members": [
+      "橋本 武夫",
+      "服部 寿",
+      "水谷 武博"
+     ]
+    },
+    {
+     "group": "海津市議会公明党",
+     "members": [
+      "浅井 まゆみ"
+     ]
+    },
+    {
+     "group": "幸福実現党",
+     "members": [
+      "伊藤 久恵"
+     ]
+    },
+    {
+     "group": "日本共産党",
+     "members": [
+      "松岡 唯史"
+     ]
+    },
+    {
+     "group": "民ノ風",
+     "members": [
+      "六鹿 正規"
+     ]
+    }
+   ]
+  },
+  {
+   "area_code": "213021",
+   "council": "岐南町議会",
+   "status": "確認できず",
+   "as_of": [
+    "2025年9月26日"
+   ],
+   "confirmed_at": "2026-11-29",
+   "sources": [
+    "https://www.town.ginan.lg.jp/1335.htm"
+   ],
+   "cross_check": "一致（2系統とも「確認できず」）",
+   "reason": "確認URL：https://www.town.ginan.lg.jp/1335.htm / https://www.town.ginan.lg.jp/secure/1396/meibo20260925.pdf （令和8年9月25日現在）/ https://www.town.ginan.lg.jp/1329.htm （2024年9月27日）。止まった理由：議員名簿（1335.htm）には「政党」欄（無所属・公明党）のみがあり「会派」の記載がなく、PDF版名簿・各常任委員会等の委員名簿や議会の構成（1329.htm）にも会派の記載がないため。"
+  },
+  {
+   "area_code": "213039",
+   "council": "笠松町議会",
+   "status": "確認できず",
+   "as_of": [
+    "令和8年4月3日現在"
+   ],
+   "confirmed_at": "2026-11-29",
+   "sources": [
+    "https://www.town.kasamatsu.gifu.jp/docs/2013011100032/"
+   ],
+   "cross_check": "一致（2系統とも「確認できず」）",
+   "reason": "確認URL：https://www.town.kasamatsu.gifu.jp/docs/2013011100032/ （公開日 2026年04月03日・令和8年4月3日現在）/ https://www.town.kasamatsu.gifu.jp/category/bunya/chouno_jouhou/gikai/ 。止まった理由：議員の紹介（2013011100032）には「所属：無所属」の記載のみで「会派」の記載がなく、議会カテゴリ一覧にも会派一覧・会派別名簿のページがないため。"
+  },
+  {
+   "area_code": "213411",
+   "council": "養老町議会",
+   "status": "確認できず",
+   "as_of": [
+    "2026年2月5日"
+   ],
+   "confirmed_at": "2026-11-29",
+   "sources": [
+    "https://www.town.yoro.gifu.jp/government/assembly/1002268/1002269.html"
+   ],
+   "cross_check": "一致（2系統とも「確認できず」）",
+   "reason": "確認URL：https://www.town.yoro.gifu.jp/government/assembly/1002268/1002269.html （更新日 2026年2月5日）/ https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/002/269/2.pdf （令和６年５月１５日現在）/ https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/002/269/3.pdf （令和６年５月１５日現在）/ https://www.town.yoro.gifu.jp/government/assembly/1002268/1002270.html （更新日 2026年5月15日）/ https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/002/270/gikainokousei.pdf （令和８年５月13日現在）/ https://www.town.yoro.gifu.jp/government/assembly/index.html 。止まった理由：議員名簿PDF（2.pdf・3.pdf）には議席・氏名・住所等のみで会派の記載がなく、議会の構成（gikainokousei.pdf）にも委員会構成のみで会派の記載がないため（選挙結果PDF 05.pdfも党派のみ）。"
+  },
+  {
+   "area_code": "213616",
+   "council": "垂井町議会",
+   "status": "確認できず",
+   "as_of": [
+    "2026年9月18日"
+   ],
+   "confirmed_at": "2026-11-29",
+   "sources": [
+    "https://www.town.tarui.lg.jp/site/gikai/1206.html"
+   ],
+   "cross_check": "一致（2系統とも「確認できず」）",
+   "reason": "確認URL：https://www.town.tarui.lg.jp/site/gikai/1206.html （更新日：2026年9月18日更新）/ https://www.town.tarui.lg.jp/site/gikai/6488.html （更新日：2026年9月18日更新）/ https://www.town.tarui.lg.jp/site/gikai/6491.html （更新日：2025年5月15日更新）/ https://www.town.tarui.lg.jp/site/gikai/ 。止まった理由：議員名簿（1206.html）は議席番号と氏名のみ、委員会別名簿（6488.html）および正副議長・監査委員（6491.html）も役職・委員会名のみで会派の記載がなく、議会トップにも会派一覧のページがないため。"
+  },
+  {
+   "area_code": "213624",
+   "council": "関ケ原町議会",
+   "status": "確認できず",
+   "as_of": [
+    "2023年5月1日"
+   ],
+   "confirmed_at": "2026-11-29",
+   "sources": [
+    "https://www.town.sekigahara.gifu.jp/2912.htm"
+   ],
+   "cross_check": "一致（2系統とも「確認できず」）",
+   "reason": "確認URL：https://www.town.sekigahara.gifu.jp/2912.htm （更新日2023年5月1日）/ https://www.town.sekigahara.gifu.jp/2677.htm / https://www.town.sekigahara.gifu.jp/2913.htm （更新日2025年5月2日）。止まった理由：議員紹介（2912.htm）には「党派」欄（日本共産党・無所属）のみがあり「会派」の記載がなく、議会の概要（2677.htm）や委員会構成（2913.htm）にも会派の記載がないため。"
+  },
+  {
+   "area_code": "213811",
+   "council": "神戸町議会",
+   "status": "確認できず",
+   "as_of": null,
+   "confirmed_at": "2026-11-29",
+   "sources": [
+    "https://www.town.godo.gifu.jp/contents/gikai/gikai03.html"
+   ],
+   "cross_check": "一致（2系統とも「確認できず」）",
+   "reason": "確認URL：https://www.town.godo.gifu.jp/contents/gikai/gikai03.html / https://www.town.godo.gifu.jp/contents/gikai/gikai04.html / https://www.town.godo.gifu.jp/contents/gikai/gikai01.html / https://www.town.godo.gifu.jp/contents/gikai/gikai02.html 。止まった理由：議員紹介（gikai03.html）には氏名・住所・期数・生年月日のみで会派や党派の記載がなく、議会の構成（gikai04.html）・議会のしくみ（gikai02.html）・議会トップ（gikai01.html）にも会派の記載がないため。"
+  },
+  {
+   "area_code": "213829",
+   "council": "輪之内町議会",
+   "status": "確認できず",
+   "as_of": [
+    "令和６年８月１５日現在"
+   ],
+   "confirmed_at": "2026-11-29",
+   "sources": [
+    "https://town.wanouchi.gifu.jp/portal/town/parliament/aisatsu/post0046898/"
+   ],
+   "cross_check": "一致（2系統とも「確認できず」）",
+   "reason": "確認URL：https://town.wanouchi.gifu.jp/portal/town/parliament/aisatsu/post0046898/ （令和６年８月１５日現在）/ https://town.wanouchi.gifu.jp/portal/town/parliament/aisatsu/post0035159/ / https://town.wanouchi.gifu.jp/wp-content/uploads/gikaiyakuin0508.pdf （令和８年５月８日）/ https://town.wanouchi.gifu.jp/portal/town/parliament/ / https://town.wanouchi.gifu.jp/portal/town/parliament/aisatsu/ / https://town.wanouchi.gifu.jp/portal/town/parliament/sikumi/post0028185/ 。止まった理由：議員紹介（post0046898/）には氏名・住所・期数のみで会派の記載がなく、役員構成PDF（gikaiyakuin0508.pdf）や議会の概要にも会派の記載がないため（なお www.town.wanouchi.gifu.jp はSSL証明書不一致のため接続不可）。"
+  },
+  {
+   "area_code": "213837",
+   "council": "安八町議会",
+   "status": "確認できず",
+   "as_of": [
+    "2023年11月6日"
+   ],
+   "confirmed_at": "2026-11-29",
+   "sources": [
+    "https://www.town.anpachi.lg.jp/0000000222.html"
+   ],
+   "cross_check": "一致（2系統とも「確認できず」）",
+   "reason": "確認URL：https://www.town.anpachi.lg.jp/0000000222.html （更新日：2023年11月6日）/ https://www.town.anpachi.lg.jp/0000002702.html （更新日：2026年10月30日）/ https://www.town.anpachi.lg.jp/cmsfiles/contents/0000002/2702/26.10.30.pdf （令和8年10月30日～）/ https://www.town.anpachi.lg.jp/category/9-1-0-0-0-0-0-0-0-0.html / https://www.town.anpachi.lg.jp/category/9-0-0-0-0-0-0-0-0-0.html 。止まった理由：議員一覧（0000000222.html）には「党派」欄（無所属・日本共産党）のみがあり「会派」の記載がなく、役員名簿PDF（26.10.30.pdf）等にも会派の記載がないため。"
+  },
+  {
+   "area_code": "214019",
+   "council": "揖斐川町議会",
+   "status": "確認できず",
+   "as_of": [
+    "令和7年3月6日現在"
+   ],
+   "confirmed_at": "2026-11-29",
+   "sources": [
+    "https://www.town.ibigawa.lg.jp/site/gikai/1930.html"
+   ],
+   "cross_check": "一致（2系統とも「確認できず」）",
+   "reason": "確認URL：https://www.town.ibigawa.lg.jp/site/gikai/1930.html （更新日：2026年1月19日・令和7年3月6日現在）/ https://www.town.ibigawa.lg.jp/site/gikai/5587.html （更新日：2026年6月5日・令和8年3月5日 現在）/ https://www.town.ibigawa.lg.jp/site/gikai/list8-21.html / https://www.town.ibigawa.lg.jp/site/gikai/list8-20.html / https://www.town.ibigawa.lg.jp/site/gikai/ 。止まった理由：議員名簿（1930.html）には「所属：無所属」等の記載のみで「会派」の記載がなく、議会構成（5587.html）や議会の概要にも会派の記載がないため。"
+  },
+  {
+   "area_code": "214035",
+   "council": "大野町議会",
+   "status": "確認できず",
+   "as_of": [
+    "2026年9月1日"
+   ],
+   "confirmed_at": "2026-11-29",
+   "sources": [
+    "https://www.town-ono.jp/0000000151.html"
+   ],
+   "cross_check": "一致（2系統とも「確認できず」）",
+   "reason": "確認URL：https://www.town-ono.jp/0000000151.html （更新日：2026年9月1日）/ https://www.town-ono.jp/cmsfiles/contents/0000000/151/R8.9.1ginmeibo.jpg / https://www.town-ono.jp/0000000140.html （更新日：2026年9月1日）/ https://www.town-ono.jp/category/2-0-0-0-0-0-0-0-0-0.html 。止まった理由：議員名簿（0000000151.html）掲載の名簿画像（R8.9.1ginmeibo.jpg）には「政党」欄（無所属・公明党）のみがあり「会派」の記載がなく、議会の構成（0000000140.html）にも委員会構成のみで会派の記載がないため。"
+  },
+  {
+   "area_code": "214043",
+   "council": "池田町議会",
+   "status": "確認できず",
+   "as_of": [
+    "令和6年4月1日現在"
+   ],
+   "confirmed_at": "2026-11-29",
+   "sources": [
+    "https://www.town.gifu-ikeda.lg.jp/0000000131.html"
+   ],
+   "cross_check": "一致（2系統とも「確認できず」）",
+   "reason": "確認URL：https://www.town.gifu-ikeda.lg.jp/0000000131.html （更新日：2024年4月22日・令和6年4月1日現在）/ https://www.town.gifu-ikeda.lg.jp/0000000145.html （更新日：2026年4月2日）/ https://www.town.gifu-ikeda.lg.jp/soshiki/7-1-0-0-0_2.html / https://www.town.gifu-ikeda.lg.jp/category/1-5-0-0-0-0-0-0-0-0.html 。止まった理由：議員名簿（0000000131.html）および議員プロフィール（0000000145.html）には会派や党派の記載がなく、議会事務局ページにも会派一覧の掲載がないため。"
+  },
+  {
+   "area_code": "214213",
+   "council": "北方町議会",
+   "status": "確認できず",
+   "as_of": [
+    "2026年10月06日"
+   ],
+   "confirmed_at": "2026-11-29",
+   "sources": [
+    "https://www.town.kitagata.gifu.jp/soshiki/gikai/1/2/401.html"
+   ],
+   "cross_check": "一致（2系統とも「確認できず」）",
+   "reason": "確認URL：https://www.town.kitagata.gifu.jp/soshiki/gikai/1/2/401.html （更新日：2026年10月06日）/ https://www.town.kitagata.gifu.jp/soshiki/gikai/1/2/404.html （更新日：2026年10月06日）/ https://www.town.kitagata.gifu.jp/soshiki/gikai/1/2/439.html （更新日：2025年09月19日）。止まった理由：議員名簿（401.html）には「政党」欄（無所属・公明党）のみがあり「会派」の記載がなく、議会の概要（404.html）や議会の構成（439.html）にも会派の記載がないため。"
+  },
+  {
+   "area_code": "215015",
+   "council": "坂祝町議会",
+   "status": "確認できず",
+   "as_of": [
+    "令和6年9月3日現在"
+   ],
+   "confirmed_at": "2026-11-29",
+   "sources": [
+    "http://www.town.sakahogi.gifu.jp/gikai/docs/list.pdf"
+   ],
+   "cross_check": "一致（2系統とも「確認できず」）",
+   "reason": "確認URL：http://www.town.sakahogi.gifu.jp/gikai/docs/list.pdf （令和6年9月3日現在）/ http://www.town.sakahogi.gifu.jp/gikai/docs/composition.pdf （令和8年5月13日）/ http://www.town.sakahogi.gifu.jp/gikai/ 。止まった理由：町議会議員名簿（list.pdf）には「党派」欄（無所属・公明党・日本共産党）のみがあり「会派」の記載がなく、議会構成（composition.pdf）や坂祝町議会トップにも会派の記載がないため。"
+  },
+  {
+   "area_code": "215023",
+   "council": "富加町議会",
+   "status": "確認できず",
+   "as_of": [
+    "2024年6月6日"
+   ],
+   "confirmed_at": "2026-11-29",
+   "sources": [
+    "https://www.town.tomika.gifu.jp/docs/1488944.html"
+   ],
+   "cross_check": "一致（2系統とも「確認できず」）",
+   "reason": "確認URL：https://www.town.tomika.gifu.jp/docs/1488944.html （2024年6月6日）/ https://www.town.tomika.gifu.jp/docs/1488951.html （2025年5月8日）/ https://www.town.tomika.gifu.jp/chosei/gikai/about/ / https://www.town.tomika.gifu.jp/chosei/gikai/ 。止まった理由：議員名簿（1488944.html）には「党派」欄（無所属）のみがあり「会派」の記載がなく、議会人事（1488951.html）や議会について（about/）にも会派の記載がないため。"
+  },
+  {
+   "area_code": "215031",
+   "council": "川辺町議会",
+   "status": "確認できず",
+   "as_of": [
+    "令和７年４月２８日現在"
+   ],
+   "confirmed_at": "2026-11-29",
+   "sources": [
+    "https://www.kawabe-gifu.jp/wp-content/uploads/2025/05/%E8%AD%B0%E5%93%A1%E5%90%8D%E7%B0%BF%EF%BC%88R7.4.28%EF%BC%89.pdf"
+   ],
+   "cross_check": "一致（2系統とも「確認できず」）",
+   "reason": "確認URL：https://www.kawabe-gifu.jp/?page_id=3730 / https://www.kawabe-gifu.jp/wp-content/uploads/2025/05/%E8%AD%B0%E5%93%A1%E5%90%8D%E7%B0%BF%EF%BC%88R7.4.28%EF%BC%89.pdf （令和７年４月２８日現在）/ https://www.kawabe-gifu.jp/wp-content/uploads/2026/09/%E8%AD%B0%E4%BC%9A%E5%90%84%E5%A7%94%E5%93%A1%E4%BC%9A%E6%A7%8B%E6%88%90%E4%B8%80%E8%A6%A7%E8%A1%A8%EF%BC%88R8.9.8%E6%94%B9%E9%81%B8%EF%BC%89.pdf （R8.9.8改選）/ https://www.kawabe-gifu.jp/?page_id=347 / https://www.kawabe-gifu.jp/?page_id=827&sosiki=gikai 。止まった理由：議員名簿PDFには「所属政党」欄（無所属）のみがあり「会派」の記載がなく、委員会構成一覧表PDFや川辺町議会ページにも会派の記載がないため。"
+  },
+  {
+   "area_code": "215040",
+   "council": "七宗町議会",
+   "status": "確認できず",
+   "as_of": null,
+   "confirmed_at": "2026-11-29",
+   "sources": [
+    "https://www.hichiso.jp/top/gyosei/parlament/member/"
+   ],
+   "cross_check": "一致（2系統とも「確認できず」）",
+   "reason": "確認URL：https://www.hichiso.jp/top/gyosei/parlament/member/ / https://www.hichiso.jp/top/gyosei/parlament/ 。止まった理由：議員紹介（member/）には氏名・当選回数のみで会派や党派の記載がなく、七宗町議会ページ（parlament/）にも正副議長・委員会構成のみで会派の記載がないため。"
+  },
+  {
+   "area_code": "215058",
+   "council": "八百津町議会",
+   "status": "確認できず",
+   "as_of": [
+    "2026年4月13日"
+   ],
+   "confirmed_at": "2026-11-29",
+   "sources": [
+    "https://www.town.yaotsu.lg.jp/1547.htm"
+   ],
+   "cross_check": "一致（2系統とも「確認できず」）",
+   "reason": "確認URL：https://www.town.yaotsu.lg.jp/1547.htm （更新日：2026年4月13日）/ https://www.town.yaotsu.lg.jp/1546.htm （更新日：2026年4月16日）/ https://www.town.yaotsu.lg.jp/4058.htm 。止まった理由：八百津町議会議員名簿（1547.htm）には「党派」欄（無所属）のみがあり「会派」の記載がなく、議会の構成（1546.htm）や議会トップ（4058.htm）にも会派の記載がないため。"
+  },
+  {
+   "area_code": "215066",
+   "council": "白川町議会",
+   "status": "確認できず",
+   "as_of": [
+    "令和8年9月18日現在"
+   ],
+   "confirmed_at": "2026-11-29",
+   "sources": [
+    "https://www.town.shirakawa.lg.jp/chousei/gikai/1002055.html"
+   ],
+   "cross_check": "一致（2系統とも「確認できず」）",
+   "reason": "確認URL：https://www.town.shirakawa.lg.jp/chousei/gikai/1002055.html （更新日 2026年11月26日）/ https://www.town.shirakawa.lg.jp/_res/projects/default_project/_page_/001/002/055/r8_giinichiran.pdf （令和8年9月18日現在）/ https://www.town.shirakawa.lg.jp/_res/projects/default_project/_page_/001/002/055/r8gikaikousei.pdf （令和８年９月１８日現在）。止まった理由：議員一覧PDF（r8_giinichiran.pdf）には「党派」欄（無所属）のみがあり「会派」の記載がなく、議会構成表PDF（r8gikaikousei.pdf）にも委員会構成のみで会派の記載がないため。"
+  },
+  {
+   "area_code": "215074",
+   "council": "東白川村議会",
+   "status": "確認できず",
+   "as_of": null,
+   "confirmed_at": "2026-11-29",
+   "sources": [
+    "https://www.vill.higashishirakawa.gifu.jp/"
+   ],
+   "cross_check": "一致（2系統とも「確認できず」）",
+   "reason": "確認URL：https://www.vill.higashishirakawa.gifu.jp/ / http://www.50913.ne.jp/higashishirakawa/index.html / http://www.50913.ne.jp/higashishirakawa/soumu.html / http://www.50913.ne.jp/higashishirakawa/gikaihou196.pdf 。止まった理由：村公式ホームページ（vill.higashishirakawa.gifu.jp）がメンテナンス中で一時停止（復旧見込み未定）しており、案内先の簡易ホームページおよび議会報196号PDFにも議員名簿・会派一覧の掲載がないため。"
+  },
+  {
+   "area_code": "215210",
+   "council": "御嵩町議会",
+   "status": "確認できず",
+   "as_of": null,
+   "confirmed_at": "2026-11-29",
+   "sources": [
+    "https://www.town.mitake.lg.jp/portal/town/parliament/post0092440/"
+   ],
+   "cross_check": "一致（2系統とも「確認できず」）",
+   "reason": "確認URL：https://www.town.mitake.lg.jp/portal/town/parliament/post0092440/ / https://www.town.mitake.lg.jp/portal/town/parliament/ / https://www.town.mitake.lg.jp/portal/town/parliament/post0003449/ / https://www.town.mitake.lg.jp/portal/town/parliament/post0003649/ 。止まった理由：御嵩町公式HPの議員名簿（post0092440/）には「所属政党」欄（無所属・公明党）のみがあり「会派」の記載がなく、議会トップや議会の役割等にも会派の記載がないため（なお検索結果に表示された別ドメイン mitake-gikai.com は接続タイムアウト／切断により取得不可）。"
+  },
+  {
+   "area_code": "216046",
+   "council": "白川村議会",
+   "status": "確認できず",
+   "as_of": null,
+   "confirmed_at": "2026-11-29",
+   "sources": [
+    "https://www.vill.shirakawa.lg.jp/1098.htm"
+   ],
+   "cross_check": "一致（2系統とも「確認できず」）",
+   "reason": "確認URL：https://www.vill.shirakawa.lg.jp/1098.htm 。止まった理由：白川村議会ページ（1098.htm）の議員紹介表には「党派」欄（無所属）のみがあり「会派」の記載がなく、委員会名簿にも会派の記載がないため。"
+  }
+ ]
+}

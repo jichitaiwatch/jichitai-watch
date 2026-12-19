@@ -2,20 +2,720 @@
  "area_code": "212211",
  "council": "海津市議会",
  "schema": "giketsu-v0-draft",
- "granularity": "賛否が分かれた議案のみ議員別",
+ "granularity": "議案×議決結果。議員別の賛否は、賛否が分かれた議案だけ",
  "roster_verified": true,
- "legend_note": "議会だより83号「賛否一覧表」。○賛成 ×反対。採決が分かれた3議案のみ議員別、他の議案は全会一致（文章）。議長の欄は表にない（14議員）。議員名は文字層から取得（原本の画像表示は未確認）。",
+ "legend_note": "結果は海津市議会の「議案審議結果」。議員別の賛否は議会だより（第73〜87号）の「賛否一覧表」の採決が分かれた議案だけで、○賛成・×反対。議長の欄は表に無い。他の議案は議員別の記載が無い。",
  "sessions": [
   {
-   "label": "令和7年第3回定例会",
+   "label": "令和8年第3回定例会",
+   "year": 2026,
    "source": {
-    "file": "212211_gikaidayori83.pdf",
+    "file": "shingikekka080925.pdf",
     "format": "text-pdf-table",
-    "sha256": "105301d8575c2f9dd1969c9ff268bc4f14432f9b72141281b93b9988016d9a55",
-    "kind": "議会だより「賛否一覧表」（採決が分かれた議案のみ）",
-    "fetched_at": "2026-11-22",
-    "page_url": "https://www.city.kaizu.lg.jp/shisei/cmsfiles/contents/0000000/666/gikaidayori83.pdf",
-    "page": 2
+    "sha256": "4c124c1509c98aacb28a596c3aab9094c85902681ff0ea7aa33af6809156b0ed",
+    "kind": "議案審議結果",
+    "fetched_at": "2026-12-12",
+    "page_url": "https://www.city.kaizu.lg.jp/shisei/0000000712.html",
+    "url": "https://www.city.kaizu.lg.jp/shisei/cmsfiles/contents/0000000/712/shingikekka080925.pdf",
+    "dayori_file": "212211-01.pdf",
+    "dayori_url": "https://www.city.kaizu.lg.jp/shisei/cmsfiles/contents/0000000/666/87.pdf",
+    "dayori_sha256": "de7e09a9e0f40006ec9cf8a301adb31b10d635f303b49a6f89fc0fd59036b9db"
+   },
+   "members": [
+    {
+     "seat": 1,
+     "name": "水谷武博"
+    },
+    {
+     "seat": 2,
+     "name": "服部寿"
+    },
+    {
+     "seat": 3,
+     "name": "橋本武夫"
+    },
+    {
+     "seat": 4,
+     "name": "浅井まゆみ"
+    },
+    {
+     "seat": 5,
+     "name": "六鹿正規"
+    },
+    {
+     "seat": 6,
+     "name": "伊藤久恵"
+    },
+    {
+     "seat": 7,
+     "name": "松岡唯史"
+    },
+    {
+     "seat": 8,
+     "name": "近澤美佳子"
+    },
+    {
+     "seat": 9,
+     "name": "川瀬厚美"
+    },
+    {
+     "seat": 10,
+     "name": "小粥努"
+    },
+    {
+     "seat": 11,
+     "name": "北村富男"
+    },
+    {
+     "seat": 12,
+     "name": "片野治樹"
+    },
+    {
+     "seat": 13,
+     "name": "古川理沙"
+    },
+    {
+     "seat": 14,
+     "name": "寺村典久"
+    }
+   ],
+   "items": [
+    {
+     "no": "報告第10号",
+     "title": "専決処分の報告について",
+     "result_orig": "報告のみ",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "報告第11号",
+     "title": "専決処分の報告について",
+     "result_orig": "報告のみ",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "報告第12号",
+     "title": "令和7年度決算に基づく健全化判断比率及び資金不足比率の報告について",
+     "result_orig": "報告のみ",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "報告第13号",
+     "title": "令和3年度から令和6年度までの決算に基づく健全化判断比率の修正について",
+     "result_orig": "報告のみ",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第83号",
+     "title": "令和8年度海津市一般会計補正予算(第2号)",
+     "result_orig": "全会一致可決",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第84号",
+     "title": "令和8年度海津市国民健康保険特別会計補正予算(第1号)",
+     "result_orig": "全会一致可決",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第85号",
+     "title": "令和8年度海津市介護保険特別会計補正予算(第1号)",
+     "result_orig": "全会一致可決",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第86号",
+     "title": "令和8年度海津市後期高齢者医療特別会計補正予算(第1号)",
+     "result_orig": "全会一致可決",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第87号",
+     "title": "海津市職員等の旅費に関する条例の全部改正について",
+     "result_orig": "全会一致可決",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第88号",
+     "title": "海津市会計年度任用職員の報酬、期末手当、勤勉手当及び費用弁償に関する条例の全部改正について",
+     "result_orig": "全会一致可決",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第89号",
+     "title": "海津市手数料徴収条例の一部を改正する条例について",
+     "result_orig": "全会一致可決",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第90号",
+     "title": "海津市海津総合福祉会館条例の一部を改正する条例について",
+     "result_orig": "全会一致可決",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第91号",
+     "title": "海津市南濃総合福祉会館ゆとりの森条例の一部を改正する条例について",
+     "result_orig": "全会一致可決",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第92号",
+     "title": "海津市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例について",
+     "result_orig": "全会一致可決",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第93号",
+     "title": "海津市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について",
+     "result_orig": "全会一致可決",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第94号",
+     "title": "海津市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例について",
+     "result_orig": "全会一致可決",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第95号",
+     "title": "海津市海津温泉宙舟の湯条例の一部を改正する条例について",
+     "result_orig": "全会一致可決",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第96号",
+     "title": "令和7年度海津市水道事業会計未処分利益剰余金の処分及び決算の認定について",
+     "result_orig": "全会一致可決及び認定",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "認定第1号",
+     "title": "令和7年度海津市一般会計決算の認定について",
+     "result_orig": "全会一致認定",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "認定第2号",
+     "title": "令和7年度海津市クレール平田運営特別会計決算の認定について",
+     "result_orig": "全会一致認定",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "認定第3号",
+     "title": "令和7年度海津市月見の里南濃運営特別会計決算の認定について",
+     "result_orig": "全会一致認定",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "認定第4号",
+     "title": "令和7年度海津市国民健康保険特別会計決算の認定について",
+     "result_orig": "全会一致認定",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "認定第5号",
+     "title": "令和7年度海津市介護保険特別会計決算の認定について",
+     "result_orig": "全会一致認定",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "認定第6号",
+     "title": "令和7年度海津市後期高齢者医療特別会計決算の認定について",
+     "result_orig": "全会一致認定",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "認定第7号",
+     "title": "令和7年度海津市下水道事業会計決算の認定について",
+     "result_orig": "全会一致認定",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "認定第8号",
+     "title": "令和7年度海津市駒野奥条入会財産区会計決算の認定について",
+     "result_orig": "全会一致認定",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "認定第9号",
+     "title": "令和7年度海津市羽沢財産区会計決算の認定について",
+     "result_orig": "全会一致認定",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "請願第1号",
+     "title": "請願について",
+     "result_orig": "全会一致採択",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "発議第3号",
+     "title": "「非核三原則の堅持」を求める意見書について",
+     "date": "令和8年9月25日",
+     "result_orig": "賛成多数可決",
+     "votes": {
+      "1": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "6": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "7": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "9": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "14": {
+       "orig": "○",
+       "std": "賛成"
+      }
+     },
+     "counts": {
+      "賛成": 11,
+      "反対": 3
+     },
+     "check": null
+    },
+    {
+     "no": "議案第97号",
+     "title": "工事請負契約の締結について",
+     "result_orig": "全会一致可決",
+     "date": null,
+     "check": null
+    }
+   ],
+   "notes": [
+    "議会だより（賛否一覧表）は画像のPDF（文字の層が無い）。2つのAIが別々に目で書き写し、食い違いを画像で確かめた（2026-12-12）。"
+   ]
+  },
+  {
+   "label": "令和8年第2回定例会",
+   "year": 2026,
+   "source": {
+    "file": "shingikekka080622.pdf",
+    "format": "text-pdf-table",
+    "sha256": "f25723d310e7b5ea7d271cdddaed2ab228cc4a561e8f213506265f810d1a2586",
+    "kind": "議案審議結果",
+    "fetched_at": "2026-12-12",
+    "page_url": "https://www.city.kaizu.lg.jp/shisei/0000000712.html",
+    "url": "https://www.city.kaizu.lg.jp/shisei/cmsfiles/contents/0000000/712/shingikekka080622.pdf"
+   },
+   "members": [],
+   "items": [
+    {
+     "no": "報告第6号",
+     "title": "令和7年度海津市一般会計繰越明許費繰越計算書の報告について",
+     "result_orig": "-",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "報告第7号",
+     "title": "令和7年度海津市水道事業会計予算繰越計算書の報告について",
+     "result_orig": "-",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "報告第8号",
+     "title": "令和7年度海津市下水道事業会計予算繰越計算書の報告について",
+     "result_orig": "-",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "報告第9号",
+     "title": "専決処分の報告について",
+     "result_orig": "-",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第41号",
+     "title": "固定資産評価審査委員会委員の選任につき同意を求めることについて",
+     "result_orig": "同意",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第42号",
+     "title": "固定資産評価審査委員会委員の選任につき同意を求めることについて",
+     "result_orig": "同意",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第43号",
+     "title": "固定資産評価審査委員会委員の選任につき同意を求めることについて",
+     "result_orig": "同意",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第44号",
+     "title": "農業委員会委員の任命につき同意を求めることについて",
+     "result_orig": "同意",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第45号",
+     "title": "農業委員会委員の任命につき同意を求めることについて",
+     "result_orig": "同意",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第46号",
+     "title": "農業委員会委員の任命につき同意を求めることについて",
+     "result_orig": "同意",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第47号",
+     "title": "農業委員会委員の任命につき同意を求めることについて",
+     "result_orig": "同意",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第48号",
+     "title": "農業委員会委員の任命につき同意を求めることについて",
+     "result_orig": "同意",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第49号",
+     "title": "農業委員会委員の任命につき同意を求めることについて",
+     "result_orig": "同意",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第50号",
+     "title": "農業委員会委員の任命につき同意を求めることについて",
+     "result_orig": "同意",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第51号",
+     "title": "農業委員会委員の任命につき同意を求めることについて",
+     "result_orig": "同意",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第52号",
+     "title": "農業委員会委員の任命につき同意を求めることについて",
+     "result_orig": "同意",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第53号",
+     "title": "農業委員会委員の任命につき同意を求めることについて",
+     "result_orig": "同意",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第54号",
+     "title": "農業委員会委員の任命につき同意を求めることについて",
+     "result_orig": "同意",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第55号",
+     "title": "農業委員会委員の任命につき同意を求めることについて",
+     "result_orig": "同意",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第56号",
+     "title": "農業委員会委員の任命につき同意を求めることについて",
+     "result_orig": "同意",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第57号",
+     "title": "農業委員会委員の任命につき同意を求めることについて",
+     "result_orig": "同意",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第58号",
+     "title": "農業委員会委員の任命につき同意を求めることについて",
+     "result_orig": "同意",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第59号",
+     "title": "農業委員会委員の任命につき同意を求めることについて",
+     "result_orig": "同意",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第60号",
+     "title": "農業委員会委員の任命につき同意を求めることについて",
+     "result_orig": "同意",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第61号",
+     "title": "農業委員会委員の任命につき同意を求めることについて",
+     "result_orig": "同意",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第62号",
+     "title": "農業委員会委員の任命につき同意を求めることについて",
+     "result_orig": "同意",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第63号",
+     "title": "農業委員会委員の任命につき同意を求めることについて",
+     "result_orig": "同意",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第64号",
+     "title": "農業委員会委員の任命につき同意を求めることについて",
+     "result_orig": "同意",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第65号",
+     "title": "農業委員会委員の任命につき同意を求めることについて",
+     "result_orig": "同意",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第66号",
+     "title": "農業委員会委員の任命につき同意を求めることについて",
+     "result_orig": "同意",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第67号",
+     "title": "農業委員会委員の任命につき同意を求めることについて",
+     "result_orig": "同意",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第68号",
+     "title": "農業委員会委員の任命につき同意を求めることについて",
+     "result_orig": "同意",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第69号",
+     "title": "農業委員会委員の任命につき同意を求めることについて",
+     "result_orig": "同意",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第70号",
+     "title": "農業委員会委員の任命につき同意を求めることについて",
+     "result_orig": "同意",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第71号",
+     "title": "農業委員会委員の任命につき同意を求めることについて",
+     "result_orig": "同意",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第72号",
+     "title": "農業委員会委員の任命につき同意を求めることについて",
+     "result_orig": "同意",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第73号",
+     "title": "農業委員会委員の任命につき同意を求めることについて",
+     "result_orig": "同意",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第74号",
+     "title": "農業委員会委員の任命につき同意を求めることについて",
+     "result_orig": "同意",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第75号",
+     "title": "農業委員会委員の任命につき同意を求めることについて",
+     "result_orig": "同意",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第76号",
+     "title": "農業委員会委員の任命につき同意を求めることについて",
+     "result_orig": "同意",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第77号",
+     "title": "農業委員会委員の任命につき同意を求めることについて",
+     "result_orig": "同意",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第78号",
+     "title": "教育委員会委員の任命につき同意を求めることについて",
+     "result_orig": "同意",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第79号",
+     "title": "令和8年度海津市一般会計補正予算(第1号)",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第80号",
+     "title": "海津市印鑑条例の一部を改正する条例について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第81号",
+     "title": "海津市消防団員等公務災害補償条例の一部を改正する条例について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第82号",
+     "title": "農業委員会委員の任命につき同意を求めることについて",
+     "result_orig": "同意",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "派遣第3号",
+     "title": "議員派遣について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和8年第2回臨時会",
+   "year": 2026,
+   "source": {
+    "file": "shingikekka20260428.pdf",
+    "format": "text-pdf-table",
+    "sha256": "a6bdecbd04f67328bec23aa04e3663de4e60b7aeba5ed66e89f633df26097fc0",
+    "kind": "議案審議結果",
+    "fetched_at": "2026-12-12",
+    "page_url": "https://www.city.kaizu.lg.jp/shisei/0000000712.html",
+    "url": "https://www.city.kaizu.lg.jp/shisei/cmsfiles/contents/0000000/712/shingikekka20260428.pdf",
+    "dayori_file": "212211-02.pdf",
+    "dayori_url": "https://www.city.kaizu.lg.jp/shisei/cmsfiles/contents/0000000/666/86.pdf",
+    "dayori_sha256": "2c6f5b165cf0e58ffb1d9f81b8ff35d784fb3479555adcd3996eb7c2942bb240"
    },
    "members": [
     {
@@ -77,14 +777,644 @@
    ],
    "items": [
     {
-     "no": "議案第63号",
-     "title": "副市長の選任につき同意を求めることについて",
-     "date": "9/3",
-     "result_orig": "可決",
+     "no": "報告第3号",
+     "title": "専決処分の報告について",
+     "result_orig": "―",
+     "date": "令和8年4月28日",
+     "check": null
+    },
+    {
+     "no": "報告第4号",
+     "title": "専決処分の承認を求めることについて",
+     "result_orig": "全会一致承認",
+     "date": "令和8年4月28日",
+     "check": null
+    },
+    {
+     "no": "報告第5号",
+     "title": "専決処分の承認を認めることについて（国民健康保険税条例の一部改正）",
+     "date": "令和8年4月28日",
+     "result_orig": "賛成多数承認",
+     "votes": {
+      "1": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "6": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "8": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "14": {
+       "orig": "×",
+       "std": "反対"
+      }
+     },
+     "counts": {
+      "賛成": 11,
+      "反対": 3
+     },
+     "check": null
+    },
+    {
+     "no": "議案第39号",
+     "title": "教育委員会委員の任命につき同意を求めることについて",
+     "result_orig": "全会一致同意",
+     "date": "令和8年4月28日",
+     "check": null
+    },
+    {
+     "no": "議案第40号",
+     "title": "財産の取得について（消防ポンプ自動車の取得について）",
+     "date": "令和8年4月28日",
+     "result_orig": "賛成多数可決",
+     "votes": {
+      "1": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "6": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "14": {
+       "orig": "○",
+       "std": "賛成"
+      }
+     },
+     "counts": {
+      "賛成": 13,
+      "反対": 1
+     },
+     "check": null
+    },
+    {
+     "no": "派遣第2号",
+     "title": "議員派遣について",
+     "result_orig": "全会一致可決",
+     "date": "令和8年4月28日",
+     "check": null
+    }
+   ],
+   "notes": [
+    "議会だより（賛否一覧表）は画像のPDF（文字の層が無い）。2つのAIが別々に目で書き写し、食い違いを画像で確かめた（2026-12-12）。"
+   ]
+  },
+  {
+   "label": "令和8年第1回定例会",
+   "year": 2026,
+   "source": {
+    "file": "shingikekka080323.pdf",
+    "format": "text-pdf-table",
+    "sha256": "e022498fbe902e5c737e6880831300f83ccb6b5219c77c2dbcfe27e79a024559",
+    "kind": "議案審議結果",
+    "fetched_at": "2026-12-12",
+    "page_url": "https://www.city.kaizu.lg.jp/shisei/0000000712.html",
+    "url": "https://www.city.kaizu.lg.jp/shisei/cmsfiles/contents/0000000/712/shingikekka080323.pdf",
+    "dayori_file": "212211-03.pdf",
+    "dayori_url": "https://www.city.kaizu.lg.jp/shisei/cmsfiles/contents/0000000/666/85.pdf",
+    "dayori_sha256": "82ca342da9896613af57791617fdaa64a25580d4b59e98e293c4cbe7b59f45c7"
+   },
+   "members": [
+    {
+     "seat": 1,
+     "name": "水谷武博"
+    },
+    {
+     "seat": 2,
+     "name": "服部寿"
+    },
+    {
+     "seat": 3,
+     "name": "橋本武夫"
+    },
+    {
+     "seat": 4,
+     "name": "浅井まゆみ"
+    },
+    {
+     "seat": 5,
+     "name": "六鹿正規"
+    },
+    {
+     "seat": 6,
+     "name": "伊藤久恵"
+    },
+    {
+     "seat": 7,
+     "name": "松岡唯史"
+    },
+    {
+     "seat": 8,
+     "name": "川瀬厚美"
+    },
+    {
+     "seat": 9,
+     "name": "小粥努"
+    },
+    {
+     "seat": 10,
+     "name": "北村富男"
+    },
+    {
+     "seat": 11,
+     "name": "片野治樹"
+    },
+    {
+     "seat": 12,
+     "name": "古川理沙"
+    },
+    {
+     "seat": 13,
+     "name": "寺村典久"
+    },
+    {
+     "seat": 14,
+     "name": "近澤美佳子"
+    }
+   ],
+   "items": [
+    {
+     "no": "議案第7号",
+     "title": "令和8年度一般会計予算",
+     "date": "令和8年3月23日",
+     "result_orig": "原案可決(賛成多数)",
+     "votes": {
+      "1": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "6": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "8": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "14": {
+       "orig": "○",
+       "std": "賛成"
+      }
+     },
      "counts": {
       "賛成": 12,
       "反対": 2
      },
+     "check": null
+    },
+    {
+     "no": "議案第8号",
+     "title": "令和8年度海津市クレール平田運営特別会計予算",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第9号",
+     "title": "令和8年度海津市月見の里南濃運営特別会計予算",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第10号",
+     "title": "令和8年度国民健康保険特別会計予算",
+     "date": "令和8年3月23日",
+     "result_orig": "原案可決(賛成多数)",
+     "votes": {
+      "1": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "6": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "8": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "14": {
+       "orig": "○",
+       "std": "賛成"
+      }
+     },
+     "counts": {
+      "賛成": 12,
+      "反対": 2
+     },
+     "check": null
+    },
+    {
+     "no": "議案第11号",
+     "title": "令和8年度海津市介護保険特別会計予算",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第12号",
+     "title": "令和8年度海津市後期高齢者医療特別会計予算",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第13号",
+     "title": "令和8年度海津市水道事業会計予算",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第14号",
+     "title": "令和8年度海津市下水道事業会計予算",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第15号",
+     "title": "令和8年度海津市駒野奥条入会財産区会計予算",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第16号",
+     "title": "令和8年度海津市羽沢財産区会計予算",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第17号",
+     "title": "令和7年度海津市一般会計補正予算(第8号)",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第18号",
+     "title": "令和7年度海津市クレール平田運営特別会計補正予算(第3号)",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第19号",
+     "title": "令和7年度海津市月見の里南濃運営特別会計補正予算(第3号)",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第20号",
+     "title": "令和7年度海津市国民健康保険特別会計補正予算(第3号)",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第21号",
+     "title": "令和7年度海津市介護保険特別会計補正予算(第2号)",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第22号",
+     "title": "令和7年度海津市後期高齢者医療特別会計補正予算(第3号)",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第23号",
+     "title": "令和7年度海津市水道事業会計補正予算(第3号)",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第24号",
+     "title": "令和7年度海津市下水道事業会計補正予算(第3号)",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第25号",
+     "title": "海津市長等及び職員のハラスメント防止等に関する条例について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第26号",
+     "title": "海津市監査委員条例及び海津市水道事業及び下水道事業の設置等に関する条例の一部を改正する条例について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第27号",
+     "title": "海津市議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部を改正する条例について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第28号",
+     "title": "常勤の特別職職員の給与に関する条例の一部を改正する条例について",
+     "date": "令和8年3月23日",
+     "result_orig": "原案可決(賛成多数)",
+     "votes": {
+      "1": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "6": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "14": {
+       "orig": "○",
+       "std": "賛成"
+      }
+     },
+     "counts": {
+      "賛成": 13,
+      "反対": 1
+     },
+     "check": null
+    },
+    {
+     "no": "議案第29号",
+     "title": "海津市会計年度任用職員の報酬、期末手当、勤勉手当及び費用弁償に関する条例の一部を改正する条例について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第30号",
+     "title": "海津市附属機関設置条例の一部を改正する条例について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第31号",
+     "title": "海津市立認定こども園条例の一部を改正する条例について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第32号",
+     "title": "海津市火災予防条例の一部を改正する条例について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第33号",
+     "title": "海津市消防団員等公務災害補償条例の一部を改正する条例について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第34号",
+     "title": "海津市立学校施設使用条例の一部を改正する条例について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第35号",
+     "title": "損害賠償額の決定について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第36号",
+     "title": "過疎地域持続的発展計画の変更について",
+     "date": "令和8年3月23日",
+     "result_orig": "原案可決(賛成多数)",
      "votes": {
       "1": {
        "orig": "○",
@@ -127,8 +1457,8 @@
        "std": "賛成"
       },
       "11": {
-       "orig": "×",
-       "std": "反対"
+       "orig": "○",
+       "std": "賛成"
       },
       "12": {
        "orig": "○",
@@ -143,13 +1473,766 @@
        "std": "賛成"
       }
      },
+     "counts": {
+      "賛成": 13,
+      "反対": 1
+     },
+     "check": null
+    },
+    {
+     "no": "議案第37号",
+     "title": "指定管理者の指定について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第38号",
+     "title": "市道路線の廃止について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "発議第2号",
+     "title": "中東情勢の平和的解決と国際法の遵守を求める意見書について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "派遣第1号",
+     "title": "議員派遣について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    }
+   ],
+   "notes": [
+    "議会だより（賛否一覧表）は画像のPDF（文字の層が無い）。2つのAIが別々に目で書き写し、食い違いを画像で確かめた（2026-12-12）。"
+   ]
+  },
+  {
+   "label": "令和8年第1回臨時会",
+   "year": 2026,
+   "source": {
+    "file": "shingikekka080129.pdf",
+    "format": "text-pdf-table",
+    "sha256": "6b4a2fb4aa2472b6d31e5c9df6e87b28a71f023b6be3e5382a5ae376a6fe49f7",
+    "kind": "議案審議結果",
+    "fetched_at": "2026-12-12",
+    "page_url": "https://www.city.kaizu.lg.jp/shisei/0000000712.html",
+    "url": "https://www.city.kaizu.lg.jp/shisei/cmsfiles/contents/0000000/712/shingikekka080129.pdf",
+    "dayori_file": "212211-03.pdf",
+    "dayori_url": "https://www.city.kaizu.lg.jp/shisei/cmsfiles/contents/0000000/666/85.pdf",
+    "dayori_sha256": "82ca342da9896613af57791617fdaa64a25580d4b59e98e293c4cbe7b59f45c7"
+   },
+   "members": [
+    {
+     "seat": 1,
+     "name": "水谷武博"
+    },
+    {
+     "seat": 2,
+     "name": "服部寿"
+    },
+    {
+     "seat": 3,
+     "name": "橋本武夫"
+    },
+    {
+     "seat": 4,
+     "name": "浅井まゆみ"
+    },
+    {
+     "seat": 5,
+     "name": "六鹿正規"
+    },
+    {
+     "seat": 6,
+     "name": "伊藤久恵"
+    },
+    {
+     "seat": 7,
+     "name": "松岡唯史"
+    },
+    {
+     "seat": 8,
+     "name": "川瀬厚美"
+    },
+    {
+     "seat": 9,
+     "name": "小粥努"
+    },
+    {
+     "seat": 10,
+     "name": "北村富男"
+    },
+    {
+     "seat": 11,
+     "name": "片野治樹"
+    },
+    {
+     "seat": 12,
+     "name": "古川理沙"
+    },
+    {
+     "seat": 13,
+     "name": "寺村典久"
+    },
+    {
+     "seat": 14,
+     "name": "近澤美佳子"
+    }
+   ],
+   "items": [
+    {
+     "no": "報告第1号",
+     "title": "専決処分の承認を求めることについて",
+     "result_orig": "全会一致承認",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "報告第2号",
+     "title": "専決処分の承認を求めることについて",
+     "result_orig": "全会一致承認",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第1号",
+     "title": "令和7年度海津市一般会計補正予算(第7号)",
+     "result_orig": "全会一致可決",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第2号",
+     "title": "令和7年度海津市水道事業会計補正予算(第2号)",
+     "result_orig": "全会一致可決",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第3号",
+     "title": "令和7年度海津市下水道事業会計補正予算(第2号)",
+     "result_orig": "全会一致可決",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第4号",
+     "title": "海津市職員の給与に関する条例等の一部を改正する条例について",
+     "result_orig": "全会一致可決",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第5号",
+     "title": "議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部を改正する条例について",
+     "date": "令和8年1月29日",
+     "result_orig": "賛成多数可決",
+     "votes": {
+      "1": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "6": {
+       "orig": "－",
+       "std": null
+      },
+      "7": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "14": {
+       "orig": "○",
+       "std": "賛成"
+      }
+     },
+     "counts": {
+      "賛成": 12,
+      "反対": 1
+     },
+     "check": null
+    },
+    {
+     "no": "議案第6号",
+     "title": "常勤の特別職職員の給与に関する条例の一部を改正する条例について",
+     "date": "令和8年1月29日",
+     "result_orig": "賛成多数可決",
+     "votes": {
+      "1": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "6": {
+       "orig": "－",
+       "std": null
+      },
+      "7": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "14": {
+       "orig": "○",
+       "std": "賛成"
+      }
+     },
+     "counts": {
+      "賛成": 12,
+      "反対": 1
+     },
+     "check": null
+    },
+    {
+     "no": "発議第1号",
+     "title": "議案第1号令和7年度海津市一般会計補正予算(第7号)に対する附帯決議について",
+     "result_orig": "全会一致可決",
+     "date": null,
+     "check": null
+    }
+   ],
+   "notes": [
+    "議会だより（賛否一覧表）は画像のPDF（文字の層が無い）。2つのAIが別々に目で書き写し、食い違いを画像で確かめた（2026-12-12）。"
+   ]
+  },
+  {
+   "label": "令和7年第4回定例会",
+   "year": 2025,
+   "source": {
+    "file": "shingikekka071216.pdf",
+    "format": "text-pdf-table",
+    "sha256": "ae9c68a62c0d6d4d4c0e60dffaec4aeaef6d846dac28826db41789b774c74071",
+    "kind": "議案審議結果",
+    "fetched_at": "2026-12-12",
+    "page_url": "https://www.city.kaizu.lg.jp/shisei/0000000712.html",
+    "url": "https://www.city.kaizu.lg.jp/shisei/cmsfiles/contents/0000000/712/shingikekka071216.pdf",
+    "dayori_file": "gikaidayori84.pdf",
+    "dayori_url": "https://www.city.kaizu.lg.jp/shisei/cmsfiles/contents/0000000/666/gikaidayori84.pdf",
+    "dayori_sha256": "578fcb706851d43d8d8cb0f5921c283a1651647aedf869ba93238b8fbe62ef98"
+   },
+   "members": [
+    {
+     "seat": 1,
+     "name": "水谷武博",
+     "group": "清政流和く会ら・ぶ",
+     "vacant": false
+    },
+    {
+     "seat": 2,
+     "name": "服部寿",
+     "group": "清政流和く会ら・ぶ",
+     "vacant": false
+    },
+    {
+     "seat": 3,
+     "name": "橋本武夫",
+     "group": "清政流和く会ら・ぶ",
+     "vacant": false
+    },
+    {
+     "seat": 4,
+     "name": "浅井まゆみ",
+     "group": "海津市議会公明党",
+     "vacant": false
+    },
+    {
+     "seat": 5,
+     "name": "六鹿正規",
+     "group": "民ノ風",
+     "vacant": false
+    },
+    {
+     "seat": 6,
+     "name": "伊藤久恵",
+     "group": "幸福実現党",
+     "vacant": false
+    },
+    {
+     "seat": 7,
+     "name": "松岡唯史",
+     "group": "日本共産党",
+     "vacant": false
+    },
+    {
+     "seat": 8,
+     "name": "川瀬厚美",
+     "group": "会派に属さない議員",
+     "vacant": false
+    },
+    {
+     "seat": 9,
+     "name": "小粥努",
+     "group": "会派に属さない議員",
+     "vacant": false
+    },
+    {
+     "seat": 10,
+     "name": "北村富男",
+     "group": "会派に属さない議員",
+     "vacant": false
+    },
+    {
+     "seat": 11,
+     "name": "片野治樹",
+     "group": "会派に属さない議員",
+     "vacant": false
+    },
+    {
+     "seat": 12,
+     "name": "古川理沙",
+     "group": "会派に属さない議員",
+     "vacant": false
+    },
+    {
+     "seat": 13,
+     "name": "寺村典久",
+     "group": "会派に属さない議員",
+     "vacant": false
+    },
+    {
+     "seat": 14,
+     "name": "近澤美佳子",
+     "group": "会派に属さない議員",
+     "vacant": false
+    }
+   ],
+   "items": [
+    {
+     "no": "報告第14号",
+     "title": "専決処分の報告について",
+     "result_orig": "-",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "報告第15号",
+     "title": "専決処分の報告について",
+     "result_orig": "-",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "報告第16号",
+     "title": "専決処分の報告について",
+     "result_orig": "-",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "報告第17号",
+     "title": "専決処分の承認を求めることについて",
+     "result_orig": "承認(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第67号",
+     "title": "令和7年度海津市一般会計補正予算(第4号)",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第68号",
+     "title": "令和7年度海津市クレール平田運営特別会計補正予算(第2号)",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第69号",
+     "title": "令和7年度海津市月見の里南濃運営特別会計補正予算(第2号)",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第70号",
+     "title": "令和7年度海津市国民健康保険特別会計補正予算(第2号)",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第71号",
+     "title": "令和7年度海津市水道事業会計補正予算(第1号)",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第72号",
+     "title": "令和7年度海津市下水道事業会計補正予算(第1号)",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第73号",
+     "title": "海津市乳児等通園支援事業の設備及び運営に関する基準を定める条例について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第74号",
+     "title": "海津市特定乳児等通園支援事業の運営に関する基準を定める条例について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第75号",
+     "title": "海津市立認定こども園条例の一部を改正する条例について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第76号",
+     "title": "都市公園条例の一部を改正する条例に対する修正動議",
+     "result_orig": "可決",
+     "date": "令和7年12月16日",
+     "check": null,
+     "votes": {
+      "1": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "11": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "12": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "14": {
+       "orig": "○",
+       "std": "賛成"
+      }
+     },
+     "counts": {
+      "賛成": 11,
+      "反対": 3
+     }
+    },
+    {
+     "no": "議案第76号",
+     "title": "海津市都市公園条例の一部を改正する条例について",
+     "result_orig": "修正可決(賛成多数)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第77号",
+     "title": "海津市火災予防条例の一部を改正する条例について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第78号",
+     "title": "岐阜県市町村会館組合規約の変更に関する協議について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第79号",
+     "title": "岐阜県市町村会館組合の解散及び財産処分並びに事務の承継等に関する協議について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第80号",
+     "title": "岐阜県市町村職員退職手当組合を組織する地方公共団体の数の減少及び岐阜県市町村職員退職手当組合規約の変更",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第81号",
+     "title": "指定管理者の指定について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "発議第4号",
+     "title": "議案第81号指定管理者の指定についてに対する附帯決議について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "派遣第4号",
+     "title": "議員派遣について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和7年第3回定例会",
+   "source": {
+    "file": "shingikekka070919.pdf",
+    "format": "text-pdf-table",
+    "sha256": "d7a2eac17058fe825b45102e120c69d18aa06231ae6b507737fc1828b5b84453",
+    "kind": "議案審議結果",
+    "fetched_at": "2026-12-12",
+    "page_url": "https://www.city.kaizu.lg.jp/shisei/0000000712.html",
+    "url": "https://www.city.kaizu.lg.jp/shisei/cmsfiles/contents/0000000/712/shingikekka070919.pdf",
+    "dayori_file": "212211_gikaidayori83.pdf",
+    "dayori_url": "https://www.city.kaizu.lg.jp/shisei/cmsfiles/contents/0000000/666/gikaidayori83.pdf",
+    "dayori_sha256": "105301d8575c2f9dd1969c9ff268bc4f14432f9b72141281b93b9988016d9a55",
+    "dayori_page": 2
+   },
+   "members": [
+    {
+     "seat": 1,
+     "name": "水谷武博"
+    },
+    {
+     "seat": 2,
+     "name": "服部寿"
+    },
+    {
+     "seat": 3,
+     "name": "橋本武夫"
+    },
+    {
+     "seat": 4,
+     "name": "浅井まゆみ"
+    },
+    {
+     "seat": 5,
+     "name": "六鹿正規"
+    },
+    {
+     "seat": 6,
+     "name": "伊藤久恵"
+    },
+    {
+     "seat": 7,
+     "name": "松岡唯史"
+    },
+    {
+     "seat": 8,
+     "name": "川瀬厚美"
+    },
+    {
+     "seat": 9,
+     "name": "小粥努"
+    },
+    {
+     "seat": 10,
+     "name": "北村富男"
+    },
+    {
+     "seat": 11,
+     "name": "片野治樹"
+    },
+    {
+     "seat": 12,
+     "name": "古川理沙"
+    },
+    {
+     "seat": 13,
+     "name": "寺村典久"
+    },
+    {
+     "seat": 14,
+     "name": "近澤美佳子"
+    }
+   ],
+   "items": [
+    {
+     "no": "報告第12号",
+     "title": "専決処分の報告について",
+     "result_orig": "―",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "報告第13号",
+     "title": "令和6年度決算に基づく健全化判断比率及び資金不足比率の報告について",
+     "result_orig": "―",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "諮問第3号",
+     "title": "人権擁護委員の推薦につき意見を求めることについて",
+     "result_orig": "適任(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "諮問第4号",
+     "title": "人権擁護委員の推薦につき意見を求めることについて",
+     "result_orig": "適任(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "諮問第5号",
+     "title": "人権擁護委員の推薦につき意見を求めることについて",
+     "result_orig": "適任(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第54号",
+     "title": "令和7年度海津市一般会計補正予算(第3号)",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第55号",
+     "title": "令和7年度海津市クレール平田運営特別会計補正予算(第1号)",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第56号",
+     "title": "令和7年度海津市月見の里南濃運営特別会計補正予算(第1号)",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
      "check": null
     },
     {
      "no": "議案第57号",
      "title": "令和7年度国民健康保険特別会計補正予算（第1号）",
-     "date": "9/19",
-     "result_orig": "可決",
+     "date": "令和7年9月19日",
+     "result_orig": "原案可決(賛成多数)",
      "counts": {
       "賛成": 12,
       "反対": 2
@@ -215,10 +2298,17 @@
      "check": null
     },
     {
+     "no": "議案第58号",
+     "title": "令和7年度海津市介護保険特別会計補正予算(第1号)",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
      "no": "議案第59号",
      "title": "令和7年度後期高齢者医療特別会計補正予算(第2号)",
-     "date": "9/19",
-     "result_orig": "可決",
+     "date": "令和7年9月19日",
+     "result_orig": "原案可決(賛成多数)",
      "counts": {
       "賛成": 12,
       "反対": 2
@@ -281,6 +2371,5919 @@
        "std": "賛成"
       }
      },
+     "check": null
+    },
+    {
+     "no": "議案第60号",
+     "title": "海津市廃棄物の処理及び清掃に関する条例の一部を改正する条例について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第61号",
+     "title": "海津市下水道条例等の一部を改正する条例について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第62号",
+     "title": "令和6年度海津市水道事業会計未処分利益剰余金の処分及び決算の認定について",
+     "result_orig": "原案可決及び認定(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "認定第1号",
+     "title": "令和6年度海津市一般会計決算の認定について",
+     "result_orig": "認定(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "認定第2号",
+     "title": "令和6年度海津市クレール平田運営特別会計決算の認定について",
+     "result_orig": "認定(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "認定第3号",
+     "title": "令和6年度海津市月見の里南濃運営特別会計決算の認定について",
+     "result_orig": "認定(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "認定第4号",
+     "title": "令和6年度海津市国民健康保険特別会計決算の認定について",
+     "result_orig": "認定(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "認定第5号",
+     "title": "令和6年度海津市介護保険特別会計決算の認定について",
+     "result_orig": "認定(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "認定第6号",
+     "title": "令和6年度海津市後期高齢者医療特別会計決算の認定について",
+     "result_orig": "認定(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "認定第7号",
+     "title": "令和6年度海津市下水道事業会計決算の認定について",
+     "result_orig": "認定(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "認定第8号",
+     "title": "令和6年度海津市駒野奥条入会財産区会計決算の認定について",
+     "result_orig": "認定(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "認定第9号",
+     "title": "令和6年度海津市羽沢財産区会計決算の認定について",
+     "result_orig": "認定(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第63号",
+     "title": "副市長の選任につき同意を求めることについて",
+     "date": "令和7年9月3日",
+     "result_orig": "同意(賛成多数)",
+     "counts": {
+      "賛成": 12,
+      "反対": 2
+     },
+     "votes": {
+      "1": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "8": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "12": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "14": {
+       "orig": "○",
+       "std": "賛成"
+      }
+     },
+     "check": null
+    },
+    {
+     "no": "議案第64号",
+     "title": "海津市企業職員の給与の種類及び基準に関する条例の一部を改正する条例について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第65号",
+     "title": "財産の貸付について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第66号",
+     "title": "工事請負契約の締結について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和7年第2回定例会",
+   "year": 2025,
+   "source": {
+    "file": "shingikekka070703.pdf",
+    "format": "text-pdf-table",
+    "sha256": "1246a4d4220d64eb5046b43aae98633371f95fa12439ee7d516824dbcd868386",
+    "kind": "議案審議結果",
+    "fetched_at": "2026-12-12",
+    "page_url": "https://www.city.kaizu.lg.jp/shisei/0000000712.html",
+    "url": "https://www.city.kaizu.lg.jp/shisei/cmsfiles/contents/0000000/712/shingikekka070703.pdf",
+    "dayori_file": "gikaidayori82.pdf",
+    "dayori_url": "https://www.city.kaizu.lg.jp/shisei/cmsfiles/contents/0000000/666/gikaidayori82.pdf",
+    "dayori_sha256": "d2438d2573e3d2e067e7a509d6bebb082c6c731f8604cd0ddb2100776226029f"
+   },
+   "members": [
+    {
+     "seat": 1,
+     "name": "水谷武博",
+     "group": "清政流和く会ら・ぶ",
+     "vacant": false
+    },
+    {
+     "seat": 2,
+     "name": "服部寿",
+     "group": "清政流和く会ら・ぶ",
+     "vacant": false
+    },
+    {
+     "seat": 3,
+     "name": "橋本武夫",
+     "group": "清政流和く会ら・ぶ",
+     "vacant": false
+    },
+    {
+     "seat": 4,
+     "name": "浅井まゆみ",
+     "group": "海津市議会公明党",
+     "vacant": false
+    },
+    {
+     "seat": 5,
+     "name": "六鹿正規",
+     "group": "民ノ風",
+     "vacant": false
+    },
+    {
+     "seat": 6,
+     "name": "伊藤久恵",
+     "group": "幸福実現党",
+     "vacant": false
+    },
+    {
+     "seat": 7,
+     "name": "松岡唯史",
+     "group": "日本共産党",
+     "vacant": false
+    },
+    {
+     "seat": 8,
+     "name": "川瀬厚美",
+     "group": "会派に属さない議員",
+     "vacant": false
+    },
+    {
+     "seat": 9,
+     "name": "小粥努",
+     "group": "会派に属さない議員",
+     "vacant": false
+    },
+    {
+     "seat": 10,
+     "name": "北村富男",
+     "group": "会派に属さない議員",
+     "vacant": false
+    },
+    {
+     "seat": 11,
+     "name": "片野治樹",
+     "group": "会派に属さない議員",
+     "vacant": false
+    },
+    {
+     "seat": 12,
+     "name": "古川理沙",
+     "group": "会派に属さない議員",
+     "vacant": false
+    },
+    {
+     "seat": 13,
+     "name": "寺村典久",
+     "group": "会派に属さない議員",
+     "vacant": false
+    },
+    {
+     "seat": 14,
+     "name": "近澤美佳子",
+     "group": "会派に属さない議員",
+     "vacant": false
+    }
+   ],
+   "items": [
+    {
+     "no": "議案第46号",
+     "title": "教育委員会委員の任命につき同意を求めることについて",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第47号",
+     "title": "公平委員会委員の選任につき同意を求めることについて",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第48号",
+     "title": "令和7年度海津市一般会計補正予算(第2号)",
+     "result_orig": "原案可決(賛成多数)",
+     "date": "令和7年6月30日",
+     "check": null,
+     "votes": {
+      "1": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "6": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "8": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "9": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "14": {
+       "orig": "○",
+       "std": "賛成"
+      }
+     },
+     "counts": {
+      "賛成": 11,
+      "反対": 3
+     }
+    },
+    {
+     "no": "議案第49号",
+     "title": "令和7年度海津市後期高齢者医療特別会計補正予算(第1号)",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第50号",
+     "title": "海津市職員の勤務時間、休暇等に関する条例及び海津市職員の育児休業等に関する条例の一部を改正する条例について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第51号",
+     "title": "海津市非常勤の特別職職員の報酬及び費用弁償に関する条例の一部を改正する条例について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第52号",
+     "title": "財産の取得について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第53号",
+     "title": "工事請負契約の変更について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "派遣第3号",
+     "title": "議員派遣について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和7年第2回臨時会",
+   "year": 2025,
+   "source": {
+    "file": "shingikekka070513.pdf",
+    "format": "text-pdf-table",
+    "sha256": "f4e82b4d96b8f8cb5cd90217ab53996e059ef7588be6b1d31cc2c82d952f7bed",
+    "kind": "議案審議結果",
+    "fetched_at": "2026-12-12",
+    "page_url": "https://www.city.kaizu.lg.jp/shisei/0000000712.html",
+    "url": "https://www.city.kaizu.lg.jp/shisei/cmsfiles/contents/0000000/712/shingikekka070513.pdf"
+   },
+   "members": [],
+   "items": [
+    {
+     "no": "報告第3号",
+     "title": "令和6年度海津市一般会計繰越明許費繰越計算書の報告について",
+     "result_orig": "-",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "報告第4号",
+     "title": "令和6年度海津市月見の里南濃運営特別会計繰越明許費繰越計算書の報告について",
+     "result_orig": "-",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "報告第5号",
+     "title": "令和6年度海津市水道事業会計予算繰越計算書の報告について",
+     "result_orig": "-",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "報告第6号",
+     "title": "令和6年度海津市下水道事業会計予算繰越計算書の報告について",
+     "result_orig": "-",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "報告第7号",
+     "title": "専決処分の報告について",
+     "result_orig": "-",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "報告第8号",
+     "title": "専決処分の承認を求めることについて",
+     "result_orig": "全会一致承認",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "報告第9号",
+     "title": "専決処分の承認を求めることについて",
+     "result_orig": "全会一致承認",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "報告第10号",
+     "title": "専決処分の承認を求めることについて",
+     "result_orig": "全会一致承認",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第41号",
+     "title": "監査委員の選任につき同意を求めることについて",
+     "result_orig": "全会一致同意",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第42号",
+     "title": "財産の取得について",
+     "result_orig": "全会一致可決",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第43号",
+     "title": "財産の取得について",
+     "result_orig": "全会一致可決",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第44号",
+     "title": "財産の取得について",
+     "result_orig": "全会一致可決",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第45号",
+     "title": "監査委員の選任につき同意を求めることについて",
+     "result_orig": "全会一致同意",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "派遣第2号",
+     "title": "議員派遣について",
+     "result_orig": "全会一致可決",
+     "date": null,
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和7年第1回定例会",
+   "year": 2025,
+   "source": {
+    "file": "shingikekka070321.pdf",
+    "format": "text-pdf-table",
+    "sha256": "143fd7f47df846e110074a5083f99e20b2f61d54166f84763948360536e99974",
+    "kind": "議案審議結果",
+    "fetched_at": "2026-12-12",
+    "page_url": "https://www.city.kaizu.lg.jp/shisei/0000000712.html",
+    "url": "https://www.city.kaizu.lg.jp/shisei/cmsfiles/contents/0000000/712/shingikekka070321.pdf",
+    "dayori_file": "gikaidayori81.pdf",
+    "dayori_url": "https://www.city.kaizu.lg.jp/shisei/cmsfiles/contents/0000000/666/gikaidayori81.pdf",
+    "dayori_sha256": "68381fb59403e0c515528d95c14e7a07ff580b47ab2504fb2be5c0d826d16ecd"
+   },
+   "members": [
+    {
+     "seat": 1,
+     "name": "水谷武博",
+     "group": "政和会・清流くらぶ",
+     "vacant": false
+    },
+    {
+     "seat": 2,
+     "name": "服部寿",
+     "group": "政和会・清流くらぶ",
+     "vacant": false
+    },
+    {
+     "seat": 3,
+     "name": "伊藤誠",
+     "group": "政和会・清流くらぶ",
+     "vacant": false
+    },
+    {
+     "seat": 4,
+     "name": "里雄淳意",
+     "group": "政和会・清流くらぶ",
+     "vacant": false
+    },
+    {
+     "seat": 5,
+     "name": "浅井まゆみ",
+     "group": "海津市議会公明党",
+     "vacant": false
+    },
+    {
+     "seat": 6,
+     "name": "伊藤久恵",
+     "group": "幸福実現党",
+     "vacant": false
+    },
+    {
+     "seat": 7,
+     "name": "松岡唯史",
+     "group": "日本共産党",
+     "vacant": false
+    },
+    {
+     "seat": 8,
+     "name": "二ノ宮一貴",
+     "group": "forかいづ",
+     "vacant": false
+    },
+    {
+     "seat": 9,
+     "name": "川瀬厚美",
+     "group": "会派に属さない議員",
+     "vacant": false
+    },
+    {
+     "seat": 10,
+     "name": "藤田敏彦",
+     "group": "会派に属さない議員",
+     "vacant": false
+    },
+    {
+     "seat": 11,
+     "name": "小粥努",
+     "group": "会派に属さない議員",
+     "vacant": false
+    },
+    {
+     "seat": 12,
+     "name": "北村富男",
+     "group": "会派に属さない議員",
+     "vacant": false
+    },
+    {
+     "seat": 13,
+     "name": "片野治樹",
+     "group": "会派に属さない議員",
+     "vacant": false
+    },
+    {
+     "seat": 14,
+     "name": "古川理沙",
+     "group": "会派に属さない議員",
+     "vacant": false
+    }
+   ],
+   "items": [
+    {
+     "no": "諮問第1号",
+     "title": "人権擁護委員の推薦につき意見を求めることについて",
+     "result_orig": "適任",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "諮問第2号",
+     "title": "人権擁護委員の推薦につき意見を求めることについて",
+     "result_orig": "適任",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第11号",
+     "title": "令和7年度海津市一般会計予算",
+     "result_orig": "原案可決(賛成多数)",
+     "date": "令和7年3月21日",
+     "check": null,
+     "votes": {
+      "1": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "8": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "9": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "14": {
+       "orig": "○",
+       "std": "賛成"
+      }
+     },
+     "counts": {
+      "賛成": 12,
+      "反対": 2
+     }
+    },
+    {
+     "no": "議案第12号",
+     "title": "令和7年度海津市クレール平田運営特別会計予算",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第13号",
+     "title": "令和7年度海津市月見の里南濃運営特別会計予算",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第14号",
+     "title": "令和7年度海津市国民健康保険特別会計予算",
+     "result_orig": "原案可決(賛成多数)",
+     "date": "令和7年3月21日",
+     "check": null,
+     "votes": {
+      "1": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "8": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "14": {
+       "orig": "○",
+       "std": "賛成"
+      }
+     },
+     "counts": {
+      "賛成": 13,
+      "反対": 1
+     }
+    },
+    {
+     "no": "議案第15号",
+     "title": "令和7年度海津市介護保険特別会計予算",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第16号",
+     "title": "令和7年度海津市後期高齢者医療特別会計予算",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第17号",
+     "title": "令和7年度海津市水道事業会計予算",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第18号",
+     "title": "令和7年度海津市下水道事業会計予算",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第19号",
+     "title": "令和7年度海津市駒野奥条入会財産区会計予算",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第20号",
+     "title": "令和7年度海津市羽沢財産区会計予算",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第21号",
+     "title": "令和6年度海津市一般会計補正予算(第9号)",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第22号",
+     "title": "令和6年度海津市クレール平田運営特別会計補正予算(第2号)",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第23号",
+     "title": "令和6年度海津市月見の里南濃運営特別会計補正予算(第3号)",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第24号",
+     "title": "令和6年度海津市国民健康保険特別会計補正予算(第3号)",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第25号",
+     "title": "令和6年度海津市介護保険特別会計補正予算(第3号)",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第26号",
+     "title": "令和6年度海津市後期高齢者医療特別会計補正予算(第2号)",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第27号",
+     "title": "令和6年度海津市水道事業会計補正予算(第3号)",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第28号",
+     "title": "令和6年度海津市下水道事業会計補正予算(第3号)",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第29号",
+     "title": "海津市附属機関設置条例について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第30号",
+     "title": "海津市附属機関等の見直しに伴う関係条例の整備に関する条例について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第31号",
+     "title": "海津市刑法等の一部を改正する法律の施行に伴う関係条例の整理に関する条例について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第32号",
+     "title": "海津市職員の勤務時間、休暇等に関する条例及び海津市職員の育児休業等に関する条例の一部を改正する条例について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第33号",
+     "title": "海津市職員の給与に関する条例等の一部を改正する条例について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第34号",
+     "title": "海津市会計年度任用職員の報酬、期末手当、勤勉手当及び費用弁償に関する条例の一部を改正する条例について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第35号",
+     "title": "海津市情報通信技術の活用による行政手続等に係る関係者の利便性の向上並びに行政運営の簡素化及び効率化を図るためのデジタル社会形成基本法等の一部を改正する法律の施行に伴う関係条例の整理に関する条例について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第36号",
+     "title": "海津市下水道条例の一部を改正する条例について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第37号",
+     "title": "海津市消防団員の定員、任免、給与、服務等に関する条例の一部を改正する条例について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第38号",
+     "title": "海津市消防団員等公務災害補償条例の一部を改正する条例について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第39号",
+     "title": "海津市非常勤消防団員に係る退職報償金の支給に関する条例の一部を改正する条例について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第40号",
+     "title": "市道路線の変更について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "発議第1号",
+     "title": "海津市議会基本条例について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "発議第2号",
+     "title": "海津市議会個人情報の保護に関する条例の一部を改正する条例について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "発議第3号",
+     "title": "海津市議会の解散決議について",
+     "result_orig": "原案可決(賛成多数)",
+     "date": "令和7年3月21日",
+     "check": null,
+     "votes": {
+      "1": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "8": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "10": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "11": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "14": {
+       "orig": "○",
+       "std": "賛成"
+      }
+     },
+     "counts": {
+      "賛成": 11,
+      "反対": 3
+     }
+    },
+    {
+     "no": "派遣第1号",
+     "title": "議員派遣について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和7年第1回臨時会",
+   "year": 2025,
+   "source": {
+    "file": "shingikekka070129.pdf",
+    "format": "text-pdf-table",
+    "sha256": "c88c5ec5c917f94c82e0234980e4de0729c5d8510f52b83befc6196d3cad4a59",
+    "kind": "議案審議結果",
+    "fetched_at": "2026-12-12",
+    "page_url": "https://www.city.kaizu.lg.jp/shisei/0000000712.html",
+    "url": "https://www.city.kaizu.lg.jp/shisei/cmsfiles/contents/0000000/712/shingikekka070129.pdf"
+   },
+   "members": [],
+   "items": [
+    {
+     "no": "報告第1号",
+     "title": "専決処分の報告について",
+     "result_orig": "-",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "報告第2号",
+     "title": "専決処分の承認を求めることについて",
+     "result_orig": "全会一致承認",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第1号",
+     "title": "令和6年度海津市一般会計補正予算(第8号)",
+     "result_orig": "全会一致可決",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第2号",
+     "title": "令和6年度海津市水道事業会計補正予算(第2号)",
+     "result_orig": "全会一致可決",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第3号",
+     "title": "令和6年度海津市下水道事業会計補正予算(第2号)",
+     "result_orig": "全会一致可決",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第4号",
+     "title": "海津市職員の給与に関する条例及び海津市一般職の任期付職員の採用及び給与の特例に関する条例の一部を改正する条例について",
+     "result_orig": "全会一致可決",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第5号",
+     "title": "海津市議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部を改正する条例について",
+     "result_orig": "全会一致可決",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第6号",
+     "title": "海津市常勤の特別職職員の給与に関する条例の一部を改正する条例について",
+     "result_orig": "全会一致可決",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第7号",
+     "title": "海津市文化会館条例を廃止する条例について",
+     "result_orig": "全会一致可決",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第8号",
+     "title": "海津市支所設置条例の一部を改正する条例について",
+     "result_orig": "全会一致可決",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第9号",
+     "title": "海津市まちづくり協働センター条例について",
+     "result_orig": "全会一致可決",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第10号",
+     "title": "海津市南濃総合福祉会館ゆとりの森条例の全部改正について",
+     "result_orig": "全会一致可決",
+     "date": null,
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和6年第4回定例会",
+   "year": 2024,
+   "source": {
+    "file": "shingikekka061216.pdf",
+    "format": "text-pdf-table",
+    "sha256": "d7b89183b76b81ca99ca8f0bcd17d4fc7d374e6d175928a5269c3eab4e27e991",
+    "kind": "議案審議結果",
+    "fetched_at": "2026-12-12",
+    "page_url": "https://www.city.kaizu.lg.jp/shisei/0000000712.html",
+    "url": "https://www.city.kaizu.lg.jp/shisei/cmsfiles/contents/0000000/712/shingikekka061216.pdf",
+    "dayori_file": "gikaidayori80.pdf",
+    "dayori_url": "https://www.city.kaizu.lg.jp/shisei/cmsfiles/contents/0000000/666/gikaidayori80.pdf",
+    "dayori_sha256": "8bb7f0b4ef831bdcbc6e87241874ea18c5a9a524495db65e4c30afa744096908"
+   },
+   "members": [
+    {
+     "seat": 1,
+     "name": "水谷武博",
+     "group": "政和会・清流くらぶ",
+     "vacant": false
+    },
+    {
+     "seat": 2,
+     "name": "服部寿",
+     "group": "政和会・清流くらぶ",
+     "vacant": false
+    },
+    {
+     "seat": 3,
+     "name": "伊藤誠",
+     "group": "政和会・清流くらぶ",
+     "vacant": false
+    },
+    {
+     "seat": 4,
+     "name": "里雄淳意",
+     "group": "政和会・清流くらぶ",
+     "vacant": false
+    },
+    {
+     "seat": 5,
+     "name": "浅井まゆみ",
+     "group": "海津市議会公明党",
+     "vacant": false
+    },
+    {
+     "seat": 6,
+     "name": "伊藤久恵",
+     "group": "幸福実現党",
+     "vacant": false
+    },
+    {
+     "seat": 7,
+     "name": "松岡唯史",
+     "group": "日本共産党",
+     "vacant": false
+    },
+    {
+     "seat": 8,
+     "name": "二ノ宮一貴",
+     "group": "forかいづ",
+     "vacant": false
+    },
+    {
+     "seat": 9,
+     "name": "川瀬厚美",
+     "group": "会派に属さない議員",
+     "vacant": false
+    },
+    {
+     "seat": 10,
+     "name": "藤田敏彦",
+     "group": "会派に属さない議員",
+     "vacant": false
+    },
+    {
+     "seat": 11,
+     "name": "小粥努",
+     "group": "会派に属さない議員",
+     "vacant": false
+    },
+    {
+     "seat": 12,
+     "name": "北村富男",
+     "group": "会派に属さない議員",
+     "vacant": false
+    },
+    {
+     "seat": 13,
+     "name": "片野治樹",
+     "group": "会派に属さない議員",
+     "vacant": false
+    },
+    {
+     "seat": 14,
+     "name": "古川理沙",
+     "group": "会派に属さない議員",
+     "vacant": false
+    }
+   ],
+   "items": [
+    {
+     "no": "報告第13号",
+     "title": "専決処分の報告について",
+     "result_orig": "-",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "報告第14号",
+     "title": "専決処分の承認を求めることについて",
+     "result_orig": "全会一致承認",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第60号",
+     "title": "令和6年度海津市一般会計補正予算(第6号)",
+     "result_orig": "全会一致可決",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第61号",
+     "title": "令和6年度海津市クレール平田運営特別会計補正予算(第1号)",
+     "result_orig": "全会一致可決",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第62号",
+     "title": "令和6年度海津市月見の里南濃運営特別会計補正予算(第2号)",
+     "result_orig": "全会一致可決",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第63号",
+     "title": "令和6年度海津市介護保険特別会計補正予算(第2号)",
+     "result_orig": "全会一致可決",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第64号",
+     "title": "令和6年度海津市水道事業会計補正予算(第1号)",
+     "result_orig": "全会一致可決",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第65号",
+     "title": "令和6年度海津市下水道事業会計補正予算(第1号)",
+     "result_orig": "全会一致可決",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第66号",
+     "title": "海津市公共施設予約システムの導入等に伴う関係条例の整備に関する条例について",
+     "result_orig": "全会一致可決",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第67号",
+     "title": "海津市図書館条例の一部を改正する条例について",
+     "result_orig": "全会一致可決",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第68号",
+     "title": "海津市歴史民俗資料館条例の全部改正について",
+     "result_orig": "全会一致可決",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第69号",
+     "title": "海津市行政手続における特定の個人を識別するための番号の利用等に関する法律に基づく個人番号の利用及び特定個人情報の提供に関する条例の一部を改正する条例について",
+     "result_orig": "全会一致可決",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第70号",
+     "title": "海津市空き家等の適正管理に関する条例の一部を改正する条例について",
+     "result_orig": "全会一致可決",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第71号",
+     "title": "海津市羽根谷だんだん公園キャンプ場条例の一部を改正する条例について",
+     "result_orig": "全会一致可決",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第72号",
+     "title": "海津市水道事業の布設工事監督者の配置基準及び資格基準並びに水道技術管理者の資格基準に関する条例の一部を改正する条例について",
+     "result_orig": "全会一致可決",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第73号",
+     "title": "財産の取得について",
+     "result_orig": "全会一致可決",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第74号",
+     "title": "岐阜市と海津市との間の証明書の交付等に係る事務委託の廃止に関する協議について",
+     "result_orig": "全会一致可決",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第75号",
+     "title": "大垣市と海津市との間の証明書の交付等に係る事務委託の廃止に関する協議について",
+     "result_orig": "全会一致可決",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第76号",
+     "title": "羽島市と海津市との間の証明書の交付等に係る事務委託の廃止に関する協議について",
+     "result_orig": "全会一致可決",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第77号",
+     "title": "各務原市と海津市との間の証明書の交付等に係る事務委託の廃止に関する協議について",
+     "result_orig": "全会一致可決",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第78号",
+     "title": "山県市と海津市との間の証明書の交付等に係る事務委託の廃止に関する協議について",
+     "result_orig": "全会一致可決",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第79号",
+     "title": "瑞穂市と海津市との間の証明書の交付等に係る事務委託の廃止に関する協議について",
+     "result_orig": "全会一致可決",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第80号",
+     "title": "本巣市と海津市との間の証明書の交付等に係る事務委託の廃止に関する協議について",
+     "result_orig": "全会一致可決",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第81号",
+     "title": "海津市と岐南町との間の証明書の交付等に係る事務委託の廃止に関する協議について",
+     "result_orig": "全会一致可決",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第82号",
+     "title": "海津市と笠松町との間の証明書の交付等に係る事務委託の廃止に関する協議について",
+     "result_orig": "全会一致可決",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第83号",
+     "title": "海津市と北方町との間の証明書の交付等に係る事務委託の廃止に関する協議について",
+     "result_orig": "全会一致可決",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第84号",
+     "title": "海津市と養老町との間の証明書の交付等に係る事務委託の廃止に関する協議について",
+     "result_orig": "全会一致可決",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第85号",
+     "title": "海津市と垂井町との間の証明書の交付等に係る事務委託の廃止に関する協議について",
+     "result_orig": "全会一致可決",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第86号",
+     "title": "海津市と関ケ原町との間の証明書の交付等に係る事務委託の廃止に関する協議について",
+     "result_orig": "全会一致可決",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第87号",
+     "title": "海津市と神戸町との間の証明書の交付等に係る事務委託の廃止に関する協議について",
+     "result_orig": "全会一致可決",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第88号",
+     "title": "海津市と輪之内町との間の証明書の交付等に係る事務委託の廃止に関する協議について",
+     "result_orig": "全会一致可決",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第89号",
+     "title": "海津市と安八町との間の証明書の交付等に係る事務委託の廃止に関する協議について",
+     "result_orig": "全会一致可決",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第90号",
+     "title": "海津市と揖斐川町との間の証明書の交付等に係る事務委託の廃止に関する協議について",
+     "result_orig": "全会一致可決",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第91号",
+     "title": "海津市と大野町との間の証明書の交付等に係る事務委託の廃止に関する協議について",
+     "result_orig": "全会一致可決",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第92号",
+     "title": "海津市と池田町との間の証明書の交付等に係る事務委託の廃止に関する協議について",
+     "result_orig": "全会一致可決",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "請願第5号",
+     "title": "「再審法改正を求める意見書」を国に提出することについての請願",
+     "result_orig": "全会一致採択",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "発議第11号",
+     "title": "海津市議会ハラスメント防止条例について",
+     "result_orig": "全会一致可決",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "発議第12号",
+     "title": "海津市議会議員一般選挙を海津市長選挙と同時に執行するための措置を取る決議について",
+     "result_orig": "賛成多数可決",
+     "date": "令和6年12月16日",
+     "check": null,
+     "votes": {
+      "1": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "8": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "10": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "11": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "14": {
+       "orig": "○",
+       "std": "賛成"
+      }
+     },
+     "counts": {
+      "賛成": 11,
+      "反対": 3
+     }
+    },
+    {
+     "no": "発議第13号",
+     "title": "刑事訴訟法の再審規定の改正を求める意見書について",
+     "result_orig": "全会一致可決",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "派遣第3号",
+     "title": "議員派遣について",
+     "result_orig": "全会一致可決",
+     "date": null,
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和6年第3回定例会",
+   "year": 2024,
+   "source": {
+    "file": "shingikekka060920.pdf",
+    "format": "text-pdf-table",
+    "sha256": "b8b78e41a2921d980e5bec8b889a58995a719063ef5decf8c348b01f9515b47e",
+    "kind": "議案審議結果",
+    "fetched_at": "2026-12-12",
+    "page_url": "https://www.city.kaizu.lg.jp/shisei/0000000712.html",
+    "url": "https://www.city.kaizu.lg.jp/shisei/cmsfiles/contents/0000000/712/shingikekka060920.pdf",
+    "dayori_file": "gikaidayori79.pdf",
+    "dayori_url": "https://www.city.kaizu.lg.jp/shisei/cmsfiles/contents/0000000/666/gikaidayori79.pdf",
+    "dayori_sha256": "94f0e708ead3715ab79561848a2837456c8897f471cfd96d0e8a5c3c983cb808"
+   },
+   "members": [
+    {
+     "seat": 1,
+     "name": "水谷武博",
+     "group": "政和会・清流くらぶ",
+     "vacant": false
+    },
+    {
+     "seat": 2,
+     "name": "服部寿",
+     "group": "政和会・清流くらぶ",
+     "vacant": false
+    },
+    {
+     "seat": 3,
+     "name": "伊藤誠",
+     "group": "政和会・清流くらぶ",
+     "vacant": false
+    },
+    {
+     "seat": 4,
+     "name": "里雄淳意",
+     "group": "政和会・清流くらぶ",
+     "vacant": false
+    },
+    {
+     "seat": 5,
+     "name": "浅井まゆみ",
+     "group": "海津市議会公明党",
+     "vacant": false
+    },
+    {
+     "seat": 6,
+     "name": "伊藤久恵",
+     "group": "幸福実現党",
+     "vacant": false
+    },
+    {
+     "seat": 7,
+     "name": "松岡唯史",
+     "group": "日本共産党",
+     "vacant": false
+    },
+    {
+     "seat": 8,
+     "name": "二ノ宮一貴",
+     "group": "forかいづ",
+     "vacant": false
+    },
+    {
+     "seat": 9,
+     "name": "川瀬厚美",
+     "group": "会派に属さない議員",
+     "vacant": false
+    },
+    {
+     "seat": 10,
+     "name": "藤田敏彦",
+     "group": "会派に属さない議員",
+     "vacant": false
+    },
+    {
+     "seat": 11,
+     "name": "小粥努",
+     "group": "会派に属さない議員",
+     "vacant": false
+    },
+    {
+     "seat": 12,
+     "name": "北村富男",
+     "group": "会派に属さない議員",
+     "vacant": false
+    },
+    {
+     "seat": 13,
+     "name": "片野治樹",
+     "group": "会派に属さない議員",
+     "vacant": false
+    },
+    {
+     "seat": 14,
+     "name": "古川理沙",
+     "group": "会派に属さない議員",
+     "vacant": false
+    }
+   ],
+   "items": [
+    {
+     "no": "報告第10号",
+     "title": "専決処分の報告について",
+     "result_orig": "-",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "報告第11号",
+     "title": "専決処分の報告について",
+     "result_orig": "-",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "報告第12号",
+     "title": "令和5年度決算に基づく健全化判断比率及び資金不足比率の報告について",
+     "result_orig": "-",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "諮問第3号",
+     "title": "人権擁護委員の推薦につき意見を求めることについて",
+     "result_orig": "適任",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "諮問第4号",
+     "title": "人権擁護委員の推薦につき意見を求めることについて",
+     "result_orig": "適任",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第51号",
+     "title": "令和6年度海津市一般会計補正予算(第4号)",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第52号",
+     "title": "令和6年度海津市月見の里南濃運営特別会計補正予算(第1号)",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第53号",
+     "title": "令和6年度海津市国民健康保険特別会計補正予算(第2号)",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第54号",
+     "title": "令和6年度海津市介護保険特別会計補正予算(第1号)",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第55号",
+     "title": "令和6年度海津市後期高齢者医療特別会計補正予算(第1号)",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第56号",
+     "title": "海津市福祉医療費助成に関する条例の一部を改正する条例について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第57号",
+     "title": "海津市国民健康保険条例の一部を改正する条例について",
+     "result_orig": "原案可決(賛成多数)",
+     "date": "令和6年9月20日",
+     "check": null,
+     "votes": {
+      "1": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "7": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "8": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "11": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "14": {
+       "orig": "○",
+       "std": "賛成"
+      }
+     },
+     "counts": {
+      "賛成": 11,
+      "反対": 3
+     }
+    },
+    {
+     "no": "議案第58号",
+     "title": "市道路線の変更について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第59号",
+     "title": "令和5年度海津市水道事業会計未処分利益剰余金の処分及び決算の認定について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "認定第1号",
+     "title": "令和5年度海津市一般会計決算の認定について",
+     "result_orig": "原案可決(賛成多数)",
+     "date": "令和6年9月20日",
+     "check": null,
+     "votes": {
+      "1": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "7": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "11": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "14": {
+       "orig": "○",
+       "std": "賛成"
+      }
+     },
+     "counts": {
+      "賛成": 12,
+      "反対": 2
+     }
+    },
+    {
+     "no": "認定第2号",
+     "title": "令和5年度海津市クレール平田運営特別会計決算の認定について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "認定第3号",
+     "title": "令和5年度海津市月見の里南濃運営特別会計決算の認定について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "認定第4号",
+     "title": "令和5年度海津市国民健康保険特別会計決算の認定について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "認定第5号",
+     "title": "令和5年度海津市介護保険特別会計決算の認定について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "認定第6号",
+     "title": "令和5年度海津市後期高齢者医療特別会計決算の認定について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "認定第7号",
+     "title": "令和5年度海津市下水道事業会計決算の認定について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "認定第8号",
+     "title": "令和5年度海津市駒野奥条入会財産区会計決算の認定について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "認定第9号",
+     "title": "令和5年度海津市羽沢財産区会計決算の認定について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "発議第6号",
+     "title": "海津市議会広報の発行に関する条例を廃止する条例について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "発議第7号",
+     "title": "海津市議会広報広聴委員会条例について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "発議第8号",
+     "title": "海津市議会委員会条例の一部を改正する条例について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "発議第9号",
+     "title": "海津市議会の個人情報の保護に関する条例施行規程の一部を改正する告示について",
+     "result_orig": "原案可決(賛成多数)",
+     "date": "令和6年9月3日",
+     "check": null,
+     "votes": {
+      "1": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "7": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "8": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "11": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "14": {
+       "orig": "○",
+       "std": "賛成"
+      }
+     },
+     "counts": {
+      "賛成": 11,
+      "反対": 3
+     }
+    },
+    {
+     "no": "発議第10号",
+     "title": "学校給食費の無償化を求める意見書について",
+     "result_orig": "原案可決(賛成多数)",
+     "date": "令和6年9月3日",
+     "check": null,
+     "votes": {
+      "1": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "7": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "10": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "11": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "14": {
+       "orig": "○",
+       "std": "賛成"
+      }
+     },
+     "counts": {
+      "賛成": 11,
+      "反対": 3
+     }
+    }
+   ]
+  },
+  {
+   "label": "令和6年第2回定例会",
+   "year": 2024,
+   "source": {
+    "file": "shingikekka060617.pdf",
+    "format": "text-pdf-table",
+    "sha256": "130b5e013f65d539a8388d13d8a7b994a179c5760ecf1b00fe06b0c62a850fd8",
+    "kind": "議案審議結果",
+    "fetched_at": "2026-12-12",
+    "page_url": "https://www.city.kaizu.lg.jp/shisei/0000000712.html",
+    "url": "https://www.city.kaizu.lg.jp/shisei/cmsfiles/contents/0000000/712/shingikekka060617.pdf",
+    "dayori_file": "gikaidayori78.pdf",
+    "dayori_url": "https://www.city.kaizu.lg.jp/shisei/cmsfiles/contents/0000000/666/gikaidayori78.pdf",
+    "dayori_sha256": "328e6e644785e2780dee917fa21ba4fbd00011c42a53b1d2cb42bc1cd1a650a5"
+   },
+   "members": [
+    {
+     "seat": 1,
+     "name": "水谷武博",
+     "group": "清政流和く会ら・ぶ",
+     "vacant": false
+    },
+    {
+     "seat": 2,
+     "name": "服部寿",
+     "group": "清政流和く会ら・ぶ",
+     "vacant": false
+    },
+    {
+     "seat": 3,
+     "name": "伊藤誠",
+     "group": "清政流和く会ら・ぶ",
+     "vacant": false
+    },
+    {
+     "seat": 4,
+     "name": "里雄淳意",
+     "group": "清政流和く会ら・ぶ",
+     "vacant": false
+    },
+    {
+     "seat": 5,
+     "name": "浅井まゆみ",
+     "group": "海津市議会公明党",
+     "vacant": false
+    },
+    {
+     "seat": 6,
+     "name": "伊藤久恵",
+     "group": "幸福実現党",
+     "vacant": false
+    },
+    {
+     "seat": 7,
+     "name": "松岡唯史",
+     "group": "日本共産党",
+     "vacant": false
+    },
+    {
+     "seat": 8,
+     "name": "二ノ宮一貴",
+     "group": "forかいづ",
+     "vacant": false
+    },
+    {
+     "seat": 9,
+     "name": "川瀬厚美",
+     "group": "属会さ派なにい議員",
+     "vacant": false
+    },
+    {
+     "seat": 10,
+     "name": "藤田敏彦",
+     "group": "属会さ派なにい議員",
+     "vacant": false
+    },
+    {
+     "seat": 11,
+     "name": "小粥努",
+     "group": "属会さ派なにい議員",
+     "vacant": false
+    },
+    {
+     "seat": 12,
+     "name": "北村富男",
+     "group": "属会さ派なにい議員",
+     "vacant": false
+    },
+    {
+     "seat": 13,
+     "name": "片野治樹",
+     "group": "属会さ派なにい議員",
+     "vacant": false
+    },
+    {
+     "seat": 14,
+     "name": "古川理沙",
+     "group": "属会さ派なにい議員",
+     "vacant": false
+    }
+   ],
+   "items": [
+    {
+     "no": "報告第1号",
+     "title": "令和5年度海津市一般会計繰越明許費繰越計算書の報告について",
+     "result_orig": "-",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "報告第2号",
+     "title": "令和5年度海津市水道事業会計予算繰越計算書の報告について",
+     "result_orig": "-",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "報告第3号",
+     "title": "令和5年度海津市下水道事業会計予算繰越計算書の報告について",
+     "result_orig": "-",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "報告第4号",
+     "title": "専決処分の報告について",
+     "result_orig": "-",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "報告第5号",
+     "title": "専決処分の承認を求めることについて",
+     "result_orig": "承認",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "報告第6号",
+     "title": "専決処分の承認を求めることについて",
+     "result_orig": "承認",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "報告第7号",
+     "title": "専決処分の承認を求めることについて",
+     "result_orig": "承認",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "報告第8号",
+     "title": "専決処分の承認を求めることについて",
+     "result_orig": "承認",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "報告第9号",
+     "title": "専決処分の承認を求めることについて",
+     "result_orig": "承認",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第39号",
+     "title": "監査委員の選任につき同意を求めることについて",
+     "result_orig": "同意",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第40号",
+     "title": "公平委員会委員の選任につき同意を求めることについて",
+     "result_orig": "同意",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第41号",
+     "title": "教育委員会委員の任命につき同意を求めることについて",
+     "result_orig": "同意",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第42号",
+     "title": "令和6年度海津市一般会計補正予算(第3号)",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第43号",
+     "title": "令和6年度海津市国民健康保険特別会計補正予算(第1号)",
+     "result_orig": "原案可決(賛成多数)",
+     "date": "令和6年6月17日",
+     "check": null,
+     "votes": {
+      "1": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "7": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "8": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "14": {
+       "orig": "○",
+       "std": "賛成"
+      }
+     },
+     "counts": {
+      "賛成": 12,
+      "反対": 2
+     }
+    },
+    {
+     "no": "議案第44号",
+     "title": "海津市職員の特殊勤務手当に関する条例の一部を改正する条例について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第45号",
+     "title": "工事請負契約の締結について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第46号",
+     "title": "工事請負契約の締結について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第47号",
+     "title": "財産の取得について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第48号",
+     "title": "財産の取得について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第49号",
+     "title": "岐阜県後期高齢者医療広域連合規約を変更する協議について",
+     "result_orig": "原案可決(賛成多数)",
+     "date": "令和6年6月4日",
+     "check": null,
+     "votes": {
+      "1": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "7": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "8": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "14": {
+       "orig": "○",
+       "std": "賛成"
+      }
+     },
+     "counts": {
+      "賛成": 12,
+      "反対": 2
+     }
+    },
+    {
+     "no": "議案第50号",
+     "title": "教育委員会教育長の任命につき同意を求めることについて",
+     "result_orig": "同意",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "発議第5号",
+     "title": "海津市議会の個人情報の保護に関する条例施行規程の一部を改正する告示について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "派遣第2号",
+     "title": "議員派遣について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和6年第1回定例会",
+   "year": 2024,
+   "source": {
+    "file": "shingikekka060322.pdf",
+    "format": "text-pdf-table",
+    "sha256": "07c69ee43e5c59c64765e0f98db28712b7e4c958f7f7a312dbee11f763c64341",
+    "kind": "議案審議結果",
+    "fetched_at": "2026-12-12",
+    "page_url": "https://www.city.kaizu.lg.jp/shisei/0000000712.html",
+    "url": "https://www.city.kaizu.lg.jp/shisei/cmsfiles/contents/0000000/712/shingikekka060322.pdf",
+    "dayori_file": "gikaidayori77.pdf",
+    "dayori_url": "https://www.city.kaizu.lg.jp/shisei/cmsfiles/contents/0000000/666/gikaidayori77.pdf",
+    "dayori_sha256": "443f3bbf1eed6511f556a77bdd131ee68ad30d1b5c4c72f5f2fc84414ae49606"
+   },
+   "members": [
+    {
+     "seat": 1,
+     "name": "水谷武博",
+     "group": "清政流和く会ら・ぶ",
+     "vacant": false
+    },
+    {
+     "seat": 2,
+     "name": "服部寿",
+     "group": "清政流和く会ら・ぶ",
+     "vacant": false
+    },
+    {
+     "seat": 3,
+     "name": "伊藤誠",
+     "group": "清政流和く会ら・ぶ",
+     "vacant": false
+    },
+    {
+     "seat": 4,
+     "name": "里雄淳意",
+     "group": "清政流和く会ら・ぶ",
+     "vacant": false
+    },
+    {
+     "seat": 5,
+     "name": "浅井まゆみ",
+     "group": "海津市議会公明党",
+     "vacant": false
+    },
+    {
+     "seat": 6,
+     "name": "伊藤久恵",
+     "group": "幸福実現党",
+     "vacant": false
+    },
+    {
+     "seat": 7,
+     "name": "松岡唯史",
+     "group": "日本共産党",
+     "vacant": false
+    },
+    {
+     "seat": 8,
+     "name": "二ノ宮一貴",
+     "group": "forかいづ",
+     "vacant": false
+    },
+    {
+     "seat": 9,
+     "name": "川瀬厚美",
+     "group": "属会さ派なにい議員",
+     "vacant": false
+    },
+    {
+     "seat": 10,
+     "name": "藤田敏彦",
+     "group": "属会さ派なにい議員",
+     "vacant": false
+    },
+    {
+     "seat": 11,
+     "name": "小粥努",
+     "group": "属会さ派なにい議員",
+     "vacant": false
+    },
+    {
+     "seat": 12,
+     "name": "北村富男",
+     "group": "属会さ派なにい議員",
+     "vacant": false
+    },
+    {
+     "seat": 13,
+     "name": "片野治樹",
+     "group": "属会さ派なにい議員",
+     "vacant": false
+    },
+    {
+     "seat": 14,
+     "name": "古川理沙",
+     "group": "属会さ派なにい議員",
+     "vacant": false
+    }
+   ],
+   "items": [
+    {
+     "no": "諮問第1号",
+     "title": "人権擁護委員の推薦につき意見を求めることについて",
+     "result_orig": "適任",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "諮問第2号",
+     "title": "人権擁護委員の推薦につき意見を求めることについて",
+     "result_orig": "適任",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第5号",
+     "title": "令和6年度海津市一般会計予算",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第6号",
+     "title": "令和6年度海津市クレール平田運営特別会計予算",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第7号",
+     "title": "令和6年度海津市月見の里南濃運営特別会計予算",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第8号",
+     "title": "令和6年度海津市国民健康保険特別会計予算",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第9号",
+     "title": "令和6年度海津市介護保険特別会計予算",
+     "result_orig": "原案可決(賛成多数)",
+     "date": "令和6年3月22日",
+     "check": null,
+     "votes": {
+      "1": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "8": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "14": {
+       "orig": "○",
+       "std": "賛成"
+      }
+     },
+     "counts": {
+      "賛成": 13,
+      "反対": 1
+     }
+    },
+    {
+     "no": "議案第10号",
+     "title": "令和6年度海津市後期高齢者医療特別会計予算",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第11号",
+     "title": "令和6年度海津市水道事業会計予算",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第12号",
+     "title": "令和6年度海津市下水道事業会計予算",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第13号",
+     "title": "令和6年度海津市駒野奥条入会財産区会計予算",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第14号",
+     "title": "令和6年度海津市羽沢財産区会計予算",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第15号",
+     "title": "令和5年度海津市一般会計補正予算(第6号)",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第16号",
+     "title": "令和5年度海津市クレール平田運営特別会計補正予算(第2号)",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第17号",
+     "title": "令和5年度海津市月見の里南濃運営特別会計補正予算(第1号)",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第18号",
+     "title": "令和5年度海津市国民健康保険特別会計補正予算(第4号)",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第19号",
+     "title": "令和5年度海津市介護保険特別会計補正予算(第3号)",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第20号",
+     "title": "令和5年度海津市後期高齢者医療特別会計補正予算(第2号)",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第21号",
+     "title": "令和5年度海津市水道事業会計補正予算(第2号)",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第22号",
+     "title": "令和5年度海津市下水道事業会計補正予算(第2号)",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第23号",
+     "title": "令和5年度海津市駒野奥条入会財産区会計補正予算(第1号)",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第24号",
+     "title": "海津市職員の勤務時間、休暇等に関する条例等の一部を改正する条例について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第25号",
+     "title": "海津市会計年度任用職員の報酬、期末手当及び費用弁償に関する条例等の一部を改正する条例について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第26号",
+     "title": "海津市手数料徴収条例の一部を改正する条例について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第27号",
+     "title": "海津市監査委員条例及び海津市水道事業及び下水道事業の設置等に関する条例の一部を改正する条例について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第28号",
+     "title": "海津市南濃総合福祉会館ゆとりの森条例の一部を改正する条例について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第29号",
+     "title": "海津市介護保険条例の一部を改正する条例について",
+     "result_orig": "原案可決(賛成多数)",
+     "date": "令和6年3月22日",
+     "check": null,
+     "votes": {
+      "1": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "8": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "14": {
+       "orig": "○",
+       "std": "賛成"
+      }
+     },
+     "counts": {
+      "賛成": 13,
+      "反対": 1
+     }
+    },
+    {
+     "no": "議案第30号",
+     "title": "海津市こども未来館条例について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第31号",
+     "title": "海津市道の駅(地域食材供給施設等)条例及び海津市道の駅月見の里南濃条例の一部を改正する条例について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第32号",
+     "title": "海津市羽根谷だんだん公園キャンプ場条例の一部を改正する条例について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第33号",
+     "title": "海津市水道事業給水条例及び海津市水道事業の布設工事監督者の配置基準及び資格基準並びに水道技術管理者の資格基準に関する条例の一部を改正する条例について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第34号",
+     "title": "海津市総合教育センター条例について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第35号",
+     "title": "海津市体育施設条例の一部を改正する条例について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第36号",
+     "title": "海津市消防団員等公務災害補償条例の一部を改正する条例について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第37号",
+     "title": "市道路線の認定について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第38号",
+     "title": "令和6年度海津市一般会計補正予算(第1号)",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "発議第1号",
+     "title": "海津市議会委員会条例の一部を改正する条例について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "発議第2号",
+     "title": "海津市議会広報の発行に関する条例の一部を改正する条例について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "発議第3号",
+     "title": "パレスチナ自治区ガザ地区における人道目的即時停戦等の実現に関する決議について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "発議第4号",
+     "title": "議案第5号令和6年度海津市一般会計予算に対する附帯決議について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "派遣第1号",
+     "title": "議員派遣について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和6年第1回臨時会",
+   "year": 2024,
+   "source": {
+    "file": "shingikekka060129.pdf",
+    "format": "text-pdf-table",
+    "sha256": "bb63c4385523342d015f207ebae76d970cc21c9c854ca4bea250844fe263e54e",
+    "kind": "議案審議結果",
+    "fetched_at": "2026-12-12",
+    "page_url": "https://www.city.kaizu.lg.jp/shisei/0000000712.html",
+    "url": "https://www.city.kaizu.lg.jp/shisei/cmsfiles/contents/0000000/712/shingikekka060129.pdf"
+   },
+   "members": [],
+   "items": [
+    {
+     "no": "議案第1号",
+     "title": "令和5年度海津市一般会計補正予算(第5号)",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第2号",
+     "title": "財産の取得について",
+     "result_orig": "原案可決(賛成多数)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第3号",
+     "title": "工事請負契約の変更について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第4号",
+     "title": "工事請負契約の変更について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和5年第4回定例会",
+   "year": 2023,
+   "source": {
+    "file": "shingikekka051215.pdf",
+    "format": "text-pdf-table",
+    "sha256": "f5a31dd47a83606cb88c76f219453cd3d068ba6ca6417b05e845a3c77ab8b112",
+    "kind": "議案審議結果",
+    "fetched_at": "2026-12-12",
+    "page_url": "https://www.city.kaizu.lg.jp/shisei/0000000712.html",
+    "url": "https://www.city.kaizu.lg.jp/shisei/cmsfiles/contents/0000000/712/shingikekka051215.pdf",
+    "dayori_file": "gikaidayori76.pdf",
+    "dayori_url": "https://www.city.kaizu.lg.jp/shisei/cmsfiles/contents/0000000/666/gikaidayori76.pdf",
+    "dayori_sha256": "c55d0345ea307cd3e99cc836f572d92e54b0d25371800cf932bd74bc6d9b901f"
+   },
+   "members": [
+    {
+     "seat": 1,
+     "name": "水谷武博",
+     "group": "清政流和く会ら・ぶ",
+     "vacant": false
+    },
+    {
+     "seat": 2,
+     "name": "服部寿",
+     "group": "清政流和く会ら・ぶ",
+     "vacant": false
+    },
+    {
+     "seat": 3,
+     "name": "伊藤誠",
+     "group": "清政流和く会ら・ぶ",
+     "vacant": false
+    },
+    {
+     "seat": 4,
+     "name": "里雄淳意",
+     "group": "清政流和く会ら・ぶ",
+     "vacant": false
+    },
+    {
+     "seat": 5,
+     "name": "浅井まゆみ",
+     "group": "海津市議会公明党",
+     "vacant": false
+    },
+    {
+     "seat": 6,
+     "name": "伊藤久恵",
+     "group": "幸福実現党",
+     "vacant": false
+    },
+    {
+     "seat": 7,
+     "name": "松岡唯史",
+     "group": "日本共産党",
+     "vacant": false
+    },
+    {
+     "seat": 8,
+     "name": "二ノ宮一貴",
+     "group": "forかいづ",
+     "vacant": false
+    },
+    {
+     "seat": 9,
+     "name": "川瀬厚美",
+     "group": "属会さ派なにい議員",
+     "vacant": false
+    },
+    {
+     "seat": 10,
+     "name": "藤田敏彦",
+     "group": "属会さ派なにい議員",
+     "vacant": false
+    },
+    {
+     "seat": 11,
+     "name": "小粥努",
+     "group": "属会さ派なにい議員",
+     "vacant": false
+    },
+    {
+     "seat": 12,
+     "name": "北村富男",
+     "group": "属会さ派なにい議員",
+     "vacant": false
+    },
+    {
+     "seat": 13,
+     "name": "片野治樹",
+     "group": "属会さ派なにい議員",
+     "vacant": false
+    },
+    {
+     "seat": 14,
+     "name": "古川理沙",
+     "group": "属会さ派なにい議員",
+     "vacant": false
+    }
+   ],
+   "items": [
+    {
+     "no": "報告第11号",
+     "title": "専決処分の報告について",
+     "result_orig": "-",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "報告第12号",
+     "title": "専決処分の報告について",
+     "result_orig": "-",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第99号",
+     "title": "令和5年度海津市一般会計補正予算(第4号)",
+     "result_orig": "原案可決(賛成多数)",
+     "date": "令和5年12月15日",
+     "check": null,
+     "votes": {
+      "1": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "8": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "14": {
+       "orig": "○",
+       "std": "賛成"
+      }
+     },
+     "counts": {
+      "賛成": 13,
+      "反対": 1
+     }
+    },
+    {
+     "no": "議案第100号",
+     "title": "令和5年度海津市クレール平田運営特別会計補正予算(第1号)",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第101号",
+     "title": "令和5年度海津市国民健康保険特別会計補正予算(第3号)",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第102号",
+     "title": "令和5年度海津市介護保険特別会計補正予算(第2号)",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第103号",
+     "title": "令和5年度海津市水道事業会計補正予算(第1号)",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第104号",
+     "title": "令和5年度海津市下水道事業会計補正予算(第1号)",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第105号",
+     "title": "海津市組織改編に伴う関係条例の整備に関する条例について",
+     "result_orig": "原案可決(賛成多数)",
+     "date": "令和5年12月15日",
+     "check": null,
+     "votes": {
+      "1": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "8": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "14": {
+       "orig": "○",
+       "std": "賛成"
+      }
+     },
+     "counts": {
+      "賛成": 13,
+      "反対": 1
+     }
+    },
+    {
+     "no": "議案第106号",
+     "title": "海津市教育に関する事務の職務権限の特例に関する条例について",
+     "result_orig": "原案可決(賛成多数)",
+     "date": "令和5年12月15日",
+     "check": null,
+     "votes": {
+      "1": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "8": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "14": {
+       "orig": "○",
+       "std": "賛成"
+      }
+     },
+     "counts": {
+      "賛成": 13,
+      "反対": 1
+     }
+    },
+    {
+     "no": "議案第107号",
+     "title": "海津市職員の給与に関する条例及び海津市一般職の任期付職員の採用及び給与の特例に関する条例の一部を改正する条例について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第108号",
+     "title": "海津市議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部を改正する条例について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第109号",
+     "title": "海津市常勤の特別職職員の給与に関する条例の一部を改正する条例について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第110号",
+     "title": "海津市手数料徴収条例の一部を改正する条例について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第111号",
+     "title": "海津市国民健康保険税条例の一部を改正する条例について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第112号",
+     "title": "海津市留守家庭児童教室条例の一部を改正する条例について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第113号",
+     "title": "海津市空家等対策協議会設置条例の一部を改正する条例について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第114号",
+     "title": "海津市火災予防条例の一部を改正する条例について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第115号",
+     "title": "海津市手数料徴収条例の一部を改正する条例について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "派遣第2号",
+     "title": "議員派遣について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和5年第3回定例会",
+   "year": 2023,
+   "source": {
+    "file": "shingikekka050922.pdf",
+    "format": "text-pdf-table",
+    "sha256": "d4065eaa2572969a0e2dbe20f9584803061c66ded4efad83ec51badb3c2ca23a",
+    "kind": "議案審議結果",
+    "fetched_at": "2026-12-12",
+    "page_url": "https://www.city.kaizu.lg.jp/shisei/0000000712.html",
+    "url": "https://www.city.kaizu.lg.jp/shisei/cmsfiles/contents/0000000/712/shingikekka050922.pdf"
+   },
+   "members": [],
+   "items": [
+    {
+     "no": "報告第10号",
+     "title": "専決処分の報告について",
+     "result_orig": "-",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第87号",
+     "title": "令和5年度海津市一般会計補正予算(第3号)",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第88号",
+     "title": "令和5年度海津市国民健康保険特別会計補正予算(第2号)",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第89号",
+     "title": "令和5年度海津市介護保険特別会計補正予算(第1号)",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第90号",
+     "title": "令和5年度海津市後期高齢者医療特別会計補正予算(第1号)",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第91号",
+     "title": "海津市職員の給与に関する条例の一部を改正する条例について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第92号",
+     "title": "海津市印鑑条例の一部を改正する条例について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第93号",
+     "title": "海津市市営住宅条例の一部を改正する条例について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第94号",
+     "title": "海津市立小学校及び中学校設置条例の一部を改正する条例について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第95号",
+     "title": "工事請負契約の締結について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第96号",
+     "title": "指定管理者の指定について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第97号",
+     "title": "令和4年度海津市水道事業会計未処分利益剰余金の処分及び決算の認定について",
+     "result_orig": "可決及び認定(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "認定第1号",
+     "title": "令和4年度海津市一般会計決算の認定について",
+     "result_orig": "認定(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "認定第2号",
+     "title": "令和4年度海津市クレール平田運営特別会計決算の認定について",
+     "result_orig": "認定(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "認定第3号",
+     "title": "令和4年度海津市月見の里南濃運営特別会計決算の認定について",
+     "result_orig": "認定(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "認定第4号",
+     "title": "令和4年度海津市介護老人保健施設在宅介護支援センター特別会計決算の認定について",
+     "result_orig": "認定(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "認定第5号",
+     "title": "令和4年度海津市国民健康保険特別会計決算の認定について",
+     "result_orig": "認定(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "認定第6号",
+     "title": "令和4年度海津市介護保険特別会計決算の認定について",
+     "result_orig": "認定(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "認定第7号",
+     "title": "令和4年度海津市後期高齢者医療特別会計決算の認定について",
+     "result_orig": "認定(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "認定第8号",
+     "title": "令和4年度海津市下水道事業会計決算の認定について",
+     "result_orig": "認定(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "認定第9号",
+     "title": "令和4年度海津市介護老人福祉施設事業特別会計決算の認定について",
+     "result_orig": "認定(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "認定第10号",
+     "title": "令和4年度海津市介護老人保健施設事業特別会計決算の認定について",
+     "result_orig": "認定(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "認定第11号",
+     "title": "令和4年度海津市駒野奥条入会財産区会計決算の認定について",
+     "result_orig": "認定(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "認定第12号",
+     "title": "令和4年度海津市羽沢財産区会計決算の認定について",
+     "result_orig": "認定(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "発議第3号",
+     "title": "海津市議会広報の発行に関する条例の一部を改正する条例について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第98号",
+     "title": "監査委員の選任につき同意を求めることについて",
+     "result_orig": "同意",
+     "date": null,
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和5年第2回定例会",
+   "year": 2023,
+   "source": {
+    "file": "shingikekka050619.pdf",
+    "format": "text-pdf-table",
+    "sha256": "e6bd669cb28b36ab174b9654ca5bb6f8f93d4fd7ed0ec6f05a7cd6a7f21768fd",
+    "kind": "議案審議結果",
+    "fetched_at": "2026-12-12",
+    "page_url": "https://www.city.kaizu.lg.jp/shisei/0000000712.html",
+    "url": "https://www.city.kaizu.lg.jp/shisei/cmsfiles/contents/0000000/712/shingikekka050619.pdf",
+    "dayori_file": "gikaidayori74.pdf",
+    "dayori_url": "https://www.city.kaizu.lg.jp/shisei/cmsfiles/contents/0000000/666/gikaidayori74.pdf",
+    "dayori_sha256": "cf114ca15adeb45d73abc3db51e68d2a83670d516bec3da95bf63ff52ec1a9d7"
+   },
+   "members": [
+    {
+     "seat": 1,
+     "name": "水谷武博",
+     "group": "清政流和く会ら・ぶ",
+     "vacant": false
+    },
+    {
+     "seat": 2,
+     "name": "服部寿",
+     "group": "清政流和く会ら・ぶ",
+     "vacant": false
+    },
+    {
+     "seat": 3,
+     "name": "橋本武夫",
+     "group": "清政流和く会ら・ぶ",
+     "vacant": false
+    },
+    {
+     "seat": 4,
+     "name": "里雄淳意",
+     "group": "清政流和く会ら・ぶ",
+     "vacant": false
+    },
+    {
+     "seat": 5,
+     "name": "川瀬厚美",
+     "group": "市民の声",
+     "vacant": false
+    },
+    {
+     "seat": 6,
+     "name": "藤田敏彦",
+     "group": "市民の声",
+     "vacant": false
+    },
+    {
+     "seat": 7,
+     "name": "浅井まゆみ",
+     "group": "海津市議会公明党",
+     "vacant": false
+    },
+    {
+     "seat": 8,
+     "name": "伊藤久恵",
+     "group": "幸福実現党",
+     "vacant": false
+    },
+    {
+     "seat": 9,
+     "name": "松岡唯史",
+     "group": "日本共産党",
+     "vacant": false
+    },
+    {
+     "seat": 10,
+     "name": "二ノ宮一貴",
+     "group": "forかいづ",
+     "vacant": false
+    },
+    {
+     "seat": 11,
+     "name": "小粥努",
+     "group": "属会さ派なにい議員",
+     "vacant": false
+    },
+    {
+     "seat": 12,
+     "name": "北村富男",
+     "group": "属会さ派なにい議員",
+     "vacant": false
+    },
+    {
+     "seat": 13,
+     "name": "片野治樹",
+     "group": "属会さ派なにい議員",
+     "vacant": false
+    },
+    {
+     "seat": 14,
+     "name": "古川理沙",
+     "group": "属会さ派なにい議員",
+     "vacant": false
+    }
+   ],
+   "items": [
+    {
+     "no": "報告第2号",
+     "title": "令和4年度海津市一般会計繰越明許費繰越計算書の報告について",
+     "result_orig": "―",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "報告第3号",
+     "title": "令和4年度海津市下水道事業会計予算繰越計算書の報告について",
+     "result_orig": "―",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "報告第4号",
+     "title": "専決処分の報告について",
+     "result_orig": "―",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "報告第5号",
+     "title": "専決処分の報告について",
+     "result_orig": "―",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "報告第6号",
+     "title": "専決処分の承認を求めることについて",
+     "result_orig": "承認",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "報告第7号",
+     "title": "専決処分の承認を求めることについて",
+     "result_orig": "承認",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "報告第8号",
+     "title": "専決処分の承認を求めることについて",
+     "result_orig": "承認",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "報告第9号",
+     "title": "専決処分の承認を求めることについて",
+     "result_orig": "承認",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第37号",
+     "title": "固定資産評価審査委員会委員の選任につき同意を求めることについて",
+     "result_orig": "同意",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第38号",
+     "title": "固定資産評価審査委員会委員の選任につき同意を求めることについて",
+     "result_orig": "同意",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第39号",
+     "title": "固定資産評価審査委員会委員の選任につき同意を求めることについて",
+     "result_orig": "同意",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第40号",
+     "title": "公平委員会委員の選任につき同意を求めることについて",
+     "result_orig": "同意",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第41号",
+     "title": "農業委員会委員の任命につき同意を求めることについて",
+     "result_orig": "同意",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第42号",
+     "title": "農業委員会委員の任命につき同意を求めることについて",
+     "result_orig": "同意",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第43号",
+     "title": "農業委員会委員の任命につき同意を求めることについて",
+     "result_orig": "同意",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第44号",
+     "title": "農業委員会委員の任命につき同意を求めることについて",
+     "result_orig": "同意",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第45号",
+     "title": "農業委員会委員の任命につき同意を求めることについて",
+     "result_orig": "同意",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第46号",
+     "title": "農業委員会委員の任命につき同意を求めることについて",
+     "result_orig": "同意",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第47号",
+     "title": "農業委員会委員の任命につき同意を求めることについて",
+     "result_orig": "同意",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第48号",
+     "title": "農業委員会委員の任命につき同意を求めることについて",
+     "result_orig": "同意",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第49号",
+     "title": "農業委員会委員の任命につき同意を求めることについて",
+     "result_orig": "同意",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第50号",
+     "title": "農業委員会委員の任命につき同意を求めることについて",
+     "result_orig": "同意",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第51号",
+     "title": "農業委員会委員の任命につき同意を求めることについて",
+     "result_orig": "同意",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第52号",
+     "title": "農業委員会委員の任命につき同意を求めることについて",
+     "result_orig": "同意",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第53号",
+     "title": "農業委員会委員の任命につき同意を求めることについて",
+     "result_orig": "同意",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第54号",
+     "title": "農業委員会委員の任命につき同意を求めることについて",
+     "result_orig": "同意",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第55号",
+     "title": "農業委員会委員の任命につき同意を求めることについて",
+     "result_orig": "同意",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第56号",
+     "title": "農業委員会委員の任命につき同意を求めることについて",
+     "result_orig": "同意",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第57号",
+     "title": "農業委員会委員の任命につき同意を求めることについて",
+     "result_orig": "同意",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第58号",
+     "title": "農業委員会委員の任命につき同意を求めることについて",
+     "result_orig": "同意",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第59号",
+     "title": "農業委員会委員の任命につき同意を求めることについて",
+     "result_orig": "同意",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第60号",
+     "title": "農業委員会委員の任命につき同意を求めることについて",
+     "result_orig": "同意",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第61号",
+     "title": "農業委員会委員の任命につき同意を求めることについて",
+     "result_orig": "同意",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第62号",
+     "title": "農業委員会委員の任命につき同意を求めることについて",
+     "result_orig": "同意",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第63号",
+     "title": "農業委員会委員の任命につき同意を求めることについて",
+     "result_orig": "同意",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第64号",
+     "title": "農業委員会委員の任命につき同意を求めることについて",
+     "result_orig": "同意",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第65号",
+     "title": "農業委員会委員の任命につき同意を求めることについて",
+     "result_orig": "同意",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第66号",
+     "title": "農業委員会委員の任命につき同意を求めることについて",
+     "result_orig": "同意",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第67号",
+     "title": "農業委員会委員の任命につき同意を求めることについて",
+     "result_orig": "同意",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第68号",
+     "title": "農業委員会委員の任命につき同意を求めることについて",
+     "result_orig": "同意",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第69号",
+     "title": "農業委員会委員の任命につき同意を求めることについて",
+     "result_orig": "同意",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第70号",
+     "title": "農業委員会委員の任命につき同意を求めることについて",
+     "result_orig": "同意",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第71号",
+     "title": "農業委員会委員の任命につき同意を求めることについて",
+     "result_orig": "同意",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第72号",
+     "title": "農業委員会委員の任命につき同意を求めることについて",
+     "result_orig": "同意",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第73号",
+     "title": "農業委員会委員の任命につき同意を求めることについて",
+     "result_orig": "同意",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第74号",
+     "title": "農業委員会委員の任命につき同意を求めることについて",
+     "result_orig": "同意",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第75号",
+     "title": "農業委員会委員の任命につき同意を求めることについて",
+     "result_orig": "同意",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第76号",
+     "title": "教育委員会委員の任命につき同意を求めることについて",
+     "result_orig": "同意",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第77号",
+     "title": "令和5年度海津市一般会計補正予算(第2号)",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第78号",
+     "title": "令和5年度海津市国民健康保険特別会計補正予算(第1号)",
+     "result_orig": "原案可決(賛成多数)",
+     "date": "令和5年6月19日",
+     "check": null,
+     "votes": {
+      "1": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "9": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "10": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "14": {
+       "orig": "○",
+       "std": "賛成"
+      }
+     },
+     "counts": {
+      "賛成": 12,
+      "反対": 2
+     }
+    },
+    {
+     "no": "議案第79号",
+     "title": "海津市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例及び海津市家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第80号",
+     "title": "海津市家庭的保育事業等の設備及び運営に関する基準を定める条例及び海津市放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第81号",
+     "title": "海津市市営住宅条例の一部を改正する条例について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第82号",
+     "title": "海津市火災予防条例の一部を改正する条例について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第83号",
+     "title": "工事請負契約の締結について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第84号",
+     "title": "工事請負契約の締結について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第85号",
+     "title": "財産の取得について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第86号",
+     "title": "財産の取得について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "発議第2号",
+     "title": "海津市議会議員の請負の状況の公表に関する条例について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和5年第1回定例会",
+   "year": 2023,
+   "source": {
+    "file": "shingikekka050322.pdf",
+    "format": "text-pdf-table",
+    "sha256": "456a8a8ec39ec5ea5f0445cd033a712564e45e31abbb6e8b224ad65aa59a91a7",
+    "kind": "議案審議結果",
+    "fetched_at": "2026-12-12",
+    "page_url": "https://www.city.kaizu.lg.jp/shisei/0000000712.html",
+    "url": "https://www.city.kaizu.lg.jp/shisei/cmsfiles/contents/0000000/712/shingikekka050322.pdf",
+    "dayori_file": "gikaidayori73.pdf",
+    "dayori_url": "https://www.city.kaizu.lg.jp/shisei/cmsfiles/contents/0000000/666/gikaidayori73.pdf",
+    "dayori_sha256": "50ab12a0a4a4196ba803b4462e56b0f6a137282ab4f4d33b0825e4d6b30194a3"
+   },
+   "members": [
+    {
+     "seat": 1,
+     "name": "水谷武博",
+     "group": "清政流和く会ら・ぶ",
+     "vacant": false
+    },
+    {
+     "seat": 2,
+     "name": "服部寿",
+     "group": "清政流和く会ら・ぶ",
+     "vacant": false
+    },
+    {
+     "seat": 3,
+     "name": "橋本武夫",
+     "group": "清政流和く会ら・ぶ",
+     "vacant": false
+    },
+    {
+     "seat": 4,
+     "name": "里雄淳意",
+     "group": "清政流和く会ら・ぶ",
+     "vacant": false
+    },
+    {
+     "seat": 5,
+     "name": "川瀬厚美",
+     "group": "市民の声",
+     "vacant": false
+    },
+    {
+     "seat": 6,
+     "name": "藤田敏彦",
+     "group": "市民の声",
+     "vacant": false
+    },
+    {
+     "seat": 7,
+     "name": "浅井まゆみ",
+     "group": "海津市議会公明党",
+     "vacant": false
+    },
+    {
+     "seat": 8,
+     "name": "伊藤久恵",
+     "group": "幸福実現党",
+     "vacant": false
+    },
+    {
+     "seat": 9,
+     "name": "松岡唯史",
+     "group": "日本共産党",
+     "vacant": false
+    },
+    {
+     "seat": 10,
+     "name": "二ノ宮一貴",
+     "group": "forかいづ",
+     "vacant": false
+    },
+    {
+     "seat": 11,
+     "name": "小粥努",
+     "group": "属会さ派なにい議員",
+     "vacant": false
+    },
+    {
+     "seat": 12,
+     "name": "北村富男",
+     "group": "属会さ派なにい議員",
+     "vacant": false
+    },
+    {
+     "seat": 13,
+     "name": "片野治樹",
+     "group": "属会さ派なにい議員",
+     "vacant": false
+    },
+    {
+     "seat": 14,
+     "name": "古川理沙",
+     "group": "属会さ派なにい議員",
+     "vacant": false
+    }
+   ],
+   "items": [
+    {
+     "no": "議案第2号",
+     "title": "令和5年度海津市一般会計予算",
+     "result_orig": "原案可決(賛成多数)",
+     "date": "令和5年3月22日",
+     "check": null,
+     "votes": {
+      "1": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "9": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "10": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "14": {
+       "orig": "○",
+       "std": "賛成"
+      }
+     },
+     "counts": {
+      "賛成": 12,
+      "反対": 2
+     }
+    },
+    {
+     "no": "議案第3号",
+     "title": "令和5年度海津市クレール平田運営特別会計予算",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第4号",
+     "title": "令和5年度海津市月見の里南濃運営特別会計予算",
+     "result_orig": "原案可決(賛成多数)",
+     "date": "令和5年3月22日",
+     "check": null,
+     "votes": {
+      "1": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "10": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "14": {
+       "orig": "○",
+       "std": "賛成"
+      }
+     },
+     "counts": {
+      "賛成": 13,
+      "反対": 1
+     }
+    },
+    {
+     "no": "議案第5号",
+     "title": "令和5年度海津市国民健康保険特別会計予算",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第6号",
+     "title": "令和5年度海津市介護保険特別会計予算",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第7号",
+     "title": "令和5年度海津市後期高齢者医療特別会計予算",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第8号",
+     "title": "令和5年度海津市水道事業会計予算",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第9号",
+     "title": "令和5年度海津市下水道事業会計予算",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第10号",
+     "title": "令和5年度海津市駒野奥条入会財産区会計予算",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第11号",
+     "title": "令和5年度海津市羽沢財産区会計予算",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第12号",
+     "title": "令和4年度海津市一般会計補正予算(第9号)",
+     "result_orig": "原案可決(賛成多数)",
+     "date": "令和5年3月22日",
+     "check": null,
+     "votes": {
+      "1": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "9": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "10": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "14": {
+       "orig": "○",
+       "std": "賛成"
+      }
+     },
+     "counts": {
+      "賛成": 12,
+      "反対": 2
+     }
+    },
+    {
+     "no": "議案第13号",
+     "title": "令和4年度海津市クレール平田運営特別会計補正予算(第2号)",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第14号",
+     "title": "令和4年度海津市月見の里南濃運営特別会計補正予算(第2号)",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第15号",
+     "title": "令和4年度海津市国民健康保険特別会計補正予算(第2号)",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第16号",
+     "title": "令和4年度海津市後期高齢者医療特別会計補正予算(第2号)",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第17号",
+     "title": "令和4年度海津市水道事業会計補正予算(第3号)",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第18号",
+     "title": "令和4年度海津市下水道事業会計補正予算(第3号)",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第19号",
+     "title": "令和4年度海津市介護老人福祉施設事業特別会計補正予算(第3号)",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第20号",
+     "title": "令和4年度海津市介護老人保健施設事業特別会計補正予算(第3号)",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第21号",
+     "title": "海津市職員定数条例の一部を改正する条例について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第22号",
+     "title": "海津市非常勤の特別職職員の報酬及び費用弁償に関する条例の一部を改正する条例について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第23号",
+     "title": "海津市定年前に退職する意思を有する職員の募集等に関する条例の一部を改正する条例について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第24号",
+     "title": "海津市基金条例の一部を改正する条例について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第25号",
+     "title": "海津市個人情報保護法施行条例について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第26号",
+     "title": "海津市情報公開・個人情報保護審査会条例について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第27号",
+     "title": "海津市情報通信技術を活用した行政の推進に関する条例について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第28号",
+     "title": "海津市国民健康保険税条例の一部を改正する条例について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第29号",
+     "title": "海津市廃棄物の処理及び清掃に関する条例の一部を改正する条例について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第30号",
+     "title": "海津市老人福祉施設条例の全部改正について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第31号",
+     "title": "海津市国民健康保険条例の一部を改正する条例について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第32号",
+     "title": "海津市羽根谷だんだん公園キャンプ場条例について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第33号",
+     "title": "海津市教職員住宅条例を廃止する条例について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第34号",
+     "title": "海津市公民館条例の一部を改正する条例について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第35号",
+     "title": "財産の無償貸付について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第36号",
+     "title": "市道路線の認定、廃止及び変更について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "発議第1号",
+     "title": "海津市議会の個人情報の保護に関する条例について",
+     "result_orig": "原案可決(賛成多数)",
+     "date": "令和5年3月22日",
+     "check": null,
+     "votes": {
+      "1": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "10": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "14": {
+       "orig": "○",
+       "std": "賛成"
+      }
+     },
+     "counts": {
+      "賛成": 13,
+      "反対": 1
+     }
+    },
+    {
+     "no": "派遣第1号",
+     "title": "議員派遣について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和5年第1回臨時会",
+   "year": 2023,
+   "source": {
+    "file": "shingikekka050123.pdf",
+    "format": "text-pdf-table",
+    "sha256": "c45fe405f37e3c421ff8ff1aa62a1b7e9f0a847fc000a3e59a8d06368a2089d3",
+    "kind": "議案審議結果",
+    "fetched_at": "2026-12-12",
+    "page_url": "https://www.city.kaizu.lg.jp/shisei/0000000712.html",
+    "url": "https://www.city.kaizu.lg.jp/shisei/cmsfiles/contents/0000000/712/shingikekka050123.pdf"
+   },
+   "members": [],
+   "items": [
+    {
+     "no": "報告第1号",
+     "title": "専決処分の報告について",
+     "result_orig": "―",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第1号",
+     "title": "令和4年度海津市一般会計補正予算(第8号)",
+     "result_orig": "全会一致可決",
+     "date": "令和5年1月23日",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和4年第4回定例会",
+   "year": 2022,
+   "source": {
+    "file": "shingikekka041215.pdf",
+    "format": "text-pdf-table",
+    "sha256": "8c8ed12004523f6ba444349c00e0e304e6ed23a9be24b0ddd8314e615095557b",
+    "kind": "議案審議結果",
+    "fetched_at": "2026-12-12",
+    "page_url": "https://www.city.kaizu.lg.jp/shisei/0000000712.html",
+    "url": "https://www.city.kaizu.lg.jp/shisei/cmsfiles/contents/0000000/712/shingikekka041215.pdf"
+   },
+   "members": [],
+   "items": [
+    {
+     "no": "議案第74号",
+     "title": "令和4年度海津市一般会計補正予算(第7号)",
+     "result_orig": "原案可決(賛成多数)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第75号",
+     "title": "令和4年度海津市水道事業会計補正予算(第2号)",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第76号",
+     "title": "令和4年度海津市下水道事業会計補正予算(第2号)",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第77号",
+     "title": "令和4年度海津市介護老人福祉施設事業特別会計補正予算(第2号)",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第78号",
+     "title": "令和4年度海津市介護老人保健施設事業特別会計補正予算(第2号)",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第79号",
+     "title": "地方公務員法の一部を改正する法律の施行に伴う関係条例の整備に関する条例について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第80号",
+     "title": "海津市職員の給与に関する条例及び海津市一般職の任期付職員の採用及び給与の特例に関する条例の一部を改正する条例について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第81号",
+     "title": "海津市議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部を改正する条例について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第82号",
+     "title": "海津市常勤の特別職職員の給与に関する条例の一部を改正する条例について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第83号",
+     "title": "海津市会計年度任用職員の報酬、期末手当及び費用弁償に関する条例の一部を改正する条例について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第84号",
+     "title": "海津市過疎地域の持続的発展の支援に関する特別措置法の適用に伴う固定資産税の特例に関する条例について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第85号",
+     "title": "海津市立認定こども園条例の一部を改正する条例について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第86号",
+     "title": "海津市市営住宅条例の一部を改正する条例について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第87号",
+     "title": "財産の無償譲渡について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第88号",
+     "title": "市道路線の廃止について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "派遣第3号",
+     "title": "議員派遣について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和4年第3回定例会",
+   "year": 2022,
+   "source": {
+    "file": "shingikekka040922.pdf",
+    "format": "text-pdf-table",
+    "sha256": "6f54aa60f7d0d5d32c4fb5202f41c904e3989d46610aa12d0ced5f79f971e577",
+    "kind": "議案審議結果",
+    "fetched_at": "2026-12-12",
+    "page_url": "https://www.city.kaizu.lg.jp/shisei/0000000712.html",
+    "url": "https://www.city.kaizu.lg.jp/shisei/cmsfiles/contents/0000000/712/shingikekka040922.pdf"
+   },
+   "members": [],
+   "items": [
+    {
+     "no": "諮問第3号",
+     "title": "人権擁護委員の推薦につき意見を求めることについて",
+     "result_orig": "適任",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "諮問第4号",
+     "title": "人権擁護委員の推薦につき意見を求めることについて",
+     "result_orig": "適任",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "諮問第5号",
+     "title": "人権擁護委員の推薦につき意見を求めることについて",
+     "result_orig": "適任",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第49号",
+     "title": "令和4年度海津市一般会計補正予算(第5号)",
+     "result_orig": "原案可決(賛成多数)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第50号",
+     "title": "令和4年度海津市クレール平田運営特別会計補正予算(第1号)",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第51号",
+     "title": "令和4年度海津市月見の里南濃運営特別会計補正予算(第1号)",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第52号",
+     "title": "令和4年度海津市介護老人保健施設在宅介護支援センター特別会計補正予算(第1号)",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第53号",
+     "title": "令和4年度海津市国民健康保険特別会計補正予算(第1号)",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第54号",
+     "title": "令和4年度海津市介護保険特別会計補正予算(第2号)",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第55号",
+     "title": "令和4年度海津市後期高齢者医療特別会計補正予算(第1号)",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第56号",
+     "title": "令和4年度海津市水道事業会計補正予算(第1号)",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第57号",
+     "title": "令和4年度海津市下水道事業会計補正予算(第1号)",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第58号",
+     "title": "令和4年度海津市介護老人福祉施設事業特別会計補正予算(第1号)",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第59号",
+     "title": "令和4年度海津市介護老人保健施設事業特別会計補正予算(第1号)",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第60号",
+     "title": "海津市職員の育児休業等に関する条例の一部を改正する条例について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第61号",
+     "title": "海津市役所職員互助会設置に関する条例の一部を改正する条例について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第62号",
+     "title": "海津市職員の給与に関する条例の一部を改正する条例について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第63号",
+     "title": "海津市会計年度任用職員の報酬、期末手当及び費用弁償に関する条例の一部を改正する条例について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第64号",
+     "title": "海津市手数料徴収条例の一部を改正する条例について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第65号",
+     "title": "海津市介護老人保健施設等条例及び海津市特別養護老人ホーム等条例を廃止する条例について",
+     "result_orig": "原案可決(賛成多数)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第66号",
+     "title": "海津市立学校施設使用条例の一部を改正する条例について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第67号",
+     "title": "海津市過疎地域持続的発展計画の策定について",
+     "result_orig": "原案可決(賛成多数)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第68号",
+     "title": "財産の無償譲渡及び無償貸与について",
+     "result_orig": "原案可決(賛成多数)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第69号",
+     "title": "令和3年度海津市水道事業会計未処分利益剰余金の処分及び決算の認定について",
+     "result_orig": "原案可決及び認定(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第70号",
+     "title": "工事請負契約の締結について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第71号",
+     "title": "工事請負契約の締結について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第72号",
+     "title": "工事請負契約の締結について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "認定第1号",
+     "title": "令和3年度海津市一般会計決算の認定について",
+     "result_orig": "認定(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "認定第2号",
+     "title": "令和3年度海津市クレール平田運営特別会計決算の認定について",
+     "result_orig": "認定(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "認定第3号",
+     "title": "令和3年度海津市月見の里南濃運営特別会計決算の認定について",
+     "result_orig": "認定(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "認定第4号",
+     "title": "令和3年度海津市介護老人保健施設在宅介護支援センター特別会計決算の認定について",
+     "result_orig": "認定(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "認定第5号",
+     "title": "令和3年度海津市国民健康保険特別会計決算の認定について",
+     "result_orig": "認定(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "認定第6号",
+     "title": "令和3年度海津市介護保険特別会計決算の認定について",
+     "result_orig": "認定(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "認定第7号",
+     "title": "令和3年度海津市後期高齢者医療特別会計決算の認定について",
+     "result_orig": "認定(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "認定第8号",
+     "title": "令和3年度海津市下水道事業会計決算の認定について",
+     "result_orig": "認定(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "認定第9号",
+     "title": "令和3年度海津市介護老人福祉施設事業特別会計決算の認定について",
+     "result_orig": "認定(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "認定第10号",
+     "title": "令和3年度海津市介護老人保健施設事業特別会計決算の認定について",
+     "result_orig": "認定(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "認定第11号",
+     "title": "令和3年度海津市駒野奥条入会財産区会計決算の認定について",
+     "result_orig": "認定(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "認定第12号",
+     "title": "令和3年度海津市羽沢財産区会計決算の認定について",
+     "result_orig": "認定(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "請願第3号",
+     "title": "消費税率を当面5%に引下げることを求める請願",
+     "result_orig": "不採択(賛成少数)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "請願第4号",
+     "title": "消費税のインボイス制度実施延期を求める請願",
+     "result_orig": "不採択(賛成少数)",
+     "date": null,
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和4年第2回定例会",
+   "year": 2022,
+   "source": {
+    "file": "shingikekka040620.pdf",
+    "format": "text-pdf-table",
+    "sha256": "1088ffc0e3c19582a12629f5197364d2a46498812ba486bfede5075d34ac89d4",
+    "kind": "議案審議結果",
+    "fetched_at": "2026-12-12",
+    "page_url": "https://www.city.kaizu.lg.jp/shisei/0000000712.html",
+    "url": "https://www.city.kaizu.lg.jp/shisei/cmsfiles/contents/0000000/712/shingikekka040620.pdf"
+   },
+   "members": [],
+   "items": [
+    {
+     "no": "報告第5号",
+     "title": "令和3年度海津市一般会計繰越明許費繰越計算書の報告について",
+     "result_orig": "-",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "報告第6号",
+     "title": "令和3年度海津市下水道事業会計予算繰越計算書の報告について",
+     "result_orig": "-",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "報告第7号",
+     "title": "専決処分の報告について",
+     "result_orig": "-",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "報告第8号",
+     "title": "専決処分の承認を求めることについて",
+     "result_orig": "承認",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "報告第9号",
+     "title": "専決処分の承認を求めることについて",
+     "result_orig": "承認",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第41号",
+     "title": "教育委員会委員の任命につき同意を求めることについて",
+     "result_orig": "同意",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第42号",
+     "title": "教育委員会委員の任命につき同意を求めることについて",
+     "result_orig": "同意",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第43号",
+     "title": "令和4年度海津市一般会計補正予算(第3号)",
+     "result_orig": "原案可決(賛成多数)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第44号",
+     "title": "令和4年度海津市介護保険特別会計補正予算(第1号)",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第45号",
+     "title": "海津市非常勤の特別職職員の報酬及び費用弁償に関する条例の一部を改正する条例について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第46号",
+     "title": "物品購入契約の締結について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第47号",
+     "title": "物品購入契約の締結について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第48号",
+     "title": "令和4年度海津市一般会計補正予算(第4号)",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "派遣第2号",
+     "title": "議員派遣について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和4年第2回臨時会",
+   "year": 2022,
+   "source": {
+    "file": "shingikekka041027.pdf",
+    "format": "text-pdf-table",
+    "sha256": "10769fe152e9e9cc4935cb24489e1d2c8b91c456b048d0c9aab134b6ce0d32db",
+    "kind": "議案審議結果",
+    "fetched_at": "2026-12-12",
+    "page_url": "https://www.city.kaizu.lg.jp/shisei/0000000712.html",
+    "url": "https://www.city.kaizu.lg.jp/shisei/cmsfiles/contents/0000000/712/shingikekka041027.pdf"
+   },
+   "members": [],
+   "items": [
+    {
+     "no": "報告第10号",
+     "title": "専決処分の報告について",
+     "result_orig": "-",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "報告第11号",
+     "title": "専決処分の報告について",
+     "result_orig": "-",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第73号",
+     "title": "令和4年度海津市一般会計補正予算(第6号)",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和4年第1回定例会",
+   "year": 2022,
+   "source": {
+    "file": "shingikekka040322.pdf",
+    "format": "text-pdf-table",
+    "sha256": "b89f1ff2e75564404f9a03ad283770923f0ee5abb8754e7031512bdb6422e779",
+    "kind": "議案審議結果",
+    "fetched_at": "2026-12-12",
+    "page_url": "https://www.city.kaizu.lg.jp/shisei/0000000712.html",
+    "url": "https://www.city.kaizu.lg.jp/shisei/cmsfiles/contents/0000000/712/shingikekka040322.pdf"
+   },
+   "members": [],
+   "items": [
+    {
+     "no": "報告第1号",
+     "title": "専決処分の承認を求めることについて",
+     "result_orig": "承認",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "諮問第1号",
+     "title": "人権擁護委員の推薦につき意見を求めることについて",
+     "result_orig": "適任",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "諮問第2号",
+     "title": "人権擁護委員の推薦につき意見を求めることについて",
+     "result_orig": "適任",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第1号",
+     "title": "令和4年度海津市一般会計予算",
+     "result_orig": "原案可決(賛成多数)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第2号",
+     "title": "令和4年度海津市クレール平田運営特別会計予算",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第3号",
+     "title": "令和4年度海津市月見の里南濃運営特別会計予算",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第4号",
+     "title": "令和4年度海津市介護老人保健施設在宅介護支援センター特別会計予算",
+     "result_orig": "原案可決(賛成多数)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第5号",
+     "title": "令和4年度海津市国民健康保険特別会計予算",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第6号",
+     "title": "令和4年度海津市介護保険特別会計予算",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第7号",
+     "title": "令和4年度海津市後期高齢者医療特別会計予算",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第8号",
+     "title": "令和4年度海津市水道事業会計予算",
+     "result_orig": "原案可決(賛成多数)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第9号",
+     "title": "令和4年度海津市下水道事業会計予算",
+     "result_orig": "原案可決(賛成多数)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第10号",
+     "title": "令和4年度海津市介護老人福祉施設事業特別会計予算",
+     "result_orig": "原案可決(賛成多数)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第11号",
+     "title": "令和4年度海津市介護老人保健施設事業特別会計予算",
+     "result_orig": "原案可決(賛成多数)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第12号",
+     "title": "令和4年度海津市駒野奥条入会財産区会計予算",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第13号",
+     "title": "令和4年度海津市羽沢財産区会計予算",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第14号",
+     "title": "令和3年度海津市一般会計補正予算(第11号)",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第15号",
+     "title": "令和3年度海津市クレール平田運営特別会計補正予算(第3号)",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第16号",
+     "title": "令和3年度海津市月見の里南濃運営特別会計補正予算(第3号)",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第17号",
+     "title": "令和3年度海津市介護老人保健施設在宅介護支援センター特別会計補正予算(第1号)",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第18号",
+     "title": "令和3年度海津市国民健康保険特別会計補正予算(第2号)",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第19号",
+     "title": "令和3年度海津市介護保険特別会計補正予算(第3号)",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第20号",
+     "title": "令和3年度海津市水道事業会計補正予算(第1号)",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第21号",
+     "title": "令和3年度海津市下水道事業会計補正予算(第4号)",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第22号",
+     "title": "令和3年度海津市介護老人福祉施設事業特別会計補正予算(第3号)",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第23号",
+     "title": "令和3年度海津市介護老人保健施設事業特別会計補正予算(第2号)",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第24号",
+     "title": "海津市内部組織設置条例の一部を改正する条例について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第25号",
+     "title": "海津市職員定数条例の一部を改正する条例について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第26号",
+     "title": "海津市職員の育児休業等に関する条例の一部を改正する条例について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第27号",
+     "title": "海津市職員の給与に関する条例等の一部を改正する条例について",
+     "result_orig": "原案可決(賛成多数)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第28号",
+     "title": "中部圏都市開発区域の指定に伴う海津市固定資産税の不均一課税に関する条例を廃止する条例について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第29号",
+     "title": "海津市国民健康保険税条例の一部を改正する条例について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第30号",
+     "title": "海津市福祉医療費助成に関する条例の一部を改正する条例について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第31号",
+     "title": "海津市農業集落排水処理施設条例等の一部を改正する条例について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第32号",
+     "title": "海津市手数料徴収条例の一部を改正する条例について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第33号",
+     "title": "海津市消防団員の定員、任免、給与、服務等に関する条例の一部を改正する条例について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第34号",
+     "title": "海津市農村環境改善センター等条例の一部を改正する条例について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第35号",
+     "title": "海津市第2次総合計画基本構想の変更について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第36号",
+     "title": "市道路線の認定、廃止及び変更について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第37号",
+     "title": "財産の無償譲渡及び無償貸与について",
+     "result_orig": "原案可決(賛成多数)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第38号",
+     "title": "海津市読書のまち宣言について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "請願第2号",
+     "title": "一般国道258号の4車線化促進に関する請願書",
+     "result_orig": "原案採択(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第39号",
+     "title": "令和3年度海津市一般会計補正予算(第12号)",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "発議第1号",
+     "title": "中国政府による人権侵害問題の解決に向け、日本政府に適切な対応を求める意見書について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "発議第2号",
+     "title": "ロシアによるウクライナへの軍事侵攻に強く抗議し、国際社会と連携して早期解決を求める意見書について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "派遣第1号",
+     "title": "議員派遣について",
+     "result_orig": "原案可決(全会一致)",
+     "date": null,
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和4年第1回臨時会",
+   "year": 2022,
+   "source": {
+    "file": "shingikekka040421.pdf",
+    "format": "text-pdf-table",
+    "sha256": "6ade23fa056cea6bba41f127ce18f0ca9b982fe2787e0a5d396752ef6170f2a8",
+    "kind": "議案審議結果",
+    "fetched_at": "2026-12-12",
+    "page_url": "https://www.city.kaizu.lg.jp/shisei/0000000712.html",
+    "url": "https://www.city.kaizu.lg.jp/shisei/cmsfiles/contents/0000000/712/shingikekka040421.pdf"
+   },
+   "members": [],
+   "items": [
+    {
+     "no": "報告第2号",
+     "title": "専決処分の承認を求めることについて",
+     "result_orig": "承認",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "報告第3号",
+     "title": "専決処分の承認を求めることについて",
+     "result_orig": "承認",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "報告第4号",
+     "title": "専決処分の承認を求めることについて",
+     "result_orig": "承認",
+     "date": null,
+     "check": null
+    },
+    {
+     "no": "議案第40号",
+     "title": "令和4年度海津市一般会計補正予算(第1号)",
+     "result_orig": "原案可決(賛成多数)",
+     "date": null,
      "check": null
     }
    ]

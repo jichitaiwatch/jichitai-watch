@@ -1,0 +1,40 @@
+{
+ "pref_dir": "24",
+ "fetched_at": "2026-11-29",
+ "area_code": "242071",
+ "council": "鈴鹿市議会",
+ "manifest": "_ai-out/giketsu-batch/mie/242071/manifest.tsv",
+ "pdf_dir": "_ai-out/giketsu-batch/mie/242071/pdf",
+ "out": "data/giketsu/24/242071.json",
+ "report": "_ai-out/giketsu-batch/mie/242071/report.txt",
+ "head_markers": [
+  "議案番号"
+ ],
+ "lead": 3,
+ "kind": "議案等一覧の議決一覧",
+ "only": "議決一覧",
+ "label_sub": [
+  [
+   "^.*議案等一覧　[^ ]*? ",
+   ""
+  ],
+  [
+   " 議決一覧$",
+   ""
+  ],
+  [
+   "^.*? (令和|平成)",
+   "\\1"
+  ],
+  [
+   "の概要$",
+   ""
+  ]
+ ],
+ "legend": {
+  "×": "反対",
+  "―": null
+ },
+ "legend_note": "議決一覧PDFの凡例（資料の文字）：○は賛成した議員、×は反対した議員（令和8年の資料）。議案等一覧の議決一覧は、新しい資料は議員別の表、古い資料は議案番号・件名・議決内容だけの表（議員別賛否なし）。",
+ "granularity": "全議案の議員別賛否（令和2年〜）／それ以前は結果のみ"
+}

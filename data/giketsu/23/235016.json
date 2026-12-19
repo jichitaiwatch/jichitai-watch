@@ -1,0 +1,10432 @@
+{
+ "area_code": "235016",
+ "council": "幸田町議会",
+ "schema": "giketsu-v0-draft",
+ "granularity": "賛否が分かれた議案のみの議員別の賛否（議会だよりの表。分かれなかった議案は載らない。議決結果の一覧は無い）",
+ "roster_verified": false,
+ "legend_note": "議会だよりの「賛否の分かれた議案」の表（議席番号・議員名・議案ごとの記号・議決結果（賛成：反対））。記号の意味の凡例は表に無く、結果の括弧の数と記号の数が合うときだけ ○＝賛成・×＝反対 とした。議長の列は記号「ー」。会派は資料に無い。議会だよりの号のうち賛否の表があるもの（171・172・175・176・179号は画像を目で読んで書き写した。表の無い号・予算特別委員会の会計ごとの採決の表だけの号は調査メモの幸田町の項）。",
+ "sessions": [
+  {
+   "label": "令和8年6月議会",
+   "year": 2026,
+   "chair_seats": [
+    16
+   ],
+   "source": {
+    "file": "19381.pdf",
+    "format": "text-pdf-table",
+    "sha256": "310e122d6c35ed4be040982b5b254ce486b70cb519cf945f40ad9ae25e3152f8",
+    "kind": "幸田町議会だより議会だより201号の「賛否の分かれた議案」の表",
+    "fetched_at": "2026-12-06",
+    "page_url": "https://www.town.kota.lg.jp/site/gikai/25855.html",
+    "url": "https://www.town.kota.lg.jp/uploaded/attachment/19381.pdf",
+    "issue": "議会だより201号",
+    "issued": "2026.7.28"
+   },
+   "members": [
+    {
+     "seat": 1,
+     "name": "藤本和美",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 2,
+     "name": "吉本智明",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 3,
+     "name": "野坂純子",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 4,
+     "name": "松本忠明",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 5,
+     "name": "長谷川進",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 6,
+     "name": "岩本知帆",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 7,
+     "name": "田境毅",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 8,
+     "name": "石原昇",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 9,
+     "name": "鈴木久夫",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 10,
+     "name": "黒木一",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 11,
+     "name": "藤江徹",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 12,
+     "name": "稲吉照夫",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 13,
+     "name": "笹野康男",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 14,
+     "name": "丸山千代子",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 15,
+     "name": "都築幸夫",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 16,
+     "name": null,
+     "group": null,
+     "vacant": false,
+     "role_orig": "議長（列の見出し「議長」。氏名は表に無い）"
+    }
+   ],
+   "notes": [
+    "議会だよりの「賛否の分かれた議案」の表。賛否が分かれなかった議案は表に載らない。"
+   ],
+   "items": [
+    {
+     "no": "第35号議案",
+     "title": "幸田町税条例の一部改正について",
+     "category": null,
+     "result_orig": "可決",
+     "check": null,
+     "tally_orig": "14：1",
+     "votes": {
+      "1": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "14": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "15": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "16": {
+       "orig": "ー",
+       "std": "議長"
+      }
+     },
+     "counts": {
+      "賛成": 14,
+      "反対": 1
+     }
+    },
+    {
+     "no": "陳情第2号~6号、8号、9号",
+     "title": "最低賃金の全国一律化と大幅引き上げ、中小企業支援の拡充と公正取引を求める意見書の提出を求める陳情 など",
+     "category": null,
+     "result_orig": "不採択",
+     "check": null,
+     "tally_orig": "1：14",
+     "votes": {
+      "1": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "2": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "3": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "4": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "5": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "6": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "7": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "8": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "9": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "10": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "11": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "12": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "13": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "14": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "15": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "16": {
+       "orig": "ー",
+       "std": "議長"
+      }
+     },
+     "counts": {
+      "反対": 14,
+      "賛成": 1
+     }
+    },
+    {
+     "no": "陳情第7号",
+     "title": "教職員の長時間過密労働を解消するための実効ある施策をすすめ、年間を通じた教員の未配置を直ちに解消するための施策を求める意見書の提出を求める陳情",
+     "category": null,
+     "result_orig": "不採択",
+     "check": null,
+     "tally_orig": "2：13",
+     "votes": {
+      "1": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "2": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "3": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "4": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "5": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "6": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "7": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "8": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "9": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "10": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "11": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "12": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "14": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "15": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "16": {
+       "orig": "ー",
+       "std": "議長"
+      }
+     },
+     "counts": {
+      "反対": 13,
+      "賛成": 2
+     }
+    }
+   ]
+  },
+  {
+   "label": "令和8年3月議会",
+   "year": 2026,
+   "chair_seats": [
+    16
+   ],
+   "source": {
+    "file": "18677.pdf",
+    "format": "text-pdf-table",
+    "sha256": "d8608cd8d8133e4c8b78e26164ed8c7e33a277bb7c613511c45653dc153a6197",
+    "kind": "幸田町議会だより議会だより200号の「賛否の分かれた議案」の表",
+    "fetched_at": "2026-12-06",
+    "page_url": "https://www.town.kota.lg.jp/site/gikai/25855.html",
+    "url": "https://www.town.kota.lg.jp/uploaded/attachment/18677.pdf",
+    "issue": "議会だより200号",
+    "issued": "2026.4.27"
+   },
+   "members": [
+    {
+     "seat": 1,
+     "name": "藤本和美",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 2,
+     "name": "吉本智明",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 3,
+     "name": "野坂純子",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 4,
+     "name": "松本忠明",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 5,
+     "name": "長谷川進",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 6,
+     "name": "岩本知帆",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 7,
+     "name": "田境毅",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 8,
+     "name": "石原昇",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 9,
+     "name": "鈴木久夫",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 10,
+     "name": "黒木一",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 11,
+     "name": "藤江徹",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 12,
+     "name": "稲吉照夫",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 13,
+     "name": "笹野康男",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 14,
+     "name": "丸山千代子",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 15,
+     "name": "都築幸夫",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 16,
+     "name": null,
+     "group": null,
+     "vacant": false,
+     "role_orig": "議長（列の見出し「議長」。氏名は表に無い）"
+    }
+   ],
+   "notes": [
+    "議会だよりの「賛否の分かれた議案」の表。賛否が分かれなかった議案は表に載らない。"
+   ],
+   "items": [
+    {
+     "no": "第12号議案",
+     "title": "幸田町国民健康保険税条例の一部改正について",
+     "category": null,
+     "result_orig": "可決",
+     "check": null,
+     "tally_orig": "13：1",
+     "votes": {
+      "1": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "欠",
+       "std": null
+      },
+      "14": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "15": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "16": {
+       "orig": "ー",
+       "std": "議長"
+      }
+     },
+     "counts": {
+      "賛成": 13,
+      "反対": 1
+     }
+    },
+    {
+     "no": "第21号議案",
+     "title": "令和8年度幸田町一般会計予算",
+     "category": null,
+     "result_orig": "可決",
+     "check": null,
+     "tally_orig": "13：1",
+     "votes": {
+      "1": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "欠",
+       "std": null
+      },
+      "14": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "15": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "16": {
+       "orig": "ー",
+       "std": "議長"
+      }
+     },
+     "counts": {
+      "賛成": 13,
+      "反対": 1
+     }
+    },
+    {
+     "no": "第23号議案",
+     "title": "令和8年度幸田町国民健康保険特別会計予算",
+     "category": null,
+     "result_orig": "可決",
+     "check": null,
+     "tally_orig": "13：1",
+     "votes": {
+      "1": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "欠",
+       "std": null
+      },
+      "14": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "15": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "16": {
+       "orig": "ー",
+       "std": "議長"
+      }
+     },
+     "counts": {
+      "賛成": 13,
+      "反対": 1
+     }
+    },
+    {
+     "no": "第24号議案",
+     "title": "令和8年度幸田町後期高齢者医療特別会計予算",
+     "category": null,
+     "result_orig": "可決",
+     "check": null,
+     "tally_orig": "13：1",
+     "votes": {
+      "1": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "欠",
+       "std": null
+      },
+      "14": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "15": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "16": {
+       "orig": "ー",
+       "std": "議長"
+      }
+     },
+     "counts": {
+      "賛成": 13,
+      "反対": 1
+     }
+    },
+    {
+     "no": "第25号議案",
+     "title": "令和8年度幸田町介護保険特別会計予算",
+     "category": null,
+     "result_orig": "可決",
+     "check": null,
+     "tally_orig": "13：1",
+     "votes": {
+      "1": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "欠",
+       "std": null
+      },
+      "14": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "15": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "16": {
+       "orig": "ー",
+       "std": "議長"
+      }
+     },
+     "counts": {
+      "賛成": 13,
+      "反対": 1
+     }
+    },
+    {
+     "no": "第28号議案",
+     "title": "幸田町国民健康保険税条例の一部改正について",
+     "category": null,
+     "result_orig": "可決",
+     "check": null,
+     "tally_orig": "13：1",
+     "votes": {
+      "1": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "欠",
+       "std": null
+      },
+      "14": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "15": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "16": {
+       "orig": "ー",
+       "std": "議長"
+      }
+     },
+     "counts": {
+      "賛成": 13,
+      "反対": 1
+     }
+    },
+    {
+     "no": "第29号議案",
+     "title": "幸田町介護保険条例の一部改正について",
+     "category": null,
+     "result_orig": "可決",
+     "check": null,
+     "tally_orig": "13：1",
+     "votes": {
+      "1": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "欠",
+       "std": null
+      },
+      "14": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "15": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "16": {
+       "orig": "ー",
+       "std": "議長"
+      }
+     },
+     "counts": {
+      "賛成": 13,
+      "反対": 1
+     }
+    },
+    {
+     "no": "陳情第1号",
+     "title": "東京都新宿区において顕在化した事例を受けて、政党機関紙の庁舎内勧誘行為に関する早期の実態把握と再発防止を求める陳情",
+     "category": null,
+     "result_orig": "趣旨採択",
+     "check": null,
+     "tally_orig": "13：1",
+     "votes": {
+      "1": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "欠",
+       "std": null
+      },
+      "14": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "15": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "16": {
+       "orig": "ー",
+       "std": "議長"
+      }
+     },
+     "counts": {
+      "賛成": 13,
+      "反対": 1
+     }
+    }
+   ]
+  },
+  {
+   "label": "令和7年12月議会",
+   "year": 2025,
+   "chair_seats": [
+    16
+   ],
+   "source": {
+    "file": "18054.pdf",
+    "format": "text-pdf-table",
+    "sha256": "eb8db9a4614c2589df98cd6c9e1d5f01294c4b16d46e0987774b77b678268501",
+    "kind": "幸田町議会だより議会だより199号の「賛否の分かれた議案」の表",
+    "fetched_at": "2026-12-06",
+    "page_url": "https://www.town.kota.lg.jp/site/gikai/25855.html",
+    "url": "https://www.town.kota.lg.jp/uploaded/attachment/18054.pdf",
+    "issue": "議会だより199号",
+    "issued": "2026.1.27"
+   },
+   "members": [
+    {
+     "seat": 1,
+     "name": "藤本和美",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 2,
+     "name": "吉本智明",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 3,
+     "name": "野坂純子",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 4,
+     "name": "松本忠明",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 5,
+     "name": "長谷川進",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 6,
+     "name": "岩本知帆",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 7,
+     "name": "田境毅",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 8,
+     "name": "石原昇",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 9,
+     "name": "鈴木久夫",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 10,
+     "name": "黒木一",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 11,
+     "name": "藤江徹",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 12,
+     "name": "稲吉照夫",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 13,
+     "name": "笹野康男",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 14,
+     "name": "丸山千代子",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 15,
+     "name": "都築幸夫",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 16,
+     "name": null,
+     "group": null,
+     "vacant": false,
+     "role_orig": "議長（列の見出し「議長」。氏名は表に無い）"
+    }
+   ],
+   "notes": [
+    "議会だよりの「賛否の分かれた議案」の表。賛否が分かれなかった議案は表に載らない。"
+   ],
+   "items": [
+    {
+     "no": "陳情第11号",
+     "title": "「日本国国章損壊の罪」の早期制定を求める意見書の提出を求める陳情書",
+     "category": null,
+     "result_orig": "不採択",
+     "check": null,
+     "tally_orig": "1：13",
+     "votes": {
+      "1": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "3": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "4": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "5": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "6": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "7": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "8": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "9": {
+       "orig": "欠",
+       "std": null
+      },
+      "10": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "11": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "12": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "13": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "14": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "15": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "16": {
+       "orig": "ー",
+       "std": "議長"
+      }
+     },
+     "counts": {
+      "賛成": 1,
+      "反対": 13
+     }
+    },
+    {
+     "no": "陳情第12〜15号",
+     "title": "介護・福祉・医療など社会保障の施策拡充についての陳情書など",
+     "category": null,
+     "result_orig": "不採択",
+     "check": null,
+     "tally_orig": "1：13",
+     "votes": {
+      "1": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "2": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "3": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "4": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "5": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "6": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "7": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "8": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "9": {
+       "orig": "欠",
+       "std": null
+      },
+      "10": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "11": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "12": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "13": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "14": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "15": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "16": {
+       "orig": "ー",
+       "std": "議長"
+      }
+     },
+     "counts": {
+      "反対": 13,
+      "賛成": 1
+     }
+    }
+   ]
+  },
+  {
+   "label": "令和7年9月議会",
+   "year": 2025,
+   "chair_seats": [
+    16
+   ],
+   "source": {
+    "file": "17714.pdf",
+    "format": "text-pdf-table",
+    "sha256": "cb1e827df4270120bdc2c24acf115363edac4518c710318bf987f95ec40d8a98",
+    "kind": "幸田町議会だより議会だより198号の「賛否の分かれた議案」の表",
+    "fetched_at": "2026-12-06",
+    "page_url": "https://www.town.kota.lg.jp/site/gikai/24006.html",
+    "url": "https://www.town.kota.lg.jp/uploaded/attachment/17714.pdf",
+    "issue": "議会だより198号",
+    "issued": "2025.10.28"
+   },
+   "members": [
+    {
+     "seat": 1,
+     "name": "藤本和美",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 2,
+     "name": "吉本智明",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 3,
+     "name": "野坂純子",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 4,
+     "name": "松本忠明",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 5,
+     "name": "長谷川進",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 6,
+     "name": "岩本知帆",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 7,
+     "name": "田境毅",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 8,
+     "name": "石原昇",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 9,
+     "name": "鈴木久夫",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 10,
+     "name": "黒木一",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 11,
+     "name": "藤江徹",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 12,
+     "name": "稲吉照夫",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 13,
+     "name": "笹野康男",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 14,
+     "name": "丸山千代子",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 15,
+     "name": "都築幸夫",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 16,
+     "name": null,
+     "group": null,
+     "vacant": false,
+     "role_orig": "議長（列の見出し「議長」。氏名は表に無い）"
+    }
+   ],
+   "notes": [
+    "議会だよりの「賛否の分かれた議案」の表。賛否が分かれなかった議案は表に載らない。"
+   ],
+   "items": [
+    {
+     "no": "陳情第2~6号、第8~10号",
+     "title": "地方財政の拡充を求める意見書の提出を求める陳情など",
+     "category": null,
+     "result_orig": "不採択",
+     "check": null,
+     "tally_orig": "1：13",
+     "votes": {
+      "1": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "2": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "3": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "4": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "5": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "6": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "7": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "8": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "9": {
+       "orig": "欠",
+       "std": null
+      },
+      "10": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "11": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "12": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "13": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "14": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "15": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "16": {
+       "orig": "ー",
+       "std": "議長"
+      }
+     },
+     "counts": {
+      "反対": 13,
+      "賛成": 1
+     }
+    }
+   ]
+  },
+  {
+   "label": "令和7年6月議会",
+   "year": 2025,
+   "chair_seats": [
+    16
+   ],
+   "source": {
+    "file": "17259.pdf",
+    "format": "text-pdf-table",
+    "sha256": "93525b047583523f570703271962aa002f4931c43b6a0b56fafd5a0d2f1aab78",
+    "kind": "幸田町議会だより議会だより197号の「賛否の分かれた議案」の表",
+    "fetched_at": "2026-12-06",
+    "page_url": "https://www.town.kota.lg.jp/site/gikai/24006.html",
+    "url": "https://www.town.kota.lg.jp/uploaded/attachment/17259.pdf",
+    "issue": "議会だより197号",
+    "issued": "2025.7.28"
+   },
+   "members": [
+    {
+     "seat": 1,
+     "name": "藤本和美",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 2,
+     "name": "吉本智明",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 3,
+     "name": "野坂純子",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 4,
+     "name": "松本忠明",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 5,
+     "name": "長谷川進",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 6,
+     "name": "岩本知帆",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 7,
+     "name": "田境毅",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 8,
+     "name": "石原昇",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 9,
+     "name": "鈴木久夫",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 10,
+     "name": "黒木一",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 11,
+     "name": "藤江徹",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 12,
+     "name": "稲吉照夫",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 13,
+     "name": "笹野康男",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 14,
+     "name": "丸山千代子",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 15,
+     "name": "都築幸夫",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 16,
+     "name": null,
+     "group": null,
+     "vacant": false,
+     "role_orig": "議長（列の見出し「議長」。氏名は表に無い）"
+    }
+   ],
+   "notes": [
+    "議会だよりの「賛否の分かれた議案」の表。賛否が分かれなかった議案は表に載らない。"
+   ],
+   "items": [
+    {
+     "no": "第41号議案",
+     "title": "幸田町国民健康保険税条例の一部改正について",
+     "category": null,
+     "result_orig": "可決",
+     "check": null,
+     "tally_orig": "13：1",
+     "votes": {
+      "1": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "欠",
+       "std": null
+      },
+      "10": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "14": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "15": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "16": {
+       "orig": "ー",
+       "std": "議長"
+      }
+     },
+     "counts": {
+      "賛成": 13,
+      "反対": 1
+     }
+    }
+   ]
+  },
+  {
+   "label": "令和6年12月議会",
+   "year": 2024,
+   "chair_seats": [
+    16
+   ],
+   "source": {
+    "file": "16110.pdf",
+    "format": "text-pdf-table",
+    "sha256": "0cb7498f39858370181cbd5ed367ba4344248a6b1639ba97b5470c396be074b7",
+    "kind": "幸田町議会だより議会だより195号の「賛否の分かれた議案」の表",
+    "fetched_at": "2026-12-06",
+    "page_url": "https://www.town.kota.lg.jp/site/gikai/20008.html",
+    "url": "https://www.town.kota.lg.jp/uploaded/attachment/16110.pdf",
+    "issue": "議会だより195号",
+    "issued": "2025.1.28"
+   },
+   "members": [
+    {
+     "seat": 1,
+     "name": "藤本和美",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 2,
+     "name": "吉本智明",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 3,
+     "name": "野坂純子",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 4,
+     "name": "松本忠明",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 5,
+     "name": "長谷川進",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 6,
+     "name": "岩本知帆",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 7,
+     "name": "田境毅",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 8,
+     "name": "石原昇",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 9,
+     "name": "都築幸夫",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 10,
+     "name": "黒木一",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 11,
+     "name": "廣野房男",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 12,
+     "name": "稲吉照夫",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 13,
+     "name": "笹野康男",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 14,
+     "name": "丸山千代子",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 15,
+     "name": "鈴木久夫",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 16,
+     "name": null,
+     "group": null,
+     "vacant": false,
+     "role_orig": "議長（列の見出し「議長」。氏名は表に無い）"
+    }
+   ],
+   "notes": [
+    "議会だよりの「賛否の分かれた議案」の表。賛否が分かれなかった議案は表に載らない。"
+   ],
+   "items": [
+    {
+     "no": "※1第51号議案",
+     "title": "幸田町個人情報の保護に関する法律施行条例等の一部改正について",
+     "category": null,
+     "result_orig": "可決",
+     "check": null,
+     "tally_orig": "14：1",
+     "votes": {
+      "1": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "14": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "15": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "16": {
+       "orig": "ー",
+       "std": "議長"
+      }
+     },
+     "counts": {
+      "賛成": 14,
+      "反対": 1
+     }
+    },
+    {
+     "no": "議員提出第4号議案",
+     "title": "幸田町議会の個人情報の保護に関する条例の一部改正について",
+     "category": null,
+     "result_orig": "可決",
+     "check": null,
+     "tally_orig": "14：1",
+     "votes": {
+      "1": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "14": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "15": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "16": {
+       "orig": "ー",
+       "std": "議長"
+      }
+     },
+     "counts": {
+      "賛成": 14,
+      "反対": 1
+     }
+    },
+    {
+     "no": "陳情第13号",
+     "title": "ノーベル平和賞を受賞した被爆者の願いである、日本政府に核兵器禁止条約への調印・批准を求める意見書提出を求める陳情書",
+     "category": null,
+     "result_orig": "不採択",
+     "check": null,
+     "tally_orig": "1：14",
+     "votes": {
+      "1": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "2": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "3": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "4": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "5": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "6": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "7": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "8": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "9": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "10": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "11": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "12": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "13": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "14": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "15": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "16": {
+       "orig": "ー",
+       "std": "議長"
+      }
+     },
+     "counts": {
+      "反対": 14,
+      "賛成": 1
+     }
+    },
+    {
+     "no": "陳情第14号",
+     "title": "介護・福祉・医療など社会保障の施策拡充についての陳情書",
+     "category": null,
+     "result_orig": "不採択",
+     "check": null,
+     "tally_orig": "1：14",
+     "votes": {
+      "1": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "2": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "3": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "4": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "5": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "6": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "7": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "8": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "9": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "10": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "11": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "12": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "13": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "14": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "15": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "16": {
+       "orig": "ー",
+       "std": "議長"
+      }
+     },
+     "counts": {
+      "反対": 14,
+      "賛成": 1
+     }
+    },
+    {
+     "no": "※2陳情第15号",
+     "title": "幸田町議会基本条例に規定する議会による町民への説明責任を求める陳情",
+     "category": null,
+     "result_orig": "不採択",
+     "check": null,
+     "tally_orig": "2：13",
+     "votes": {
+      "1": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "2": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "3": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "4": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "5": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "6": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "7": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "8": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "9": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "10": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "11": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "12": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "14": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "15": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "16": {
+       "orig": "ー",
+       "std": "議長"
+      }
+     },
+     "counts": {
+      "反対": 13,
+      "賛成": 2
+     }
+    }
+   ]
+  },
+  {
+   "label": "令和6年9月議会",
+   "year": 2024,
+   "chair_seats": [
+    16
+   ],
+   "source": {
+    "file": "15854.pdf",
+    "format": "text-pdf-table",
+    "sha256": "952cbedb51f350ca24a29fb63444e0f6dab89e8a488e1519d86b95bc004c4773",
+    "kind": "幸田町議会だより議会だより194号の「賛否の分かれた議案」の表",
+    "fetched_at": "2026-12-06",
+    "page_url": "https://www.town.kota.lg.jp/site/gikai/20008.html",
+    "url": "https://www.town.kota.lg.jp/uploaded/attachment/15854.pdf",
+    "issue": "議会だより194号",
+    "issued": "2024.10.28"
+   },
+   "members": [
+    {
+     "seat": 1,
+     "name": "藤本和美",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 2,
+     "name": "吉本智明",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 3,
+     "name": "野坂純子",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 4,
+     "name": "松本忠明",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 5,
+     "name": "長谷川進",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 6,
+     "name": "岩本知帆",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 7,
+     "name": "田境毅",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 8,
+     "name": "石原昇",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 9,
+     "name": "都築幸夫",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 10,
+     "name": "黒木一",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 11,
+     "name": "廣野房男",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 12,
+     "name": "稲吉照夫",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 13,
+     "name": "笹野康男",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 14,
+     "name": "丸山千代子",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 15,
+     "name": "鈴木久夫",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 16,
+     "name": null,
+     "group": null,
+     "vacant": false,
+     "role_orig": "議長（列の見出し「議長」。氏名は表に無い）"
+    }
+   ],
+   "notes": [
+    "議会だよりの「賛否の分かれた議案」の表。賛否が分かれなかった議案は表に載らない。"
+   ],
+   "items": [
+    {
+     "no": "第47号議案",
+     "title": "令和6年度幸田町一般会計補正予算(第3号)",
+     "category": null,
+     "result_orig": "可決",
+     "check": null,
+     "tally_orig": "14：1",
+     "votes": {
+      "1": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "2": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "14": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "15": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "16": {
+       "orig": "ー",
+       "std": "議長"
+      }
+     },
+     "counts": {
+      "反対": 1,
+      "賛成": 14
+     }
+    },
+    {
+     "no": "陳情第1〜5号、第8〜10号",
+     "title": "地方財政の拡充を求める意見書の提出を求める陳情など",
+     "category": null,
+     "result_orig": "不採択",
+     "check": null,
+     "tally_orig": "1：14",
+     "votes": {
+      "1": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "2": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "3": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "4": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "5": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "6": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "7": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "8": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "9": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "10": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "11": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "12": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "13": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "14": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "15": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "16": {
+       "orig": "ー",
+       "std": "議長"
+      }
+     },
+     "counts": {
+      "反対": 14,
+      "賛成": 1
+     }
+    },
+    {
+     "no": "陳情第11、12号",
+     "title": "「新型コロナワクチン健康被害の実態と次世代型コロナmRNAワクチン(レプリコンワクチン)の危険性に関する周知」と「mRNAワクチン定期接種中止を求める意見書提出」を求める陳情など",
+     "category": null,
+     "result_orig": "不採択",
+     "check": null,
+     "tally_orig": "1：14",
+     "votes": {
+      "1": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "3": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "4": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "5": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "6": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "7": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "8": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "9": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "10": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "11": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "12": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "13": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "14": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "15": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "16": {
+       "orig": "ー",
+       "std": "議長"
+      }
+     },
+     "counts": {
+      "賛成": 1,
+      "反対": 14
+     }
+    }
+   ]
+  },
+  {
+   "label": "令和6年6月議会",
+   "year": 2024,
+   "chair_seats": [
+    16
+   ],
+   "source": {
+    "file": "15528.pdf",
+    "format": "text-pdf-table",
+    "sha256": "0dd613276a3d8f360072377e6dc9b6aaa0e60cfe54d946c79a94a36ecef72b92",
+    "kind": "幸田町議会だより議会だより193号の「賛否の分かれた議案」の表",
+    "fetched_at": "2026-12-06",
+    "page_url": "https://www.town.kota.lg.jp/site/gikai/20008.html",
+    "url": "https://www.town.kota.lg.jp/uploaded/attachment/15528.pdf",
+    "issue": "議会だより193号",
+    "issued": "2024.7.26"
+   },
+   "members": [
+    {
+     "seat": 1,
+     "name": "藤本和美",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 2,
+     "name": "吉本智明",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 3,
+     "name": "野坂純子",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 4,
+     "name": "松本忠明",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 5,
+     "name": "長谷川進",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 6,
+     "name": "岩本知帆",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 7,
+     "name": "田境毅",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 8,
+     "name": "石原昇",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 9,
+     "name": "都築幸夫",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 10,
+     "name": "黒木一",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 11,
+     "name": "廣野房男",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 12,
+     "name": "稲吉照夫",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 13,
+     "name": "笹野康男",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 14,
+     "name": "丸山千代子",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 15,
+     "name": "鈴木久夫",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 16,
+     "name": null,
+     "group": null,
+     "vacant": false,
+     "role_orig": "議長（列の見出し「議長」。氏名は表に無い）"
+    }
+   ],
+   "notes": [
+    "議会だよりの「賛否の分かれた議案」の表。賛否が分かれなかった議案は表に載らない。"
+   ],
+   "items": [
+    {
+     "no": "第32号議案",
+     "title": "幸田町国民健康保険税条例の一部改正について",
+     "category": null,
+     "result_orig": "可決",
+     "check": null,
+     "tally_orig": "14：1",
+     "votes": {
+      "1": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "14": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "15": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "16": {
+       "orig": "−",
+       "std": "議長"
+      }
+     },
+     "counts": {
+      "賛成": 14,
+      "反対": 1
+     }
+    }
+   ]
+  },
+  {
+   "label": "令和6年3月議会",
+   "year": 2024,
+   "chair_seats": [
+    16
+   ],
+   "source": {
+    "file": "15193.pdf",
+    "format": "text-pdf-table",
+    "sha256": "1b1cfbeb908cca7ad92f328c47ee11562ba96a42927dd908dce821ae36a47670",
+    "kind": "幸田町議会だより議会だより192号の「賛否の分かれた議案」の表",
+    "fetched_at": "2026-12-06",
+    "page_url": "https://www.town.kota.lg.jp/site/gikai/20008.html",
+    "url": "https://www.town.kota.lg.jp/uploaded/attachment/15193.pdf",
+    "issue": "議会だより192号",
+    "issued": "2024.4.25"
+   },
+   "members": [
+    {
+     "seat": 1,
+     "name": "藤本和美",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 2,
+     "name": "吉本智明",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 3,
+     "name": "野坂純子",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 4,
+     "name": "松本忠明",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 5,
+     "name": "長谷川進",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 6,
+     "name": "岩本知帆",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 7,
+     "name": "田境毅",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 8,
+     "name": "石原昇",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 9,
+     "name": "都築幸夫",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 10,
+     "name": "黒木一",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 11,
+     "name": "廣野房男",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 12,
+     "name": "稲吉照夫",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 13,
+     "name": "笹野康男",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 14,
+     "name": "丸山千代子",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 15,
+     "name": "鈴木久夫",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 16,
+     "name": null,
+     "group": null,
+     "vacant": false,
+     "role_orig": "議長（列の見出し「議長」。氏名は表に無い）"
+    }
+   ],
+   "notes": [
+    "議会だよりの「賛否の分かれた議案」の表。賛否が分かれなかった議案は表に載らない。",
+    "会期の月：同じPDFの6ページの見出し「3月 議会のあらまし」（画像の文字を目で読んだ。2026-12-10）"
+   ],
+   "items": [
+    {
+     "no": "第3号議案",
+     "title": "幸田町個人番号の利用及び特定個人情報の提供に関する条例の一部改正について",
+     "category": null,
+     "result_orig": "可決",
+     "check": null,
+     "tally_orig": "14：1",
+     "votes": {
+      "1": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "14": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "15": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "16": {
+       "orig": "−",
+       "std": "議長"
+      }
+     },
+     "counts": {
+      "賛成": 14,
+      "反対": 1
+     }
+    },
+    {
+     "no": "第5号議案",
+     "title": "幸田町議会の議員の議員報酬、費用弁償及び期末手当に関する条例の一部改正について",
+     "category": null,
+     "result_orig": "可決",
+     "check": null,
+     "tally_orig": "14：1",
+     "votes": {
+      "1": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "14": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "15": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "16": {
+       "orig": "−",
+       "std": "議長"
+      }
+     },
+     "counts": {
+      "賛成": 14,
+      "反対": 1
+     }
+    },
+    {
+     "no": "第6号議案",
+     "title": "幸田町長等の給与及び旅費に関する条例の一部改正について",
+     "category": null,
+     "result_orig": "可決",
+     "check": null,
+     "tally_orig": "14：1",
+     "votes": {
+      "1": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "14": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "15": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "16": {
+       "orig": "−",
+       "std": "議長"
+      }
+     },
+     "counts": {
+      "賛成": 14,
+      "反対": 1
+     }
+    },
+    {
+     "no": "第7号議案",
+     "title": "幸田町教育長の給与、勤務時間その他の勤務条件に関する条例の一部改正について",
+     "category": null,
+     "result_orig": "可決",
+     "check": null,
+     "tally_orig": "14：1",
+     "votes": {
+      "1": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "14": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "15": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "16": {
+       "orig": "−",
+       "std": "議長"
+      }
+     },
+     "counts": {
+      "賛成": 14,
+      "反対": 1
+     }
+    },
+    {
+     "no": "第12号議案",
+     "title": "幸田町介護保険条例の一部改正について",
+     "category": null,
+     "result_orig": "可決",
+     "check": null,
+     "tally_orig": "14：1",
+     "votes": {
+      "1": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "14": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "15": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "16": {
+       "orig": "−",
+       "std": "議長"
+      }
+     },
+     "counts": {
+      "賛成": 14,
+      "反対": 1
+     }
+    },
+    {
+     "no": "第15号議案",
+     "title": "幸田町水道事業給水条例の一部改正について",
+     "category": null,
+     "result_orig": "可決",
+     "check": null,
+     "tally_orig": "14：1",
+     "votes": {
+      "1": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "14": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "15": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "16": {
+       "orig": "−",
+       "std": "議長"
+      }
+     },
+     "counts": {
+      "賛成": 14,
+      "反対": 1
+     }
+    }
+   ]
+  },
+  {
+   "label": "令和5年12月議会",
+   "year": 2023,
+   "chair_seats": [
+    16
+   ],
+   "source": {
+    "file": "14488.pdf",
+    "format": "text-pdf-table",
+    "sha256": "cf35ff1d05cf448ded3588197f0f7d36380d850dbbdf3c61db5e7493fcf56645",
+    "kind": "幸田町議会だより議会だより191号の「賛否の分かれた議案」の表",
+    "fetched_at": "2026-12-06",
+    "page_url": "https://www.town.kota.lg.jp/site/gikai/20008.html",
+    "url": "https://www.town.kota.lg.jp/uploaded/attachment/14488.pdf",
+    "issue": "議会だより191号",
+    "issued": "2024.1.25"
+   },
+   "members": [
+    {
+     "seat": 1,
+     "name": "藤本和美",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 2,
+     "name": "吉本智明",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 3,
+     "name": "野坂純子",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 4,
+     "name": "松本忠明",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 5,
+     "name": "長谷川進",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 6,
+     "name": "岩本知帆",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 7,
+     "name": "田境毅",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 8,
+     "name": "石原昇",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 9,
+     "name": "都築幸夫",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 10,
+     "name": "黒木一",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 11,
+     "name": "廣野房男",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 12,
+     "name": "稲吉照夫",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 13,
+     "name": "笹野康男",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 14,
+     "name": "丸山千代子",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 15,
+     "name": "鈴木久夫",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 16,
+     "name": null,
+     "group": null,
+     "vacant": false,
+     "role_orig": "議長（列の見出し「議長」。氏名は表に無い）"
+    }
+   ],
+   "notes": [
+    "議会だよりの「賛否の分かれた議案」の表。賛否が分かれなかった議案は表に載らない。",
+    "会期の月：同じPDFの見出し「12月 議会のあらまし 11/30−12/20」（文字が改行で分かれ、pdfplumber の文字では続かない。2026-12-10 に確認）"
+   ],
+   "items": [
+    {
+     "no": "第63号議案",
+     "title": "幸田町高齢者ふれあいプラザの設置及び管理に関する条例の廃止について",
+     "category": null,
+     "result_orig": "可決",
+     "check": null,
+     "tally_orig": "12：3",
+     "votes": {
+      "1": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "7": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "13": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "14": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "15": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "16": {
+       "orig": "−",
+       "std": "議長"
+      }
+     },
+     "counts": {
+      "賛成": 12,
+      "反対": 3
+     }
+    },
+    {
+     "no": "第73号議案",
+     "title": "幸田町議会の議員の議員報酬、費用弁償及び期末手当に関する条例の一部改正について",
+     "category": null,
+     "result_orig": "可決",
+     "check": null,
+     "tally_orig": "14：1",
+     "votes": {
+      "1": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "14": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "15": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "16": {
+       "orig": "−",
+       "std": "議長"
+      }
+     },
+     "counts": {
+      "賛成": 14,
+      "反対": 1
+     }
+    },
+    {
+     "no": "第74号議案",
+     "title": "幸田町長等の給与及び旅費に関する条例の一部改正について",
+     "category": null,
+     "result_orig": "可決",
+     "check": null,
+     "tally_orig": "14：1",
+     "votes": {
+      "1": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "14": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "15": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "16": {
+       "orig": "−",
+       "std": "議長"
+      }
+     },
+     "counts": {
+      "賛成": 14,
+      "反対": 1
+     }
+    },
+    {
+     "no": "陳情第14号",
+     "title": "私立高校生の父母負担を軽減し、学費負担の公私格差を是正するために幸田町独自の授業料助成制度の拡充を求める陳情書",
+     "category": null,
+     "result_orig": "不採択",
+     "check": null,
+     "tally_orig": "1：14",
+     "votes": {
+      "1": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "2": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "3": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "4": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "5": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "6": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "7": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "8": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "9": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "10": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "11": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "12": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "13": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "14": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "15": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "16": {
+       "orig": "−",
+       "std": "議長"
+      }
+     },
+     "counts": {
+      "反対": 14,
+      "賛成": 1
+     }
+    },
+    {
+     "no": "陳情第15号",
+     "title": "日本政府に核兵器禁止条約の参加・調印・批准を求める意見書提出を求める陳情書",
+     "category": null,
+     "result_orig": "不採択",
+     "check": null,
+     "tally_orig": "1：14",
+     "votes": {
+      "1": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "2": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "3": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "4": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "5": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "6": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "7": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "8": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "9": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "10": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "11": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "12": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "13": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "14": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "15": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "16": {
+       "orig": "−",
+       "std": "議長"
+      }
+     },
+     "counts": {
+      "反対": 14,
+      "賛成": 1
+     }
+    },
+    {
+     "no": "陳情第16号",
+     "title": "介護・福祉・医療など社会保障の施策拡充についての陳情書",
+     "category": null,
+     "result_orig": "不採択",
+     "check": null,
+     "tally_orig": "1：14",
+     "votes": {
+      "1": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "2": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "3": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "4": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "5": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "6": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "7": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "8": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "9": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "10": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "11": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "12": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "13": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "14": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "15": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "16": {
+       "orig": "−",
+       "std": "議長"
+      }
+     },
+     "counts": {
+      "反対": 14,
+      "賛成": 1
+     }
+    },
+    {
+     "no": "陳情第17号",
+     "title": "現行の健康保険証の存続を求める意見書の提出を求める陳情書",
+     "category": null,
+     "result_orig": "不採択",
+     "check": null,
+     "tally_orig": "2：13",
+     "votes": {
+      "1": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "3": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "4": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "5": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "6": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "7": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "8": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "9": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "10": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "11": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "12": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "13": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "14": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "15": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "16": {
+       "orig": "−",
+       "std": "議長"
+      }
+     },
+     "counts": {
+      "賛成": 2,
+      "反対": 13
+     }
+    },
+    {
+     "no": "陳情第18号",
+     "title": "パンデミック条約締結及び国際保健規則改正に係る情報開示を求める意見書の提出を求める陳情書",
+     "category": null,
+     "result_orig": "不採択",
+     "check": null,
+     "tally_orig": "1：14",
+     "votes": {
+      "1": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "3": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "4": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "5": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "6": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "7": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "8": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "9": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "10": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "11": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "12": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "13": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "14": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "15": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "16": {
+       "orig": "−",
+       "std": "議長"
+      }
+     },
+     "counts": {
+      "賛成": 1,
+      "反対": 14
+     }
+    }
+   ]
+  },
+  {
+   "label": "令和5年6月議会",
+   "year": 2023,
+   "chair_seats": [
+    16
+   ],
+   "source": {
+    "file": "14142.pdf",
+    "format": "text-pdf-table",
+    "sha256": "6fadbe8ed155fec23937391a90a4ec32eaa5cf9ab76a073d7d26464d1e7fba90",
+    "kind": "幸田町議会だより議会だより189号の「賛否の分かれた議案」の表",
+    "fetched_at": "2026-12-06",
+    "page_url": "https://www.town.kota.lg.jp/site/gikai/16676.html",
+    "url": "https://www.town.kota.lg.jp/uploaded/attachment/14142.pdf",
+    "issue": "議会だより189号",
+    "issued": "2023.7.26"
+   },
+   "members": [
+    {
+     "seat": 1,
+     "name": "藤本和美",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 2,
+     "name": "吉本智明",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 3,
+     "name": "野坂純子",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 4,
+     "name": "松本忠明",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 5,
+     "name": "長谷川進",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 6,
+     "name": "岩本知帆",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 7,
+     "name": "田境毅",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 8,
+     "name": "石原昇",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 9,
+     "name": "都築幸夫",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 10,
+     "name": "黒木一",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 11,
+     "name": "廣野房男",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 12,
+     "name": "稲吉照夫",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 13,
+     "name": "笹野康男",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 14,
+     "name": "丸山千代子",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 15,
+     "name": "鈴木久夫",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 16,
+     "name": null,
+     "group": null,
+     "vacant": false,
+     "role_orig": "議長（列の見出し「議長」。氏名は表に無い）"
+    }
+   ],
+   "notes": [
+    "議会だよりの「賛否の分かれた議案」の表。賛否が分かれなかった議案は表に載らない。",
+    "会期の月：同じPDFの見出し「6月 議会のあらまし」（文字が改行で分かれ、pdfplumber の文字では続かない。2026-12-10 に確認）"
+   ],
+   "items": [
+    {
+     "no": "第36号議案",
+     "title": "幸田町印鑑の登録及び証明に関する条例の一部改正について",
+     "category": null,
+     "result_orig": "可決",
+     "check": null,
+     "tally_orig": "14：1",
+     "votes": {
+      "1": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "14": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "15": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "16": {
+       "orig": "ー",
+       "std": "議長"
+      }
+     },
+     "counts": {
+      "賛成": 14,
+      "反対": 1
+     }
+    },
+    {
+     "no": "陳情第2号",
+     "title": "ミャンマーの民主活動家に対する死刑執行の即時中止に向けた日本政府の緊急対応を求める意見書の提出を求める陳情",
+     "category": null,
+     "result_orig": "不採択",
+     "check": null,
+     "tally_orig": "1：14",
+     "votes": {
+      "1": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "2": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "3": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "4": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "5": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "6": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "7": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "8": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "9": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "10": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "11": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "12": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "13": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "14": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "15": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "16": {
+       "orig": "ー",
+       "std": "議長"
+      }
+     },
+     "counts": {
+      "反対": 14,
+      "賛成": 1
+     }
+    },
+    {
+     "no": "陳情第4号~陳情第10号",
+     "title": "地方財政の拡充を求める意見書の提出を求める陳情 はじめ7件",
+     "category": null,
+     "result_orig": "不採択",
+     "check": null,
+     "tally_orig": "1：14",
+     "votes": {
+      "1": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "2": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "3": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "4": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "5": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "6": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "7": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "8": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "9": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "10": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "11": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "12": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "13": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "14": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "15": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "16": {
+       "orig": "ー",
+       "std": "議長"
+      }
+     },
+     "counts": {
+      "反対": 14,
+      "賛成": 1
+     }
+    }
+   ]
+  },
+  {
+   "label": "令和5年3月議会",
+   "year": 2023,
+   "chair_seats": [
+    15
+   ],
+   "source": {
+    "file": "13629.pdf",
+    "format": "text-pdf-table",
+    "sha256": "dc63054898f8a86843626b1c9b3527bd90315b48aecb4010f7d2ef0259116b73",
+    "kind": "幸田町議会だより議会だより188号の「賛否の分かれた議案」の表",
+    "fetched_at": "2026-12-06",
+    "page_url": "https://www.town.kota.lg.jp/site/gikai/16676.html",
+    "url": "https://www.town.kota.lg.jp/uploaded/attachment/13629.pdf",
+    "issue": "議会だより188号",
+    "issued": "2023.4.27"
+   },
+   "members": [
+    {
+     "seat": 1,
+     "name": "田境毅",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 2,
+     "name": "石原昇",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 3,
+     "name": "都築幸夫",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 4,
+     "name": "鈴木久夫",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 5,
+     "name": "伊澤伸一",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 6,
+     "name": "黒木一",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 7,
+     "name": "廣野房男",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 8,
+     "name": "丸山千代子",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 9,
+     "name": "稲吉照夫",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 10,
+     "name": "杉浦あきら",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 12,
+     "name": "水野千代子",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 13,
+     "name": "笹野康男",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 14,
+     "name": "岩本知帆",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 15,
+     "name": "藤江徹",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 15,
+     "name": null,
+     "group": null,
+     "vacant": false,
+     "role_orig": "議長（列の見出し「議長」。氏名は表に無い）"
+    }
+   ],
+   "notes": [
+    "議会だよりの「賛否の分かれた議案」の表。賛否が分かれなかった議案は表に載らない。"
+   ],
+   "items": [
+    {
+     "no": "第18号議案",
+     "title": "令和5年度幸田町一般会計予算",
+     "category": null,
+     "result_orig": "可決",
+     "check": null,
+     "tally_orig": "12：2",
+     "votes": {
+      "1": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "6": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "9": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "14": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "15": {
+       "orig": "ー",
+       "std": "議長"
+      }
+     },
+     "counts": {
+      "賛成": 12,
+      "反対": 2
+     }
+    },
+    {
+     "no": "第20号議案",
+     "title": "令和5年度幸田町国民健康保険特別会計予算",
+     "category": null,
+     "result_orig": "可決",
+     "check": null,
+     "tally_orig": "13：1",
+     "votes": {
+      "1": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "9": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "14": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "15": {
+       "orig": "ー",
+       "std": "議長"
+      }
+     },
+     "counts": {
+      "賛成": 13,
+      "反対": 1
+     }
+    },
+    {
+     "no": "第21号議案",
+     "title": "令和5年度幸田町後期高齢者医療特別会計予算",
+     "category": null,
+     "result_orig": "可決",
+     "check": null,
+     "tally_orig": "13：1",
+     "votes": {
+      "1": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "9": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "14": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "15": {
+       "orig": "ー",
+       "std": "議長"
+      }
+     },
+     "counts": {
+      "賛成": 13,
+      "反対": 1
+     }
+    },
+    {
+     "no": "第22号議案",
+     "title": "令和5年度幸田町介護保険特別会計予算",
+     "category": null,
+     "result_orig": "可決",
+     "check": null,
+     "tally_orig": "13：1",
+     "votes": {
+      "1": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "9": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "14": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "15": {
+       "orig": "ー",
+       "std": "議長"
+      }
+     },
+     "counts": {
+      "賛成": 13,
+      "反対": 1
+     }
+    },
+    {
+     "no": "第23号議案",
+     "title": "令和5年度幸田町農業集落排水事業特別会計予算",
+     "category": null,
+     "result_orig": "可決",
+     "check": null,
+     "tally_orig": "13：1",
+     "votes": {
+      "1": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "9": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "14": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "15": {
+       "orig": "ー",
+       "std": "議長"
+      }
+     },
+     "counts": {
+      "賛成": 13,
+      "反対": 1
+     }
+    },
+    {
+     "no": "第24号議案",
+     "title": "令和5年度幸田町水道事業会計予算",
+     "category": null,
+     "result_orig": "可決",
+     "check": null,
+     "tally_orig": "13：1",
+     "votes": {
+      "1": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "9": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "14": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "15": {
+       "orig": "ー",
+       "std": "議長"
+      }
+     },
+     "counts": {
+      "賛成": 13,
+      "反対": 1
+     }
+    },
+    {
+     "no": "第25号議案",
+     "title": "令和5年度幸田町下水道事業会計予算",
+     "category": null,
+     "result_orig": "可決",
+     "check": null,
+     "tally_orig": "13：1",
+     "votes": {
+      "1": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "9": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "14": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "15": {
+       "orig": "ー",
+       "std": "議長"
+      }
+     },
+     "counts": {
+      "賛成": 13,
+      "反対": 1
+     }
+    },
+    {
+     "no": "陳情第1号",
+     "title": "庁舎内における職員への政党機関紙の勧誘・配達・集金を自粛するよう求める陳情",
+     "category": null,
+     "result_orig": "趣旨採択",
+     "check": null,
+     "tally_orig": "13：1",
+     "votes": {
+      "1": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "9": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "14": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "15": {
+       "orig": "ー",
+       "std": "議長"
+      }
+     },
+     "counts": {
+      "賛成": 13,
+      "反対": 1
+     }
+    }
+   ]
+  },
+  {
+   "label": "令和4年12月議会",
+   "year": 2022,
+   "chair_seats": [
+    15
+   ],
+   "source": {
+    "file": "12636.pdf",
+    "format": "text-pdf-table",
+    "sha256": "2a038ebb5f6a61560f81191b34f314570cbf7fa58f950b59ece27cedd932d4c5",
+    "kind": "幸田町議会だより議会だより187号の「賛否の分かれた議案」の表",
+    "fetched_at": "2026-12-06",
+    "page_url": "https://www.town.kota.lg.jp/site/gikai/16676.html",
+    "url": "https://www.town.kota.lg.jp/uploaded/attachment/12636.pdf",
+    "issue": "議会だより187号",
+    "issued": "2023.1.26"
+   },
+   "members": [
+    {
+     "seat": 1,
+     "name": "田境毅",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 2,
+     "name": "石原昇",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 3,
+     "name": "都築幸夫",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 4,
+     "name": "鈴木久夫",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 5,
+     "name": "伊澤伸一",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 6,
+     "name": "黒木一",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 7,
+     "name": "廣野房男",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 8,
+     "name": "丸山千代子",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 9,
+     "name": "稲吉照夫",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 10,
+     "name": "杉浦あきら",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 12,
+     "name": "水野千代子",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 13,
+     "name": "笹野康男",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 14,
+     "name": "岩本知帆",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 15,
+     "name": "藤江徹",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 15,
+     "name": null,
+     "group": null,
+     "vacant": false,
+     "role_orig": "議長（列の見出し「議長」。氏名は表に無い）"
+    }
+   ],
+   "notes": [
+    "議会だよりの「賛否の分かれた議案」の表。賛否が分かれなかった議案は表に載らない。"
+   ],
+   "items": [
+    {
+     "no": "陳情第13号",
+     "title": "私立高校生の父母負担を軽減し、学費負担の公私格差を是正するために幸田町独自の授業料助成制度の拡充を求める陳情書",
+     "category": null,
+     "result_orig": "不採択",
+     "check": null,
+     "tally_orig": "2：12",
+     "votes": {
+      "1": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "2": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "3": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "4": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "5": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "6": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "7": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "8": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "10": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "12": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "13": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "14": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "15": {
+       "orig": "ー",
+       "std": "議長"
+      }
+     },
+     "counts": {
+      "反対": 12,
+      "賛成": 2
+     }
+    },
+    {
+     "no": "陳情第15号",
+     "title": "介護・福祉・医療など社会保障の施策拡充についての陳情書",
+     "category": null,
+     "result_orig": "不採択",
+     "check": null,
+     "tally_orig": "1：13",
+     "votes": {
+      "1": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "2": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "3": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "4": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "5": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "6": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "7": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "8": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "10": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "12": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "13": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "14": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "15": {
+       "orig": "ー",
+       "std": "議長"
+      }
+     },
+     "counts": {
+      "反対": 13,
+      "賛成": 1
+     }
+    },
+    {
+     "no": "陳情第16号",
+     "title": "保育士配置基準改善を求める意見書の提出を求める陳情書",
+     "category": null,
+     "result_orig": "不採択",
+     "check": null,
+     "tally_orig": "1：13",
+     "votes": {
+      "1": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "2": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "3": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "4": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "5": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "6": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "7": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "8": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "10": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "12": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "13": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "14": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "15": {
+       "orig": "ー",
+       "std": "議長"
+      }
+     },
+     "counts": {
+      "反対": 13,
+      "賛成": 1
+     }
+    }
+   ]
+  },
+  {
+   "label": "令和4年9月議会",
+   "year": 2022,
+   "chair_seats": [
+    16
+   ],
+   "source": {
+    "file": "12361.pdf",
+    "format": "text-pdf-table",
+    "sha256": "804e9714838c88b8f07e018118900e57b52b64ea97621701efbd44c8512b92bd",
+    "kind": "幸田町議会だより議会だより186号の「賛否の分かれた議案」の表",
+    "fetched_at": "2026-12-06",
+    "page_url": "https://www.town.kota.lg.jp/site/gikai/12764.html",
+    "url": "https://www.town.kota.lg.jp/uploaded/attachment/12361.pdf",
+    "issue": "議会だより186号",
+    "issued": "2022.10.26"
+   },
+   "members": [
+    {
+     "seat": 1,
+     "name": "田境毅",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 2,
+     "name": "石原昇",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 3,
+     "name": "都築幸夫",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 4,
+     "name": "鈴木久夫",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 5,
+     "name": "伊澤伸一",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 6,
+     "name": "黒木一",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 7,
+     "name": "廣野房男",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 8,
+     "name": "丸山千代子",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 9,
+     "name": "稲吉照夫",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 10,
+     "name": "杉浦あきら",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 11,
+     "name": "都築一三",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 12,
+     "name": "水野千代子",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 13,
+     "name": "笹野康男",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 14,
+     "name": "岩本知帆",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 15,
+     "name": "藤江徹",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 16,
+     "name": null,
+     "group": null,
+     "vacant": false,
+     "role_orig": "議長（列の見出し「議長」。氏名は表に無い）"
+    }
+   ],
+   "notes": [
+    "議会だよりの「賛否の分かれた議案」の表。賛否が分かれなかった議案は表に載らない。"
+   ],
+   "items": [
+    {
+     "no": "第48号議案",
+     "title": "令和4年度幸田町一般会計補正予算(第2号)",
+     "category": null,
+     "result_orig": "可決",
+     "check": null,
+     "tally_orig": "14：1",
+     "votes": {
+      "1": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "6": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "14": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "15": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "16": {
+       "orig": "ー",
+       "std": "議長"
+      }
+     },
+     "counts": {
+      "賛成": 14,
+      "反対": 1
+     }
+    },
+    {
+     "no": "陳情第11号",
+     "title": "防衛省によるミャンマー国軍士官・士官候補生の受け入れ中止を求める意見書の提出を求める陳情書",
+     "category": null,
+     "result_orig": "不採択",
+     "check": null,
+     "tally_orig": "1：14",
+     "votes": {
+      "1": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "2": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "3": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "4": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "5": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "6": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "7": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "8": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "10": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "11": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "12": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "13": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "14": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "15": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "16": {
+       "orig": "ー",
+       "std": "議長"
+      }
+     },
+     "counts": {
+      "反対": 14,
+      "賛成": 1
+     }
+    }
+   ]
+  },
+  {
+   "label": "令和4年6月議会",
+   "year": 2022,
+   "chair_seats": [
+    16
+   ],
+   "source": {
+    "file": "11970.pdf",
+    "format": "text-pdf-table",
+    "sha256": "64b304c889b6d81ffc3e7e36e2058a559e81d837ffa91e26e99b1c4a748c87f1",
+    "kind": "幸田町議会だより議会だより185号の「賛否の分かれた議案」の表",
+    "fetched_at": "2026-12-06",
+    "page_url": "https://www.town.kota.lg.jp/site/gikai/12764.html",
+    "url": "https://www.town.kota.lg.jp/uploaded/attachment/11970.pdf",
+    "issue": "議会だより185号",
+    "issued": "2022.7.26"
+   },
+   "members": [
+    {
+     "seat": 1,
+     "name": "田境毅",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 2,
+     "name": "石原昇",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 3,
+     "name": "都築幸夫",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 4,
+     "name": "鈴木久夫",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 5,
+     "name": "伊澤伸一",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 6,
+     "name": "黒木一",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 7,
+     "name": "廣野房男",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 8,
+     "name": "丸山千代子",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 9,
+     "name": "稲吉照夫",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 10,
+     "name": "杉浦あきら",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 11,
+     "name": "都築一三",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 12,
+     "name": "水野千代子",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 13,
+     "name": "笹野康男",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 14,
+     "name": "岩本知帆",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 15,
+     "name": "藤江徹",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 16,
+     "name": null,
+     "group": null,
+     "vacant": false,
+     "role_orig": "議長（列の見出し「議長」。氏名は表に無い）"
+    }
+   ],
+   "notes": [
+    "議会だよりの「賛否の分かれた議案」の表。賛否が分かれなかった議案は表に載らない。"
+   ],
+   "items": [
+    {
+     "no": "第35号議案",
+     "title": "幸田町コミュニティホーム等の設置及び管理に関する条例の一部改正について",
+     "category": null,
+     "result_orig": "可決",
+     "check": null,
+     "tally_orig": "14：1",
+     "votes": {
+      "1": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "6": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "14": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "15": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "16": {
+       "orig": "ー",
+       "std": "議長"
+      }
+     },
+     "counts": {
+      "賛成": 14,
+      "反対": 1
+     }
+    },
+    {
+     "no": "第37号議案",
+     "title": "幸田町国民健康保険税条例の一部改正について",
+     "category": null,
+     "result_orig": "可決",
+     "check": null,
+     "tally_orig": "14：1",
+     "votes": {
+      "1": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "9": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "14": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "15": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "16": {
+       "orig": "ー",
+       "std": "議長"
+      }
+     },
+     "counts": {
+      "賛成": 14,
+      "反対": 1
+     }
+    },
+    {
+     "no": "陳情第2号~陳情第9号",
+     "title": "公契約事業従事者の適正賃金と安定雇用を確保する公契約法の制定を求める意見書の提出を求める陳情 はじめ8件",
+     "category": null,
+     "result_orig": "不採択",
+     "check": null,
+     "tally_orig": "1：14",
+     "votes": {
+      "1": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "2": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "3": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "4": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "5": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "6": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "7": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "8": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "10": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "11": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "12": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "13": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "14": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "15": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "16": {
+       "orig": "ー",
+       "std": "議長"
+      }
+     },
+     "counts": {
+      "反対": 14,
+      "賛成": 1
+     }
+    }
+   ]
+  },
+  {
+   "label": "令和4年3月議会",
+   "year": 2022,
+   "chair_seats": [
+    15
+   ],
+   "source": {
+    "file": "11418.pdf",
+    "format": "text-pdf-table",
+    "sha256": "d42e3a848b3d187849e2585be7563b5444311becfcfea7cba852fa54eaf31b6d",
+    "kind": "幸田町議会だより議会だより184号の「賛否の分かれた議案」の表",
+    "fetched_at": "2026-12-06",
+    "page_url": "https://www.town.kota.lg.jp/site/gikai/12764.html",
+    "url": "https://www.town.kota.lg.jp/uploaded/attachment/11418.pdf",
+    "issue": "議会だより184号",
+    "issued": "2022.4.27"
+   },
+   "members": [
+    {
+     "seat": 1,
+     "name": "田境毅",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 2,
+     "name": "石原昇",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 3,
+     "name": "都築幸夫",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 4,
+     "name": "鈴木久夫",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 5,
+     "name": "伊澤伸一",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 6,
+     "name": "黒木一",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 7,
+     "name": "廣野房男",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 8,
+     "name": "丸山千代子",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 9,
+     "name": "稲吉照夫",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 10,
+     "name": "杉浦あきら",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 11,
+     "name": "都築一三",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 12,
+     "name": "水野千代子",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 13,
+     "name": "笹野康男",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 15,
+     "name": "藤江徹",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 15,
+     "name": null,
+     "group": null,
+     "vacant": false,
+     "role_orig": "議長（列の見出し「議長」。氏名は表に無い）"
+    }
+   ],
+   "notes": [
+    "議会だよりの「賛否の分かれた議案」の表。賛否が分かれなかった議案は表に載らない。"
+   ],
+   "items": [
+    {
+     "no": "第2号議案",
+     "title": "幸田町ひと・しごと交流施設の設置及び管理に関する条例の制定について",
+     "category": null,
+     "result_orig": "可決",
+     "check": null,
+     "tally_orig": "11：3",
+     "votes": {
+      "1": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "6": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "9": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "10": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "15": {
+       "orig": "ー",
+       "std": "議長"
+      }
+     },
+     "counts": {
+      "賛成": 11,
+      "反対": 3
+     }
+    },
+    {
+     "no": "第18号議案",
+     "title": "令和4年度幸田町一般会計予算の修正案",
+     "category": null,
+     "result_orig": "否決",
+     "check": null,
+     "tally_orig": "3：11",
+     "votes": {
+      "1": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "2": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "3": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "4": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "5": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "7": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "8": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "11": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "12": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "13": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "15": {
+       "orig": "ー",
+       "std": "議長"
+      }
+     },
+     "counts": {
+      "反対": 11,
+      "賛成": 3
+     }
+    },
+    {
+     "no": "第18号議案",
+     "title": "令和4年度幸田町一般会計予算",
+     "category": null,
+     "result_orig": "可決",
+     "check": null,
+     "tally_orig": "11：3",
+     "votes": {
+      "1": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "6": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "9": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "10": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "15": {
+       "orig": "ー",
+       "std": "議長"
+      }
+     },
+     "counts": {
+      "賛成": 11,
+      "反対": 3
+     }
+    },
+    {
+     "no": "第20号議案",
+     "title": "令和4年度幸田町国民健康保険特別会計予算",
+     "category": null,
+     "result_orig": "可決",
+     "check": null,
+     "tally_orig": "13：1",
+     "votes": {
+      "1": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "9": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "15": {
+       "orig": "ー",
+       "std": "議長"
+      }
+     },
+     "counts": {
+      "賛成": 13,
+      "反対": 1
+     }
+    },
+    {
+     "no": "第21号議案",
+     "title": "令和4年度幸田町後期高齢者医療特別会計予算",
+     "category": null,
+     "result_orig": "可決",
+     "check": null,
+     "tally_orig": "13：1",
+     "votes": {
+      "1": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "9": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "15": {
+       "orig": "ー",
+       "std": "議長"
+      }
+     },
+     "counts": {
+      "賛成": 13,
+      "反対": 1
+     }
+    },
+    {
+     "no": "第22号議案",
+     "title": "令和4年度幸田町介護保険特別会計予算",
+     "category": null,
+     "result_orig": "可決",
+     "check": null,
+     "tally_orig": "13：1",
+     "votes": {
+      "1": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "9": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "15": {
+       "orig": "ー",
+       "std": "議長"
+      }
+     },
+     "counts": {
+      "賛成": 13,
+      "反対": 1
+     }
+    },
+    {
+     "no": "第24号議案",
+     "title": "令和4年度幸田町農業集落排水事業特別会計予算",
+     "category": null,
+     "result_orig": "可決",
+     "check": null,
+     "tally_orig": "13：1",
+     "votes": {
+      "1": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "9": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "15": {
+       "orig": "ー",
+       "std": "議長"
+      }
+     },
+     "counts": {
+      "賛成": 13,
+      "反対": 1
+     }
+    },
+    {
+     "no": "第25号議案",
+     "title": "令和4年度幸田町水道事業会計予算",
+     "category": null,
+     "result_orig": "可決",
+     "check": null,
+     "tally_orig": "13：1",
+     "votes": {
+      "1": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "9": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "15": {
+       "orig": "ー",
+       "std": "議長"
+      }
+     },
+     "counts": {
+      "賛成": 13,
+      "反対": 1
+     }
+    },
+    {
+     "no": "第26号議案",
+     "title": "令和4年度幸田町下水道事業会計予算",
+     "category": null,
+     "result_orig": "可決",
+     "check": null,
+     "tally_orig": "13：1",
+     "votes": {
+      "1": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "9": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "15": {
+       "orig": "ー",
+       "std": "議長"
+      }
+     },
+     "counts": {
+      "賛成": 13,
+      "反対": 1
+     }
+    },
+    {
+     "no": "第30号議案",
+     "title": "幸田町職員の給与に関する条例及び幸田町一般職の任期付職員の採用及び給与の特例に関する条例の一部改正について",
+     "category": null,
+     "result_orig": "可決",
+     "check": null,
+     "tally_orig": "13：1",
+     "votes": {
+      "1": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "9": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "15": {
+       "orig": "ー",
+       "std": "議長"
+      }
+     },
+     "counts": {
+      "賛成": 13,
+      "反対": 1
+     }
+    },
+    {
+     "no": "第31号議案",
+     "title": "令和3年度幸田町一般会計補正予算(第6号)",
+     "category": null,
+     "result_orig": "可決",
+     "check": null,
+     "tally_orig": "12：2",
+     "votes": {
+      "1": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "6": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "9": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "15": {
+       "orig": "ー",
+       "std": "議長"
+      }
+     },
+     "counts": {
+      "賛成": 12,
+      "反対": 2
+     }
+    }
+   ]
+  },
+  {
+   "label": "令和3年3月議会",
+   "year": 2021,
+   "chair_seats": [
+    15
+   ],
+   "source": {
+    "file": "9390.pdf",
+    "format": "text-pdf-table",
+    "sha256": "42caf01394869ba723ad3a2d58526d7fe0d305d702b0ed9982e10f1a7c7c891e",
+    "kind": "幸田町議会だより議会だより180号の「賛否の分かれた議案」の表",
+    "fetched_at": "2026-12-06",
+    "page_url": "https://www.town.kota.lg.jp/site/gikai/8891.html",
+    "url": "https://www.town.kota.lg.jp/uploaded/attachment/9390.pdf",
+    "issue": "議会だより180号",
+    "issued": "2021.4.27"
+   },
+   "members": [
+    {
+     "seat": 1,
+     "name": "田境毅",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 2,
+     "name": "石原昇",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 3,
+     "name": "都築幸夫",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 4,
+     "name": "鈴木久夫",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 5,
+     "name": "伊澤伸一",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 6,
+     "name": "黒木一",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 7,
+     "name": "廣野房男",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 8,
+     "name": "藤江徹",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 9,
+     "name": "足立初雄",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 10,
+     "name": "杉浦あきら",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 11,
+     "name": "都築一三",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 12,
+     "name": "水野千代子",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 13,
+     "name": "笹野康男",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 15,
+     "name": "丸山千代子",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 15,
+     "name": null,
+     "group": null,
+     "vacant": false,
+     "role_orig": "議長（列の見出し「議長」。氏名は表に無い）"
+    }
+   ],
+   "notes": [
+    "議会だよりの「賛否の分かれた議案」の表。賛否が分かれなかった議案は表に載らない。",
+    "会期の月：同じPDFの見出し「3月 定例会のあらまし 2/25-3/22」（文字が改行で分かれ、pdfplumber の文字では続かない。2026-12-10 に確認）"
+   ],
+   "items": [
+    {
+     "no": "第7号議案",
+     "title": "幸田町介護保険条例の一部改正について",
+     "category": null,
+     "result_orig": "可決",
+     "check": null,
+     "tally_orig": "13：1",
+     "votes": {
+      "1": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "15": {
+       "orig": "ー",
+       "std": "議長"
+      }
+     },
+     "counts": {
+      "賛成": 13,
+      "反対": 1
+     }
+    },
+    {
+     "no": "第14号議案",
+     "title": "令和3年度幸田町一般会計予算",
+     "category": null,
+     "result_orig": "可決",
+     "check": null,
+     "tally_orig": "13：1",
+     "votes": {
+      "1": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "15": {
+       "orig": "ー",
+       "std": "議長"
+      }
+     },
+     "counts": {
+      "賛成": 13,
+      "反対": 1
+     }
+    },
+    {
+     "no": "第16号議案",
+     "title": "令和3年度幸田町国民健康保険特別会計予算",
+     "category": null,
+     "result_orig": "可決",
+     "check": null,
+     "tally_orig": "13：1",
+     "votes": {
+      "1": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "15": {
+       "orig": "ー",
+       "std": "議長"
+      }
+     },
+     "counts": {
+      "賛成": 13,
+      "反対": 1
+     }
+    },
+    {
+     "no": "第17号議案",
+     "title": "令和3年度幸田町後期高齢者医療特別会計予算",
+     "category": null,
+     "result_orig": "可決",
+     "check": null,
+     "tally_orig": "13：1",
+     "votes": {
+      "1": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "15": {
+       "orig": "ー",
+       "std": "議長"
+      }
+     },
+     "counts": {
+      "賛成": 13,
+      "反対": 1
+     }
+    },
+    {
+     "no": "第18号議案",
+     "title": "令和3年度幸田町介護保険特別会計予算",
+     "category": null,
+     "result_orig": "可決",
+     "check": null,
+     "tally_orig": "13：1",
+     "votes": {
+      "1": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "15": {
+       "orig": "ー",
+       "std": "議長"
+      }
+     },
+     "counts": {
+      "賛成": 13,
+      "反対": 1
+     }
+    }
+   ]
+  },
+  {
+   "label": "令和2年12月議会",
+   "year": 2020,
+   "chair_seats": [
+    16
+   ],
+   "source": {
+    "file": "8455.pdf",
+    "format": "image-transcribed",
+    "sha256": "3797cc74035f86f1f5e72fd64e70b071376157311154f34b312265b52dab31da",
+    "kind": "幸田町議会だより議会だより179号の「賛否の分かれた議案」の表（目で読んで書き写した）",
+    "fetched_at": "2026-12-06",
+    "page_url": "https://www.town.kota.lg.jp/site/gikai/8891.html",
+    "url": "https://www.town.kota.lg.jp/uploaded/attachment/8455.pdf",
+    "issue": "議会だより179号",
+    "issued": "2021.1.26"
+   },
+   "members": [
+    {
+     "seat": 1,
+     "name": "田境毅",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 2,
+     "name": "石原昇",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 3,
+     "name": "都築幸夫",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 4,
+     "name": "鈴木久夫",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 5,
+     "name": "伊澤伸一",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 6,
+     "name": "黒木一",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 7,
+     "name": "廣野房男",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 8,
+     "name": "藤江徹",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 9,
+     "name": "足立初雄",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 10,
+     "name": "杉浦あきら",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 11,
+     "name": "都築一三",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 12,
+     "name": "水野千代子",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 13,
+     "name": "笹野康男",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 15,
+     "name": "丸山千代子",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 16,
+     "name": "稲吉照夫",
+     "group": null,
+     "vacant": false,
+     "role_orig": "議長（議席番号の欄が「議長」。seat は並びの通し番号）"
+    }
+   ],
+   "notes": [
+    "議会だよりの「賛否の分かれた議案」の表。賛否が分かれなかった議案は表に載らない。",
+    "この号は文字の層が無い画像のPDF。画像で目で読んで書き写した。議席番号14は表に無い。同じ号の第3回臨時会（11月30日）の議案に議員別の表は無い。",
+    "会期の月：誌面（画像）の見出し「12月定例会のあらまし 12/2-22」。表のある4ページの補正予算（一般会計 第7号・反対1賛成13で可決）は12月定例会の記事。発行日は誌面の「2021. 1. 26発行」。"
+   ],
+   "items": [
+    {
+     "no": "第85号議案",
+     "title": "令和2年度幸田町一般会計補正予算（第7号）",
+     "category": null,
+     "result_orig": "可決",
+     "check": null,
+     "tally_orig": "13：1",
+     "votes": {
+      "1": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "12": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "15": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "16": {
+       "orig": "ー",
+       "std": "議長"
+      }
+     },
+     "counts": {
+      "賛成": 13,
+      "反対": 1
+     }
+    },
+    {
+     "no": "陳情第2号",
+     "title": "介護・福祉・医療など社会保障の施策拡充についての陳情書",
+     "category": null,
+     "result_orig": "不採択",
+     "check": null,
+     "tally_orig": "1：13",
+     "votes": {
+      "1": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "2": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "3": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "4": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "5": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "6": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "7": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "8": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "9": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "10": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "11": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "12": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "13": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "15": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "16": {
+       "orig": "ー",
+       "std": "議長"
+      }
+     },
+     "counts": {
+      "反対": 13,
+      "賛成": 1
+     }
+    }
+   ]
+  },
+  {
+   "label": "令和2年3月議会",
+   "year": 2020,
+   "chair_seats": [
+    16
+   ],
+   "source": {
+    "file": "6286.pdf",
+    "format": "image-transcribed",
+    "sha256": "18a888c67284027cb7f3cf45e82b3ea88e4f0ec5f7dd2acfc4e1de6b6d4dcc44",
+    "kind": "幸田町議会だより議会だより176号の「賛否の分かれた議案」の表（目で読んで書き写した）",
+    "fetched_at": "2026-12-06",
+    "page_url": "https://www.town.kota.lg.jp/site/gikai/1125.html",
+    "url": "https://www.town.kota.lg.jp/uploaded/attachment/6286.pdf",
+    "issue": "議会だより176号",
+    "issued": "2020.4.27"
+   },
+   "members": [
+    {
+     "seat": 1,
+     "name": "田境毅",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 2,
+     "name": "石原昇",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 3,
+     "name": "都築幸夫",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 4,
+     "name": "鈴木久夫",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 5,
+     "name": "伊澤伸一",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 6,
+     "name": "黒木一",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 7,
+     "name": "廣野房男",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 8,
+     "name": "藤江徹",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 9,
+     "name": "足立初雄",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 10,
+     "name": "杉浦あきら",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 11,
+     "name": "都築一三",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 12,
+     "name": "水野千代子",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 13,
+     "name": "笹野康男",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 15,
+     "name": "丸山千代子",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 16,
+     "name": "稲吉照夫",
+     "group": null,
+     "vacant": false,
+     "role_orig": "議長（議席番号の欄が「議長」。seat は並びの通し番号）"
+    }
+   ],
+   "notes": [
+    "議会だよりの「賛否の分かれた議案」の表。賛否が分かれなかった議案は表に載らない。",
+    "この号は文字の層が無い画像のPDF。画像で目で読んで書き写した。議席番号14は表に無い。",
+    "会期の月：誌面（画像）の見出しのタブ「3月定例会のあらまし」。発行日は誌面の「令和2年4月27日」。"
+   ],
+   "items": [
+    {
+     "no": "第18号議案",
+     "title": "令和2年度幸田町一般会計予算",
+     "category": null,
+     "result_orig": "可決",
+     "check": null,
+     "tally_orig": "13：1",
+     "votes": {
+      "1": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "15": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "16": {
+       "orig": "ー",
+       "std": "議長"
+      }
+     },
+     "counts": {
+      "賛成": 13,
+      "反対": 1
+     }
+    },
+    {
+     "no": "第20号議案",
+     "title": "令和2年度幸田町国民健康保険特別会計予算",
+     "category": null,
+     "result_orig": "可決",
+     "check": null,
+     "tally_orig": "13：1",
+     "votes": {
+      "1": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "15": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "16": {
+       "orig": "ー",
+       "std": "議長"
+      }
+     },
+     "counts": {
+      "賛成": 13,
+      "反対": 1
+     }
+    },
+    {
+     "no": "第21号議案",
+     "title": "令和2年度幸田町後期高齢者医療特別会計予算",
+     "category": null,
+     "result_orig": "可決",
+     "check": null,
+     "tally_orig": "13：1",
+     "votes": {
+      "1": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "15": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "16": {
+       "orig": "ー",
+       "std": "議長"
+      }
+     },
+     "counts": {
+      "賛成": 13,
+      "反対": 1
+     }
+    },
+    {
+     "no": "第22号議案",
+     "title": "令和2年度幸田町介護保険特別会計予算",
+     "category": null,
+     "result_orig": "可決",
+     "check": null,
+     "tally_orig": "13：1",
+     "votes": {
+      "1": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "15": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "16": {
+       "orig": "ー",
+       "std": "議長"
+      }
+     },
+     "counts": {
+      "賛成": 13,
+      "反対": 1
+     }
+    },
+    {
+     "no": "第24号議案",
+     "title": "令和2年度幸田町農業集落排水事業特別会計予算",
+     "category": null,
+     "result_orig": "可決",
+     "check": null,
+     "tally_orig": "13：1",
+     "votes": {
+      "1": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "15": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "16": {
+       "orig": "ー",
+       "std": "議長"
+      }
+     },
+     "counts": {
+      "賛成": 13,
+      "反対": 1
+     }
+    },
+    {
+     "no": "第25号議案",
+     "title": "令和2年度幸田町水道事業会計予算",
+     "category": null,
+     "result_orig": "可決",
+     "check": null,
+     "tally_orig": "13：1",
+     "votes": {
+      "1": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "15": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "16": {
+       "orig": "ー",
+       "std": "議長"
+      }
+     },
+     "counts": {
+      "賛成": 13,
+      "反対": 1
+     }
+    },
+    {
+     "no": "第26号議案",
+     "title": "令和2年度幸田町下水道事業会計予算",
+     "category": null,
+     "result_orig": "可決",
+     "check": null,
+     "tally_orig": "13：1",
+     "votes": {
+      "1": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "15": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "16": {
+       "orig": "ー",
+       "std": "議長"
+      }
+     },
+     "counts": {
+      "賛成": 13,
+      "反対": 1
+     }
+    }
+   ]
+  },
+  {
+   "label": "令和元年12月議会",
+   "year": 2019,
+   "chair_seats": [
+    16
+   ],
+   "source": {
+    "file": "6277.pdf",
+    "format": "image-transcribed",
+    "sha256": "8d0ff3a3106fb36c63cff1524fc0967077df3b0a034e00fe074fbb5f4ab97670",
+    "kind": "幸田町議会だより議会だより175号の「賛否の分かれた議案」の表（目で読んで書き写した）",
+    "fetched_at": "2026-12-06",
+    "page_url": "https://www.town.kota.lg.jp/site/gikai/1125.html",
+    "url": "https://www.town.kota.lg.jp/uploaded/attachment/6277.pdf",
+    "issue": "議会だより175号",
+    "issued": "2020.1.28"
+   },
+   "members": [
+    {
+     "seat": 1,
+     "name": "田境毅",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 2,
+     "name": "石原昇",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 3,
+     "name": "都築幸夫",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 4,
+     "name": "鈴木久夫",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 5,
+     "name": "伊澤伸一",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 6,
+     "name": "黒木一",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 7,
+     "name": "廣野房男",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 8,
+     "name": "藤江徹",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 9,
+     "name": "足立初雄",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 10,
+     "name": "杉浦あきら",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 11,
+     "name": "都築一三",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 12,
+     "name": "水野千代子",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 13,
+     "name": "笹野康男",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 15,
+     "name": "丸山千代子",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 16,
+     "name": "稲吉照夫",
+     "group": null,
+     "vacant": false,
+     "role_orig": "議長（議席番号16。列の記号「ー」）"
+    }
+   ],
+   "notes": [
+    "議会だよりの「賛否の分かれた議案」の表。賛否が分かれなかった議案は表に載らない。",
+    "見出しの形が新しい号と違うため、画像で目で読んで書き写した。議席番号14は表に無い。",
+    "会期の月：同じPDFの見出し「12月定例会」と、同じ号の表紙（6276.pdf）の目次「12月定例会のあらまし」。発行日は誌面の「令和2年1月28日」。"
+   ],
+   "items": [
+    {
+     "no": "第77号議案",
+     "title": "幸田町議会の議員の議員報酬、費用弁償及び期末手当に関する条例の一部改正について",
+     "category": null,
+     "result_orig": "可決",
+     "check": null,
+     "tally_orig": "13：1",
+     "votes": {
+      "1": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "15": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "16": {
+       "orig": "ー",
+       "std": "議長"
+      }
+     },
+     "counts": {
+      "賛成": 13,
+      "反対": 1
+     }
+    },
+    {
+     "no": "第78号議案",
+     "title": "幸田町長等の給与及び旅費に関する条例の一部改正について",
+     "category": null,
+     "result_orig": "可決",
+     "check": null,
+     "tally_orig": "13：1",
+     "votes": {
+      "1": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "15": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "16": {
+       "orig": "ー",
+       "std": "議長"
+      }
+     },
+     "counts": {
+      "賛成": 13,
+      "反対": 1
+     }
+    },
+    {
+     "no": "陳情第17号",
+     "title": "介護・福祉・医療などの社会保障の施策拡充についての陳情書",
+     "category": null,
+     "result_orig": "不採択",
+     "check": null,
+     "tally_orig": "1：13",
+     "votes": {
+      "1": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "2": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "3": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "4": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "5": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "6": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "7": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "8": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "9": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "10": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "11": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "12": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "13": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "15": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "16": {
+       "orig": "ー",
+       "std": "議長"
+      }
+     },
+     "counts": {
+      "反対": 13,
+      "賛成": 1
+     }
+    },
+    {
+     "no": "陳情第18号",
+     "title": "保険でより良い歯科医療の実現を求める意見書の採択を求める陳情書",
+     "category": null,
+     "result_orig": "不採択",
+     "check": null,
+     "tally_orig": "1：13",
+     "votes": {
+      "1": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "2": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "3": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "4": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "5": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "6": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "7": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "8": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "9": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "10": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "11": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "12": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "13": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "15": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "16": {
+       "orig": "ー",
+       "std": "議長"
+      }
+     },
+     "counts": {
+      "反対": 13,
+      "賛成": 1
+     }
+    }
+   ]
+  },
+  {
+   "label": "平成31年3月議会",
+   "year": 2019,
+   "chair_seats": [
+    16
+   ],
+   "source": {
+    "file": "6239.pdf",
+    "format": "image-transcribed",
+    "sha256": "0c329dc5eb0dc73069fb563dcbf82c123bc11ad5d4f4b3b4e026e8c74f328746",
+    "kind": "幸田町議会だより議会だより172号の「賛否の分かれた議案」の表（目で読んで書き写した）",
+    "fetched_at": "2026-12-06",
+    "page_url": "https://www.town.kota.lg.jp/site/gikai/1124.html",
+    "url": "https://www.town.kota.lg.jp/uploaded/attachment/6239.pdf",
+    "issue": "議会だより172号",
+    "issued": "2019.4.24"
+   },
+   "members": [
+    {
+     "seat": 1,
+     "name": "足立初雄",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 2,
+     "name": "伊與田伸吾",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 3,
+     "name": "稲吉照夫",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 4,
+     "name": "鈴木重一",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 5,
+     "name": "水野千代子",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 6,
+     "name": "都築一三",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 7,
+     "name": "鈴木雅史",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 8,
+     "name": "中根久治",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 9,
+     "name": "浅井武光",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 10,
+     "name": "大嶽弘",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 11,
+     "name": "池田久男",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 12,
+     "name": "笹野康男",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 13,
+     "name": "丸山千代子",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 14,
+     "name": "伊藤宗次",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 15,
+     "name": "酒向弘康",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 16,
+     "name": "杉浦あきら",
+     "group": null,
+     "vacant": false,
+     "role_orig": "議長（議席番号の欄が「議長」。seat は並びの通し番号）"
+    }
+   ],
+   "notes": [
+    "議会だよりの「賛否の分かれた議案」の表。賛否が分かれなかった議案は表に載らない。",
+    "見出しの形が新しい号と違うため、画像で目で読んで書き写した。",
+    "会期の月：同じPDFの見出し「3月定例会」と、同じ号の表紙（6238.pdf）の目次「3月定例会のあらまし」。発行日は誌面の「平成31年4月24日」。"
+   ],
+   "items": [
+    {
+     "no": "第4号議案",
+     "title": "幸田町職員の勤務時間、休暇等に関する条例の一部改正について",
+     "category": null,
+     "result_orig": "可決",
+     "check": null,
+     "tally_orig": "14：1",
+     "votes": {
+      "1": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "14": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "15": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "16": {
+       "orig": "ー",
+       "std": "議長"
+      }
+     },
+     "counts": {
+      "賛成": 14,
+      "反対": 1
+     }
+    },
+    {
+     "no": "第19号議案",
+     "title": "町道路線の認定について",
+     "category": null,
+     "result_orig": "可決",
+     "check": null,
+     "tally_orig": "14：1",
+     "votes": {
+      "1": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "14": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "15": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "16": {
+       "orig": "ー",
+       "std": "議長"
+      }
+     },
+     "counts": {
+      "賛成": 14,
+      "反対": 1
+     }
+    },
+    {
+     "no": "第25号議案",
+     "title": "平成31年度幸田町一般会計予算",
+     "category": null,
+     "result_orig": "可決",
+     "check": null,
+     "tally_orig": "13：2",
+     "votes": {
+      "1": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "14": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "15": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "16": {
+       "orig": "ー",
+       "std": "議長"
+      }
+     },
+     "counts": {
+      "賛成": 13,
+      "反対": 2
+     }
+    },
+    {
+     "no": "第27号議案",
+     "title": "平成31年度幸田町国民健康保険特別会計予算",
+     "category": null,
+     "result_orig": "可決",
+     "check": null,
+     "tally_orig": "13：2",
+     "votes": {
+      "1": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "14": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "15": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "16": {
+       "orig": "ー",
+       "std": "議長"
+      }
+     },
+     "counts": {
+      "賛成": 13,
+      "反対": 2
+     }
+    },
+    {
+     "no": "第28号議案",
+     "title": "平成31年度幸田町後期高齢者医療特別会計予算",
+     "category": null,
+     "result_orig": "可決",
+     "check": null,
+     "tally_orig": "13：2",
+     "votes": {
+      "1": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "14": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "15": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "16": {
+       "orig": "ー",
+       "std": "議長"
+      }
+     },
+     "counts": {
+      "賛成": 13,
+      "反対": 2
+     }
+    },
+    {
+     "no": "第29号議案",
+     "title": "平成31年度幸田町介護保険特別会計予算",
+     "category": null,
+     "result_orig": "可決",
+     "check": null,
+     "tally_orig": "13：2",
+     "votes": {
+      "1": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "14": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "15": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "16": {
+       "orig": "ー",
+       "std": "議長"
+      }
+     },
+     "counts": {
+      "賛成": 13,
+      "反対": 2
+     }
+    },
+    {
+     "no": "第31号議案",
+     "title": "平成31年度幸田町農業集落排水事業特別会計予算",
+     "category": null,
+     "result_orig": "可決",
+     "check": null,
+     "tally_orig": "13：2",
+     "votes": {
+      "1": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "14": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "15": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "16": {
+       "orig": "ー",
+       "std": "議長"
+      }
+     },
+     "counts": {
+      "賛成": 13,
+      "反対": 2
+     }
+    },
+    {
+     "no": "第32号議案",
+     "title": "平成31年度幸田町水道事業会計予算",
+     "category": null,
+     "result_orig": "可決",
+     "check": null,
+     "tally_orig": "13：2",
+     "votes": {
+      "1": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "14": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "15": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "16": {
+       "orig": "ー",
+       "std": "議長"
+      }
+     },
+     "counts": {
+      "賛成": 13,
+      "反対": 2
+     }
+    },
+    {
+     "no": "第33号議案",
+     "title": "平成31年度幸田町下水道事業会計予算",
+     "category": null,
+     "result_orig": "可決",
+     "check": null,
+     "tally_orig": "13：2",
+     "votes": {
+      "1": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "14": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "15": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "16": {
+       "orig": "ー",
+       "std": "議長"
+      }
+     },
+     "counts": {
+      "賛成": 13,
+      "反対": 2
+     }
+    }
+   ]
+  },
+  {
+   "label": "平成30年12月議会",
+   "year": 2018,
+   "chair_seats": [
+    16
+   ],
+   "source": {
+    "file": "6229.pdf",
+    "format": "image-transcribed",
+    "sha256": "d7d62982da047f7cb2f147809005d54fb94fe9637f6bb6bc5e0334b6174a06a5",
+    "kind": "幸田町議会だより議会だより171号の「賛否の分かれた議案」の表（目で読んで書き写した）",
+    "fetched_at": "2026-12-06",
+    "page_url": "https://www.town.kota.lg.jp/site/gikai/1124.html",
+    "url": "https://www.town.kota.lg.jp/uploaded/attachment/6229.pdf",
+    "issue": "議会だより171号",
+    "issued": "2019.1.28"
+   },
+   "members": [
+    {
+     "seat": 1,
+     "name": "足立初雄",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 2,
+     "name": "伊與田伸吾",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 3,
+     "name": "稲吉照夫",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 4,
+     "name": "鈴木重一",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 5,
+     "name": "水野千代子",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 6,
+     "name": "都築一三",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 7,
+     "name": "鈴木雅史",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 8,
+     "name": "中根久治",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 9,
+     "name": "浅井武光",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 10,
+     "name": "大嶽弘",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 11,
+     "name": "池田久男",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 12,
+     "name": "笹野康男",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 13,
+     "name": "丸山千代子",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 14,
+     "name": "伊藤宗次",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 15,
+     "name": "酒向弘康",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 16,
+     "name": "杉浦あきら",
+     "group": null,
+     "vacant": false,
+     "role_orig": "議長（議席番号16。列の記号「ー」）"
+    }
+   ],
+   "notes": [
+    "議会だよりの「賛否の分かれた議案」の表。賛否が分かれなかった議案は表に載らない。",
+    "表の文字は PDF から取れるが、見出しの形が新しい号と違う（議席番号の行が無く、議員名の上に番号）ため、画像で目で読んで書き写した。",
+    "会期の月：同じPDFの見出し「12月定例会」と、同じ号の表紙（6228.pdf）の目次「12月定例会のあらまし」。発行日は誌面の「平成31年1月28日」。"
+   ],
+   "items": [
+    {
+     "no": "第48号議案",
+     "title": "幸田町下水道事業の設置等に関する条例の制定について",
+     "category": null,
+     "result_orig": "可決",
+     "check": null,
+     "tally_orig": "13：2",
+     "votes": {
+      "1": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "14": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "15": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "16": {
+       "orig": "ー",
+       "std": "議長"
+      }
+     },
+     "counts": {
+      "賛成": 13,
+      "反対": 2
+     }
+    },
+    {
+     "no": "第52号議案",
+     "title": "幸田町議会の議員の議員報酬、費用弁償及び期末手当に関する条例の一部改正について",
+     "category": null,
+     "result_orig": "可決",
+     "check": null,
+     "tally_orig": "13：2",
+     "votes": {
+      "1": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "7": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "14": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "15": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "16": {
+       "orig": "ー",
+       "std": "議長"
+      }
+     },
+     "counts": {
+      "賛成": 13,
+      "反対": 2
+     }
+    },
+    {
+     "no": "第53号議案",
+     "title": "幸田町長等の給与及び旅費に関する条例の一部改正について",
+     "category": null,
+     "result_orig": "可決",
+     "check": null,
+     "tally_orig": "13：2",
+     "votes": {
+      "1": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "7": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "14": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "15": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "16": {
+       "orig": "ー",
+       "std": "議長"
+      }
+     },
+     "counts": {
+      "賛成": 13,
+      "反対": 2
+     }
+    },
+    {
+     "no": "第54号議案",
+     "title": "幸田町職員の給与に関する条例の一部改正について",
+     "category": null,
+     "result_orig": "可決",
+     "check": null,
+     "tally_orig": "14：1",
+     "votes": {
+      "1": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "7": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "14": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "15": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "16": {
+       "orig": "ー",
+       "std": "議長"
+      }
+     },
+     "counts": {
+      "賛成": 14,
+      "反対": 1
+     }
+    },
+    {
+     "no": "第55号議案",
+     "title": "工事の請負契約について（工作物撤去移設工事）",
+     "category": null,
+     "result_orig": "可決",
+     "check": null,
+     "tally_orig": "14：1",
+     "votes": {
+      "1": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "3": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "7": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "14": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "15": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "16": {
+       "orig": "ー",
+       "std": "議長"
+      }
+     },
+     "counts": {
+      "賛成": 14,
+      "反対": 1
+     }
+    },
+    {
+     "no": "陳情第11号",
+     "title": "介護・福祉・医療など社会保障の施策拡充についての陳情書",
+     "category": null,
+     "result_orig": "不採択",
+     "check": null,
+     "tally_orig": "2：13",
+     "votes": {
+      "1": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "2": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "3": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "4": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "5": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "6": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "7": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "8": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "9": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "10": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "11": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "12": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "13": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "14": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "15": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "16": {
+       "orig": "ー",
+       "std": "議長"
+      }
+     },
+     "counts": {
+      "反対": 13,
+      "賛成": 2
+     }
+    },
+    {
+     "no": "陳情第12号",
+     "title": "国に対して、「放課後児童支援員等の処遇改善事業に係る事務等の簡素化を求める意見書」の提出を求める陳情書",
+     "category": null,
+     "result_orig": "不採択",
+     "check": null,
+     "tally_orig": "2：13",
+     "votes": {
+      "1": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "2": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "3": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "4": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "5": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "6": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "7": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "8": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "9": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "10": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "11": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "12": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "13": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "14": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "15": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "16": {
+       "orig": "ー",
+       "std": "議長"
+      }
+     },
+     "counts": {
+      "反対": 13,
+      "賛成": 2
+     }
+    },
+    {
+     "no": "陳情第13号",
+     "title": "国に対して、「学童保育指導員の資格と配置基準の堅持を求める意見書」の提出を求める陳情書",
+     "category": null,
+     "result_orig": "不採択",
+     "check": null,
+     "tally_orig": "2：13",
+     "votes": {
+      "1": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "2": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "3": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "4": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "5": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "6": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "7": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "8": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "9": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "10": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "11": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "12": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "13": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "14": {
+       "orig": "○",
+       "std": "賛成"
+      },
+      "15": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "16": {
+       "orig": "ー",
+       "std": "議長"
+      }
+     },
+     "counts": {
+      "反対": 13,
+      "賛成": 2
+     }
+    }
+   ]
+  }
+ ]
+}

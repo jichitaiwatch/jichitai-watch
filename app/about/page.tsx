@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import Link from "@/components/SiteLink";
 import { pageMeta, pageTitle, REGION_LABEL } from "@/lib/site";
 import { t, tf } from "@/lib/i18n";
+import { PREFECTURES } from "@/lib/prefectures";
+import { MUNICIPALITIES } from "@/lib/municipalities";
 import { CONTACT_EMAIL, contactFormEnabled } from "@/lib/contact";
 import { SitePageShell, DocSection } from "@/components/SitePageShell";
 
@@ -15,14 +17,21 @@ export const metadata: Metadata = pageMeta({
   path: "/about",
 });
 
+/** ソースコードの公開先（公開用リポジトリ。2026-12-17 運営者承認） */
+const SOURCE_URL = "https://github.com/jichitaiwatch/jichitai-watch";
+
+/** 掲載している県がちょうど岐阜・愛知・三重のときだけ「東海三県」と書く */
+const IS_TOKAI = [...PREFECTURES.map((p) => p.prefSlug)].sort().join() === "aichi-pref,gifu-pref,mie-pref";
+
 export default function AboutPage() {
   const form = contactFormEnabled();
   return (
     <SitePageShell title={t("ui-nav-about")}>
       <DocSection>
+        <p className="text-xl font-bold leading-snug sm:text-2xl" style={{ color: "#0b5f4c" }}>{t("ab-catch")}</p>
+        <p>{t("ab-question")}</p>
         <p>{t("ab-p1")}</p>
-        <p>{t("ab-p2")}</p>
-        <p>{tf("p-ab-p3", { region: REGION_LABEL })}</p>
+        <p>{tf("p-ab-p3", { region: REGION_LABEL, tokai: IS_TOKAI ? t("ab-tokai") : "", n: `${MUNICIPALITIES.length}` })}</p>
         <p>{t("ab-p4")}</p>
         <p>{t("ab-p5")}</p>
       </DocSection>
@@ -32,7 +41,7 @@ export default function AboutPage() {
         <ul className="space-y-2">
           <li><strong>{t("ab-l-operation")}</strong>{t("ab-operation-v")}</li>
           <li><strong>{t("ab-l-contact")}</strong>{t("ui-label-space")}{CONTACT_EMAIL}</li>
-          <li><strong>{t("ab-l-source")}</strong>{t("ab-source-1")}<Link href="/data#license" className="underline underline-offset-2">{t("ab-source-link")}</Link>{t("ab-source-2")}</li>
+          <li><strong>{t("ab-l-source")}</strong>{t("ab-source-0")}<a href={SOURCE_URL} target="_blank" rel="noreferrer" className="underline underline-offset-2">{t("ab-source-github")}</a>{t("ab-source-1")}<Link href="/data#license" className="underline underline-offset-2">{t("ab-source-link")}</Link>{t("ab-source-2")}</li>
           <li><strong>{t("ab-l-data")}</strong>{t("ab-data-1")}<a href="https://data.e-gov.go.jp/data/dataset/pulic_data_license" target="_blank" rel="noreferrer" className="underline underline-offset-2">{t("ab-data-pdl")}</a>{t("ab-data-2")}<Link href="/data#license" className="underline underline-offset-2">{t("ui-nav-data")}</Link>{t("frame-review-3")}</li>
           <li><strong>{t("ab-l-finance")}</strong>{t("ab-finance-v")}</li>
         </ul>

@@ -1,0 +1,525 @@
+{
+ "area_code": "232262",
+ "council": "尾張旭市議会",
+ "schema": "giketsu-v0-draft",
+ "granularity": "賛否が分かれた議案のみの議員別賛否（令和8年第5回定例会のみ。それより前の会期は資料が無い）",
+ "roster_verified": false,
+ "legend_note": "凡例は資料の文のとおり（各会期の notes）。",
+ "sessions": [
+  {
+   "label": "令和8年第5回（9月）定例会",
+   "year": 2026,
+   "source": {
+    "file": "42712.pdf",
+    "format": "cell-pdf-table",
+    "sha256": "642c77272df138b53be37e49443e6d3584f385041811bc8c9f453fc027374232",
+    "kind": "「賛否が分かれた議案等に対する各議員の賛否の状況」（市のサイトのPDF。運営者が手で保存）",
+    "fetched_at": "2026-12-03",
+    "page_url": "https://www.city.owariasahi.lg.jp/site/gikai/9771.html",
+    "url": null
+   },
+   "chair_seats": [
+    2
+   ],
+   "notes": [
+    "凡例（資料の文）：○＝賛成・×＝反対"
+   ],
+   "members": [
+    {
+     "seat": 1,
+     "name": "秋田さとし",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 2,
+     "name": "さかえ章演",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 3,
+     "name": "陣矢幸司",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 4,
+     "name": "谷口武司",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 5,
+     "name": "日比野和雄",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 6,
+     "name": "松原たかし",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 7,
+     "name": "安田吉宏",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 8,
+     "name": "若杉たかし",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 9,
+     "name": "市原誠二",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 10,
+     "name": "いとう伸一",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 11,
+     "name": "大島もえ",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 12,
+     "name": "櫻井直樹",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 13,
+     "name": "早川八郎",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 14,
+     "name": "芦原美佳子",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 15,
+     "name": "片渕卓三",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 16,
+     "name": "丸山幸子",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 17,
+     "name": "川村つよし",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 18,
+     "name": "榊原利宏",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 19,
+     "name": "勝股修二",
+     "group": null,
+     "vacant": false
+    },
+    {
+     "seat": 20,
+     "name": "山下幹雄",
+     "group": null,
+     "vacant": false
+    }
+   ],
+   "items": [
+    {
+     "no": "認定第1号",
+     "title": "令和７年度尾張旭市一般会計歳入歳出決算認定について",
+     "result_orig": null,
+     "check": null,
+     "counts": {
+      "賛成": 17,
+      "議長": 1,
+      "反対": 2
+     },
+     "votes": {
+      "1": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "－",
+       "std": "議長"
+      },
+      "3": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "14": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "15": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "16": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "17": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "18": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "19": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "20": {
+       "orig": "〇",
+       "std": "賛成"
+      }
+     }
+    },
+    {
+     "no": "認定第2号",
+     "title": "令和７年度尾張旭市国民健康保険特別会計歳入歳出決算認定について",
+     "result_orig": null,
+     "check": null,
+     "counts": {
+      "賛成": 17,
+      "議長": 1,
+      "反対": 2
+     },
+     "votes": {
+      "1": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "－",
+       "std": "議長"
+      },
+      "3": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "14": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "15": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "16": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "17": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "18": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "19": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "20": {
+       "orig": "〇",
+       "std": "賛成"
+      }
+     }
+    },
+    {
+     "no": "認定第5号",
+     "title": "令和７年度尾張旭市介護保険特別会計歳入歳出決算認定について",
+     "result_orig": null,
+     "check": null,
+     "counts": {
+      "賛成": 17,
+      "議長": 1,
+      "反対": 2
+     },
+     "votes": {
+      "1": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "－",
+       "std": "議長"
+      },
+      "3": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "14": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "15": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "16": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "17": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "18": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "19": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "20": {
+       "orig": "〇",
+       "std": "賛成"
+      }
+     }
+    },
+    {
+     "no": "認定第6号",
+     "title": "令和７年度尾張旭市後期高齢者医療特別会計歳入歳出決算認定について",
+     "result_orig": null,
+     "check": null,
+     "counts": {
+      "賛成": 17,
+      "議長": 1,
+      "反対": 2
+     },
+     "votes": {
+      "1": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "2": {
+       "orig": "－",
+       "std": "議長"
+      },
+      "3": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "4": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "5": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "6": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "7": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "8": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "9": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "10": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "11": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "12": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "13": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "14": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "15": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "16": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "17": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "18": {
+       "orig": "×",
+       "std": "反対"
+      },
+      "19": {
+       "orig": "〇",
+       "std": "賛成"
+      },
+      "20": {
+       "orig": "〇",
+       "std": "賛成"
+      }
+     }
+    }
+   ]
+  }
+ ]
+}

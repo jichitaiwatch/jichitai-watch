@@ -1,0 +1,87 @@
+{
+ "pref_dir": "24",
+ "fetched_at": "2026-11-29",
+ "area_code": "242161",
+ "council": "伊賀市議会",
+ "manifest": "_ai-out/giketsu-batch/mie/242161/manifest.tsv",
+ "pdf_dir": "_ai-out/giketsu-batch/mie/242161/pdf",
+ "out": "data/giketsu/24/242161.json",
+ "report": "_ai-out/giketsu-batch/mie/242161/report.txt",
+ "flex": true,
+ "kind": "賛否一覧",
+ "only": "賛否一覧",
+ "layouts": [
+  {
+   "col0": [
+    ""
+   ],
+   "when": {
+    "3": [
+     "賛成：反対"
+    ]
+   },
+   "no_col": 1,
+   "title_col": 2,
+   "member_start": 5,
+   "result_col": 4,
+   "tally_col": 3
+  },
+  {
+   "col0": [
+    "件名"
+   ],
+   "no_col": 0,
+   "title_col": 1,
+   "member_start": 4,
+   "result_col": 3,
+   "tally_col": 2,
+   "when": {
+    "2": [
+     "賛成：反対"
+    ]
+   }
+  },
+  {
+   "col0": [
+    "採決日",
+    ""
+   ],
+   "no_col": 1,
+   "title_col": 2,
+   "member_start": 3,
+   "date_col": 0
+  },
+  {
+   "col0": [
+    "議案番号等",
+    "議案番号"
+   ],
+   "no_col": 0,
+   "title_col": 1,
+   "member_start": 3,
+   "result_col": 2
+  },
+  {
+   "col0": [
+    "件名"
+   ],
+   "no_col": 0,
+   "title_col": 1,
+   "member_start": 2
+  }
+ ],
+ "legend": {
+  "×": "反対",
+  "-": null,
+  "－": null,
+  "｜": null,
+  "―": null
+ },
+ "legend_note": "賛否一覧PDFの記号（資料の文字）：○：賛成 ×：反対 欠：欠席 －：西口議員は議長のため再議を除く採決に入っていません（令和8年10月の資料）。『｜』は凡例に無い記号で原文のまま保持。",
+ "granularity": "全議案の議員別賛否（会議ごと）",
+ "tail_regex": "賛成|反対|結果|賛否|議決",
+ "notes_by_file": {
+  "270413sanpiitiran.pdf": "会期名：市のページのリンクの文字は「平成27年第2回伊賀市議会（臨時会）」、PDFの見出しは「平成27年第2回伊賀市議会定例会」。資料どうしで臨時会・定例会が食い違う（どちらが正しいか資料からは決められない。会期名はリンクの文字のまま。2026-12-07 点検）。",
+  "2904sanpi.pdf": "会期名：市のページのリンクの文字は「平成29年第2回伊賀市議会（臨時会）」、PDFの見出しは「平成29年第2回伊賀市議会定例会」。資料どうしで臨時会・定例会が食い違う（どちらが正しいか資料からは決められない。会期名はリンクの文字のまま。2026-12-07 点検）。"
+ }
+}

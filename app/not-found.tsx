@@ -18,8 +18,7 @@ export const metadata: Metadata = {
   ...(LOCALE === "en" ? { openGraph: { images: [SHARE_IMAGE] }, twitter: { images: [SHARE_IMAGE] } } : {}),
 };
 
-const NAVY = "#062657";
-const TEAL_DARK = "#007b76";
+const GREEN = "#09624f";
 
 export default function NotFound() {
   return (
@@ -33,8 +32,8 @@ export default function NotFound() {
           <li>
             <Link
               href="/search"
-              className="inline-block rounded-xl px-5 py-3 text-base font-bold text-white hover:opacity-90"
-              style={{ background: NAVY }}
+              className="inline-block rounded-md px-5 py-3 text-base font-bold text-white hover:opacity-90"
+              style={{ background: GREEN }}
             >
               {t("ui-nav-search")}
             </Link>
@@ -42,8 +41,8 @@ export default function NotFound() {
           <li>
             <Link
               href="/"
-              className="inline-block rounded-xl border px-5 py-3 text-base font-bold hover:opacity-70"
-              style={{ borderColor: TEAL_DARK, color: TEAL_DARK }}
+              className="inline-block rounded-md border px-5 py-3 text-base font-bold hover:opacity-70"
+              style={{ borderColor: GREEN, color: GREEN }}
             >
               {t("ui-back-to-home")}
             </Link>

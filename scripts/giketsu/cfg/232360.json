@@ -1,0 +1,53 @@
+{
+ "pref_dir": "23",
+ "fetched_at": "2026-11-30",
+ "flex": true,
+ "area_code": "232360",
+ "council": "みよし市議会",
+ "manifest": "_ai-out/giketsu-batch/aichi/232360/manifest.tsv",
+ "pdf_dir": "_ai-out/giketsu-batch/aichi/232360/pdf",
+ "out": "data/giketsu/23/232360.json",
+ "report": "_ai-out/giketsu-batch/aichi/232360/report.txt",
+ "kind": "議案の議決結果・議員別賛否（運営者側で取得したPDF）",
+ "layouts": [
+  {
+   "col0": [
+    ""
+   ],
+   "no_col": 0,
+   "title_col": 1,
+   "member_start": 4,
+   "result_col": 3,
+   "date_col": 2,
+   "names_rows": [
+    0
+   ],
+   "group_row": -1,
+   "data_start": 1
+  }
+ ],
+ "ditto_result": true,
+ "label_sub": [
+  [
+   "^(.*?(定例会|臨時会)).*$",
+   "\\1"
+  ]
+ ],
+ "legend": {
+  "×": null,
+  "議長": "議長",
+  "退": "退席",
+  "議長は議決に*": "議長"
+ },
+ "legend_note": "みよし市議会の賛否結果一覧の凡例：「賛成：○ 賛成以外：× 退席：退 本会議欠席（早退を含む）：欠 議長：議長は議決に加わらない」。**「×」は『賛成以外』であり、反対と棄権などを区別しない**ため、統一語（反対）は付けていない（原文の記号のまま）。",
+ "granularity": "全議案の議員別賛否（×は賛成以外）",
+ "merge_down": [
+  "議長"
+ ],
+ "skip_files": {
+  "sanpikekka.pdf": "同じ会期（令和2年第1回臨時会）の別版のPDF。02-5sanpikekka.pdf と2か所だけ違う（議案第31号の結果「原案可決」／「原案承認」、議案第35号の結果「〃」／「原案可決」）。会期は02-5の版で取り込み、違いは会期の notes に記録（2026-12-07 点検）"
+ },
+ "notes_by_file": {
+  "02-5sanpikekka.pdf": "同じ会期の別版のPDF（sanpikekka.pdf）が市のサイトにある。違いは2か所：議案第31号の結果がこの版「原案承認」・別版「原案可決」、議案第35号の結果がこの版「原案可決」・別版「〃」。どちらが新しい版かは資料から分からない（2026-12-07 点検）。"
+ }
+}

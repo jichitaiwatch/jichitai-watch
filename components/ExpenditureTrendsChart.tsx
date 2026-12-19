@@ -1,7 +1,7 @@
 "use client";
 
 import { yenAmount } from "@/lib/format-units";
-import { useEffect, useRef } from "react";
+import { useRef } from "react";
 import {
   LineChart,
   Line,
@@ -13,9 +13,12 @@ import {
 } from "recharts";
 import { SrOnlyDataTable } from "./SrOnlyDataTable";
 import { useScrollRegion, SCROLL_REGION_FOCUS } from "./useScrollRegion";
+import { useBoxWidth } from "./useBoxWidth";
+import { EXP_COLORS } from "@/components/ui/Parts";
 import { m, mf, type Msgs } from "@/lib/i18n-client";
 
 /** 1年度=1点。値は住民一人あたり額（円/人）。欠損年は null（点線・非接続で表現） */
+
 export interface ExpenditureTrendPoint {
   fyLabel: string;
   民生費: number | null;
@@ -29,14 +32,14 @@ export interface ExpenditureTrendPoint {
  * 赤／緑の信号色は用いず、色はカテゴリ（費目）ラベルとしてのみ機能する。
  */
 const SERIES = [
-  { key: "民生費", nameId: "exp-public-welfare", color: "#0f766e" },
-  { key: "教育費", nameId: "exp-education", color: "#b45309" },
-  { key: "土木費", nameId: "exp-civil-eng", color: "#6d28d9" },
-  { key: "普通建設事業費", nameId: "exp-ordinary-construction", color: "#475569" },
+  { key: "民生費", nameId: "exp-public-welfare", color: EXP_COLORS.民生費 },
+  { key: "教育費", nameId: "exp-education", color: EXP_COLORS.教育費 },
+  { key: "土木費", nameId: "exp-civil-eng", color: EXP_COLORS.土木費 },
+  { key: "普通建設事業費", nameId: "exp-ordinary-construction", color: EXP_COLORS.普通建設事業費 },
 ] as const;
 
-/** 1データ点あたりの固定ピッチ（ui-vi-handoff §5.7）。点数が増えても詰め込まず横スクロールで見せる */
-const POINT_PITCH = 68;
+/** 1年あたりの最小の幅。収まるときはカードの幅いっぱいに描き、入りきらないときだけ横に送る（2026-12-16 UI改修） */
+const POINT_PITCH = 16;
 const CHART_HEIGHT = 340;
 
 /** Recharts の formatter/labelFormatter は unknown 相当の値を渡すため、こちらで数値・文字列に正規化する */
@@ -55,17 +58,13 @@ function formatLabel(label: unknown, msgs: Msgs): string {
 export function ExpenditureTrendsChart({ data, msgs }: { data: ExpenditureTrendPoint[]; msgs: Msgs }) {
   const scrollRef = useRef<HTMLDivElement>(null);
   const scrollRegion = useScrollRegion(scrollRef, mf(msgs, "p-scroll-region", { label: m(msgs, "ch-ex-graph") }));
+  const box = useBoxWidth(scrollRef);
   const noData = m(msgs, "val-no-data");
   const fmt = (value: unknown) => formatValue(value, noData, msgs);
   const fy = (label: unknown) => formatLabel(label, msgs);
 
-  // 初期表示は右端（最新年）に寄せる（§5.7）
-  useEffect(() => {
-    const el = scrollRef.current;
-    if (el) el.scrollLeft = el.scrollWidth;
-  }, []);
 
-  const width = Math.max(data.length * POINT_PITCH + 120, 480);
+  const width = Math.max(data.length * POINT_PITCH + 120, 280, box);
 
   return (
     <>
@@ -85,7 +84,7 @@ export function ExpenditureTrendsChart({ data, msgs }: { data: ExpenditureTrendP
           tickFormatter={(v: number) => v.toLocaleString("ja-JP")}
         />
         <Tooltip formatter={fmt} labelFormatter={fy} />
-        <Legend wrapperStyle={{ fontSize: 14 }} />
+        <Legend wrapperStyle={{ fontSize: 14 }} formatter={(v) => <span style={{ color: "#243e43" }}>{v}</span>} />
         {SERIES.map((s) => (
           <Line
             key={s.key}
@@ -93,7 +92,7 @@ export function ExpenditureTrendsChart({ data, msgs }: { data: ExpenditureTrendP
             dataKey={s.key}
             name={m(msgs, s.nameId)}
             stroke={s.color}
-            strokeWidth={2}
+            strokeWidth={2.5}
             dot={{ r: 2 }}
             activeDot={{ r: 4 }}
             connectNulls={false}

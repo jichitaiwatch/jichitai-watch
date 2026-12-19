@@ -1,0 +1,37 @@
+{
+ "pref_dir": "23",
+ "fetched_at": "2026-11-30",
+ "flex": true,
+ "area_code": "232157",
+ "council": "犬山市議会",
+ "manifest": "_ai-out/giketsu-batch/aichi/232157/manifest.tsv",
+ "pdf_dir": "_ai-out/giketsu-batch/aichi/232157/pdf",
+ "out": "data/giketsu/23/232157.json",
+ "report": "_ai-out/giketsu-batch/aichi/232157/report.txt",
+ "kind": "議案の議決結果・議員別賛否（運営者が手で保存したPDF）",
+ "layouts": [
+  {
+   "col0": [
+    ""
+   ],
+   "no_col": 0,
+   "title_col": 1,
+   "member_start": 3,
+   "result_col": 2,
+   "names_rows": [
+    0
+   ],
+   "group_row": -1,
+   "data_start": 1
+  }
+ ],
+ "legend": {
+  "×": "反対",
+  "議": "議長",
+  "-": null,
+  "－": null,
+  "✕": "反対"
+ },
+ "legend_note": "犬山市議会の議案等の賛否PDFの凡例：○賛成 ×反対 議：議長 除：除斥 退：退席 欠：欠席（各PDFの表頭に印字）。字形の違う「✕」「☓」は「×」と同じ扱い。氏名は縦書きのため、外国籍の議員など折り返しで読み順が崩れる氏名がある（原文のまま）。",
+ "granularity": "全議案の議員別賛否"
+}

@@ -44,15 +44,32 @@ export function LanguageLink({
   paren,
   label,
   notFoundTitle,
+  inline = false,
 }: {
   native: string;
   paren: string;
   label: string;
   notFoundTitle: string;
+  /** サイト共通のヘッダー（components/SiteHeader.tsx）の中に置くとき（2026-12-14 UI改修）。ページ右上に重ねず、ヘッダーの並びに入れる */
+  inline?: boolean;
 }) {
   const pathname = usePathname();
   if (!pathname || pathname.startsWith("/_not-found")) return null;
   if (typeof document !== "undefined" && document.title === notFoundTitle) return null;
+  if (inline) {
+    return (
+      <nav aria-label={label}>
+        <a href={localePath(pathname, OTHER)} hrefLang={OTHER} className="inline-flex items-center gap-1.5 py-1.5 font-bold hover:opacity-70" style={{ color: "var(--foreground)" }}>
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true">
+            <circle cx="12" cy="12" r="9" />
+            <path d="M3 12h18M12 3c2.6 2.8 3.9 5.8 3.9 9s-1.3 6.2-3.9 9c-2.6-2.8-3.9-5.8-3.9-9S9.4 5.8 12 3Z" />
+          </svg>
+          <span lang={OTHER}>{native}</span>
+          {paren}
+        </a>
+      </nav>
+    );
+  }
   return (
     <nav aria-label={label} style={BAR}>
       <div style={INNER}>

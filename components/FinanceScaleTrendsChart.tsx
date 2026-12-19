@@ -3,7 +3,7 @@
 import { enBillionAxis } from "@/lib/format-en";
 import { LOCALE } from "@/lib/locale";
 import { thousandYenAmount } from "@/lib/format-units";
-import { useEffect, useRef } from "react";
+import { useRef } from "react";
 import { formatManOku } from "@/lib/format-yen";
 import {
   BarChart,
@@ -16,6 +16,7 @@ import {
 } from "recharts";
 import { SrOnlyDataTable } from "./SrOnlyDataTable";
 import { useScrollRegion, SCROLL_REGION_FOCUS } from "./useScrollRegion";
+import { useBoxWidth } from "./useBoxWidth";
 import { m, mf, type Msgs } from "@/lib/i18n-client";
 
 /** 1年度=1点。歳入・歳出は決算総額（千円）。欠損年は null（棒を描かない・ui-vi §5.8） */
@@ -30,12 +31,12 @@ export interface FinanceScalePoint {
  * 多寡の優劣・良悪の含意は持たせない（20260808_decisions.md D-4/D-6 / ui-vi §5.4・§5.8）。
  */
 const SERIES = [
-  { key: "歳入", nameId: "revenue", color: "#2563eb" },
-  { key: "歳出", nameId: "expenditure", color: "#ea580c" },
+  { key: "歳入", nameId: "revenue", color: "#087569" },
+  { key: "歳出", nameId: "expenditure", color: "#426994" },
 ] as const;
 
-/** 1データ点（年度）あたりの固定ピッチ（ui-vi §5.7）。棒2本ぶん確保。詰め込まず横スクロールで見せる */
-const POINT_PITCH = 88;
+/** 1年あたりの最小の幅。収まるときはカードの幅いっぱいに描き、入りきらないときだけ横に送る（2026-12-16 UI改修） */
+const POINT_PITCH = 16;
 const CHART_HEIGHT = 340;
 
 /** Tooltip は億・万円を主表示・正確な千円を従で併記（A-1・裁定(c)）。null は「データなし」（§5.4：値ゼロと区別） */
@@ -61,17 +62,13 @@ function formatAxis(v: number): string {
 export function FinanceScaleTrendsChart({ data, msgs }: { data: FinanceScalePoint[]; msgs: Msgs }) {
   const scrollRef = useRef<HTMLDivElement>(null);
   const scrollRegion = useScrollRegion(scrollRef, mf(msgs, "p-scroll-region", { label: m(msgs, "ch-fs-graph") }));
+  const box = useBoxWidth(scrollRef);
   const noData = m(msgs, "val-no-data");
   const fmt = (value: unknown) => formatValue(value, noData, msgs);
   const fy = (label: unknown) => formatLabel(label, msgs);
 
-  // 初期表示は右端（最新年）に寄せる（§5.7）
-  useEffect(() => {
-    const el = scrollRef.current;
-    if (el) el.scrollLeft = el.scrollWidth;
-  }, []);
 
-  const width = Math.max(data.length * POINT_PITCH + 140, 480);
+  const width = Math.max(data.length * POINT_PITCH + 120, 280, box);
 
   return (
     <div className="flex flex-col gap-2">

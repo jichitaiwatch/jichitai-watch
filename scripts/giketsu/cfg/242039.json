@@ -1,0 +1,17 @@
+{
+ "pref_dir": "24",
+ "fetched_at": "2026-11-30",
+ "type": "ise",
+ "area_code": "242039",
+ "council": "伊勢市議会",
+ "manifest": "_ai-out/giketsu-batch/mie/242039/manifest.tsv",
+ "pdf_dir": "_ai-out/giketsu-batch/mie/242039/pdf",
+ "out": "data/giketsu/24/242039.json",
+ "report": "_ai-out/giketsu-batch/mie/242039/report.txt",
+ "kind": "賛否の分かれた案件の議員別賛否",
+ "legend": {
+  "×": "反対"
+ },
+ "legend_note": "伊勢市議会の「審議した案件と結果」の注記：「○は賛成、×は反対。○○議長は通常採決に加わりません」。**議員別の賛否は「賛否の分かれた案件」だけ**。「全会一致の案件」は議案番号・案件名の一覧のみで議員別の記載が無い（取り込んでいない）。議長の欄は空欄。請願は「内容への賛否ではなく、継続審査とすることに対する賛否」の注記がある会期がある。",
+ "granularity": "賛否が分かれた議案のみの議員別賛否"
+}

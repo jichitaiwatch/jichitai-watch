@@ -1,0 +1,2787 @@
+{
+  "updated": "2026-12-16",
+  "notes": [
+    "各議会の公式サイトを Grok→Composer の独立突合で調べ、Claude が公式ページで裁定した確定CSVから生成（台帳＝poc/recon-20261018-gikai-aichi-mie/）。",
+    "会派「有」は会派別人数。会派に属さない議員は「会派に属さない議員」1件で数える。議長・副議長が会派を離れている旨が公式に書かれているときは含めない。",
+    "会派が空で『確認できず』は、名簿が党派のみ等で会派の記載も会派制を採らない旨の記載も見つからないもの。議事録公開が null は、会議録本文の公開を確認できなかったもの（非公開の意味ではない）。",
+    "2026-12-16：現員と会派の合計が違っていた議会を公式サイトで読み直し、現員・会派に「いつの人数か」と出典URLを付けた（scripts/refresh_giin_kaiha_20261216.py）。"
+  ],
+  "sources": [
+    {
+      "role": "議長・副議長・会派・議事録Web公開（各議会公式サイトの個別調査）",
+      "fetched_at": "2026-10-18"
+    },
+    {
+      "role": "正副議長の就任日（外部AI2系統の一致分＋Claudeが公式ページで確認した分）",
+      "source_url": "poc/recon-20261021-gichou-shunin/",
+      "fetched_at": "2026-10-21",
+      "note": "Grok と Composer が同じ日付を出したものだけ採用。片方だけの日付は採用せず『確認できず』。詳細＝scripts/apply_gichou_shunin.py・verification-20261021.md"
+    }
+  ],
+  "data": [
+    {
+      "area_code": "231002",
+      "市区町村名": "名古屋市",
+      "正副議長": {
+        "議長氏名": "小出昭司",
+        "副議長氏名": "森ともお",
+        "status": "有",
+        "議長就任日": "2026-05-21",
+        "議長就任日_出典": "https://www.city.nagoya.jp/shikai/about/1030633/1030634.html",
+        "副議長就任日": "2026-05-21",
+        "副議長就任日_出典": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/051/022/r807all.pdf",
+        "就任日_基準日": "2026-10-20",
+        "出典": "https://www.city.nagoya.jp/shikai/about/1030633/index.html"
+      },
+      "会派": {
+        "status": "有",
+        "会派一覧": [
+          {
+            "会派名": "自由民主党名古屋市会議員団",
+            "人数": 23
+          },
+          {
+            "会派名": "名古屋民主市会議員団",
+            "人数": 17
+          },
+          {
+            "会派名": "公明党名古屋市会議員団",
+            "人数": 12
+          },
+          {
+            "会派名": "減税日本ナゴヤ",
+            "人数": 8
+          },
+          {
+            "会派名": "日本共産党名古屋市会議員団",
+            "人数": 3
+          },
+          {
+            "会派名": "なごや陽向の会",
+            "人数": 2
+          },
+          {
+            "会派名": "なごや創政会",
+            "人数": 1
+          },
+          {
+            "会派名": "新生会",
+            "人数": 1
+          },
+          {
+            "会派名": "日本維新の会名古屋市会議員団",
+            "人数": 1
+          }
+        ],
+        "時点": {
+          "日付": "2026-10-18",
+          "種別": "確認",
+          "出典": "https://www.city.nagoya.jp/shikai/about/1030778/1030799.html"
+        }
+      },
+      "議事録公開": {
+        "status": "有",
+        "公開形式": "会議録検索システム",
+        "url": "https://ssp.kaigiroku.net/tenant/nagoya/SpTop.html",
+        "出典": "https://ssp.kaigiroku.net/tenant/nagoya/SpTop.html"
+      }
+    },
+    {
+      "area_code": "232017",
+      "市区町村名": "豊橋市",
+      "正副議長": {
+        "議長氏名": "松崎 正尚",
+        "副議長氏名": "山本 賢太郎",
+        "status": "有",
+        "議長就任日": "2026-05-15",
+        "議長就任日_出典": "https://www.city.toyohashi.lg.jp/secure/9867/no354.pdf",
+        "副議長就任日": "2026-05-15",
+        "副議長就任日_出典": "https://www.city.toyohashi.lg.jp/secure/9867/no354.pdf",
+        "就任日_基準日": "2026-10-20",
+        "出典": "https://www.city.toyohashi.lg.jp/25645.htm"
+      },
+      "会派": {
+        "status": "有",
+        "会派一覧": [
+          {
+            "会派名": "自由民主党豊橋市議団",
+            "人数": 18
+          },
+          {
+            "会派名": "公明党豊橋市議団",
+            "人数": 5
+          },
+          {
+            "会派名": "新しい豊橋",
+            "人数": 4
+          },
+          {
+            "会派名": "まちフォーラム",
+            "人数": 3
+          },
+          {
+            "会派名": "日本共産党豊橋市議団",
+            "人数": 2
+          },
+          {
+            "会派名": "みらい市民",
+            "人数": 1
+          },
+          {
+            "会派名": "とよはし みんなの議会",
+            "人数": 1
+          },
+          {
+            "会派名": "豊橋維新の会",
+            "人数": 1
+          }
+        ],
+        "時点": {
+          "日付": "2026-07-16",
+          "種別": "時点",
+          "出典": "https://www.city.toyohashi.lg.jp/8130.htm"
+        }
+      },
+      "議事録公開": {
+        "status": "有",
+        "公開形式": "会議録検索システム",
+        "url": "http://ssp.kaigiroku.net/tenant/toyohashi/pg/index.html",
+        "出典": "http://ssp.kaigiroku.net/tenant/toyohashi/pg/index.html"
+      }
+    },
+    {
+      "area_code": "232025",
+      "市区町村名": "岡崎市",
+      "正副議長": {
+        "議長氏名": "荻野 秀範",
+        "副議長氏名": "畑尻 宣長",
+        "status": "有",
+        "議長就任日": "2025-11-14",
+        "議長就任日_出典": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/797/07.pdf",
+        "副議長就任日": "2025-11-14",
+        "副議長就任日_出典": "https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/009/797/07.pdf",
+        "就任日_基準日": "2026-10-20",
+        "出典": "https://www.city.okazaki.lg.jp/shigikai/meibo/1009845.html"
+      },
+      "会派": {
+        "status": "有",
+        "会派一覧": [
+          {
+            "会派名": "自民清風会",
+            "人数": 16
+          },
+          {
+            "会派名": "民政クラブ",
+            "人数": 8
+          },
+          {
+            "会派名": "公明党",
+            "人数": 3
+          },
+          {
+            "会派名": "チャレンジ岡崎",
+            "人数": 3
+          },
+          {
+            "会派名": "会派に属さない議員",
+            "人数": 7
+          }
+        ],
+        "時点": {
+          "日付": "2025-11-14",
+          "種別": "時点",
+          "出典": "https://www.city.okazaki.lg.jp/shigikai/meibo/1009848.html"
+        }
+      },
+      "議事録公開": {
+        "status": "有",
+        "公開形式": "会議録検索システム",
+        "url": "https://www.city.okazaki.lg.jp/shigikai/kaigiroku/index.html",
+        "出典": "https://www.city.okazaki.lg.jp/shigikai/kaigiroku/index.html"
+      }
+    },
+    {
+      "area_code": "232033",
+      "市区町村名": "一宮市",
+      "正副議長": {
+        "議長氏名": "渡辺 之良",
+        "副議長氏名": "中村 かずひと",
+        "status": "有",
+        "議長就任日": "2026-05-18",
+        "議長就任日_出典": "https://www.city.ichinomiya.aichi.jp/shisei/houdouhappyo/1068631/1074627/1075524.html",
+        "副議長就任日": "2026-05-18",
+        "副議長就任日_出典": "https://www.city.ichinomiya.aichi.jp/shisei/houdouhappyo/1068631/1074627/1075524.html",
+        "就任日_基準日": "2026-10-20",
+        "出典": "https://www.city.ichinomiya.aichi.jp/shigikai/1010224/1004968.html"
+      },
+      "会派": {
+        "status": "有",
+        "会派一覧": [
+          {
+            "会派名": "令和会",
+            "人数": 20
+          },
+          {
+            "会派名": "新流会",
+            "人数": 6
+          },
+          {
+            "会派名": "公明党 一宮市議団",
+            "人数": 5
+          },
+          {
+            "会派名": "日本共産党一宮市議団",
+            "人数": 2
+          },
+          {
+            "会派名": "自由民主党一宮市議会",
+            "人数": 1
+          },
+          {
+            "会派名": "一風会",
+            "人数": 1
+          },
+          {
+            "会派名": "一宮市民の会",
+            "人数": 1
+          },
+          {
+            "会派名": "一宮市議会 参政党",
+            "人数": 1
+          }
+        ],
+        "時点": {
+          "日付": "2026-12-01",
+          "種別": "時点",
+          "出典": "https://www.city.ichinomiya.aichi.jp/shigikai/1010234/1066764.html"
+        }
+      },
+      "議事録公開": {
+        "status": "有",
+        "公開形式": "会議録検索システム",
+        "url": "https://www.city.ichinomiya.aichi.jp/shigikai/1010237/1022724.html",
+        "出典": "https://www.city.ichinomiya.aichi.jp/shigikai/1010237/1022724.html"
+      }
+    },
+    {
+      "area_code": "232041",
+      "市区町村名": "瀬戸市",
+      "正副議長": {
+        "議長氏名": "髙島 淳",
+        "副議長氏名": "冨田 宗一",
+        "status": "有",
+        "議長就任日": "2026-05-11",
+        "議長就任日_出典": "https://www.city.seto.aichi.jp/docs/2015/05/13/00045/index.html",
+        "副議長就任日": "2026-05-11",
+        "副議長就任日_出典": "https://www.city.seto.aichi.jp/docs/2026/05/08/00708042315/00708042315.html",
+        "就任日_基準日": "2026-10-20",
+        "出典": "https://www.city.seto.aichi.jp/docs/2015/05/13/00045/index.html"
+      },
+      "会派": {
+        "status": "有",
+        "会派一覧": [
+          {
+            "会派名": "自民新政クラブ",
+            "人数": 11
+          },
+          {
+            "会派名": "公明党瀬戸市議団",
+            "人数": 3
+          },
+          {
+            "会派名": "日本共産党瀬戸市議団",
+            "人数": 3
+          },
+          {
+            "会派名": "市民の声",
+            "人数": 3
+          },
+          {
+            "会派名": "新風せと 無所属の会",
+            "人数": 3
+          },
+          {
+            "会派名": "会派に属さない議員",
+            "人数": 3
+          }
+        ],
+        "時点": {
+          "日付": "2026-05-11",
+          "種別": "時点",
+          "出典": "https://www.city.seto.aichi.jp/docs/2023/05/11/0023649/0023649.html"
+        }
+      },
+      "議事録公開": {
+        "status": "有",
+        "公開形式": "会議録検索システム",
+        "url": "https://ssp.kaigiroku.net/tenant/seto/SpTop.html",
+        "出典": "https://ssp.kaigiroku.net/tenant/seto/SpTop.html"
+      }
+    },
+    {
+      "area_code": "232050",
+      "市区町村名": "半田市",
+      "正副議長": {
+        "議長氏名": "澤田 勝",
+        "副議長氏名": "芳金 秀展",
+        "status": "有",
+        "議長就任日": "2026-05-19",
+        "議長就任日_出典": "https://www.city.handa.lg.jp/shisei/koho/1004056/1004057/1011243/1011819/1012014.html",
+        "副議長就任日": "2026-05-19",
+        "副議長就任日_出典": "https://www.city.handa.lg.jp/shisei/koho/1004056/1004057/1011243/1011819/1012014.html",
+        "就任日_基準日": "2026-10-20",
+        "出典": "https://www.city.handa.lg.jp/shisei/gikai/1004472/1004473.html"
+      },
+      "会派": {
+        "status": "有",
+        "会派一覧": [
+          {
+            "会派名": "創造みらい半田",
+            "人数": 12
+          },
+          {
+            "会派名": "公明党",
+            "人数": 3
+          },
+          {
+            "会派名": "つなぐ未来",
+            "人数": 2
+          },
+          {
+            "会派名": "チャレンジはんだ",
+            "人数": 2
+          },
+          {
+            "会派名": "会派に属さない議員",
+            "人数": 3
+          }
+        ],
+        "時点": {
+          "日付": "2026-10-18",
+          "種別": "確認",
+          "出典": "https://www.city.handa.lg.jp/shisei/gikai/1004472/1004475.html"
+        }
+      },
+      "議事録公開": {
+        "status": "有",
+        "公開形式": "会議録検索システム",
+        "url": "https://www.city.handa.lg.jp/shisei/gikai/index.html",
+        "出典": "https://www.city.handa.lg.jp/shisei/gikai/index.html"
+      }
+    },
+    {
+      "area_code": "232068",
+      "市区町村名": "春日井市",
+      "正副議長": {
+        "議長氏名": "長谷川 達也",
+        "副議長氏名": "前田 学",
+        "status": "有",
+        "議長就任日": null,
+        "議長就任日_出典": null,
+        "副議長就任日": null,
+        "副議長就任日_出典": null,
+        "就任日_基準日": "2026-10-21",
+        "出典": "https://www.city.kasugai.lg.jp/shisei/shigikai/gicyou.html"
+      },
+      "会派": {
+        "status": "有",
+        "会派一覧": [
+          {
+            "会派名": "かすがい創政会",
+            "人数": 10
+          },
+          {
+            "会派名": "自由クラブ",
+            "人数": 6
+          },
+          {
+            "会派名": "市民クラブ",
+            "人数": 5
+          },
+          {
+            "会派名": "公明党",
+            "人数": 4
+          },
+          {
+            "会派名": "日本共産党春日井市議会議員団",
+            "人数": 3
+          },
+          {
+            "会派名": "会派に属さない議員",
+            "人数": 4
+          }
+        ],
+        "時点": {
+          "日付": "2026-05-30",
+          "種別": "時点",
+          "出典": "https://www.city.kasugai.lg.jp/shisei/shigikai/giinmeibo.html"
+        }
+      },
+      "議事録公開": {
+        "status": "有",
+        "公開形式": "会議録検索システム",
+        "url": "https://ssp.kaigiroku.net/tenant/kasugai/SpTop.html",
+        "出典": "https://ssp.kaigiroku.net/tenant/kasugai/SpTop.html"
+      }
+    },
+    {
+      "area_code": "232076",
+      "市区町村名": "豊川市",
+      "正副議長": {
+        "議長氏名": "冨田 潤",
+        "副議長氏名": "中川 雅之",
+        "status": "有",
+        "議長就任日": "2026-05-13",
+        "議長就任日_出典": "https://www.city.toyokawa.lg.jp/material/files/group/51/217-2-3.pdf",
+        "副議長就任日": "2026-05-13",
+        "副議長就任日_出典": "https://www.city.toyokawa.lg.jp/material/files/group/51/217-2-3.pdf",
+        "就任日_基準日": "2026-10-20",
+        "出典": "https://www.city.toyokawa.lg.jp/soshiki/gikaijimukyoku/giji/1/3/4/969.html"
+      },
+      "会派": {
+        "status": "有",
+        "会派一覧": [
+          {
+            "会派名": "とよかわ未来",
+            "人数": 20
+          },
+          {
+            "会派名": "公明党市議団",
+            "人数": 3
+          },
+          {
+            "会派名": "日本共産党豊川市議団",
+            "人数": 2
+          },
+          {
+            "会派名": "清廉の会",
+            "人数": 2
+          },
+          {
+            "会派名": "一人会派（いのちの党豊川）",
+            "人数": 1
+          },
+          {
+            "会派名": "一人会派（えがおになれる会）",
+            "人数": 1
+          },
+          {
+            "会派名": "一人会派（東風会）",
+            "人数": 1
+          }
+        ],
+        "時点": {
+          "日付": "2026-08-25",
+          "種別": "時点",
+          "出典": "https://www.city.toyokawa.lg.jp/soshiki/gikaijimukyoku/giji/1/3/1/976.html"
+        }
+      },
+      "議事録公開": {
+        "status": "有",
+        "公開形式": "会議録検索システム",
+        "url": "https://www.city.toyokawa.lg.jp/soshiki/gikaijimukyoku/giji/1267.html",
+        "出典": "https://www.city.toyokawa.lg.jp/soshiki/gikaijimukyoku/giji/1267.html"
+      }
+    },
+    {
+      "area_code": "232084",
+      "市区町村名": "津島市",
+      "正副議長": {
+        "議長氏名": "宇藤久子",
+        "副議長氏名": "服部哲也",
+        "status": "有",
+        "議長就任日": null,
+        "議長就任日_出典": null,
+        "副議長就任日": null,
+        "副議長就任日_出典": null,
+        "就任日_基準日": "2026-10-21",
+        "出典": "https://www.city.tsushima.lg.jp/shigikai/shigikaikousei/gichougiinmeibo.html"
+      },
+      "会派": {
+        "status": "有",
+        "会派一覧": [
+          {
+            "会派名": "新市民クラブ",
+            "人数": 9
+          },
+          {
+            "会派名": "市民・維新・政治参加クラブ",
+            "人数": 3
+          },
+          {
+            "会派名": "公明党つしま",
+            "人数": 2
+          },
+          {
+            "会派名": "会派に属さない議員",
+            "人数": 3
+          }
+        ],
+        "時点": {
+          "日付": "2026-10-18",
+          "種別": "確認",
+          "出典": "https://www.city.tsushima.lg.jp/shigikai/shigikaikousei/kaihabetsumeibo.html"
+        }
+      },
+      "議事録公開": {
+        "status": "有",
+        "公開形式": "会議録検索システム",
+        "url": "https://www.city.tsushima.lg.jp/shigikai/shigikaikaigiroku.html",
+        "出典": "https://www.city.tsushima.lg.jp/shigikai/shigikaikaigiroku.html"
+      }
+    },
+    {
+      "area_code": "232092",
+      "市区町村名": "碧南市",
+      "正副議長": {
+        "議長氏名": "神谷 悟",
+        "副議長氏名": "藤浦 伸介",
+        "status": "有",
+        "議長就任日": "2026-05-14",
+        "議長就任日_出典": "https://www.city.hekinan.aichi.jp/GIKAI/chairman/",
+        "副議長就任日": "2026-05-14",
+        "副議長就任日_出典": "https://www.city.hekinan.aichi.jp/GIKAI/chairman/",
+        "就任日_基準日": "2026-10-20",
+        "出典": "http://www.city.hekinan.aichi.jp/GIKAI/chairman/"
+      },
+      "会派": {
+        "status": "有",
+        "会派一覧": [
+          {
+            "会派名": "心政会",
+            "人数": 8
+          },
+          {
+            "会派名": "みらい市民クラブ",
+            "人数": 5
+          },
+          {
+            "会派名": "公明党",
+            "人数": 2
+          },
+          {
+            "会派名": "翔政会",
+            "人数": 2
+          },
+          {
+            "会派名": "会派に属さない議員",
+            "人数": 4
+          }
+        ],
+        "時点": {
+          "日付": "2026-12-16",
+          "種別": "確認",
+          "出典": "http://www.city.hekinan.aichi.jp/GIKAI/councilor/group.php"
+        }
+      },
+      "議事録公開": {
+        "status": "有",
+        "公開形式": "会議録検索システム",
+        "url": "http://www.city.hekinan.aichi.dbsr.jp/index.php/",
+        "出典": "http://www.city.hekinan.aichi.dbsr.jp/index.php/"
+      }
+    },
+    {
+      "area_code": "232106",
+      "市区町村名": "刈谷市",
+      "正副議長": {
+        "議長氏名": "佐原充恭",
+        "副議長氏名": "深谷英貴",
+        "status": "有",
+        "議長就任日": "2026-08-07",
+        "議長就任日_出典": "https://www.city.kariya.lg.jp/shigikai/1001333.html",
+        "副議長就任日": "2026-08-07",
+        "副議長就任日_出典": "https://www.city.kariya.lg.jp/shigikai/honkaigi/kaigikekka/1022064/1023060.html",
+        "就任日_基準日": "2026-10-20",
+        "出典": "https://www.city.kariya.lg.jp/shigikai/1001333.html"
+      },
+      "会派": {
+        "status": "有",
+        "会派一覧": [
+          {
+            "会派名": "自民クラブ",
+            "人数": 9
+          },
+          {
+            "会派名": "市民クラブ",
+            "人数": 4
+          },
+          {
+            "会派名": "公明クラブ",
+            "人数": 3
+          },
+          {
+            "会派名": "清風クラブ",
+            "人数": 3
+          },
+          {
+            "会派名": "無所属議員の会",
+            "人数": 2
+          },
+          {
+            "会派名": "日本共産党議員団",
+            "人数": 1
+          },
+          {
+            "会派名": "にじいろの会",
+            "人数": 1
+          },
+          {
+            "会派名": "参政党",
+            "人数": 1
+          },
+          {
+            "会派名": "日本維新の会刈谷市議団",
+            "人数": 1
+          },
+          {
+            "会派名": "会派を離脱中（議長・副議長）",
+            "人数": 2
+          }
+        ],
+        "時点": {
+          "日付": "2026-08-07",
+          "種別": "時点",
+          "出典": "https://www.city.kariya.lg.jp/shigikai/giin/meibo/1001344.html"
+        }
+      },
+      "議事録公開": {
+        "status": "有",
+        "公開形式": "会議録検索システム",
+        "url": "http://ssp.kaigiroku.net/tenant/kariya/pg/index.html",
+        "出典": "http://ssp.kaigiroku.net/tenant/kariya/pg/index.html"
+      }
+    },
+    {
+      "area_code": "232114",
+      "市区町村名": "豊田市",
+      "正副議長": {
+        "議長氏名": "岩田淳",
+        "副議長氏名": "浅井保孝",
+        "status": "有",
+        "議長就任日": "2026-05-13",
+        "議長就任日_出典": "https://www.city.toyota.aichi.jp/pressrelease/1076558/1076634.html",
+        "副議長就任日": "2026-05-13",
+        "副議長就任日_出典": "https://www.city.toyota.aichi.jp/pressrelease/1076558/1076634.html",
+        "就任日_基準日": "2026-10-20",
+        "出典": "https://www.city.toyota.aichi.jp/pressrelease/1076558/1076634.html"
+      },
+      "会派": {
+        "status": "有",
+        "会派一覧": [
+          {
+            "会派名": "豊田市議会自民クラブ議員団",
+            "人数": 28
+          },
+          {
+            "会派名": "豊田市議会市民フォーラム",
+            "人数": 9
+          },
+          {
+            "会派名": "公明党豊田市議団",
+            "人数": 4
+          },
+          {
+            "会派名": "新しい風とよた",
+            "人数": 3
+          },
+          {
+            "会派名": "日本共産党豊田市議団",
+            "人数": 1
+          }
+        ],
+        "時点": {
+          "日付": "2026-10-18",
+          "種別": "確認",
+          "出典": "https://www.toyota-shigikai.jp/member.html"
+        }
+      },
+      "議事録公開": {
+        "status": "有",
+        "公開形式": "会議録検索システム",
+        "url": "http://www.kensakusystem.jp/toyota-c/",
+        "出典": "http://www.kensakusystem.jp/toyota-c/"
+      }
+    },
+    {
+      "area_code": "232122",
+      "市区町村名": "安城市",
+      "正副議長": {
+        "議長氏名": "松本 佳栄",
+        "副議長氏名": "石川いくこ",
+        "status": "有",
+        "議長就任日": "2026-05-11",
+        "議長就任日_出典": "https://www.city.anjo.aichi.jp/shisei/pressrelease/documents/26051104.pdf",
+        "副議長就任日": "2026-05-11",
+        "副議長就任日_出典": "https://www.city.anjo.aichi.jp/shisei/pressrelease/documents/26051104.pdf",
+        "就任日_基準日": "2026-10-20",
+        "出典": "https://www.city.anjo.aichi.jp/shisei/pressrelease/documents/26051104.pdf"
+      },
+      "会派": {
+        "status": "有",
+        "会派一覧": [
+          {
+            "会派名": "安城創生会",
+            "人数": 18
+          },
+          {
+            "会派名": "公明党安城市議団",
+            "人数": 3
+          },
+          {
+            "会派名": "みらいの風",
+            "人数": 3
+          },
+          {
+            "会派名": "新自民の会",
+            "人数": 1
+          },
+          {
+            "会派名": "日本共産党安城市議員団",
+            "人数": 1
+          },
+          {
+            "会派名": "会派に属さない議員",
+            "人数": 2
+          }
+        ],
+        "時点": {
+          "日付": "2026-10-18",
+          "種別": "確認",
+          "出典": "https://www.city.anjo.aichi.jp/shisei/koho/202605/documents/2605gikai.pdf"
+        }
+      },
+      "議事録公開": {
+        "status": "有",
+        "公開形式": "会議録検索システム",
+        "url": "https://ssp.kaigiroku.net/tenant/anjo/pg/index.html",
+        "出典": "https://ssp.kaigiroku.net/tenant/anjo/pg/index.html"
+      }
+    },
+    {
+      "area_code": "232131",
+      "市区町村名": "西尾市",
+      "正副議長": {
+        "議長氏名": "松崎隆治",
+        "副議長氏名": "中村なおゆき",
+        "status": "有",
+        "議長就任日": "2026-06-24",
+        "議長就任日_出典": "https://www.city.nishio.aichi.jp/gikai/shokai/1004334.html",
+        "副議長就任日": "2026-06-24",
+        "副議長就任日_出典": "https://www.city.nishio.aichi.jp/gikai/shokai/1004334.html",
+        "就任日_基準日": "2026-10-20",
+        "出典": "https://www.city.nishio.aichi.jp/gikai/shokai/1004334.html"
+      },
+      "会派": {
+        "status": "有",
+        "会派一覧": [
+          {
+            "会派名": "みらい創政会",
+            "人数": 9
+          },
+          {
+            "会派名": "新しい風",
+            "人数": 8
+          },
+          {
+            "会派名": "減税日本と無所属グループ",
+            "人数": 3
+          },
+          {
+            "会派名": "独立グループ志",
+            "人数": 3
+          },
+          {
+            "会派名": "公明党西尾市議団",
+            "人数": 2
+          },
+          {
+            "会派名": "日本共産党西尾市議団",
+            "人数": 1
+          },
+          {
+            "会派名": "いのちの党西尾",
+            "人数": 1
+          },
+          {
+            "会派名": "参政党西尾",
+            "人数": 1
+          },
+          {
+            "会派名": "会派に属さない議員",
+            "人数": 2
+          }
+        ],
+        "時点": {
+          "日付": "2026-10-18",
+          "種別": "確認",
+          "出典": "https://www.city.nishio.aichi.jp/gikai/shokai/1004365.html"
+        }
+      },
+      "議事録公開": {
+        "status": "有",
+        "公開形式": "会議録検索システム",
+        "url": "https://www.city.nishio.aichi.jp/gikai/bocho/index.html",
+        "出典": "https://www.city.nishio.aichi.jp/gikai/bocho/index.html"
+      }
+    },
+    {
+      "area_code": "232149",
+      "市区町村名": "蒲郡市",
+      "正副議長": {
+        "議長氏名": "大場 康議",
+        "副議長氏名": "藤田裕喜",
+        "status": "有",
+        "議長就任日": "2026-05-12",
+        "議長就任日_出典": "https://www.city.gamagori.lg.jp/site/gikai/gicho.html",
+        "副議長就任日": "2026-05-12",
+        "副議長就任日_出典": "https://www.city.gamagori.lg.jp/site/gikai/gicho.html",
+        "就任日_基準日": "2026-10-20",
+        "出典": "https://www.city.gamagori.lg.jp/site/gikai/gicho.html"
+      },
+      "会派": {
+        "status": "有",
+        "会派一覧": [
+          {
+            "会派名": "自由民主党・無所属の会",
+            "人数": 9
+          },
+          {
+            "会派名": "蒲郡市政クラブ",
+            "人数": 4
+          },
+          {
+            "会派名": "蒲郡自由クラブ",
+            "人数": 4
+          },
+          {
+            "会派名": "公明党",
+            "人数": 2
+          },
+          {
+            "会派名": "無会派・日本共産党",
+            "人数": 1
+          }
+        ],
+        "時点": {
+          "日付": "2024-04-01",
+          "種別": "時点",
+          "出典": "https://www.city.gamagori.lg.jp/site/gikai/meibo.html"
+        }
+      },
+      "議事録公開": {
+        "status": "有",
+        "公開形式": "会議録検索システム",
+        "url": "https://www.city.gamagori.lg.jp/site/gikai/",
+        "出典": "https://www.city.gamagori.lg.jp/site/gikai/"
+      }
+    },
+    {
+      "area_code": "232157",
+      "市区町村名": "犬山市",
+      "正副議長": {
+        "議長氏名": "大沢 秀教",
+        "副議長氏名": "玉置 幸哉",
+        "status": "有",
+        "議長就任日": null,
+        "議長就任日_出典": null,
+        "副議長就任日": null,
+        "副議長就任日_出典": null,
+        "就任日_基準日": "2026-10-21",
+        "出典": "https://www.city.inuyama.aichi.jp/shisei/gikai/1000340/1000363.html"
+      },
+      "会派": {
+        "status": "有",
+        "会派一覧": [
+          {
+            "会派名": "創犬会",
+            "人数": 7
+          },
+          {
+            "会派名": "清風会",
+            "人数": 4
+          },
+          {
+            "会派名": "日本共産党犬山市議団",
+            "人数": 3
+          },
+          {
+            "会派名": "公明クラブ",
+            "人数": 2
+          },
+          {
+            "会派名": "会派に属さない議員",
+            "人数": 2
+          }
+        ],
+        "時点": {
+          "日付": "2026-10-18",
+          "種別": "確認",
+          "出典": "https://www.city.inuyama.aichi.jp/shisei/gikai/1000340/1000341/index.html"
+        }
+      },
+      "議事録公開": {
+        "status": "有",
+        "公開形式": "会議録検索システム",
+        "url": "https://www.city.inuyama.aichi.jp/shisei/gikai/1000467/index.html",
+        "出典": "https://www.city.inuyama.aichi.jp/shisei/gikai/1000467/index.html"
+      }
+    },
+    {
+      "area_code": "232165",
+      "市区町村名": "常滑市",
+      "正副議長": {
+        "議長氏名": "加藤 久豊",
+        "副議長氏名": "大川 秀徳",
+        "status": "有",
+        "議長就任日": null,
+        "議長就任日_出典": null,
+        "副議長就任日": null,
+        "副議長就任日_出典": null,
+        "就任日_基準日": "2026-10-21",
+        "出典": "https://www.city.tokoname.aichi.jp/shisei/shigikai/1001561/1009374.html"
+      },
+      "会派": {
+        "status": "有",
+        "会派一覧": [
+          {
+            "会派名": "常翔会",
+            "人数": 13
+          },
+          {
+            "会派名": "新風クラブ",
+            "人数": 1
+          },
+          {
+            "会派名": "新政あいちとこなめ",
+            "人数": 1
+          },
+          {
+            "会派名": "公明党議員団",
+            "人数": 1
+          },
+          {
+            "会派名": "日本共産党とこなめ市議団",
+            "人数": 1
+          },
+          {
+            "会派名": "日本維新の会議員団",
+            "人数": 1
+          }
+        ],
+        "時点": {
+          "日付": "2026-04-01",
+          "種別": "時点",
+          "出典": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/001/287/R8gikai.pdf"
+        }
+      },
+      "議事録公開": {
+        "status": "有",
+        "公開形式": "会議録検索システム",
+        "url": "https://www.city.tokoname.aichi.jp/shisei/shigikai/1002118/index.html",
+        "出典": "https://www.city.tokoname.aichi.jp/shisei/shigikai/1002118/index.html"
+      }
+    },
+    {
+      "area_code": "232173",
+      "市区町村名": "江南市",
+      "正副議長": {
+        "議長氏名": "伊藤 吉弘",
+        "副議長氏名": "長尾 光春",
+        "status": "有",
+        "議長就任日": "2026-05-12",
+        "議長就任日_出典": "https://www.city.konan.lg.jp/gikai/shikumi/1001437.html",
+        "副議長就任日": "2026-05-12",
+        "副議長就任日_出典": "https://www.city.konan.lg.jp/gikai/shikumi/1001437.html",
+        "就任日_基準日": "2026-10-20",
+        "出典": "https://www.city.konan.lg.jp/gikai/shikumi/1001437.html"
+      },
+      "会派": {
+        "status": "有",
+        "会派一覧": [
+          {
+            "会派名": "江南新風クラブ",
+            "人数": 7
+          },
+          {
+            "会派名": "江南政策研究会",
+            "人数": 4
+          },
+          {
+            "会派名": "公明党市議団",
+            "人数": 3
+          },
+          {
+            "会派名": "江政クラブ",
+            "人数": 3
+          },
+          {
+            "会派名": "日本共産党江南市議員団",
+            "人数": 2
+          },
+          {
+            "会派名": "会派に属さない議員",
+            "人数": 1
+          }
+        ],
+        "時点": {
+          "日付": "2026-10-18",
+          "種別": "確認",
+          "出典": "https://www.city.konan.lg.jp/gikai/shikumi/1001438.html"
+        }
+      },
+      "議事録公開": {
+        "status": "有",
+        "公開形式": "会議録検索システム",
+        "url": "https://www.city.konan.lg.jp/gikai/minasan/1001415.html",
+        "出典": "https://www.city.konan.lg.jp/gikai/minasan/1001415.html"
+      }
+    },
+    {
+      "area_code": "232190",
+      "市区町村名": "小牧市",
+      "正副議長": {
+        "議長氏名": "加藤 晶子",
+        "副議長氏名": "小沢 国大",
+        "status": "有",
+        "議長就任日": null,
+        "議長就任日_出典": null,
+        "副議長就任日": null,
+        "副議長就任日_出典": null,
+        "就任日_基準日": "2026-10-23",
+        "出典": "http://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/3/2/4527.html"
+      },
+      "会派": {
+        "status": "有",
+        "会派一覧": [
+          {
+            "会派名": "牧政会",
+            "人数": 9
+          },
+          {
+            "会派名": "こまき民主市議団",
+            "人数": 4
+          },
+          {
+            "会派名": "日本共産党小牧市議団",
+            "人数": 3
+          },
+          {
+            "会派名": "公明党小牧市議団",
+            "人数": 3
+          },
+          {
+            "会派名": "会派に属さない議員",
+            "人数": 6
+          }
+        ],
+        "時点": {
+          "日付": "2026-10-05",
+          "種別": "時点",
+          "出典": "https://www.city.komaki.aichi.jp/material/files/group/60/R81005kaihabetumeibo.pdf"
+        }
+      },
+      "議事録公開": {
+        "status": "有",
+        "公開形式": "会議録検索システム",
+        "url": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/1/1/38705.html",
+        "出典": "https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/2/1/1/38705.html"
+      },
+      "data_correction_log": [
+        "2026-10-23 正副議長を舟橋秀和・谷田貝将典から加藤晶子・小沢国大へ更新。市の正副議長のページ（https://www.city.komaki.aichi.jp/admin/soshiki/gikai/giji/3/2/4527.html、2026年10月5日更新）で外部AI2系統が一致（poc/recon-20261023-names-aichi/）。就任日は確認できず。"
+      ]
+    },
+    {
+      "area_code": "232203",
+      "市区町村名": "稲沢市",
+      "正副議長": {
+        "議長氏名": "六鹿順二",
+        "副議長氏名": "志智央",
+        "status": "有",
+        "議長就任日": null,
+        "議長就任日_出典": null,
+        "副議長就任日": null,
+        "副議長就任日_出典": null,
+        "就任日_基準日": "2026-10-21",
+        "出典": "https://www.city.inazawa.aichi.jp/0000001794.html"
+      },
+      "会派": {
+        "status": "有",
+        "会派一覧": [
+          {
+            "会派名": "創生会",
+            "人数": 13
+          },
+          {
+            "会派名": "未来",
+            "人数": 4
+          },
+          {
+            "会派名": "市民クラブ",
+            "人数": 2
+          },
+          {
+            "会派名": "公明党稲沢市議団",
+            "人数": 2
+          },
+          {
+            "会派名": "日本共産党稲沢市議団",
+            "人数": 2
+          },
+          {
+            "会派名": "会派に属さない議員",
+            "人数": 1
+          }
+        ],
+        "時点": {
+          "日付": "2026-09-30",
+          "種別": "時点",
+          "出典": "https://www.city.inazawa.aichi.jp/0000003627.html"
+        }
+      },
+      "議事録公開": {
+        "status": "有",
+        "公開形式": "会議録検索システム",
+        "url": "https://inazawa.gijiroku.com/",
+        "出典": "https://inazawa.gijiroku.com/"
+      }
+    },
+    {
+      "area_code": "232211",
+      "市区町村名": "新城市",
+      "正副議長": {
+        "議長氏名": "佐宗龍俊",
+        "副議長氏名": "丸山隆弘",
+        "status": "有",
+        "議長就任日": "2025-11-25",
+        "議長就任日_出典": "https://www.city.shinshiro.lg.jp/shigikai/teirei-rinji/nittei/r711rinjikainittei.html",
+        "副議長就任日": "2025-11-25",
+        "副議長就任日_出典": "https://www.city.shinshiro.lg.jp/shigikai/teirei-rinji/nittei/r711rinjikainittei.html",
+        "就任日_基準日": "2026-10-20",
+        "出典": "https://www.city.shinshiro.lg.jp/shigikai/gikai/giinnmeibo.html"
+      },
+      "会派": {
+        "status": "確認できず",
+        "会派一覧": null,
+        "時点": null
+      },
+      "議事録公開": {
+        "status": "有",
+        "公開形式": "会議録検索システム",
+        "url": "https://www.city.shinshiro.aichi.dbsr.jp/",
+        "出典": "https://www.city.shinshiro.aichi.dbsr.jp/"
+      }
+    },
+    {
+      "area_code": "232220",
+      "市区町村名": "東海市",
+      "正副議長": {
+        "議長氏名": "冨田 博巳",
+        "副議長氏名": "江川 祐之",
+        "status": "有",
+        "議長就任日": null,
+        "議長就任日_出典": null,
+        "副議長就任日": null,
+        "副議長就任日_出典": null,
+        "就任日_基準日": "2026-10-21",
+        "出典": "https://www.city.tokai.aichi.jp/council/1004386/1004387.html"
+      },
+      "会派": {
+        "status": "有",
+        "会派一覧": [
+          {
+            "会派名": "新緑水クラブ",
+            "人数": 11
+          },
+          {
+            "会派名": "市友会",
+            "人数": 5
+          },
+          {
+            "会派名": "東海市議会公明党",
+            "人数": 3
+          },
+          {
+            "会派名": "日本共産党東海市議員団",
+            "人数": 1
+          },
+          {
+            "会派名": "東海市民の会",
+            "人数": 1
+          },
+          {
+            "会派名": "参政党",
+            "人数": 1
+          }
+        ],
+        "時点": {
+          "日付": "2026-10-18",
+          "種別": "確認",
+          "出典": "https://www.city.tokai.aichi.jp/council/1004396/1006626/index.html"
+        }
+      },
+      "議事録公開": {
+        "status": "有",
+        "公開形式": "会議録検索システム",
+        "url": "https://www.kensakusystem.jp/tokai/index.html",
+        "出典": "https://www.kensakusystem.jp/tokai/index.html"
+      }
+    },
+    {
+      "area_code": "232238",
+      "市区町村名": "大府市",
+      "正副議長": {
+        "議長氏名": "早川高光",
+        "副議長氏名": "藤本宗久",
+        "status": "有",
+        "議長就任日": "2025-05-13",
+        "議長就任日_出典": "https://www.city.obu.aichi.jp/gikai/gicho/1035387.html",
+        "副議長就任日": "2025-05-13",
+        "副議長就任日_出典": "https://www.city.obu.aichi.jp/gikai/gicho/1035387.html",
+        "就任日_基準日": "2026-10-20",
+        "出典": "https://www.city.obu.aichi.jp/gikai/meibo/1006234.html"
+      },
+      "会派": {
+        "status": "有",
+        "会派一覧": [
+          {
+            "会派名": "親和クラブ",
+            "人数": 10
+          },
+          {
+            "会派名": "市民クラブ",
+            "人数": 4
+          },
+          {
+            "会派名": "公明党",
+            "人数": 2
+          },
+          {
+            "会派名": "無所属クラブ",
+            "人数": 2
+          },
+          {
+            "会派名": "日本共産党",
+            "人数": 1
+          }
+        ],
+        "時点": {
+          "日付": "2026-05-01",
+          "種別": "時点",
+          "出典": "https://www.city.obu.aichi.jp/gikai/meibo/1006236.html"
+        }
+      },
+      "議事録公開": {
+        "status": "有",
+        "公開形式": "会議録検索システム",
+        "url": "https://www.city.obu.aichi.jp/gikai/gikai_topics/1031639.html",
+        "出典": "https://www.city.obu.aichi.jp/gikai/gikai_topics/1031639.html"
+      }
+    },
+    {
+      "area_code": "232246",
+      "市区町村名": "知多市",
+      "正副議長": {
+        "議長氏名": "渡邉眞弓",
+        "副議長氏名": "藤沢 巌",
+        "status": "有",
+        "議長就任日": null,
+        "議長就任日_出典": null,
+        "副議長就任日": null,
+        "副議長就任日_出典": null,
+        "就任日_基準日": "2026-10-21",
+        "出典": "https://www.city.chita.lg.jp/docs/2014013000061/"
+      },
+      "会派": {
+        "status": "有",
+        "会派一覧": [
+          {
+            "会派名": "創政会",
+            "人数": 8
+          },
+          {
+            "会派名": "市民クラブ",
+            "人数": 4
+          },
+          {
+            "会派名": "公明党議員団",
+            "人数": 2
+          },
+          {
+            "会派名": "松風会",
+            "人数": 1
+          },
+          {
+            "会派名": "日本共産党議員団",
+            "人数": 1
+          },
+          {
+            "会派名": "新緑知多",
+            "人数": 1
+          },
+          {
+            "会派名": "たいわみらい",
+            "人数": 1
+          }
+        ],
+        "時点": {
+          "日付": "2026-10-18",
+          "種別": "確認",
+          "出典": "https://www.city.chita.lg.jp/docs/2014013000061/"
+        }
+      },
+      "議事録公開": {
+        "status": "有",
+        "公開形式": "会議録検索システム",
+        "url": "https://www.city.chita.lg.jp/category/bunya/shisei/shigikai/kaigirokukensaku/",
+        "出典": "https://www.city.chita.lg.jp/category/bunya/shisei/shigikai/kaigirokukensaku/"
+      }
+    },
+    {
+      "area_code": "232254",
+      "市区町村名": "知立市",
+      "正副議長": {
+        "議長氏名": "中島清志",
+        "副議長氏名": "神谷文明",
+        "status": "有",
+        "議長就任日": "2026-08-26",
+        "議長就任日_出典": "https://www.city.chiryu.aichi.jp/soshiki/gikai/giji/gyomu/9/1445252111731.html",
+        "副議長就任日": "2026-08-26",
+        "副議長就任日_出典": "https://www.city.chiryu.aichi.jp/material/files/group/1/202610_12-13.pdf",
+        "就任日_基準日": "2026-10-20",
+        "出典": "https://www.city.chiryu.aichi.jp/soshiki/gikai/giji/gyomu/9/1445252111731.html"
+      },
+      "会派": {
+        "status": "有",
+        "会派一覧": [
+          {
+            "会派名": "篤心会",
+            "人数": 10
+          },
+          {
+            "会派名": "民友クラブ",
+            "人数": 2
+          },
+          {
+            "会派名": "公明党",
+            "人数": 2
+          },
+          {
+            "会派名": "日本共産党知立市議団",
+            "人数": 2
+          },
+          {
+            "会派名": "正和会",
+            "人数": 1
+          },
+          {
+            "会派名": "減税日本ちりゅう",
+            "人数": 1
+          },
+          {
+            "会派名": "会派に属さない議員",
+            "人数": 2
+          }
+        ],
+        "時点": {
+          "日付": "2026-08-26",
+          "種別": "時点",
+          "出典": "https://www.city.chiryu.aichi.jp/soshiki/gikai/giji/gyomu/9/16723.html"
+        }
+      },
+      "議事録公開": {
+        "status": "有",
+        "公開形式": "会議録検索システム",
+        "url": "http://www.kensakusystem.jp/chiryu/index.html",
+        "出典": "http://www.kensakusystem.jp/chiryu/index.html"
+      }
+    },
+    {
+      "area_code": "232262",
+      "市区町村名": "尾張旭市",
+      "正副議長": {
+        "議長氏名": "さかえ章演",
+        "副議長氏名": "大島 もえ",
+        "status": "有",
+        "議長就任日": null,
+        "議長就任日_出典": null,
+        "副議長就任日": null,
+        "副議長就任日_出典": null,
+        "就任日_基準日": "2026-10-21",
+        "出典": "https://www.city.owariasahi.lg.jp/site/gikai/3476.html"
+      },
+      "会派": {
+        "status": "有",
+        "会派一覧": [
+          {
+            "会派名": "令和あさひ",
+            "人数": 8
+          },
+          {
+            "会派名": "市民クラブ",
+            "人数": 5
+          },
+          {
+            "会派名": "公明党尾張旭市議団",
+            "人数": 3
+          },
+          {
+            "会派名": "日本共産党尾張旭市議団",
+            "人数": 2
+          },
+          {
+            "会派名": "愛知維新の会尾張旭市議団",
+            "人数": 2
+          }
+        ],
+        "時点": {
+          "日付": "2025-05-19",
+          "種別": "時点",
+          "出典": "https://www.city.owariasahi.lg.jp/site/gikai/3477.html"
+        }
+      },
+      "議事録公開": {
+        "status": "有",
+        "公開形式": "会議録検索システム",
+        "url": "https://www.city.owariasahi.lg.jp/site/gikai/list32.html",
+        "出典": "https://www.city.owariasahi.lg.jp/site/gikai/list32.html"
+      }
+    },
+    {
+      "area_code": "232271",
+      "市区町村名": "高浜市",
+      "正副議長": {
+        "議長氏名": "神谷 直子",
+        "副議長氏名": "荒川 義孝",
+        "status": "有",
+        "議長就任日": "2026-05-22",
+        "議長就任日_出典": "https://www.city.takahama.lg.jp/uploaded/attachment/29624.pdf",
+        "副議長就任日": "2026-05-22",
+        "副議長就任日_出典": "https://www.city.takahama.lg.jp/uploaded/attachment/29624.pdf",
+        "就任日_基準日": "2026-10-20",
+        "出典": "https://www.city.takahama.lg.jp/site/gikai/1996.html"
+      },
+      "会派": {
+        "status": "有",
+        "会派一覧": [
+          {
+            "会派名": "市政クラブ",
+            "人数": 6
+          },
+          {
+            "会派名": "高浜市議会公明党",
+            "人数": 2
+          },
+          {
+            "会派名": "凛々会",
+            "人数": 2
+          },
+          {
+            "会派名": "日本共産党",
+            "人数": 1
+          },
+          {
+            "会派名": "高志クラブ",
+            "人数": 1
+          },
+          {
+            "会派名": "高浜市民の会",
+            "人数": 1
+          }
+        ],
+        "時点": {
+          "日付": "2026-05-22",
+          "種別": "時点",
+          "出典": "https://www.city.takahama.lg.jp/site/gikai/26376.html"
+        }
+      },
+      "議事録公開": {
+        "status": "有",
+        "公開形式": "PDF",
+        "url": "https://www.city.takahama.lg.jp/site/gikai/1529.html",
+        "出典": "https://www.city.takahama.lg.jp/site/gikai/1529.html"
+      }
+    },
+    {
+      "area_code": "232289",
+      "市区町村名": "岩倉市",
+      "正副議長": {
+        "議長氏名": "須藤智子",
+        "副議長氏名": "片岡健一郎",
+        "status": "有",
+        "議長就任日": null,
+        "議長就任日_出典": null,
+        "副議長就任日": null,
+        "副議長就任日_出典": null,
+        "就任日_基準日": "2026-10-21",
+        "出典": "https://www.city.iwakura.aichi.jp/gikai/0000006883.html"
+      },
+      "会派": {
+        "status": "有",
+        "会派一覧": [
+          {
+            "会派名": "創政会",
+            "人数": 6
+          },
+          {
+            "会派名": "日本共産党岩倉市議団",
+            "人数": 2
+          },
+          {
+            "会派名": "公明党",
+            "人数": 2
+          },
+          {
+            "会派名": "会派に属さない議員",
+            "人数": 5
+          }
+        ],
+        "時点": {
+          "日付": "2026-04-01",
+          "種別": "時点",
+          "出典": "https://www.city.iwakura.aichi.jp/gikai/0000004432.html"
+        }
+      },
+      "議事録公開": {
+        "status": "有",
+        "公開形式": "会議録検索システム",
+        "url": "http://www.kensakusystem.jp/iwakura/sapphire.html",
+        "出典": "http://www.kensakusystem.jp/iwakura/sapphire.html"
+      }
+    },
+    {
+      "area_code": "232297",
+      "市区町村名": "豊明市",
+      "正副議長": {
+        "議長氏名": "毛受 明宏",
+        "副議長氏名": "服部 龍一",
+        "status": "有",
+        "議長就任日": null,
+        "議長就任日_出典": null,
+        "副議長就任日": null,
+        "副議長就任日_出典": null,
+        "就任日_基準日": "2026-10-21",
+        "出典": "https://www.city.toyoake.lg.jp/1513.htm"
+      },
+      "会派": {
+        "status": "有",
+        "会派一覧": [
+          {
+            "会派名": "清和",
+            "人数": 7
+          },
+          {
+            "会派名": "市民派の会",
+            "人数": 3
+          },
+          {
+            "会派名": "未来クラブ",
+            "人数": 2
+          },
+          {
+            "会派名": "公明党",
+            "人数": 2
+          },
+          {
+            "会派名": "日本共産党",
+            "人数": 1
+          },
+          {
+            "会派名": "たんぽぽ",
+            "人数": 1
+          },
+          {
+            "会派名": "清澄",
+            "人数": 1
+          },
+          {
+            "会派名": "ひまわり",
+            "人数": 1
+          },
+          {
+            "会派名": "市政クラブ",
+            "人数": 1
+          },
+          {
+            "会派名": "青巒",
+            "人数": 1
+          }
+        ],
+        "時点": {
+          "日付": "2025-11-13",
+          "種別": "時点",
+          "出典": "https://www.city.toyoake.lg.jp/3510.htm"
+        }
+      },
+      "議事録公開": {
+        "status": "有",
+        "公開形式": "会議録検索システム",
+        "url": "https://www.city.toyoake.aichi.dbsr.jp/",
+        "出典": "https://www.city.toyoake.aichi.dbsr.jp/"
+      }
+    },
+    {
+      "area_code": "232301",
+      "市区町村名": "日進市",
+      "正副議長": {
+        "議長氏名": "水野 たかはる",
+        "副議長氏名": "川嶋 恵美",
+        "status": "有",
+        "議長就任日": null,
+        "議長就任日_出典": null,
+        "副議長就任日": null,
+        "副議長就任日_出典": null,
+        "就任日_基準日": "2026-10-21",
+        "出典": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/3/5553.html"
+      },
+      "会派": {
+        "status": "有",
+        "会派一覧": [
+          {
+            "会派名": "新政ひまわり",
+            "人数": 6
+          },
+          {
+            "会派名": "新政クラブ",
+            "人数": 3
+          },
+          {
+            "会派名": "政策研究グループ「未来ネット」",
+            "人数": 3
+          },
+          {
+            "会派名": "政策研究会「あした」",
+            "人数": 3
+          },
+          {
+            "会派名": "公明党",
+            "人数": 2
+          },
+          {
+            "会派名": "日本共産党日進市議団",
+            "人数": 2
+          },
+          {
+            "会派名": "会派に属さない議員",
+            "人数": 1
+          }
+        ],
+        "時点": {
+          "日付": "2026-05-18",
+          "種別": "時点",
+          "出典": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/3/5554.html"
+        }
+      },
+      "議事録公開": {
+        "status": "有",
+        "公開形式": "会議録検索システム",
+        "url": "http://ssp.kaigiroku.net/tenant/nisshin/pg/index.html",
+        "出典": "http://ssp.kaigiroku.net/tenant/nisshin/pg/index.html"
+      }
+    },
+    {
+      "area_code": "232319",
+      "市区町村名": "田原市",
+      "正副議長": {
+        "議長氏名": "岡本 禎稔",
+        "副議長氏名": "古川 美栄",
+        "status": "有",
+        "議長就任日": null,
+        "議長就任日_出典": null,
+        "副議長就任日": null,
+        "副議長就任日_出典": null,
+        "就任日_基準日": "2026-10-21",
+        "出典": "https://www2.city.tahara.aichi.jp/gikai/syoukai/index.html"
+      },
+      "会派": {
+        "status": "有",
+        "会派一覧": [
+          {
+            "会派名": "田原自民クラブ",
+            "人数": 7
+          },
+          {
+            "会派名": "自由民主党田原市議団",
+            "人数": 5
+          },
+          {
+            "会派名": "市民クラブ",
+            "人数": 2
+          },
+          {
+            "会派名": "公明党田原市議団",
+            "人数": 1
+          },
+          {
+            "会派名": "青嵐会",
+            "人数": 1
+          },
+          {
+            "会派名": "国民民主党田原市議団",
+            "人数": 1
+          },
+          {
+            "会派名": "進政会",
+            "人数": 1
+          }
+        ],
+        "時点": {
+          "日付": "2026-08-01",
+          "種別": "時点",
+          "出典": "https://www2.city.tahara.aichi.jp/gikai/syoukai/3/index.html"
+        }
+      },
+      "議事録公開": {
+        "status": "有",
+        "公開形式": "会議録検索システム",
+        "url": "https://ssp.kaigiroku.net/tenant/tahara/pg/index.html",
+        "出典": "https://ssp.kaigiroku.net/tenant/tahara/pg/index.html"
+      }
+    },
+    {
+      "area_code": "232327",
+      "市区町村名": "愛西市",
+      "正副議長": {
+        "議長氏名": "佐藤信男",
+        "副議長氏名": "髙松幸雄",
+        "status": "有",
+        "議長就任日": "2026-05-12",
+        "議長就任日_出典": "https://www.city.aisai.lg.jp/cmsfiles/contents/0000018/18326/p.2.pdf",
+        "副議長就任日": "2026-05-12",
+        "副議長就任日_出典": "https://www.city.aisai.lg.jp/cmsfiles/contents/0000018/18326/p.2.pdf",
+        "就任日_基準日": "2026-10-20",
+        "出典": "https://www.city.aisai.lg.jp/0000018230.html"
+      },
+      "会派": {
+        "status": "有",
+        "会派一覧": [
+          {
+            "会派名": "新生クラブ",
+            "人数": 7
+          },
+          {
+            "会派名": "新自由クラブ",
+            "人数": 2
+          },
+          {
+            "会派名": "あいさい市民の会",
+            "人数": 2
+          },
+          {
+            "会派名": "公明党あいさい",
+            "人数": 2
+          },
+          {
+            "会派名": "無所属の会",
+            "人数": 2
+          },
+          {
+            "会派名": "会派に属さない議員",
+            "人数": 3
+          }
+        ],
+        "時点": {
+          "日付": "2026-05-12",
+          "種別": "時点",
+          "出典": "https://www.city.aisai.lg.jp/0000018230.html"
+        }
+      },
+      "議事録公開": {
+        "status": "有",
+        "公開形式": "PDF",
+        "url": "https://www.city.aisai.lg.jp/0000018697.html",
+        "出典": "https://www.city.aisai.lg.jp/0000018697.html"
+      }
+    },
+    {
+      "area_code": "232335",
+      "市区町村名": "清須市",
+      "正副議長": {
+        "議長氏名": "小﨑 進一",
+        "副議長氏名": "浅妻 奈々子",
+        "status": "有",
+        "議長就任日": "2026-05-08",
+        "議長就任日_出典": "https://www.city.kiyosu.aichi.jp/gikai/dayori.files/gikaidayori-2026rinji.pdf",
+        "副議長就任日": "2026-05-08",
+        "副議長就任日_出典": "https://www.city.kiyosu.aichi.jp/gikai/dayori.files/gikaidayori-2026rinji.pdf",
+        "就任日_基準日": "2026-10-20",
+        "出典": "https://www.city.kiyosu.aichi.jp/gikai/giin_shoukai/kosei.html"
+      },
+      "会派": {
+        "status": "有",
+        "会派一覧": [
+          {
+            "会派名": "清政会",
+            "人数": 10
+          },
+          {
+            "会派名": "公明党",
+            "人数": 2
+          },
+          {
+            "会派名": "市清クラブ",
+            "人数": 2
+          },
+          {
+            "会派名": "清須同盟",
+            "人数": 2
+          },
+          {
+            "会派名": "会派に属さない議員",
+            "人数": 5
+          }
+        ],
+        "時点": {
+          "日付": "2026-10-18",
+          "種別": "確認",
+          "出典": "https://www.city.kiyosu.aichi.jp/gikai/giin_shoukai/kaiha.html"
+        }
+      },
+      "議事録公開": {
+        "status": "有",
+        "公開形式": "PDF",
+        "url": "https://www.city.kiyosu.aichi.jp/gikai/kaigiroku/r7-kaigiroku.html",
+        "出典": "https://www.city.kiyosu.aichi.jp/gikai/kaigiroku/r7-kaigiroku.html"
+      }
+    },
+    {
+      "area_code": "232343",
+      "市区町村名": "北名古屋市",
+      "正副議長": {
+        "議長氏名": "井上 一男",
+        "副議長氏名": "上野 雅美",
+        "status": "有",
+        "議長就任日": null,
+        "議長就任日_出典": null,
+        "副議長就任日": null,
+        "副議長就任日_出典": null,
+        "就任日_基準日": "2026-10-21",
+        "出典": "https://www.city.kitanagoya.lg.jp/gikai/shokai/1005413.html"
+      },
+      "会派": {
+        "status": "有",
+        "会派一覧": [
+          {
+            "会派名": "北名古屋市議会市政クラブ",
+            "人数": 8
+          },
+          {
+            "会派名": "共創北名古屋",
+            "人数": 4
+          },
+          {
+            "会派名": "公明党",
+            "人数": 3
+          },
+          {
+            "会派名": "会派に属さない議員",
+            "人数": 5
+          }
+        ],
+        "時点": {
+          "日付": "2026-10-18",
+          "種別": "確認",
+          "出典": "https://www.city.kitanagoya.lg.jp/gikai/shokai/1005436.html"
+        }
+      },
+      "議事録公開": {
+        "status": "有",
+        "公開形式": "会議録検索システム",
+        "url": "http://ssp.kaigiroku.net/tenant/kitanagoya/SpTop.html",
+        "出典": "http://ssp.kaigiroku.net/tenant/kitanagoya/SpTop.html"
+      }
+    },
+    {
+      "area_code": "232351",
+      "市区町村名": "弥富市",
+      "正副議長": {
+        "議長氏名": "高橋 八重典",
+        "副議長氏名": "加藤 克之",
+        "status": "有",
+        "議長就任日": null,
+        "議長就任日_出典": null,
+        "副議長就任日": null,
+        "副議長就任日_出典": null,
+        "就任日_基準日": "2026-10-21",
+        "出典": "https://www.city.yatomi.lg.jp/gikai/1000007/1000008.html"
+      },
+      "会派": {
+        "status": "有",
+        "会派一覧": [
+          {
+            "会派名": "公明党",
+            "人数": 2
+          },
+          {
+            "会派名": "日本共産党 弥富市議団",
+            "人数": 2
+          },
+          {
+            "会派名": "新しい風やとみ",
+            "人数": 2
+          },
+          {
+            "会派名": "やとみ志政会",
+            "人数": 3
+          },
+          {
+            "会派名": "信和会",
+            "人数": 2
+          },
+          {
+            "会派名": "会派に属さない議員",
+            "人数": 5
+          }
+        ],
+        "時点": {
+          "日付": "2026-10-18",
+          "種別": "確認",
+          "出典": "https://www.city.yatomi.lg.jp/gikai/1000007/1000029.html"
+        }
+      },
+      "議事録公開": {
+        "status": "有",
+        "公開形式": "PDF",
+        "url": "https://www.city.yatomi.lg.jp/gikai/1000077/index.html",
+        "出典": "https://www.city.yatomi.lg.jp/gikai/1000077/index.html"
+      }
+    },
+    {
+      "area_code": "232360",
+      "市区町村名": "みよし市",
+      "正副議長": {
+        "議長氏名": "増岡 義弘",
+        "副議長氏名": "小嶋 立夫",
+        "status": "有",
+        "議長就任日": null,
+        "議長就任日_出典": null,
+        "副議長就任日": null,
+        "副議長就任日_出典": null,
+        "就任日_基準日": "2026-10-21",
+        "出典": "https://www.city.aichi-miyoshi.lg.jp/soshiki/gikai/1/3/326.html"
+      },
+      "会派": {
+        "status": "有",
+        "会派一覧": [
+          {
+            "会派名": "新世紀の会",
+            "人数": 10
+          },
+          {
+            "会派名": "希望の風",
+            "人数": 3
+          },
+          {
+            "会派名": "公明党",
+            "人数": 2
+          },
+          {
+            "会派名": "市民フォーラム",
+            "人数": 2
+          },
+          {
+            "会派名": "日本共産党",
+            "人数": 1
+          },
+          {
+            "会派名": "会派に属さない議員",
+            "人数": 2
+          }
+        ],
+        "時点": {
+          "日付": "2026-10-18",
+          "種別": "確認",
+          "出典": "https://www.city.aichi-miyoshi.lg.jp/soshiki/gikai/1/3/725.html"
+        }
+      },
+      "議事録公開": {
+        "status": "有",
+        "公開形式": "会議録検索システム",
+        "url": "http://www.kensakusystem.jp/miyoshi-c/index.html",
+        "出典": "http://www.kensakusystem.jp/miyoshi-c/index.html"
+      }
+    },
+    {
+      "area_code": "232378",
+      "市区町村名": "あま市",
+      "正副議長": {
+        "議長氏名": "山内 隆久",
+        "副議長氏名": "後藤 幸正",
+        "status": "有",
+        "議長就任日": null,
+        "議長就任日_出典": null,
+        "副議長就任日": null,
+        "副議長就任日_出典": null,
+        "就任日_基準日": "2026-10-21",
+        "出典": "https://www.city.ama.aichi.jp/gikai/1003922.html"
+      },
+      "会派": {
+        "status": "有",
+        "会派一覧": [
+          {
+            "会派名": "志政会",
+            "人数": 6
+          },
+          {
+            "会派名": "公明党あま市議団",
+            "人数": 3
+          },
+          {
+            "会派名": "日本共産党あま市議団",
+            "人数": 1
+          },
+          {
+            "会派名": "新政会",
+            "人数": 4
+          },
+          {
+            "会派名": "健政会",
+            "人数": 3
+          },
+          {
+            "会派名": "維新の会あま市議団",
+            "人数": 1
+          },
+          {
+            "会派名": "市民改革クラブ",
+            "人数": 2
+          },
+          {
+            "会派名": "会派に属さない議員",
+            "人数": 1
+          }
+        ],
+        "時点": {
+          "日付": "2026-05-29",
+          "種別": "時点",
+          "出典": "https://www.city.ama.aichi.jp/gikai/1003923.html"
+        }
+      },
+      "議事録公開": {
+        "status": "有",
+        "公開形式": "会議録検索システム",
+        "url": "https://www.city.ama.aichi.dbsr.jp/",
+        "出典": "https://www.city.ama.aichi.dbsr.jp/"
+      }
+    },
+    {
+      "area_code": "232386",
+      "市区町村名": "長久手市",
+      "正副議長": {
+        "議長氏名": "山田けんたろう",
+        "副議長氏名": "なかじま和代",
+        "status": "有",
+        "議長就任日": null,
+        "議長就任日_出典": null,
+        "副議長就任日": null,
+        "副議長就任日_出典": null,
+        "就任日_基準日": "2026-10-21",
+        "出典": "https://www.city.nagakute.lg.jp/soshiki/gikai/gijika/1/1/1502.html"
+      },
+      "会派": {
+        "status": "有",
+        "会派一覧": [
+          {
+            "会派名": "公明党",
+            "人数": 2
+          },
+          {
+            "会派名": "香流",
+            "人数": 2
+          },
+          {
+            "会派名": "みらい",
+            "人数": 2
+          },
+          {
+            "会派名": "ながくて",
+            "人数": 3
+          },
+          {
+            "会派名": "翼",
+            "人数": 2
+          },
+          {
+            "会派名": "会派に属さない議員",
+            "人数": 4
+          }
+        ],
+        "時点": {
+          "日付": "2026-11-12",
+          "種別": "時点",
+          "出典": "https://www.city.nagakute.lg.jp/soshiki/gikai/gijika/1/1/1502.html"
+        }
+      },
+      "議事録公開": {
+        "status": "有",
+        "公開形式": "会議録検索システム",
+        "url": "http://www.kensakusystem.jp/nagakute/index.html",
+        "出典": "http://www.kensakusystem.jp/nagakute/index.html"
+      }
+    },
+    {
+      "area_code": "233021",
+      "市区町村名": "東郷町",
+      "正副議長": {
+        "議長氏名": "水川淳",
+        "副議長氏名": "高木佳子",
+        "status": "有",
+        "議長就任日": null,
+        "議長就任日_出典": null,
+        "副議長就任日": null,
+        "副議長就任日_出典": null,
+        "就任日_基準日": "2026-10-21",
+        "出典": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/4/2909.html"
+      },
+      "会派": {
+        "status": "有",
+        "会派一覧": [
+          {
+            "会派名": "日本共産党東郷町議員団",
+            "人数": 1
+          },
+          {
+            "会派名": "公明党",
+            "人数": 1
+          },
+          {
+            "会派名": "無所属の会",
+            "人数": 1
+          },
+          {
+            "会派名": "東郷維新の会",
+            "人数": 1
+          },
+          {
+            "会派名": "明風会",
+            "人数": 1
+          },
+          {
+            "会派名": "国民民主党",
+            "人数": 1
+          },
+          {
+            "会派名": "会派に属さない議員",
+            "人数": 9
+          }
+        ],
+        "時点": {
+          "日付": "2026-10-18",
+          "種別": "確認",
+          "出典": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/4/2910.html"
+        }
+      },
+      "議事録公開": {
+        "status": "有",
+        "公開形式": "会議録検索システム",
+        "url": "http://www.town.togo.aichi.dbsr.jp/",
+        "出典": "http://www.town.togo.aichi.dbsr.jp/"
+      }
+    },
+    {
+      "area_code": "233421",
+      "市区町村名": "豊山町",
+      "正副議長": {
+        "議長氏名": "坪井　孝仁",
+        "副議長氏名": "岡島　剛",
+        "status": "有",
+        "議長就任日": null,
+        "議長就任日_出典": null,
+        "副議長就任日": null,
+        "副議長就任日_出典": null,
+        "就任日_基準日": "2026-10-21",
+        "出典": "https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/007/122/3.pdf"
+      },
+      "会派": {
+        "status": "確認できず",
+        "会派一覧": null,
+        "時点": null
+      },
+      "議事録公開": {
+        "status": "有",
+        "公開形式": "会議録検索システム",
+        "url": "http://ssp.kaigiroku.net/tenant/toyoyama/pg/index.html",
+        "出典": "http://ssp.kaigiroku.net/tenant/toyoyama/pg/index.html"
+      }
+    },
+    {
+      "area_code": "233617",
+      "市区町村名": "大口町",
+      "正副議長": {
+        "議長氏名": "齊木 一三",
+        "副議長氏名": "飯田 正志",
+        "status": "有",
+        "議長就任日": null,
+        "議長就任日_出典": null,
+        "副議長就任日": null,
+        "副議長就任日_出典": null,
+        "就任日_基準日": "2026-10-21",
+        "出典": "https://www.town.oguchi.lg.jp/2738.htm"
+      },
+      "会派": {
+        "status": "有",
+        "会派一覧": [
+          {
+            "会派名": "公明党",
+            "人数": 1
+          },
+          {
+            "会派名": "新郷クラブ",
+            "人数": 1
+          },
+          {
+            "会派名": "大政クラブ",
+            "人数": 11
+          },
+          {
+            "会派名": "日本共産党大口町議団",
+            "人数": 1
+          },
+          {
+            "会派名": "鈴和(れいわ)クラブ",
+            "人数": 1
+          }
+        ],
+        "時点": {
+          "日付": "2025-07-04",
+          "種別": "時点",
+          "出典": "https://www.town.oguchi.lg.jp/2738.htm"
+        }
+      },
+      "議事録公開": {
+        "status": "有",
+        "公開形式": "会議録検索システム",
+        "url": "http://ssp.kaigiroku.net/tenant/oguchi/SpTop.html",
+        "出典": "http://ssp.kaigiroku.net/tenant/oguchi/SpTop.html"
+      }
+    },
+    {
+      "area_code": "233625",
+      "市区町村名": "扶桑町",
+      "正副議長": {
+        "議長氏名": "千田 勝文",
+        "副議長氏名": "杉浦 敏男",
+        "status": "有",
+        "議長就任日": null,
+        "議長就任日_出典": null,
+        "副議長就任日": null,
+        "副議長就任日_出典": null,
+        "就任日_基準日": "2026-10-21",
+        "出典": "https://www.town.fuso.lg.jp/gikai/1002216/1004442.html"
+      },
+      "会派": {
+        "status": "有",
+        "会派一覧": [
+          {
+            "会派名": "桑政クラブ",
+            "人数": 6
+          },
+          {
+            "会派名": "新政クラブ",
+            "人数": 4
+          },
+          {
+            "会派名": "ふそう立志会",
+            "人数": 3
+          },
+          {
+            "会派名": "公明党",
+            "人数": 1
+          },
+          {
+            "会派名": "日本共産党",
+            "人数": 1
+          },
+          {
+            "会派名": "会派に属さない議員",
+            "人数": 1
+          }
+        ],
+        "時点": {
+          "日付": "2026-10-18",
+          "種別": "確認",
+          "出典": "https://www.town.fuso.lg.jp/gikai/1002216/1004442.html"
+        }
+      },
+      "議事録公開": {
+        "status": "有",
+        "公開形式": "会議録検索システム",
+        "url": "http://www.kensakusystem.jp/fuso/index.html",
+        "出典": "http://www.kensakusystem.jp/fuso/index.html"
+      }
+    },
+    {
+      "area_code": "234249",
+      "市区町村名": "大治町",
+      "正副議長": {
+        "議長氏名": "若山 照洋",
+        "副議長氏名": "鈴木 満",
+        "status": "有",
+        "議長就任日": "2025-05-12",
+        "議長就任日_出典": "https://www.town.oharu.aichi.jp/4101.htm",
+        "副議長就任日": "2025-05-12",
+        "副議長就任日_出典": "https://www.town.oharu.aichi.jp/4101.htm",
+        "就任日_基準日": "2026-10-20",
+        "出典": "https://www.town.oharu.aichi.jp/4101.htm"
+      },
+      "会派": {
+        "status": "確認できず",
+        "会派一覧": null,
+        "時点": null
+      },
+      "議事録公開": {
+        "status": "有",
+        "公開形式": "PDF",
+        "url": "https://www.town.oharu.aichi.jp/gikai/",
+        "出典": "https://www.town.oharu.aichi.jp/gikai/"
+      }
+    },
+    {
+      "area_code": "234257",
+      "市区町村名": "蟹江町",
+      "正副議長": {
+        "議長氏名": "伊藤俊一",
+        "副議長氏名": "佐藤 茂",
+        "status": "有",
+        "議長就任日": "2025-05-09",
+        "議長就任日_出典": "https://www.town.kanie.aichi.jp/uploaded/attachment/21948.pdf",
+        "副議長就任日": "2025-05-09",
+        "副議長就任日_出典": "https://www.town.kanie.aichi.jp/uploaded/attachment/21948.pdf",
+        "就任日_基準日": "2026-10-20",
+        "出典": "https://www.town.kanie.aichi.jp/site/gikai/kousei.html"
+      },
+      "会派": {
+        "status": "有",
+        "会派一覧": [
+          {
+            "会派名": "新風",
+            "人数": 4
+          },
+          {
+            "会派名": "新政会",
+            "人数": 2
+          },
+          {
+            "会派名": "新生クラブ",
+            "人数": 2
+          },
+          {
+            "会派名": "公明党",
+            "人数": 1
+          },
+          {
+            "会派名": "立憲民主党",
+            "人数": 1
+          },
+          {
+            "会派名": "日本共産党",
+            "人数": 1
+          },
+          {
+            "会派名": "会派に属さない議員",
+            "人数": 3
+          }
+        ],
+        "時点": {
+          "日付": "2026-10-18",
+          "種別": "確認",
+          "出典": "https://www.town.kanie.aichi.jp/site/gikai/kaihanokousei.html"
+        }
+      },
+      "議事録公開": {
+        "status": "有",
+        "公開形式": "PDF",
+        "url": "https://www.town.kanie.aichi.jp/site/gikai/gikai-kaigiroku.html",
+        "出典": "https://www.town.kanie.aichi.jp/site/gikai/gikai-kaigiroku.html"
+      }
+    },
+    {
+      "area_code": "234273",
+      "市区町村名": "飛島村",
+      "正副議長": {
+        "議長氏名": "上田光彦",
+        "副議長氏名": "中山恵美賀",
+        "status": "有",
+        "議長就任日": null,
+        "議長就任日_出典": null,
+        "副議長就任日": null,
+        "副議長就任日_出典": null,
+        "就任日_基準日": "2026-10-21",
+        "出典": "https://www.vill.tobishima.aichi.jp/sonsei/gikai/1002189.html"
+      },
+      "会派": {
+        "status": "確認できず",
+        "会派一覧": null,
+        "時点": null
+      },
+      "議事録公開": {
+        "status": "有",
+        "公開形式": "会議録検索システム",
+        "url": "https://ssp.kaigiroku.net/tenant/tobishima2/SpTop.html",
+        "出典": "https://ssp.kaigiroku.net/tenant/tobishima2/SpTop.html"
+      }
+    },
+    {
+      "area_code": "234419",
+      "市区町村名": "阿久比町",
+      "正副議長": {
+        "議長氏名": "竹内 卓美",
+        "副議長氏名": "鈴村 算久",
+        "status": "有",
+        "議長就任日": "2025-05-09",
+        "議長就任日_出典": "https://www.town.agui.lg.jp/0000002804.html",
+        "副議長就任日": "2025-05-09",
+        "副議長就任日_出典": "https://www.town.agui.lg.jp/0000002804.html",
+        "就任日_基準日": "2026-10-20",
+        "出典": "https://www.town.agui.lg.jp/cmsfiles/contents/0000002/2814/R7.5giinsyasin.pdf"
+      },
+      "会派": {
+        "status": "有",
+        "会派一覧": [
+          {
+            "会派名": "新風会",
+            "人数": 4
+          },
+          {
+            "会派名": "志雄会",
+            "人数": 4
+          },
+          {
+            "会派名": "高志会",
+            "人数": 1
+          },
+          {
+            "会派名": "幸福実現党",
+            "人数": 1
+          },
+          {
+            "会派名": "公明党",
+            "人数": 1
+          },
+          {
+            "会派名": "絡合会",
+            "人数": 1
+          },
+          {
+            "会派名": "あぐいJCP",
+            "人数": 1
+          },
+          {
+            "会派名": "新済会",
+            "人数": 1
+          }
+        ],
+        "時点": {
+          "日付": "2025-05-09",
+          "種別": "時点",
+          "出典": "https://www.town.agui.lg.jp/cmsfiles/contents/0000002/2814/R7.5giinsyasin.pdf"
+        }
+      },
+      "議事録公開": {
+        "status": "有",
+        "公開形式": "会議録検索システム",
+        "url": "https://ssp.kaigiroku.net/tenant/agui/SpTop.html",
+        "出典": "https://ssp.kaigiroku.net/tenant/agui/SpTop.html"
+      }
+    },
+    {
+      "area_code": "234427",
+      "市区町村名": "東浦町",
+      "正副議長": {
+        "議長氏名": "鏡味 昭史",
+        "副議長氏名": "間瀬 宗則",
+        "status": "有",
+        "議長就任日": "2025-05-14",
+        "議長就任日_出典": "https://www.town.aichi-higashiura.lg.jp/gyosei/gikai/gichosroom/1508822814554.html",
+        "副議長就任日": "2025-05-14",
+        "副議長就任日_出典": "https://www.town.aichi-higashiura.lg.jp/gyosei/gikai/gichosroom/1508822814554.html",
+        "就任日_基準日": "2026-10-20",
+        "出典": "https://www.town.aichi-higashiura.lg.jp/gyosei/gikai/meibo_yotei/1508824495371.html"
+      },
+      "会派": {
+        "status": "有",
+        "会派一覧": [
+          {
+            "会派名": "新政クラブ",
+            "人数": 5
+          },
+          {
+            "会派名": "清流会",
+            "人数": 4
+          },
+          {
+            "会派名": "親和会",
+            "人数": 2
+          },
+          {
+            "会派名": "公明党東浦",
+            "人数": 2
+          },
+          {
+            "会派名": "庶民倶楽部",
+            "人数": 1
+          },
+          {
+            "会派名": "日本共産党 ひがしうら",
+            "人数": 1
+          },
+          {
+            "会派名": "高志会",
+            "人数": 1
+          }
+        ],
+        "時点": {
+          "日付": "2026-04-01",
+          "種別": "時点",
+          "出典": "https://www.town.aichi-higashiura.lg.jp/gyosei/gikai/meibo_yotei/1508824495371.html"
+        }
+      },
+      "議事録公開": {
+        "status": "有",
+        "公開形式": "会議録検索システム",
+        "url": "https://ssp.kaigiroku.net/tenant/higashiura/pg/index.html",
+        "出典": "https://ssp.kaigiroku.net/tenant/higashiura/pg/index.html"
+      }
+    },
+    {
+      "area_code": "234451",
+      "市区町村名": "南知多町",
+      "正副議長": {
+        "議長氏名": "鈴木　浩二",
+        "副議長氏名": "藤井　満久",
+        "status": "有",
+        "議長就任日": "2025-07-08",
+        "議長就任日_出典": "https://www.town.minamichita.lg.jp/_res/projects/default_project/_page_/001/001/928/r7.7rinzikai.pdf",
+        "副議長就任日": null,
+        "副議長就任日_出典": null,
+        "就任日_基準日": "2026-10-20",
+        "出典": "https://www.town.minamichita.lg.jp/_res/projects/default_project/_page_/001/005/153/r7.7.8rinnzikai.pdf"
+      },
+      "会派": {
+        "status": "確認できず",
+        "会派一覧": null,
+        "時点": null
+      },
+      "議事録公開": {
+        "status": "有",
+        "公開形式": "PDF",
+        "url": "https://www.town.minamichita.lg.jp/gyosei/gikai/1001930/index.html",
+        "出典": "https://www.town.minamichita.lg.jp/gyosei/gikai/1001930/index.html"
+      }
+    },
+    {
+      "area_code": "234460",
+      "市区町村名": "美浜町",
+      "正副議長": {
+        "議長氏名": "野田 増男",
+        "副議長氏名": "廣澤 毅",
+        "status": "有",
+        "議長就任日": "2025-05-12",
+        "議長就任日_出典": "https://www.town.aichi-mihama.lg.jp/soshiki/gikai/gikai/1/1/2/175.html",
+        "副議長就任日": "2025-05-12",
+        "副議長就任日_出典": "https://www.town.aichi-mihama.lg.jp/soshiki/gikai/gikai/1/1/2/175.html",
+        "就任日_基準日": "2026-10-20",
+        "出典": "https://www.town.aichi-mihama.lg.jp/soshiki/gikai/gikai/1/1/2/175.html"
+      },
+      "会派": {
+        "status": "有",
+        "会派一覧": [
+          {
+            "会派名": "会派に属さない議員",
+            "人数": 1
+          },
+          {
+            "会派名": "美浜みらい",
+            "人数": 2
+          },
+          {
+            "会派名": "チャレンジみはま",
+            "人数": 4
+          },
+          {
+            "会派名": "創世会",
+            "人数": 5
+          }
+        ],
+        "時点": {
+          "日付": "2026-01-16",
+          "種別": "時点",
+          "出典": "https://www.town.aichi-mihama.lg.jp/soshiki/gikai/gikai/1/1/2/178.html"
+        }
+      },
+      "議事録公開": {
+        "status": "有",
+        "公開形式": "PDF",
+        "url": "https://www.town.aichi-mihama.lg.jp/gyoseijoho/gikai/teireikai-rinjikai/1476.html",
+        "出典": "https://www.town.aichi-mihama.lg.jp/gyoseijoho/gikai/teireikai-rinjikai/1476.html"
+      }
+    },
+    {
+      "area_code": "234478",
+      "市区町村名": "武豊町",
+      "正副議長": {
+        "議長氏名": "石川 よしはる",
+        "副議長氏名": "石川 喜次",
+        "status": "有",
+        "議長就任日": "2025-05-09",
+        "議長就任日_出典": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/005/765/rinji_all.pdf",
+        "副議長就任日": "2025-05-09",
+        "副議長就任日_出典": "https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/005/765/rinji_all.pdf",
+        "就任日_基準日": "2026-10-20",
+        "出典": "https://www.town.taketoyo.lg.jp/gikai/1002800/1002819.html"
+      },
+      "会派": {
+        "status": "有",
+        "会派一覧": [
+          {
+            "会派名": "あさひ",
+            "人数": 4
+          },
+          {
+            "会派名": "きずな",
+            "人数": 2
+          },
+          {
+            "会派名": "公明党議員団",
+            "人数": 2
+          },
+          {
+            "会派名": "政和クラブ",
+            "人数": 2
+          },
+          {
+            "会派名": "たけとよ",
+            "人数": 2
+          },
+          {
+            "会派名": "会派に属さない議員",
+            "人数": 4
+          }
+        ],
+        "時点": {
+          "日付": "2026-04-17",
+          "種別": "時点",
+          "出典": "https://www.town.taketoyo.lg.jp/gikai/1002800/1002820.html"
+        }
+      },
+      "議事録公開": {
+        "status": "有",
+        "公開形式": "会議録検索システム",
+        "url": "http://ssp.kaigiroku.net/tenant/taketoyo/SpTop.html",
+        "出典": "http://ssp.kaigiroku.net/tenant/taketoyo/SpTop.html"
+      }
+    },
+    {
+      "area_code": "235016",
+      "市区町村名": "幸田町",
+      "正副議長": {
+        "議長氏名": "廣野 房男",
+        "副議長氏名": "都築 幸夫",
+        "status": "有",
+        "議長就任日": null,
+        "議長就任日_出典": null,
+        "副議長就任日": null,
+        "副議長就任日_出典": null,
+        "就任日_基準日": "2026-10-21",
+        "出典": "https://www.town.kota.lg.jp/site/gikai/1138.html"
+      },
+      "会派": {
+        "status": "有",
+        "会派一覧": [
+          {
+            "会派名": "幸風会",
+            "人数": 9
+          },
+          {
+            "会派名": "会派に属さない議員",
+            "人数": 7
+          }
+        ],
+        "時点": {
+          "日付": "2026-06-24",
+          "種別": "時点",
+          "出典": "https://www.town.kota.lg.jp/site/gikai/1138.html"
+        }
+      },
+      "議事録公開": {
+        "status": "有",
+        "公開形式": "PDF",
+        "url": "https://www.town.kota.lg.jp/site/gikai/26758.html",
+        "出典": "https://www.town.kota.lg.jp/site/gikai/26758.html"
+      }
+    },
+    {
+      "area_code": "235610",
+      "市区町村名": "設楽町",
+      "正副議長": {
+        "議長氏名": "金田　敏行",
+        "副議長氏名": "原田　直幸",
+        "status": "有",
+        "議長就任日": "2025-05-01",
+        "議長就任日_出典": "https://www.town.shitara.lg.jp/uploaded/attachment/4367.pdf",
+        "副議長就任日": "2025-05-01",
+        "副議長就任日_出典": "https://www.town.shitara.lg.jp/uploaded/attachment/4367.pdf",
+        "就任日_基準日": "2026-10-20",
+        "出典": "https://www.town.shitara.lg.jp/uploaded/attachment/4656.pdf"
+      },
+      "会派": {
+        "status": "確認できず",
+        "会派一覧": null,
+        "時点": null
+      },
+      "議事録公開": {
+        "status": "有",
+        "公開形式": "PDF",
+        "url": "https://www.town.shitara.lg.jp/soshiki/9/1226.html",
+        "出典": "https://www.town.shitara.lg.jp/soshiki/9/1226.html"
+      }
+    },
+    {
+      "area_code": "235628",
+      "市区町村名": "東栄町",
+      "正副議長": {
+        "議長氏名": "加藤彰男",
+        "副議長氏名": "村本敏美",
+        "status": "有",
+        "議長就任日": "2023-05-01",
+        "議長就任日_出典": "https://www.town.toei.aichi.jp/secure/1493/R05.05.01_rinzigikai.pdf",
+        "副議長就任日": "2023-05-01",
+        "副議長就任日_出典": "https://www.town.toei.aichi.jp/secure/1493/R05.05.01_rinzigikai.pdf",
+        "就任日_基準日": "2026-10-20",
+        "出典": "https://www.town.toei.aichi.jp/1168.htm"
+      },
+      "会派": {
+        "status": "確認できず",
+        "会派一覧": null,
+        "時点": null
+      },
+      "議事録公開": {
+        "status": "有",
+        "公開形式": "PDF",
+        "url": "https://www.town.toei.aichi.jp/1396.htm",
+        "出典": "https://www.town.toei.aichi.jp/1396.htm"
+      }
+    },
+    {
+      "area_code": "235636",
+      "市区町村名": "豊根村",
+      "正副議長": {
+        "議長氏名": "田原 長一郎",
+        "副議長氏名": "金指 春男",
+        "status": "有",
+        "議長就任日": "2025-05-01",
+        "議長就任日_出典": "https://www.vill.toyone.aichi.jp/material/files/group/2/gikaidayori40.pdf",
+        "副議長就任日": "2025-05-01",
+        "副議長就任日_出典": "https://www.vill.toyone.aichi.jp/material/files/group/2/gikaidayori40.pdf",
+        "就任日_基準日": "2026-10-20",
+        "出典": "https://www.vill.toyone.aichi.jp/soshiki/gikai/147.html"
+      },
+      "会派": {
+        "status": "確認できず",
+        "会派一覧": null,
+        "時点": null
+      },
+      "議事録公開": null
+    }
+  ]
+}

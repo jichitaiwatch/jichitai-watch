@@ -1,0 +1,22 @@
+{
+ "pref_dir": "24",
+ "kind": "議決結果（議員別賛否つき）",
+ "fetched_at": "2026-11-29",
+ "flex": true,
+ "area_code": "242144",
+ "council": "いなべ市議会",
+ "manifest": "_ai-out/giketsu-batch/mie/242144/manifest.tsv",
+ "pdf_dir": "_ai-out/giketsu-batch/mie/242144/pdf",
+ "out": "data/giketsu/24/242144.json",
+ "report": "_ai-out/giketsu-batch/mie/242144/report.txt",
+ "groups_above": true,
+ "legend": {
+  "●": "反対",
+  "×": "反対"
+ },
+ "legend_note": "議決結果一覧表の凡例（資料の文字）：○は賛成、●は反対。議長（渡辺 一弘）は採決に加わらない。令和5年第3回定例会以降の表に議員別の賛否がある（それ以前は議案一覧表で、議決結果のみ）。",
+ "granularity": "全議案の議員別賛否（令和5年第3回〜）",
+ "only": "議決結果一覧表",
+ "unsupported": "^(平成|令和[2-5]年|令和5年)|令和5年第[1-4]回|令和4年|令和3年|令和2年|令和元年|平成",
+ "unsupported_note": "形が違う（議案ごとの行が複数行・議員の列が合わない）。令和6年第1回以降のみ取り込み"
+}

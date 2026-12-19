@@ -1,0 +1,41 @@
+{
+ "pref_dir": "23",
+ "fetched_at": "2026-11-29",
+ "flex": true,
+ "area_code": "232131",
+ "council": "西尾市議会",
+ "manifest": "_ai-out/giketsu-batch/aichi/232131/manifest.tsv",
+ "pdf_dir": "_ai-out/giketsu-batch/aichi/232131/pdf",
+ "out": "data/giketsu/23/232131.json",
+ "report": "_ai-out/giketsu-batch/aichi/232131/report.txt",
+ "kind": "議案の議決結果・議員別賛否",
+ "layouts": [
+  {
+   "col0": [
+    ""
+   ],
+   "no_col": 1,
+   "title_col": 2,
+   "member_start": 4,
+   "result_col": 3,
+   "names_rows": [
+    0
+   ],
+   "group_row": -1,
+   "data_start": 1
+  }
+ ],
+ "legend": {
+  "×": "反対",
+  "－": null,
+  "-": null,
+  "欠席": "欠席",
+  "除斥": "除斥",
+  "棄権": "棄権"
+ },
+ "legend_note": "西尾市議会の議案の賛否ページのPDF。最新の資料に凡例の記載は無い（古い資料には「◯…賛成（採択）、×…反対（不採択）、趣旨…趣旨採択」。調査記録）。議長の列は空欄。",
+ "granularity": "全議案の議員別賛否",
+ "skip_files": {
+  "20151014-161858.pdf": "公式の掲載ミス：平成27年6月定例会のリンク先の中身が平成26年6月定例会の表（20141002-141356.pdf と同一。本文に平成26年度の補正予算）。取り込まない"
+ }
+}

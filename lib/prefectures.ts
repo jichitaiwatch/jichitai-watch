@@ -67,11 +67,11 @@ const ALL_PREFECTURES: PrefectureConfig[] = [
     areaCode: "210005",
   },
   // 試作県（D-24）。JICHITAI_TRIAL_PREFS に県コードがあるときだけ有効（lib/trial.ts）。
-  { prefSlug: "aichi-pref", govSlug: "aichi-ken", prefectureName: "愛知県", prefCode: "23", exampleCities: ["名古屋市", "豊橋市"] },
+  { prefSlug: "aichi-pref", govSlug: "aichi-ken", prefectureName: "愛知県", prefCode: "23", exampleCities: ["名古屋市", "豊橋市"], areaCode: "230006" },
   { prefSlug: "shizuoka-pref", govSlug: "shizuoka-ken", prefectureName: "静岡県", prefCode: "22", exampleCities: ["静岡市", "浜松市"] },
   { prefSlug: "shiga-pref", govSlug: "shiga-ken", prefectureName: "滋賀県", prefCode: "25", exampleCities: ["大津市", "草津市"] },
   { prefSlug: "wakayama-pref", govSlug: "wakayama-ken", prefectureName: "和歌山県", prefCode: "30", exampleCities: ["和歌山市", "田辺市"] },
-  { prefSlug: "mie-pref", govSlug: "mie-ken", prefectureName: "三重県", prefCode: "24", exampleCities: ["津市", "四日市市"] },
+  { prefSlug: "mie-pref", govSlug: "mie-ken", prefectureName: "三重県", prefCode: "24", exampleCities: ["津市", "四日市市"], areaCode: "240001" },
   { prefSlug: "tottori-pref", govSlug: "tottori-ken", prefectureName: "鳥取県", prefCode: "31", exampleCities: ["鳥取市", "米子市"] },
   { prefSlug: "shimane-pref", govSlug: "shimane-ken", prefectureName: "島根県", prefCode: "32", exampleCities: ["松江市", "出雲市"] },
   { prefSlug: "okayama-pref", govSlug: "okayama-ken", prefectureName: "岡山県", prefCode: "33", exampleCities: ["岡山市", "倉敷市"] },

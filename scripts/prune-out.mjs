@@ -3,7 +3,7 @@
 // ビルド後（next build の直後。scripts/build-site.mjs＝npm run build と scripts/build-bilingual.mjs が呼ぶ。2026-10-24 までは package.json の postbuild）に out/ から、ブラウザが使わない・
 // 使わせない補助ファイル（__next.*.txt）を消す。20260808_decisions.md D-26。
 // 目的：配信先（Cloudflare Workers の静的配信）に置けるファイル数の上限（無料2万・有料10万）に収める。
-//   - __next._full.txt        ：ページ本体（ページ名.txt）と中身が同じ複製。ブラウザは取りに行かない。
+//   - __next._full.txt        ：ページ本体（ページ名.txt）と中身が同じ複製。ブラウザは取りに行かない。Next.js 16.5.1 からは出ない（2026-12-15 確認）。
 //   - __next._tree.txt        ：先読み用（移動先ページの骨組み）。
 //   - __next.…__PAGE__.txt    ：先読み用（移動先ページ固有の中身）。
 //   - __next.<区間名>.txt     ：先読み用（区間ごとの中身）。出るビルドと出ないビルドがある。
@@ -12,7 +12,8 @@
 // Next.js の版を上げて出力の形が変わったら、このスクリプトが止める（想定外の名前・件数・欠けを検出）。
 // 使い方（リポジトリのルートで）：node scripts/prune-out.mjs
 //   --dry-run  消さずに検査だけする（件数を表示）
-import { existsSync, readdirSync, rmdirSync, rmSync, statSync } from "node:fs";
+import { existsSync, readdirSync, rmdirSync, statSync } from "node:fs";
+import { removePath } from "./remove-path.mjs"; // rmSync はこの PC で日本語の場所を消さない（remove-path.mjs）
 import { join, relative, sep } from "node:path";
 
 const OUT = "out";
@@ -73,7 +74,8 @@ for (const f of files) {
 if (unexpected.length > 0) {
   fail(`想定外の __next.* ファイルがあります（Next.js の版で出力の形が変わった可能性）。例：${unexpected.slice(0, 3).join(", ")}（計${unexpected.length}件）`);
 }
-if (counts.tree === 0 || counts.full === 0 || counts.page === 0) {
+// full（複製）は Next.js 16.5.1 から出ないので、0件でも止めない。出る版では従来どおり消す。
+if (counts.tree === 0 || counts.page === 0) {
   fail(`消す対象が想定どおり見つかりません（tree=${counts.tree}, full=${counts.full}, page=${counts.page}, segment=${counts.segment}）。Next.js の出力の形が変わった可能性。消さずに止めます`);
 }
 
@@ -98,7 +100,7 @@ if (DRY) {
   process.exit(0);
 }
 
-for (const f of targets) rmSync(join(OUT, ...f.split("/")));
+for (const f of targets) removePath(join(OUT, ...f.split("/")));
 // 空になったフォルダを消す（深いほうから）
 (function prune(dir) {
   for (const e of readdirSync(dir, { withFileTypes: true })) {

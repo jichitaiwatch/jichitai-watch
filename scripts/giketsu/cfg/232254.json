@@ -1,0 +1,43 @@
+{
+ "pref_dir": "23",
+ "fetched_at": "2026-11-30",
+ "flex": true,
+ "area_code": "232254",
+ "council": "知立市議会",
+ "manifest": "_ai-out/giketsu-batch/aichi/232254/manifest.tsv",
+ "pdf_dir": "_ai-out/giketsu-batch/aichi/232254/pdf",
+ "out": "data/giketsu/23/232254.json",
+ "report": "_ai-out/giketsu-batch/aichi/232254/report.txt",
+ "kind": "議案の議決結果・議員別賛否（運営者が手で保存したPDF）",
+ "layouts": [
+  {
+   "col0": [
+    ""
+   ],
+   "no_col": 0,
+   "title_col": 0,
+   "member_start": 2,
+   "result_col": 1,
+   "names_rows": [
+    0
+   ],
+   "group_row": -1,
+   "data_start": 1,
+   "split0": true
+  }
+ ],
+ "legend": {
+  "×": "反対",
+  "議長の*": "議長",
+  "-": null,
+  "－": null,
+  "除斥の*": "除斥"
+ },
+ "legend_note": "知立市議会の議案に対する各議員の賛否一覧表の凡例：賛成○ 反対× 退席：退 欠席：欠（網掛けは討論を行った議員）。議長の列は「議長のため採決不参加」。会期名がPDFに無い一覧表は取り込まない。",
+ "granularity": "全議案の議員別賛否",
+ "shift_fix": true,
+ "merge_down": [
+  "議長の",
+  "除斥の"
+ ]
+}

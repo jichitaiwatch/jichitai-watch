@@ -9,7 +9,8 @@
         "議員定数",
         "現員数"
       ],
-      "note": "2026-10-17 令和5年4月1日現在（000932784.pdf）から令和7年4月1日現在へ更新。月報は2年に1回の号で、令和6年・令和8年の単年版は無い。合計は定数2,662・現員2,602でPDFの合計と一致。次は第63号（令和9年4月1日現在）。"
+      "note": "2026-10-17 令和5年4月1日現在（000932784.pdf）から令和7年4月1日現在へ更新。月報は2年に1回の号で、令和6年・令和8年の単年版は無い。合計は定数2,662・現員2,602でPDFの合計と一致。次は第63号（令和9年4月1日現在）。",
+      "source_page_url": "https://www.soumu.go.jp/main_sosiki/jichi_gyousei/bunken/geppou62_00003.html"
     },
     {
       "source_url": "https://www.soumu.go.jp/main_content/001056128.xlsx",
@@ -642,7 +643,7 @@
       "pref_code": "21",
       "pref_name": "岐阜県",
       "議員定数": 46,
-      "現員数": 46,
+      "現員数": 45,
       "議会費_total_千円": 1199451,
       "status": "確定",
       "正副議長": {
@@ -662,7 +663,12 @@
         "会派一覧_composer": "県政自民:34|県民:5|公明党:2|日本共産党:1|無所属:3",
         "status": "有",
         "出典_grok": "https://www.pref.gifu.lg.jp/site/gikai/13308.html",
-        "出典_composer": "https://www.pref.gifu.lg.jp/site/gikai/kaiha-meibo.html"
+        "出典_composer": "https://www.pref.gifu.lg.jp/site/gikai/kaiha-meibo.html",
+        "時点": {
+          "日付": "2026-05-01",
+          "種別": "時点",
+          "出典": "https://www.pref.gifu.lg.jp/site/gikai/13308.html"
+        }
       },
       "議事録公開": {
         "status": "有",
@@ -672,6 +678,11 @@
           "https://ssp.kaigiroku.net/tenant/prefgifu/pg/index.html"
         ],
         "出典": "recon/pref-gikai-koho-20260905.md"
+      },
+      "現員_時点": {
+        "日付": "2026-05-01",
+        "種別": "時点",
+        "出典": "https://www.pref.gifu.lg.jp/site/gikai/13308.html"
       }
     },
     {
@@ -706,7 +717,7 @@
       "pref_code": "23",
       "pref_name": "愛知県",
       "議員定数": 102,
-      "現員数": 99,
+      "現員数": 97,
       "議会費_total_千円": 3136273,
       "status": "確定",
       "正副議長": {
@@ -722,24 +733,34 @@
         "就任日_基準日": "2026-10-20"
       },
       "会派": {
-        "会派一覧_grok": "自由民主党愛知県議員団:54;あいち民主県議団:26;公明党愛知県議員団:4;減税日本愛知県議員団:4;無所属（県政自民クラブ）:1;無所属（日本共産党愛知県議会議員団）:1;無所属:7（令和8年6月11日更新・欠員5）",
+        "会派一覧_grok": "自由民主党愛知県議員団:53;あいち民主県議団:26;公明党愛知県議員団:4;減税日本愛知県議員団:4;無所属（県政自民クラブ）:1;無所属（日本共産党愛知県議会議員団）:1;無所属:8（令和8年11月9日更新・欠員5）",
         "会派一覧_composer": "自由民主党:54|あいち民主:26|公明党:4|減税:4|無所属:9",
         "status": "有",
         "出典_grok": "https://www.pref.aichi.jp/site/gikai/giin-kaiha.html",
-        "出典_composer": "https://www.pref.aichi.jp/gikai/giin/kaiha/index.html"
+        "出典_composer": "https://www.pref.aichi.jp/gikai/giin/kaiha/index.html",
+        "時点": {
+          "日付": "2026-11-09",
+          "種別": "時点",
+          "出典": "https://www.pref.aichi.jp/site/gikai/giin-kaiha.html"
+        }
       },
       "議事録公開": {
         "status": "有",
         "公開形式": "全文検索テキスト（dbsr）",
         "url": "https://www.pref.aichi.dbsr.jp/",
         "出典": "recon/pref-gikai-koho-20260905.md"
+      },
+      "現員_時点": {
+        "日付": "2026-11-09",
+        "種別": "時点",
+        "出典": "https://www.pref.aichi.jp/site/gikai/giin-kaiha.html"
       }
     },
     {
       "pref_code": "24",
       "pref_name": "三重県",
       "議員定数": 48,
-      "現員数": 45,
+      "現員数": 47,
       "議会費_total_千円": 1436601,
       "status": "確定",
       "正副議長": {
@@ -755,11 +776,16 @@
         "就任日_基準日": "2026-10-20"
       },
       "会派": {
-        "会派一覧_grok": "新政みえ:19;自由民主党:16;自民党県議団:5;草莽:3;公明党:2;日本共産党:1;参政党:1（令和7年11月18日現在・欠員1）",
+        "会派一覧_grok": "新政みえ:18;自由民主党:16;自民党県議団:5;草莽:3;公明党:2;日本共産党:1;参政党:1;無所属:1（令和8年11月16日現在・欠員1）",
         "会派一覧_composer": "新政:18|自民:16|自民党:5|草莽:3|公明党:2|日本共産党:1|参政党:1",
         "status": "有",
         "出典_grok": "https://www.pref.mie.lg.jp/KENGIKAI/89263000001_00001.htm",
-        "出典_composer": "https://www.pref.mie.lg.jp/gikai/giin/kaiha/index.html"
+        "出典_composer": "https://www.pref.mie.lg.jp/gikai/giin/kaiha/index.html",
+        "時点": {
+          "日付": "2026-11-16",
+          "種別": "時点",
+          "出典": "https://www.pref.mie.lg.jp/KENGIKAI/89263000001_00001.htm"
+        }
       },
       "議事録公開": {
         "status": "有",
@@ -769,6 +795,11 @@
           "https://www.pref.mie.lg.jp/KENGIKAI/51097008511.htm"
         ],
         "出典": "recon/pref-gikai-koho-20260905.md"
+      },
+      "現員_時点": {
+        "日付": "2026-11-16",
+        "種別": "時点",
+        "出典": "https://www.pref.mie.lg.jp/KENGIKAI/89263000001_00001.htm"
       }
     },
     {

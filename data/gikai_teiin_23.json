@@ -1,0 +1,1208 @@
+{
+  "updated": "2026-12-16",
+  "period": "令和7年4月1日現在",
+  "notes": [
+    "D-24 の試作（公開しない）。対象は自治体マスタ data/municipality_master_23.json の愛知県内54団体（政令指定都市の区の行は含めない）。",
+    "条例定数・現員は総務省『議員定数に関する調』令和7年4月1日現在の内訳表（001062130.pdf）。正副議長・会派・議事録公開は各議会サイトの個別調査が要るため、この系統には含めない。",
+    "comparison の定義は岐阜版（data/gikai_assembly.json）と同じ（母集団1741・単純算術平均・競争順位・百分位）。評価語・評価色は付与しない。",
+    "2026-12-16：現員と会派の合計が違っていた議会を公式サイトで読み直し、現員・会派に「いつの人数か」と出典URLを付けた（scripts/refresh_giin_kaiha_20261216.py）。"
+  ],
+  "sources": [
+    {
+      "role": "議員定数・現員（令和7年4月1日現在）",
+      "source_url": "https://www.soumu.go.jp/main_content/001062130.pdf",
+      "source_page": "https://www.soumu.go.jp/senkyo/senkyo_s/data/syozoku/index.html",
+      "fetched_at": "2026-09-26"
+    }
+  ],
+  "data": [
+    {
+      "area_code": "231002",
+      "市区町村名": "名古屋市",
+      "議員定数": 68,
+      "現員数": 68,
+      "comparison": {
+        "value": 68,
+        "national_average": 16.9,
+        "group_code": "大都市",
+        "group_average": 39.2,
+        "rank": 3,
+        "rank_out_of": 1741,
+        "percentile": 99.9,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1741市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、総務省『議員定数に関する調』令和7年4月1日現在で条例定数を確認できた団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。比較対象は条例定数のみ（現員・会派・党派は対象外）。"
+      },
+      "現員_時点": {
+        "日付": "2026-10-18",
+        "種別": "確認",
+        "出典": "https://www.city.nagoya.jp/shikai/about/1030778/1030799.html"
+      }
+    },
+    {
+      "area_code": "232017",
+      "市区町村名": "豊橋市",
+      "議員定数": 36,
+      "現員数": 35,
+      "comparison": {
+        "value": 36,
+        "national_average": 16.9,
+        "group_code": "大都市",
+        "group_average": 39.2,
+        "rank": 69,
+        "rank_out_of": 1741,
+        "percentile": 96.1,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1741市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、総務省『議員定数に関する調』令和7年4月1日現在で条例定数を確認できた団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。比較対象は条例定数のみ（現員・会派・党派は対象外）。"
+      },
+      "現員_時点": {
+        "日付": "2026-07-16",
+        "種別": "時点",
+        "出典": "https://www.city.toyohashi.lg.jp/8130.htm"
+      }
+    },
+    {
+      "area_code": "232025",
+      "市区町村名": "岡崎市",
+      "議員定数": 37,
+      "現員数": 37,
+      "comparison": {
+        "value": 37,
+        "national_average": 16.9,
+        "group_code": "大都市",
+        "group_average": 39.2,
+        "rank": 66,
+        "rank_out_of": 1741,
+        "percentile": 96.3,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1741市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、総務省『議員定数に関する調』令和7年4月1日現在で条例定数を確認できた団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。比較対象は条例定数のみ（現員・会派・党派は対象外）。"
+      },
+      "現員_時点": {
+        "日付": "2025-11-14",
+        "種別": "時点",
+        "出典": "https://www.city.okazaki.lg.jp/shigikai/meibo/1009848.html"
+      }
+    },
+    {
+      "area_code": "232033",
+      "市区町村名": "一宮市",
+      "議員定数": 38,
+      "現員数": 37,
+      "comparison": {
+        "value": 38,
+        "national_average": 16.9,
+        "group_code": "大都市",
+        "group_average": 39.2,
+        "rank": 53,
+        "rank_out_of": 1741,
+        "percentile": 97.0,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1741市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、総務省『議員定数に関する調』令和7年4月1日現在で条例定数を確認できた団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。比較対象は条例定数のみ（現員・会派・党派は対象外）。"
+      },
+      "現員_時点": {
+        "日付": "2026-12-01",
+        "種別": "時点",
+        "出典": "https://www.city.ichinomiya.aichi.jp/shigikai/1010234/1066764.html"
+      }
+    },
+    {
+      "area_code": "232041",
+      "市区町村名": "瀬戸市",
+      "議員定数": 26,
+      "現員数": 26,
+      "comparison": {
+        "value": 26,
+        "national_average": 16.9,
+        "group_code": "Ⅲ－２",
+        "group_average": 16.4,
+        "rank": 183,
+        "rank_out_of": 1741,
+        "percentile": 89.5,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1741市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、総務省『議員定数に関する調』令和7年4月1日現在で条例定数を確認できた団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。比較対象は条例定数のみ（現員・会派・党派は対象外）。"
+      },
+      "現員_時点": {
+        "日付": "2026-05-11",
+        "種別": "時点",
+        "出典": "https://www.city.seto.aichi.jp/docs/2023/05/11/0023649/0023649.html"
+      }
+    },
+    {
+      "area_code": "232050",
+      "市区町村名": "半田市",
+      "議員定数": 22,
+      "現員数": 22,
+      "comparison": {
+        "value": 22,
+        "national_average": 16.9,
+        "group_code": "Ⅲ－２",
+        "group_average": 16.4,
+        "rank": 284,
+        "rank_out_of": 1741,
+        "percentile": 83.7,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1741市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、総務省『議員定数に関する調』令和7年4月1日現在で条例定数を確認できた団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。比較対象は条例定数のみ（現員・会派・党派は対象外）。"
+      },
+      "現員_時点": {
+        "日付": "2026-10-18",
+        "種別": "確認",
+        "出典": "https://www.city.handa.lg.jp/shisei/gikai/1004472/1004475.html"
+      }
+    },
+    {
+      "area_code": "232068",
+      "市区町村名": "春日井市",
+      "議員定数": 32,
+      "現員数": 32,
+      "comparison": {
+        "value": 32,
+        "national_average": 16.9,
+        "group_code": "大都市",
+        "group_average": 39.2,
+        "rank": 97,
+        "rank_out_of": 1741,
+        "percentile": 94.5,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1741市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、総務省『議員定数に関する調』令和7年4月1日現在で条例定数を確認できた団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。比較対象は条例定数のみ（現員・会派・党派は対象外）。"
+      },
+      "現員_時点": {
+        "日付": "2026-05-30",
+        "種別": "時点",
+        "出典": "https://www.city.kasugai.lg.jp/shisei/shigikai/giinmeibo.html"
+      }
+    },
+    {
+      "area_code": "232076",
+      "市区町村名": "豊川市",
+      "議員定数": 30,
+      "現員数": 30,
+      "comparison": {
+        "value": 30,
+        "national_average": 16.9,
+        "group_code": "Ⅳ－２",
+        "group_average": 16.5,
+        "rank": 113,
+        "rank_out_of": 1741,
+        "percentile": 93.6,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1741市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、総務省『議員定数に関する調』令和7年4月1日現在で条例定数を確認できた団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。比較対象は条例定数のみ（現員・会派・党派は対象外）。"
+      },
+      "現員_時点": {
+        "日付": "2026-08-25",
+        "種別": "時点",
+        "出典": "https://www.city.toyokawa.lg.jp/soshiki/gikaijimukyoku/giji/1/3/1/976.html"
+      }
+    },
+    {
+      "area_code": "232084",
+      "市区町村名": "津島市",
+      "議員定数": 18,
+      "現員数": 17,
+      "comparison": {
+        "value": 18,
+        "national_average": 16.9,
+        "group_code": "Ⅱ－３",
+        "group_average": 19.4,
+        "rank": 503,
+        "rank_out_of": 1741,
+        "percentile": 71.2,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1741市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、総務省『議員定数に関する調』令和7年4月1日現在で条例定数を確認できた団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。比較対象は条例定数のみ（現員・会派・党派は対象外）。"
+      },
+      "現員_時点": {
+        "日付": "2026-10-18",
+        "種別": "確認",
+        "出典": "https://www.city.tsushima.lg.jp/shigikai/shigikaikousei/kaihabetsumeibo.html"
+      }
+    },
+    {
+      "area_code": "232092",
+      "市区町村名": "碧南市",
+      "議員定数": 22,
+      "現員数": 21,
+      "comparison": {
+        "value": 22,
+        "national_average": 16.9,
+        "group_code": "Ⅱ－２",
+        "group_average": 15.8,
+        "rank": 284,
+        "rank_out_of": 1741,
+        "percentile": 83.7,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1741市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、総務省『議員定数に関する調』令和7年4月1日現在で条例定数を確認できた団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。比較対象は条例定数のみ（現員・会派・党派は対象外）。"
+      },
+      "現員_時点": {
+        "日付": "2026-12-16",
+        "種別": "確認",
+        "出典": "http://www.city.hekinan.aichi.jp/GIKAI/councilor/group.php"
+      }
+    },
+    {
+      "area_code": "232106",
+      "市区町村名": "刈谷市",
+      "議員定数": 28,
+      "現員数": 27,
+      "comparison": {
+        "value": 28,
+        "national_average": 16.9,
+        "group_code": "Ⅳ－２",
+        "group_average": 16.5,
+        "rank": 135,
+        "rank_out_of": 1741,
+        "percentile": 92.3,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1741市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、総務省『議員定数に関する調』令和7年4月1日現在で条例定数を確認できた団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。比較対象は条例定数のみ（現員・会派・党派は対象外）。"
+      },
+      "現員_時点": {
+        "日付": "2026-08-07",
+        "種別": "時点",
+        "出典": "https://www.city.kariya.lg.jp/shigikai/giin/meibo/1001344.html"
+      }
+    },
+    {
+      "area_code": "232114",
+      "市区町村名": "豊田市",
+      "議員定数": 45,
+      "現員数": 45,
+      "comparison": {
+        "value": 45,
+        "national_average": 16.9,
+        "group_code": "大都市",
+        "group_average": 39.2,
+        "rank": 27,
+        "rank_out_of": 1741,
+        "percentile": 98.5,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1741市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、総務省『議員定数に関する調』令和7年4月1日現在で条例定数を確認できた団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。比較対象は条例定数のみ（現員・会派・党派は対象外）。"
+      },
+      "現員_時点": {
+        "日付": "2026-10-18",
+        "種別": "確認",
+        "出典": "https://www.toyota-shigikai.jp/member.html"
+      }
+    },
+    {
+      "area_code": "232122",
+      "市区町村名": "安城市",
+      "議員定数": 28,
+      "現員数": 28,
+      "comparison": {
+        "value": 28,
+        "national_average": 16.9,
+        "group_code": "Ⅳ－２",
+        "group_average": 16.5,
+        "rank": 135,
+        "rank_out_of": 1741,
+        "percentile": 92.3,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1741市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、総務省『議員定数に関する調』令和7年4月1日現在で条例定数を確認できた団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。比較対象は条例定数のみ（現員・会派・党派は対象外）。"
+      },
+      "現員_時点": {
+        "日付": "2026-10-18",
+        "種別": "確認",
+        "出典": "https://www.city.anjo.aichi.jp/shisei/koho/202605/documents/2605gikai.pdf"
+      }
+    },
+    {
+      "area_code": "232131",
+      "市区町村名": "西尾市",
+      "議員定数": 30,
+      "現員数": 30,
+      "comparison": {
+        "value": 30,
+        "national_average": 16.9,
+        "group_code": "Ⅳ－２",
+        "group_average": 16.5,
+        "rank": 113,
+        "rank_out_of": 1741,
+        "percentile": 93.6,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1741市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、総務省『議員定数に関する調』令和7年4月1日現在で条例定数を確認できた団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。比較対象は条例定数のみ（現員・会派・党派は対象外）。"
+      },
+      "現員_時点": {
+        "日付": "2026-10-18",
+        "種別": "確認",
+        "出典": "https://www.city.nishio.aichi.jp/gikai/shokai/1004365.html"
+      }
+    },
+    {
+      "area_code": "232149",
+      "市区町村名": "蒲郡市",
+      "議員定数": 20,
+      "現員数": 20,
+      "comparison": {
+        "value": 20,
+        "national_average": 16.9,
+        "group_code": "Ⅱ－２",
+        "group_average": 15.8,
+        "rank": 387,
+        "rank_out_of": 1741,
+        "percentile": 77.8,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1741市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、総務省『議員定数に関する調』令和7年4月1日現在で条例定数を確認できた団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。比較対象は条例定数のみ（現員・会派・党派は対象外）。"
+      },
+      "現員_時点": {
+        "日付": "2025-04-01",
+        "種別": "時点",
+        "出典": "https://www.soumu.go.jp/senkyo/senkyo_s/data/syozoku/index.html"
+      }
+    },
+    {
+      "area_code": "232157",
+      "市区町村名": "犬山市",
+      "議員定数": 18,
+      "現員数": 18,
+      "comparison": {
+        "value": 18,
+        "national_average": 16.9,
+        "group_code": "Ⅱ－２",
+        "group_average": 15.8,
+        "rank": 503,
+        "rank_out_of": 1741,
+        "percentile": 71.2,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1741市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、総務省『議員定数に関する調』令和7年4月1日現在で条例定数を確認できた団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。比較対象は条例定数のみ（現員・会派・党派は対象外）。"
+      },
+      "現員_時点": {
+        "日付": "2026-10-18",
+        "種別": "確認",
+        "出典": "https://www.city.inuyama.aichi.jp/shisei/gikai/1000340/1000341/index.html"
+      }
+    },
+    {
+      "area_code": "232165",
+      "市区町村名": "常滑市",
+      "議員定数": 18,
+      "現員数": 18,
+      "comparison": {
+        "value": 18,
+        "national_average": 16.9,
+        "group_code": "Ⅱ－２",
+        "group_average": 15.8,
+        "rank": 503,
+        "rank_out_of": 1741,
+        "percentile": 71.2,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1741市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、総務省『議員定数に関する調』令和7年4月1日現在で条例定数を確認できた団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。比較対象は条例定数のみ（現員・会派・党派は対象外）。"
+      },
+      "現員_時点": {
+        "日付": "2026-04-01",
+        "種別": "時点",
+        "出典": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/001/287/R8gikai.pdf"
+      }
+    },
+    {
+      "area_code": "232173",
+      "市区町村名": "江南市",
+      "議員定数": 20,
+      "現員数": 20,
+      "comparison": {
+        "value": 20,
+        "national_average": 16.9,
+        "group_code": "Ⅱ－２",
+        "group_average": 15.8,
+        "rank": 387,
+        "rank_out_of": 1741,
+        "percentile": 77.8,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1741市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、総務省『議員定数に関する調』令和7年4月1日現在で条例定数を確認できた団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。比較対象は条例定数のみ（現員・会派・党派は対象外）。"
+      },
+      "現員_時点": {
+        "日付": "2026-10-18",
+        "種別": "確認",
+        "出典": "https://www.city.konan.lg.jp/gikai/shikumi/1001438.html"
+      }
+    },
+    {
+      "area_code": "232190",
+      "市区町村名": "小牧市",
+      "議員定数": 25,
+      "現員数": 25,
+      "comparison": {
+        "value": 25,
+        "national_average": 16.9,
+        "group_code": "Ⅲ－２",
+        "group_average": 16.4,
+        "rank": 213,
+        "rank_out_of": 1741,
+        "percentile": 87.8,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1741市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、総務省『議員定数に関する調』令和7年4月1日現在で条例定数を確認できた団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。比較対象は条例定数のみ（現員・会派・党派は対象外）。"
+      },
+      "現員_時点": {
+        "日付": "2026-10-05",
+        "種別": "時点",
+        "出典": "https://www.city.komaki.aichi.jp/material/files/group/60/R81005kaihabetumeibo.pdf"
+      }
+    },
+    {
+      "area_code": "232203",
+      "市区町村名": "稲沢市",
+      "議員定数": 26,
+      "現員数": 24,
+      "comparison": {
+        "value": 26,
+        "national_average": 16.9,
+        "group_code": "Ⅲ－２",
+        "group_average": 16.4,
+        "rank": 183,
+        "rank_out_of": 1741,
+        "percentile": 89.5,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1741市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、総務省『議員定数に関する調』令和7年4月1日現在で条例定数を確認できた団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。比較対象は条例定数のみ（現員・会派・党派は対象外）。"
+      },
+      "現員_時点": {
+        "日付": "2026-09-30",
+        "種別": "時点",
+        "出典": "https://www.city.inazawa.aichi.jp/0000003627.html"
+      }
+    },
+    {
+      "area_code": "232211",
+      "市区町村名": "新城市",
+      "議員定数": 18,
+      "現員数": 18,
+      "comparison": {
+        "value": 18,
+        "national_average": 16.9,
+        "group_code": "Ⅰ－０",
+        "group_average": 10.2,
+        "rank": 503,
+        "rank_out_of": 1741,
+        "percentile": 71.2,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1741市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、総務省『議員定数に関する調』令和7年4月1日現在で条例定数を確認できた団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。比較対象は条例定数のみ（現員・会派・党派は対象外）。"
+      },
+      "現員_時点": {
+        "日付": "2025-04-01",
+        "種別": "時点",
+        "出典": "https://www.soumu.go.jp/senkyo/senkyo_s/data/syozoku/index.html"
+      }
+    },
+    {
+      "area_code": "232220",
+      "市区町村名": "東海市",
+      "議員定数": 22,
+      "現員数": 22,
+      "comparison": {
+        "value": 22,
+        "national_average": 16.9,
+        "group_code": "Ⅲ－２",
+        "group_average": 16.4,
+        "rank": 284,
+        "rank_out_of": 1741,
+        "percentile": 83.7,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1741市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、総務省『議員定数に関する調』令和7年4月1日現在で条例定数を確認できた団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。比較対象は条例定数のみ（現員・会派・党派は対象外）。"
+      },
+      "現員_時点": {
+        "日付": "2026-10-18",
+        "種別": "確認",
+        "出典": "https://www.city.tokai.aichi.jp/council/1004396/1006626/index.html"
+      }
+    },
+    {
+      "area_code": "232238",
+      "市区町村名": "大府市",
+      "議員定数": 19,
+      "現員数": 19,
+      "comparison": {
+        "value": 19,
+        "national_average": 16.9,
+        "group_code": "Ⅱ－２",
+        "group_average": 15.8,
+        "rank": 471,
+        "rank_out_of": 1741,
+        "percentile": 73.0,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1741市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、総務省『議員定数に関する調』令和7年4月1日現在で条例定数を確認できた団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。比較対象は条例定数のみ（現員・会派・党派は対象外）。"
+      },
+      "現員_時点": {
+        "日付": "2026-05-01",
+        "種別": "時点",
+        "出典": "https://www.city.obu.aichi.jp/gikai/meibo/1006236.html"
+      }
+    },
+    {
+      "area_code": "232246",
+      "市区町村名": "知多市",
+      "議員定数": 18,
+      "現員数": 18,
+      "comparison": {
+        "value": 18,
+        "national_average": 16.9,
+        "group_code": "Ⅱ－２",
+        "group_average": 15.8,
+        "rank": 503,
+        "rank_out_of": 1741,
+        "percentile": 71.2,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1741市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、総務省『議員定数に関する調』令和7年4月1日現在で条例定数を確認できた団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。比較対象は条例定数のみ（現員・会派・党派は対象外）。"
+      },
+      "現員_時点": {
+        "日付": "2026-10-18",
+        "種別": "確認",
+        "出典": "https://www.city.chita.lg.jp/docs/2014013000061/"
+      }
+    },
+    {
+      "area_code": "232254",
+      "市区町村名": "知立市",
+      "議員定数": 20,
+      "現員数": 20,
+      "comparison": {
+        "value": 20,
+        "national_average": 16.9,
+        "group_code": "Ⅱ－２",
+        "group_average": 15.8,
+        "rank": 387,
+        "rank_out_of": 1741,
+        "percentile": 77.8,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1741市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、総務省『議員定数に関する調』令和7年4月1日現在で条例定数を確認できた団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。比較対象は条例定数のみ（現員・会派・党派は対象外）。"
+      },
+      "現員_時点": {
+        "日付": "2026-08-26",
+        "種別": "時点",
+        "出典": "https://www.city.chiryu.aichi.jp/soshiki/gikai/giji/gyomu/9/16723.html"
+      }
+    },
+    {
+      "area_code": "232262",
+      "市区町村名": "尾張旭市",
+      "議員定数": 20,
+      "現員数": 20,
+      "comparison": {
+        "value": 20,
+        "national_average": 16.9,
+        "group_code": "Ⅱ－３",
+        "group_average": 19.4,
+        "rank": 387,
+        "rank_out_of": 1741,
+        "percentile": 77.8,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1741市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、総務省『議員定数に関する調』令和7年4月1日現在で条例定数を確認できた団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。比較対象は条例定数のみ（現員・会派・党派は対象外）。"
+      },
+      "現員_時点": {
+        "日付": "2025-05-19",
+        "種別": "時点",
+        "出典": "https://www.city.owariasahi.lg.jp/site/gikai/3477.html"
+      }
+    },
+    {
+      "area_code": "232271",
+      "市区町村名": "高浜市",
+      "議員定数": 14,
+      "現員数": 13,
+      "comparison": {
+        "value": 14,
+        "national_average": 16.9,
+        "group_code": "Ⅰ－２",
+        "group_average": 12.1,
+        "rank": 874,
+        "rank_out_of": 1741,
+        "percentile": 49.9,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1741市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、総務省『議員定数に関する調』令和7年4月1日現在で条例定数を確認できた団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。比較対象は条例定数のみ（現員・会派・党派は対象外）。"
+      },
+      "現員_時点": {
+        "日付": "2026-05-22",
+        "種別": "時点",
+        "出典": "https://www.city.takahama.lg.jp/site/gikai/26376.html"
+      }
+    },
+    {
+      "area_code": "232289",
+      "市区町村名": "岩倉市",
+      "議員定数": 15,
+      "現員数": 15,
+      "comparison": {
+        "value": 15,
+        "national_average": 16.9,
+        "group_code": "Ⅰ－３",
+        "group_average": 16.2,
+        "rank": 826,
+        "rank_out_of": 1741,
+        "percentile": 52.6,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1741市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、総務省『議員定数に関する調』令和7年4月1日現在で条例定数を確認できた団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。比較対象は条例定数のみ（現員・会派・党派は対象外）。"
+      },
+      "現員_時点": {
+        "日付": "2026-04-01",
+        "種別": "時点",
+        "出典": "https://www.city.iwakura.aichi.jp/gikai/0000004432.html"
+      }
+    },
+    {
+      "area_code": "232297",
+      "市区町村名": "豊明市",
+      "議員定数": 20,
+      "現員数": 20,
+      "comparison": {
+        "value": 20,
+        "national_average": 16.9,
+        "group_code": "Ⅱ－２",
+        "group_average": 15.8,
+        "rank": 387,
+        "rank_out_of": 1741,
+        "percentile": 77.8,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1741市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、総務省『議員定数に関する調』令和7年4月1日現在で条例定数を確認できた団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。比較対象は条例定数のみ（現員・会派・党派は対象外）。"
+      },
+      "現員_時点": {
+        "日付": "2025-11-13",
+        "種別": "時点",
+        "出典": "https://www.city.toyoake.lg.jp/3510.htm"
+      }
+    },
+    {
+      "area_code": "232301",
+      "市区町村名": "日進市",
+      "議員定数": 20,
+      "現員数": 20,
+      "comparison": {
+        "value": 20,
+        "national_average": 16.9,
+        "group_code": "Ⅱ－３",
+        "group_average": 19.4,
+        "rank": 387,
+        "rank_out_of": 1741,
+        "percentile": 77.8,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1741市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、総務省『議員定数に関する調』令和7年4月1日現在で条例定数を確認できた団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。比較対象は条例定数のみ（現員・会派・党派は対象外）。"
+      },
+      "現員_時点": {
+        "日付": "2026-05-18",
+        "種別": "時点",
+        "出典": "https://www.city.nisshin.lg.jp/department/gikai/giji/4/3/5554.html"
+      }
+    },
+    {
+      "area_code": "232319",
+      "市区町村名": "田原市",
+      "議員定数": 18,
+      "現員数": 18,
+      "comparison": {
+        "value": 18,
+        "national_average": 16.9,
+        "group_code": "Ⅱ－０",
+        "group_average": 12.4,
+        "rank": 503,
+        "rank_out_of": 1741,
+        "percentile": 71.2,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1741市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、総務省『議員定数に関する調』令和7年4月1日現在で条例定数を確認できた団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。比較対象は条例定数のみ（現員・会派・党派は対象外）。"
+      },
+      "現員_時点": {
+        "日付": "2026-08-01",
+        "種別": "時点",
+        "出典": "https://www2.city.tahara.aichi.jp/gikai/syoukai/3/index.html"
+      }
+    },
+    {
+      "area_code": "232327",
+      "市区町村名": "愛西市",
+      "議員定数": 18,
+      "現員数": 18,
+      "comparison": {
+        "value": 18,
+        "national_average": 16.9,
+        "group_code": "Ⅱ－２",
+        "group_average": 15.8,
+        "rank": 503,
+        "rank_out_of": 1741,
+        "percentile": 71.2,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1741市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、総務省『議員定数に関する調』令和7年4月1日現在で条例定数を確認できた団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。比較対象は条例定数のみ（現員・会派・党派は対象外）。"
+      },
+      "現員_時点": {
+        "日付": "2026-05-12",
+        "種別": "時点",
+        "出典": "https://www.city.aisai.lg.jp/0000018230.html"
+      }
+    },
+    {
+      "area_code": "232335",
+      "市区町村名": "清須市",
+      "議員定数": 21,
+      "現員数": 21,
+      "comparison": {
+        "value": 21,
+        "national_average": 16.9,
+        "group_code": "Ⅱ－３",
+        "group_average": 19.4,
+        "rank": 357,
+        "rank_out_of": 1741,
+        "percentile": 79.6,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1741市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、総務省『議員定数に関する調』令和7年4月1日現在で条例定数を確認できた団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。比較対象は条例定数のみ（現員・会派・党派は対象外）。"
+      },
+      "現員_時点": {
+        "日付": "2026-10-18",
+        "種別": "確認",
+        "出典": "https://www.city.kiyosu.aichi.jp/gikai/giin_shoukai/kaiha.html"
+      }
+    },
+    {
+      "area_code": "232343",
+      "市区町村名": "北名古屋市",
+      "議員定数": 21,
+      "現員数": 20,
+      "comparison": {
+        "value": 21,
+        "national_average": 16.9,
+        "group_code": "Ⅱ－３",
+        "group_average": 19.4,
+        "rank": 357,
+        "rank_out_of": 1741,
+        "percentile": 79.6,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1741市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、総務省『議員定数に関する調』令和7年4月1日現在で条例定数を確認できた団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。比較対象は条例定数のみ（現員・会派・党派は対象外）。"
+      },
+      "現員_時点": {
+        "日付": "2026-10-18",
+        "種別": "確認",
+        "出典": "https://www.city.kitanagoya.lg.jp/gikai/shokai/1005436.html"
+      }
+    },
+    {
+      "area_code": "232351",
+      "市区町村名": "弥富市",
+      "議員定数": 16,
+      "現員数": 16,
+      "comparison": {
+        "value": 16,
+        "national_average": 16.9,
+        "group_code": "Ⅰ－３",
+        "group_average": 16.2,
+        "rank": 664,
+        "rank_out_of": 1741,
+        "percentile": 61.9,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1741市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、総務省『議員定数に関する調』令和7年4月1日現在で条例定数を確認できた団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。比較対象は条例定数のみ（現員・会派・党派は対象外）。"
+      },
+      "現員_時点": {
+        "日付": "2026-10-18",
+        "種別": "確認",
+        "出典": "https://www.city.yatomi.lg.jp/gikai/1000007/1000029.html"
+      }
+    },
+    {
+      "area_code": "232360",
+      "市区町村名": "みよし市",
+      "議員定数": 20,
+      "現員数": 20,
+      "comparison": {
+        "value": 20,
+        "national_average": 16.9,
+        "group_code": "Ⅱ－２",
+        "group_average": 15.8,
+        "rank": 387,
+        "rank_out_of": 1741,
+        "percentile": 77.8,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1741市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、総務省『議員定数に関する調』令和7年4月1日現在で条例定数を確認できた団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。比較対象は条例定数のみ（現員・会派・党派は対象外）。"
+      },
+      "現員_時点": {
+        "日付": "2026-10-18",
+        "種別": "確認",
+        "出典": "https://www.city.aichi-miyoshi.lg.jp/soshiki/gikai/1/3/725.html"
+      }
+    },
+    {
+      "area_code": "232378",
+      "市区町村名": "あま市",
+      "議員定数": 22,
+      "現員数": 21,
+      "comparison": {
+        "value": 22,
+        "national_average": 16.9,
+        "group_code": "Ⅱ－２",
+        "group_average": 15.8,
+        "rank": 284,
+        "rank_out_of": 1741,
+        "percentile": 83.7,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1741市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、総務省『議員定数に関する調』令和7年4月1日現在で条例定数を確認できた団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。比較対象は条例定数のみ（現員・会派・党派は対象外）。"
+      },
+      "現員_時点": {
+        "日付": "2026-05-29",
+        "種別": "時点",
+        "出典": "https://www.city.ama.aichi.jp/gikai/1003923.html"
+      }
+    },
+    {
+      "area_code": "232386",
+      "市区町村名": "長久手市",
+      "議員定数": 18,
+      "現員数": 15,
+      "comparison": {
+        "value": 18,
+        "national_average": 16.9,
+        "group_code": "Ⅱ－３",
+        "group_average": 19.4,
+        "rank": 503,
+        "rank_out_of": 1741,
+        "percentile": 71.2,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1741市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、総務省『議員定数に関する調』令和7年4月1日現在で条例定数を確認できた団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。比較対象は条例定数のみ（現員・会派・党派は対象外）。"
+      },
+      "現員_時点": {
+        "日付": "2026-11-12",
+        "種別": "時点",
+        "出典": "https://www.city.nagakute.lg.jp/soshiki/gikai/gijika/1/1/1502.html"
+      }
+    },
+    {
+      "area_code": "233021",
+      "市区町村名": "東郷町",
+      "議員定数": 16,
+      "現員数": 15,
+      "comparison": {
+        "value": 16,
+        "national_average": 16.9,
+        "group_code": "Ⅴ－２",
+        "group_average": 15.1,
+        "rank": 664,
+        "rank_out_of": 1741,
+        "percentile": 61.9,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1741市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、総務省『議員定数に関する調』令和7年4月1日現在で条例定数を確認できた団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。比較対象は条例定数のみ（現員・会派・党派は対象外）。"
+      },
+      "現員_時点": {
+        "日付": "2026-10-18",
+        "種別": "確認",
+        "出典": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/gikaijimukyoku/gyomuannai/2/4/2910.html"
+      }
+    },
+    {
+      "area_code": "233421",
+      "市区町村名": "豊山町",
+      "議員定数": 10,
+      "現員数": 10,
+      "comparison": {
+        "value": 10,
+        "national_average": 16.9,
+        "group_code": "Ⅳ－２",
+        "group_average": 16.5,
+        "rank": 1354,
+        "rank_out_of": 1741,
+        "percentile": 22.3,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1741市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、総務省『議員定数に関する調』令和7年4月1日現在で条例定数を確認できた団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。比較対象は条例定数のみ（現員・会派・党派は対象外）。"
+      },
+      "現員_時点": {
+        "日付": "2025-04-01",
+        "種別": "時点",
+        "出典": "https://www.soumu.go.jp/senkyo/senkyo_s/data/syozoku/index.html"
+      }
+    },
+    {
+      "area_code": "233617",
+      "市区町村名": "大口町",
+      "議員定数": 15,
+      "現員数": 15,
+      "comparison": {
+        "value": 15,
+        "national_average": 16.9,
+        "group_code": "Ⅴ－１",
+        "group_average": 14.2,
+        "rank": 826,
+        "rank_out_of": 1741,
+        "percentile": 52.6,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1741市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、総務省『議員定数に関する調』令和7年4月1日現在で条例定数を確認できた団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。比較対象は条例定数のみ（現員・会派・党派は対象外）。"
+      },
+      "現員_時点": {
+        "日付": "2025-07-04",
+        "種別": "時点",
+        "出典": "https://www.town.oguchi.lg.jp/2738.htm"
+      }
+    },
+    {
+      "area_code": "233625",
+      "市区町村名": "扶桑町",
+      "議員定数": 16,
+      "現員数": 16,
+      "comparison": {
+        "value": 16,
+        "national_average": 16.9,
+        "group_code": "Ⅴ－２",
+        "group_average": 15.1,
+        "rank": 664,
+        "rank_out_of": 1741,
+        "percentile": 61.9,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1741市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、総務省『議員定数に関する調』令和7年4月1日現在で条例定数を確認できた団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。比較対象は条例定数のみ（現員・会派・党派は対象外）。"
+      },
+      "現員_時点": {
+        "日付": "2026-10-18",
+        "種別": "確認",
+        "出典": "https://www.town.fuso.lg.jp/gikai/1002216/1004442.html"
+      }
+    },
+    {
+      "area_code": "234249",
+      "市区町村名": "大治町",
+      "議員定数": 12,
+      "現員数": 12,
+      "comparison": {
+        "value": 12,
+        "national_average": 16.9,
+        "group_code": "Ⅴ－２",
+        "group_average": 15.1,
+        "rank": 1100,
+        "rank_out_of": 1741,
+        "percentile": 36.9,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1741市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、総務省『議員定数に関する調』令和7年4月1日現在で条例定数を確認できた団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。比較対象は条例定数のみ（現員・会派・党派は対象外）。"
+      },
+      "現員_時点": {
+        "日付": "2025-04-01",
+        "種別": "時点",
+        "出典": "https://www.soumu.go.jp/senkyo/senkyo_s/data/syozoku/index.html"
+      }
+    },
+    {
+      "area_code": "234257",
+      "市区町村名": "蟹江町",
+      "議員定数": 14,
+      "現員数": 14,
+      "comparison": {
+        "value": 14,
+        "national_average": 16.9,
+        "group_code": "Ⅴ－２",
+        "group_average": 15.1,
+        "rank": 874,
+        "rank_out_of": 1741,
+        "percentile": 49.9,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1741市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、総務省『議員定数に関する調』令和7年4月1日現在で条例定数を確認できた団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。比較対象は条例定数のみ（現員・会派・党派は対象外）。"
+      },
+      "現員_時点": {
+        "日付": "2026-10-18",
+        "種別": "確認",
+        "出典": "https://www.town.kanie.aichi.jp/site/gikai/kaihanokousei.html"
+      }
+    },
+    {
+      "area_code": "234273",
+      "市区町村名": "飛島村",
+      "議員定数": 10,
+      "現員数": 10,
+      "comparison": {
+        "value": 10,
+        "national_average": 16.9,
+        "group_code": "Ⅰ－１",
+        "group_average": 15.0,
+        "rank": 1354,
+        "rank_out_of": 1741,
+        "percentile": 22.3,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1741市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、総務省『議員定数に関する調』令和7年4月1日現在で条例定数を確認できた団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。比較対象は条例定数のみ（現員・会派・党派は対象外）。"
+      },
+      "現員_時点": {
+        "日付": "2025-04-01",
+        "種別": "時点",
+        "出典": "https://www.soumu.go.jp/senkyo/senkyo_s/data/syozoku/index.html"
+      }
+    },
+    {
+      "area_code": "234419",
+      "市区町村名": "阿久比町",
+      "議員定数": 14,
+      "現員数": 14,
+      "comparison": {
+        "value": 14,
+        "national_average": 16.9,
+        "group_code": "Ⅴ－２",
+        "group_average": 15.1,
+        "rank": 874,
+        "rank_out_of": 1741,
+        "percentile": 49.9,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1741市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、総務省『議員定数に関する調』令和7年4月1日現在で条例定数を確認できた団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。比較対象は条例定数のみ（現員・会派・党派は対象外）。"
+      },
+      "現員_時点": {
+        "日付": "2025-05-09",
+        "種別": "時点",
+        "出典": "https://www.town.agui.lg.jp/cmsfiles/contents/0000002/2814/R7.5giinsyasin.pdf"
+      }
+    },
+    {
+      "area_code": "234427",
+      "市区町村名": "東浦町",
+      "議員定数": 16,
+      "現員数": 16,
+      "comparison": {
+        "value": 16,
+        "national_average": 16.9,
+        "group_code": "Ⅴ－１",
+        "group_average": 14.2,
+        "rank": 664,
+        "rank_out_of": 1741,
+        "percentile": 61.9,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1741市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、総務省『議員定数に関する調』令和7年4月1日現在で条例定数を確認できた団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。比較対象は条例定数のみ（現員・会派・党派は対象外）。"
+      },
+      "現員_時点": {
+        "日付": "2026-04-01",
+        "種別": "時点",
+        "出典": "https://www.town.aichi-higashiura.lg.jp/gyosei/gikai/meibo_yotei/1508824495371.html"
+      }
+    },
+    {
+      "area_code": "234451",
+      "市区町村名": "南知多町",
+      "議員定数": 12,
+      "現員数": 12,
+      "comparison": {
+        "value": 12,
+        "national_average": 16.9,
+        "group_code": "Ⅳ－０",
+        "group_average": 14.4,
+        "rank": 1100,
+        "rank_out_of": 1741,
+        "percentile": 36.9,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1741市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、総務省『議員定数に関する調』令和7年4月1日現在で条例定数を確認できた団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。比較対象は条例定数のみ（現員・会派・党派は対象外）。"
+      },
+      "現員_時点": {
+        "日付": "2025-04-01",
+        "種別": "時点",
+        "出典": "https://www.soumu.go.jp/senkyo/senkyo_s/data/syozoku/index.html"
+      }
+    },
+    {
+      "area_code": "234460",
+      "市区町村名": "美浜町",
+      "議員定数": 12,
+      "現員数": 12,
+      "comparison": {
+        "value": 12,
+        "national_average": 16.9,
+        "group_code": "Ⅴ－２",
+        "group_average": 15.1,
+        "rank": 1100,
+        "rank_out_of": 1741,
+        "percentile": 36.9,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1741市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、総務省『議員定数に関する調』令和7年4月1日現在で条例定数を確認できた団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。比較対象は条例定数のみ（現員・会派・党派は対象外）。"
+      },
+      "現員_時点": {
+        "日付": "2026-01-16",
+        "種別": "時点",
+        "出典": "https://www.town.aichi-mihama.lg.jp/soshiki/gikai/gikai/1/1/2/178.html"
+      }
+    },
+    {
+      "area_code": "234478",
+      "市区町村名": "武豊町",
+      "議員定数": 16,
+      "現員数": 16,
+      "comparison": {
+        "value": 16,
+        "national_average": 16.9,
+        "group_code": "Ⅴ－１",
+        "group_average": 14.2,
+        "rank": 664,
+        "rank_out_of": 1741,
+        "percentile": 61.9,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1741市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、総務省『議員定数に関する調』令和7年4月1日現在で条例定数を確認できた団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。比較対象は条例定数のみ（現員・会派・党派は対象外）。"
+      },
+      "現員_時点": {
+        "日付": "2026-04-17",
+        "種別": "時点",
+        "出典": "https://www.town.taketoyo.lg.jp/gikai/1002800/1002820.html"
+      }
+    },
+    {
+      "area_code": "235016",
+      "市区町村名": "幸田町",
+      "議員定数": 16,
+      "現員数": 16,
+      "comparison": {
+        "value": 16,
+        "national_average": 16.9,
+        "group_code": "Ⅴ－１",
+        "group_average": 14.2,
+        "rank": 664,
+        "rank_out_of": 1741,
+        "percentile": 61.9,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1741市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、総務省『議員定数に関する調』令和7年4月1日現在で条例定数を確認できた団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。比較対象は条例定数のみ（現員・会派・党派は対象外）。"
+      },
+      "現員_時点": {
+        "日付": "2026-06-24",
+        "種別": "時点",
+        "出典": "https://www.town.kota.lg.jp/site/gikai/1138.html"
+      }
+    },
+    {
+      "area_code": "235610",
+      "市区町村名": "設楽町",
+      "議員定数": 10,
+      "現員数": 10,
+      "comparison": {
+        "value": 10,
+        "national_average": 16.9,
+        "group_code": "Ⅰ－１",
+        "group_average": 15.0,
+        "rank": 1354,
+        "rank_out_of": 1741,
+        "percentile": 22.3,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1741市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、総務省『議員定数に関する調』令和7年4月1日現在で条例定数を確認できた団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。比較対象は条例定数のみ（現員・会派・党派は対象外）。"
+      },
+      "現員_時点": {
+        "日付": "2025-04-01",
+        "種別": "時点",
+        "出典": "https://www.soumu.go.jp/senkyo/senkyo_s/data/syozoku/index.html"
+      }
+    },
+    {
+      "area_code": "235628",
+      "市区町村名": "東栄町",
+      "議員定数": 8,
+      "現員数": 8,
+      "comparison": {
+        "value": 8,
+        "national_average": 16.9,
+        "group_code": "Ⅰ－２",
+        "group_average": 12.1,
+        "rank": 1599,
+        "rank_out_of": 1741,
+        "percentile": 8.2,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1741市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、総務省『議員定数に関する調』令和7年4月1日現在で条例定数を確認できた団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。比較対象は条例定数のみ（現員・会派・党派は対象外）。"
+      },
+      "現員_時点": {
+        "日付": "2025-04-01",
+        "種別": "時点",
+        "出典": "https://www.soumu.go.jp/senkyo/senkyo_s/data/syozoku/index.html"
+      }
+    },
+    {
+      "area_code": "235636",
+      "市区町村名": "豊根村",
+      "議員定数": 8,
+      "現員数": 8,
+      "comparison": {
+        "value": 8,
+        "national_average": 16.9,
+        "group_code": "Ⅰ－２",
+        "group_average": 12.1,
+        "rank": 1599,
+        "rank_out_of": 1741,
+        "percentile": 8.2,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1741市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、総務省『議員定数に関する調』令和7年4月1日現在で条例定数を確認できた団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。比較対象は条例定数のみ（現員・会派・党派は対象外）。"
+      },
+      "現員_時点": {
+        "日付": "2025-04-01",
+        "種別": "時点",
+        "出典": "https://www.soumu.go.jp/senkyo/senkyo_s/data/syozoku/index.html"
+      }
+    }
+  ]
+}

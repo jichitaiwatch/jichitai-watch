@@ -1,0 +1,25 @@
+{
+ "pref_dir": "23",
+ "fetched_at": "2026-12-01",
+ "type": "dayori",
+ "area_code": "234451",
+ "council": "南知多町議会",
+ "manifest": "_ai-out/giketsu-batch/aichi/234451/manifest_dayori.tsv",
+ "pdf_dir": "_ai-out/giketsu-batch/aichi/234451/pdf",
+ "out": "data/giketsu/23/234451.json",
+ "report": "_ai-out/giketsu-batch/aichi/234451/report.txt",
+ "kind": "議会だより（議案ごとの議員別賛否の表）",
+ "merge_same_label": true,
+ "merge_down": [
+  "議長",
+  "※"
+ ],
+ "legend": {
+  "●": "反対",
+  "×": "反対",
+  "-": null,
+  "－": null
+ },
+ "legend_note": "南知多町議会の議会だよりの表：○は賛成、●は反対（議会だよりの凡例）。議員名は表の見出しのとおり（姓＋名の一部）。議案番号は無く表の順に番号を付けた。直近4号（第194〜197号）のみ。",
+ "granularity": "全議案の議員別賛否（議会だより・直近4号）"
+}

@@ -1,0 +1,43 @@
+{
+ "pref_dir": "23",
+ "fetched_at": "2026-11-30",
+ "flex": true,
+ "area_code": "232220",
+ "council": "東海市議会",
+ "manifest": "_ai-out/giketsu-batch/aichi/232220/manifest.tsv",
+ "pdf_dir": "_ai-out/giketsu-batch/aichi/232220/pdf",
+ "out": "data/giketsu/23/232220.json",
+ "report": "_ai-out/giketsu-batch/aichi/232220/report.txt",
+ "kind": "議案の議決結果・議員別賛否（運営者が手で保存したPDF）",
+ "layouts": [
+  {
+   "col0": [
+    ""
+   ],
+   "no_col": 0,
+   "title_col": 1,
+   "member_start": 6,
+   "result_col": 2,
+   "names_rows": [
+    0
+   ],
+   "group_row": -1,
+   "data_start": 1,
+   "yes_col": 4,
+   "neg_col": 5
+  }
+ ],
+ "legend": {
+  "●": "反対",
+  "×": "反対",
+  "－": "議長",
+  "欠席": "欠席",
+  "除斥": "除斥",
+  "棄権": "棄権"
+ },
+ "legend_note": "東海市議会の議決結果PDFの凡例：「○：賛成」「●：反対」「欠席」「棄権」「除斥：議案と一定の利害関係を有する議員は、表決の際に退席することになっています」。「※１）議長は表決に参加しません」。議長の列は記号「－」。表決総数・賛成・反対の人数が表に印字されており、読んだ記号の数と照合した。",
+ "granularity": "全議案の議員別賛否",
+ "unsupported": "^(平成(３１|31)年|令和元年|令和(２|2)年)",
+ "unsupported_note": "氏名が表の罫線でばらばらに崩れる古い形（平成31年〜令和2年。例：「神野久美子」が1字ずつ別の行に分かれる）。この設定では読めない",
+ "ditto": "〃"
+}

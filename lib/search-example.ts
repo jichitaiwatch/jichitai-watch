@@ -22,3 +22,15 @@ export function searchExample(locale: Locale = LOCALE): string {
       : PREFECTURES.map((p) => label(p.prefectureName, p.exampleCities[0]))
   ).join(", ");
 }
+
+/** トップの検索欄の下の「例」：その市のページへのリンク（2026-12-16 UIプロトタイプの形）。選び方は searchExample と同じ */
+export function searchExampleLinks(): { label: string; href: string }[] {
+  const pick = (prefName: string, cityName: string) => {
+    const m = MUNICIPALITIES.find((x) => x.prefectureName === prefName && x.cityName === cityName);
+    if (!m) throw new Error(`[search] 入力例の団体が無い：${prefName}${cityName}`);
+    return { label: m.label, href: `/${m.prefSlug}/${m.slug}/` };
+  };
+  return PREFECTURES.length === 1
+    ? PREFECTURES[0].exampleCities.slice(0, 2).map((c) => pick(PREFECTURES[0].prefectureName, c))
+    : PREFECTURES.slice(0, 3).map((p) => pick(p.prefectureName, p.exampleCities[0]));
+}

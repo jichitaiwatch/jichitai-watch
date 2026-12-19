@@ -1,0 +1,30 @@
+{
+ "area_code": "240001",
+ "council": "三重県議会",
+ "pref_dir": "24",
+ "manifest": "_ai-out/giketsu-batch/mie/240001/manifest.tsv",
+ "pdf_dir": "_ai-out/giketsu-batch/mie/240001/pdf",
+ "out": "data/giketsu/24/240001.json",
+ "report": "_ai-out/giketsu-batch/mie/240001/report.txt",
+ "head_markers": [
+  "議案等番号"
+ ],
+ "lead": 8,
+ "result_col": 7,
+ "date_col": 2,
+ "yes_col": 5,
+ "no_col": 6,
+ "legend": {
+  "×": "反対",
+  "議": "議長",
+  "－": "欠席等",
+  "−": "欠席等",
+  "-": "欠席等",
+  "―": "欠席等",
+  "※": null
+ },
+ "legend_note": "議案審議結果のPDFの凡例（資料の文字）：○：賛成　×：反対　議：議長　除：除斥　－：不在　欠：欠席。「－」（不在）は、プロジェクトの統一語「欠席等」に当てた（欠席とは別の記号で、出席せず表決に加わらなかった状態。本巣市の「－」と同じ扱い）。「※」は凡例に無く、1マスだけあるため統一語は付けず原文のまま。印字された賛成・反対の人数と、読んだ記号の数は全議案で一致を確認した。",
+ "kind": "議案審議結果（議員別の賛否等の状況）",
+ "granularity": "全議案の議員別賛否（月ごとのPDF）",
+ "fetched_at": "2026-11-29"
+}

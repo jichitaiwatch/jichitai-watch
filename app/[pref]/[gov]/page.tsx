@@ -1,17 +1,18 @@
 import { prefLabel } from "@/lib/place-names";
 import type { Metadata } from "next";
-import Link from "@/components/SiteLink";
+
 import { notFound } from "next/navigation";
+import Link from "@/components/SiteLink";
 import { Breadcrumb } from "@/components/Breadcrumb";
+import { Chev } from "@/components/ui/Parts";
 import { EntranceCard } from "@/components/EntranceCard";
 import { ENTRANCE_TABS, entranceTabsFor, getEntranceSummary } from "@/lib/card-registry";
 import { getPrefEntranceSummary } from "@/lib/pref-card-registry";
 import { MUNICIPALITIES, WARDS, getMunicipalityBySlug, getWardParent, getWardsOf } from "@/lib/municipalities";
 import { PREFECTURES, getPrefectureByGovSlug } from "@/lib/prefectures";
-import { MunicipalitySwitcher } from "@/components/MunicipalitySwitcher";
+
 import { SITE_NAME, govPath, pageMeta, pageTitle } from "@/lib/site";
-import { msgsFor, t, tf } from "@/lib/i18n";
-import { SWITCHER_MSG_IDS } from "@/lib/i18n-ids";
+import { t, tf } from "@/lib/i18n";
 
 type PageParams = { pref: string; gov: string };
 
@@ -70,36 +71,31 @@ export default async function GovEntrancePage({
   const prefecture = getPrefectureByGovSlug(gov);
   if (prefecture) {
     return (
-      <main id="main" tabIndex={-1} className="gov-pref focus:outline-none min-h-screen bg-stone-100 px-3 py-6 sm:px-8 sm:py-10 type-large">
-        <div className="mx-auto max-w-6xl">
-          {/* パンくず＋戻る（ui-vi §2.5・C-2 N-1）。1つ上＝地域ページ（県内市町村の一覧） */}
+      <main id="main" tabIndex={-1} className="ui gov-pref focus:outline-none min-h-screen">
+        <div className="ui-wrap">
+          {/* パンくず・名前・「県内の市町村を見る」（2026-12-14 UI改修。1つ上＝県と市町村が並ぶ県のページ） */}
           <Breadcrumb
             items={[
-              { label: t("crumb-japan"), href: "/" },
+              { label: t("crumb-top"), href: "/" },
               { label: prefLabel(prefecture.prefectureName), href: `/${prefecture.prefSlug}` },
               { label: tf("p-pref-gov", { pref: prefLabel(prefecture.prefectureName) }) },
             ]}
           />
-          <Link
-            href={`/${prefecture.prefSlug}`}
-            className="mt-1 inline-block py-1.5 fs-back hover:underline"
-            style={{ color: "#073f91" }}
-          >
-            {tf("p-back-to-pref-list", { pref: prefLabel(prefecture.prefectureName) })}
-          </Link>
-          <p className="mt-3 fs-label font-medium" style={{ color: "#073f91" }}>
-            {t("area-prefecture")}
-          </p>
-          <h1 className="mt-1 text-2xl font-bold sm:text-3xl" style={{ color: "#073f91" }}>
-            {prefLabel(prefecture.prefectureName)}
-          </h1>
-
-          <div className="mt-6 grid grid-cols-1 gap-3 sm:mt-8 sm:grid-cols-2 sm:gap-4">
+          <div className="ui-city">
+            <div>
+              <h1>{prefLabel(prefecture.prefectureName)}</h1>
+              <Link href={`/${prefecture.prefSlug}/`}>{t("gv-pref-munis")}<Chev /></Link>
+            </div>
+          </div>
+          <h2 className="ui-choose">{t("gv-what")}</h2>
+          <div className="ui-tiles">
             {ENTRANCE_TABS.map(({ tab, label }) => (
               <EntranceCard
                 key={tab}
                 href={`/${prefecture.prefSlug}/${prefecture.govSlug}/${tab}`}
                 label={label}
+                icon={tab}
+                desc={t(`home-field-${tab}`)}
                 summary={getPrefEntranceSummary(tab, prefecture)}
               />
             ))}
@@ -118,58 +114,41 @@ export default async function GovEntrancePage({
   const parent = getWardParent(municipality); // 政令市の区（試作）のときだけ親の市
   const wards = getWardsOf(municipality); // 区を持つ市（試作）のときだけ区の一覧
   return (
-    <main id="main" tabIndex={-1} className="focus:outline-none min-h-screen bg-stone-100 px-3 py-6 sm:px-8 sm:py-10 type-large">
-      <div className="mx-auto max-w-6xl">
-        {/* パンくず＋戻る（ui-vi §2.5・C-2 N-1）。1つ上＝地域ページ（県内市町村の一覧）。区は親の市のページ */}
+    <main id="main" tabIndex={-1} className="ui focus:outline-none min-h-screen">
+      <div className="ui-wrap">
+        {/* パンくず・名前・「市町村を変更」（2026-12-14 UI改修。行き先は県と市町村が並ぶ県のページ＝運営者裁定⑰） */}
         <Breadcrumb
           items={[
-            { label: t("crumb-japan"), href: "/" },
+            { label: t("crumb-top"), href: "/" },
             { label: municipality.prefectureLabel, href: `/${municipality.prefSlug}` },
             ...(parent ? [{ label: parent.label, href: `/${parent.prefSlug}/${parent.slug}` }] : []),
             { label: municipality.label },
           ]}
         />
-        {parent ? (
-          <Link
-            href={`/${parent.prefSlug}/${parent.slug}`}
-            className="mt-1 mb-3 inline-block py-1.5 fs-back hover:underline"
-            style={{ color: "var(--identity)" }}
-          >
-            {tf("p-back-to-city", { city: parent.label })}
-          </Link>
-        ) : (
-        <Link
-          href={`/${municipality.prefSlug}`}
-          className="mt-1 mb-3 inline-block py-1.5 fs-back hover:underline"
-          style={{ color: "var(--identity)" }}
-        >
-          {tf("p-back-to-pref-list", { pref: municipality.prefectureLabel })}
-        </Link>
-        )}
-        {/* h1（C-7）：切替ボタン内の団体名は見出しではないため、読み上げ・見出しナビ用に団体名のh1を置く（見た目は不変） */}
-        <h1 className="sr-only">{municipality.label}</h1>
-        <div>
-          <MunicipalitySwitcher
-            msgs={msgsFor(SWITCHER_MSG_IDS)}
-            current={municipality}
-            list={[...MUNICIPALITIES, ...WARDS].filter((x) => x.prefSlug === municipality.prefSlug)}
-          />
+        <div className="ui-city">
+          <p>{municipality.prefectureLabel}</p>
+          <div>
+            <h1>{municipality.label}</h1>
+            <Link href={`/${municipality.prefSlug}/`}>{t("gv-change-muni")}<Chev /></Link>
+          </div>
         </div>
-
-        <div className="mt-6 grid grid-cols-1 gap-3 sm:mt-8 sm:grid-cols-2 sm:gap-4">
+        <h2 className="ui-choose">{t("gv-what")}</h2>
+        <div className="ui-tiles">
           {[
             ...entranceTabsFor(municipality).map(({ tab, label }) => (
               <EntranceCard
                 key={tab}
                 href={`/${municipality.prefSlug}/${municipality.slug}/${tab}`}
                 label={label}
+                icon={tab}
+                desc={t(`home-field-${tab}`)}
                 summary={getEntranceSummary(tab, municipality)}
               />
             )),
             // 区を持つ市（試作）：区のページへの導線。区を持たない市では何も足さない
             ...(wards.length > 0
               ? [
-                  <h2 key="wards-heading" className="col-span-full mt-4 fs-title font-semibold text-teal-950">
+                  <h2 key="wards-heading" className="ui-choose">
                     {tf("p-city-wards", { city: municipality.label })}
                   </h2>,
                   ...wards.map((w) => (

@@ -1,0 +1,47 @@
+{
+ "pref_dir": "23",
+ "fetched_at": "2026-11-29",
+ "flex": true,
+ "area_code": "232122",
+ "council": "安城市議会",
+ "manifest": "_ai-out/giketsu-batch/aichi/232122/manifest.tsv",
+ "pdf_dir": "_ai-out/giketsu-batch/aichi/232122/pdf",
+ "out": "data/giketsu/23/232122.json",
+ "report": "_ai-out/giketsu-batch/aichi/232122/report.txt",
+ "kind": "議決結果（議員別賛否つき）",
+ "only": "議決結果",
+ "layouts": [
+  {
+   "col0": [
+    ""
+   ],
+   "no_col": 1,
+   "no_cols": [
+    0,
+    1
+   ],
+   "title_col": 2,
+   "member_start": 4,
+   "result_col": 3,
+   "names_rows": [
+    0,
+    1
+   ],
+   "group_row": -1,
+   "data_start": 2
+  }
+ ],
+ "label_sub": [
+  [
+   "^(令和|平成)(元|[0-9]+)年 議決結果$",
+   "\\1\\2年"
+  ]
+ ],
+ "legend": {
+  "×": "反対",
+  "／": "議長",
+  "/": "議長"
+ },
+ "legend_note": "安城市議会の議決結果PDFの凡例（資料の文字）：○：賛成、×：反対。議長は採決には加わらないため「／」と表示。議長の氏名は縦書きの文字が重なって読めず、氏名はそのまま連結した文字。会派名は一部省略。",
+ "granularity": "全議案の議員別賛否（年ごとのPDF）"
+}

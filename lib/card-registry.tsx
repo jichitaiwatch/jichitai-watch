@@ -8,7 +8,7 @@
 //   - getter の戻り row を各可視化コンポーネントの props 形へ変換する責務は、本レジストリの
 //     renderVisualization が担う（従来 MunicipalityDashboard.tsx が直書きしていた変換をここへ集約）。
 
-import { muniLabel } from "@/lib/place-names";
+import { prefLabel } from "@/lib/place-names";
 import { nameLabelNode, personName } from "@/components/PersonName";
 import { kaihaLabel } from "@/lib/party-labels";
 import { dataTextString } from "@/lib/data-text";
@@ -63,27 +63,29 @@ import {
   getFurusato,
   getGikaiAssembly,
   getGikaihi,
+  pickSourceUrl,
   getExpenditureTimeseries,
   getFinanceScaleTimeseries,
   getKenzenkaTimeseries,
   EXPENDITURE_FY_KEYS,
 } from "@/lib/metrics";
-import { ChildMedicalSubsidyTable } from "@/components/ChildMedicalSubsidyTable";
+import { ChildMedicalDetails, ChildMedicalSubsidyTable } from "@/components/ChildMedicalSubsidyTable";
 import { formatManUnit } from "@/lib/format-count";
-import { KaigoPremiumSummary } from "@/components/KaigoPremiumSummary";
+import { KaigoDetails, KaigoPremiumSummary, type KaigoAverages } from "@/components/KaigoPremiumSummary";
 import { ExpenditureBarChart, type ExpenditureBarChartDatum } from "@/components/ExpenditureBarChart";
 import { ExpenditureTrendsChart, type ExpenditureTrendPoint } from "@/components/ExpenditureTrendsChart";
 import { FinanceScaleTrendsChart, type FinanceScalePoint } from "@/components/FinanceScaleTrendsChart";
 import { KenzenkaTrendsChart, type KenzenkaTrendSeries } from "@/components/KenzenkaTrendsChart";
-import { PopulationCard } from "@/components/PopulationCard";
-import { HouseholdCountCard } from "@/components/HouseholdCountCard";
-import { SingleHouseholdAgingSummary } from "@/components/SingleHouseholdAgingSummary";
+import { CountCard, CountSeriesTable } from "@/components/PopulationCard";
+import type { ComparisonNoteProps } from "@/components/ComparisonNote";
+import { AgeHouseholdCard } from "@/components/AgeHouseholdCard";
+import { LifeCompareCard } from "@/components/LifeCompareCard";
 import { IndustryCompositionSummary } from "@/components/IndustryCompositionSummary";
 import { TopIndustriesList } from "@/components/TopIndustriesList";
 import { DaynightRatioStat } from "@/components/DaynightRatioStat";
 import { TaxableIncomeCard } from "@/components/TaxableIncomeCard";
-import { FurusatoCard } from "@/components/FurusatoCard";
-import { ForestTaxCard } from "@/components/ForestTaxCard";
+import { FurusatoCard, FurusatoDetails, type FurusatoBlock } from "@/components/FurusatoCard";
+import { ForestTaxCard, ForestTaxDetails } from "@/components/ForestTaxCard";
 import { getForestTax, type ForestTaxRow } from "@/lib/forest-tax";
 import {
   getDaynightTrial,
@@ -107,15 +109,17 @@ import {
   getSingleHouseholdTrial,
   getTaxableIncomeTrial,
 } from "@/lib/trial-datasets";
-import type { CardIconId } from "@/components/CardIcon";
+import type { MarkId } from "@/components/ui/Parts";
 import { ChiefCard } from "@/components/ChiefCard";
-import { FiscalHealthCard, type FiscalHealthIndicator } from "@/components/FiscalHealthCard";
-import { FinanceOverviewCard } from "@/components/FinanceOverviewCard";
-import { GikaiChoFukuchoCard } from "@/components/GikaiChoFukuchoCard";
+import { FiscalHealthCard, FiscalHealthDetails, type FiscalHealthIndicator } from "@/components/FiscalHealthCard";
+import { FinanceCard, FinanceDetails } from "@/components/FinanceOverviewCard";
+import { ChairAsOf, GikaiChoFukuchoCard } from "@/components/GikaiChoFukuchoCard";
+import { ymd } from "@/lib/ymd";
+import { asOfText, chairLinks, forestLinks, kaihaLinks, minutesLinks, nurseryLinks, seatsAsOf, seatsLinks, soundnessLinks, withLinks } from "@/lib/source-links";
 import { CouncilSeatsCard } from "@/components/CouncilSeatsCard";
 import { KaihaCard } from "@/components/KaihaCard";
-import { GikaihiCard } from "@/components/GikaihiCard";
-import { FactGridCard, type FactItem } from "@/components/FactGridCard";
+import { GikaihiCard, GikaihiDetails } from "@/components/GikaihiCard";
+import { FactGridCard, SchoolTable, commonWhen, type FactItem } from "@/components/FactGridCard";
 import { getMedicalCard, getNurseryCard, getSchoolCard } from "@/lib/fact-cards";
 import { getCouncilBreakdown } from "@/lib/council-breakdown";
 import { GijirokuCard } from "@/components/GijirokuCard";
@@ -261,10 +265,20 @@ export interface CardData<Row> {
 export interface CardDefinition<Row, E = MunicipalityConfig> {
   /** 安定ID（順位ではなく識別子）。React key・将来のURL断片に使う */
   id: string;
-  /** カード見出し左のアイコン識別子（識別であって評価ではない・append-only）。未設定＝アイコンなし（D-4/D-6/D-12） */
-  iconId?: CardIconId;
-  /** 情報画面グリッドの占有幅。compact＝PC3列(span2)／standard(既定)＝PC2列(span3)。表示密度の指定であり評価ではない */
-  gridSize?: "compact" | "standard";
+  /** wide＝横幅いっぱい。無ければ横2枚の1枚分（2026-12-15 UIプロトタイプ）。並びは lib/tab-sections.ts */
+  gridSize?: "wide";
+  /** 見出しを団体ごとに作るとき（「岐阜市長」など）。無ければ title */
+  titleOf?: (x: E) => string;
+  /** 見出しの左の線画（学校・医療）。識別であって評価ではない（D-4/D-6/D-12） */
+  mark?: MarkId;
+  /** 見出しの右に比べる相手の選択欄を置くカード */
+  pick?: boolean;
+  /** データの無い団体ではカードごと出さない（もとのカードが「データ未整備」を出している比較のカード） */
+  hideWhenEmpty?: boolean;
+  /** 見出しの右に出す時点。無ければ meta.periodLabel */
+  periodOf?: (data: CardData<Row>) => string | undefined;
+  /** 「＋」の中の詳しい説明（定義・内訳・件数。2026-12-15 運営者指示で本文から移した） */
+  renderDetails?: (data: CardData<Row>, x: E, suppressComparison?: boolean) => ReactNode;
   /** 所属入口 */
   tab: IaTab;
   /** 同一 tab 内の表示順。昇順の並びであって評価順ではない（D-4/D-6/D-12）。挿入余地のため10刻み */
@@ -288,6 +302,10 @@ export interface CardDefinition<Row, E = MunicipalityConfig> {
    * 実在するか」に一致させる（D-10・単年のみの指標には設定しない）。
    */
   trendsCategory?: FrozenTrendCardKey;
+  /** 経年画面での見出し（カードの見出しと違うとき。「歳入」のカードの経年は「財政概況」） */
+  trendsTitle?: string;
+  /** ほかのカードの経年画面へのリンクだけを出すとき（歳出のカード。経年画面は歳入のカードが持つ） */
+  trendsLink?: FrozenTrendCardKey;
   /**
    * 経年画面（/trends/{cardKey}）の描画メタ＋描画関数。trendsCategory を持つカードのみ設定。
    * 単年の resolve/renderVisualization とは独立に、自分の経年時系列 getter を呼んで描画する
@@ -342,46 +360,135 @@ export function defineCard<Row, E = MunicipalityConfig>(def: CardDefinition<Row,
  * getter 未実装のため、データ搭載セッションでそれぞれ resolve/renderVisualization
  * を伴うエントリとして追加する（粒度は確定済み・案A）。
  */
+// 人口カードの小さな折れ線の年（住基の系列。令和2〜8年）
+const POP_YEARS = [
+  ["r2_2020", "2020"], ["r3_2021", "2021"], ["r4_2022", "2022"], ["r5_2023", "2023"],
+  ["r6_2024", "2024"], ["r7_2025", "2025"], ["r8_2026", "2026"],
+] as const;
+
+type MuniStat = { rank: number; rank_out_of: number; group_code: string; group_average: number };
+/** 全国順位と類似団体平均の1行。比較を止めているとき・値の無いときは出さない */
+function muniNote(c: MuniStat | undefined | null, suppress: boolean | undefined, amount: (v: number) => string): ComparisonNoteProps | undefined {
+  if (!c || suppress) return undefined;
+  return {
+    rankText: tf("p-rank-national", { rank: `${c.rank}`, total: `${c.rank_out_of}` }),
+    averageText: tf("p-similar-avg", { group: similarGroupLabel(c.group_code), amount: amount(c.group_average) }),
+  };
+}
+
+const countSeries = (row: PopulationTimeseriesRow, key: "人口_計" | "世帯数") =>
+  POP_YEARS.flatMap(([k, year]) => {
+    const value = row[k]?.[key];
+    return typeof value === "number" ? [{ year, value }] : [];
+  });
+
+const NO_KAIGO_AVERAGES: KaigoAverages = { national: null, prefecture: null };
+/** 公開分（岐阜）なら従来の平均。それ以外（試作の県）は、その県のデータセットの平均 */
+function kaigoAveragesOf(m: MunicipalityConfig): KaigoAverages {
+  const { national, prefecture } = getKaigoPremium(m.areaCode) ? getKaigoAverages() : getKaigoAveragesTrial(m.prefectureName);
+  return { national, prefecture };
+}
+
+/** ふるさと納税の2つの値（受入額・控除額）を、カードの形に */
+function furusatoBlocks(r: FurusatoRow, suppress: boolean | undefined): { intake: FurusatoBlock; deduction: FurusatoBlock } {
+  const cmp = (c: MuniStat) => {
+    const n = muniNote(c, suppress, (v) => tf("p-yen", { amount: yenAmountMan(v) }));
+    return n && { rankSuffix: n.rankText, averageText: n.averageText };
+  };
+  return {
+    intake: {
+      amountYen: r.受入_金額_円,
+      perCapitaYen: r.一人あたり受入額_円,
+      detailLabel: t("fu-count"),
+      detailValue: tf("p-fu-count", { n: formatManUnit(r.受入_件数) }),
+      comparison: cmp(r.comparison.一人あたり受入額_円),
+    },
+    deduction: {
+      amountYen: r.控除_市町村民税_控除額_円,
+      perCapitaYen: r.一人あたり控除額_円,
+      detailLabel: t("fu-people"),
+      detailValue: tf("p-people", { n: formatManUnit(r.控除_市町村民税_人数) }),
+      comparison: cmp(r.comparison.一人あたり控除額_円),
+    },
+  };
+}
+
+/** 財政の健全性の4指標。順序は法定の列挙順（実質赤字→連結実質赤字→実質公債費→将来負担。ui-vi §3.8）で、評価順ではない（D-4）。
+ *  早期健全化基準は 赤字系＝団体別／比率系＝共通。将来負担比率の財政再生基準は無い（§3.1） */
+function fiscalIndicators(row: FiscalHealthRow): FiscalHealthIndicator[] {
+  const c = getKenzenkaStatutoryCommon();
+  const tokens = row.ratio_source_tokens;
+  return [
+    {
+      plainLabel: t("fh-plain-real-deficit"),
+      formalLabel: t("ind-real-deficit"),
+      id: "実質赤字比率",
+      kind: "deficit",
+      value: row.実質赤字比率,
+      token: tokens.実質赤字比率,
+      earlyThreshold: row.実質赤字比率_早期健全化基準,
+      regenThreshold: c.実質赤字比率_財政再生基準_市区町村,
+    },
+    {
+      plainLabel: t("fh-plain-consolidated-deficit"),
+      formalLabel: t("ind-consolidated-real-deficit"),
+      id: "連結実質赤字比率",
+      kind: "deficit",
+      value: row.連結実質赤字比率,
+      token: tokens.連結実質赤字比率,
+      earlyThreshold: row.連結実質赤字比率_早期健全化基準,
+      regenThreshold: c.連結実質赤字比率_財政再生基準_市区町村,
+    },
+    {
+      plainLabel: t("fh-plain-debt-service"),
+      formalLabel: t("ind-real-debt-service"),
+      id: "実質公債費比率",
+      kind: "ratio",
+      value: row.実質公債費比率,
+      token: tokens.実質公債費比率,
+      earlyThreshold: c.実質公債費比率_早期健全化基準,
+      regenThreshold: c.実質公債費比率_財政再生基準,
+    },
+    {
+      plainLabel: t("fh-plain-future-burden"),
+      formalLabel: t("ind-future-burden"),
+      id: "将来負担比率",
+      kind: "ratio",
+      value: row.将来負担比率,
+      token: tokens.将来負担比率,
+      earlyThreshold: c.将来負担比率_早期健全化基準_市区町村,
+      regenThreshold: c.将来負担比率_財政再生基準,
+    },
+  ];
+}
+
 export const CARD_REGISTRY: CardDefinition<unknown>[] = [
   // ── まち（machi）§0.7 案A・7/7枚 ──
   defineCard<PopulationTimeseriesRow>({
     id: "m1-population",
-    iconId: "people",
-    gridSize: "compact",
     tab: "machi",
     order: 10,
-    title: t("card-population"),
+    title: t("pop-total"),
     updateFrequency: t("freq-once-a-year"),
     sourceLabel: t("src-juki"),
     note: t("note-latest-year"),
     // 試作（D-24）：公開分に無い area_code は試作データ（公開用ビルドでは常に null）
     resolve: (m) => getPopulationTimeseries(m.areaCode) ?? getPopulationTimeseriesTrial(m.areaCode),
-    renderVisualization: (data, _m, suppressComparison) => {
-      const latest = data.row.r8_2026;
-      const prior = data.row.r7_2025;
-      const c = latest.comparison?.人口_計;
-      return (
-        <PopulationCard
-          male={latest.人口_男}
-          female={latest.人口_女}
-          total={latest.人口_計}
-          totalPrior={prior ? prior.人口_計 : null}
-          comparison={
-            !c || suppressComparison
-              ? undefined
-              : {
-                  rankText: tf("p-rank-national", { rank: `${c.rank}`, total: `${c.rank_out_of}` }),
-                  averageText: tf("p-similar-avg", { group: similarGroupLabel(c.group_code), amount: tf("p-people", { n: formatManUnit(Math.round(c.group_average)) }) }),
-                }
-          }
-        />
-      );
-    },
+    renderVisualization: (data, _m, suppressComparison) => (
+      <CountCard
+        kind="population"
+        total={data.row.r8_2026.人口_計}
+        prior={data.row.r7_2025?.人口_計 ?? null}
+        male={data.row.r8_2026.人口_男}
+        female={data.row.r8_2026.人口_女}
+        series={countSeries(data.row, "人口_計")}
+        comparison={muniNote(data.row.r8_2026.comparison?.人口_計, suppressComparison, (v) => tf("p-people", { n: formatManUnit(Math.round(v)) }))}
+      />
+    ),
+    renderDetails: (data) => <CountSeriesTable series={countSeries(data.row, "人口_計")} unitId="p-people" caption={t("pop-total")} />,
   }),
   defineCard<PopulationTimeseriesRow>({
     id: "m1-household",
-    iconId: "house",
-    gridSize: "compact",
     tab: "machi",
     order: 20,
     title: t("card-households"),
@@ -390,31 +497,25 @@ export const CARD_REGISTRY: CardDefinition<unknown>[] = [
     note: t("note-latest-year-same"),
     // 試作（D-24）：公開分に無い area_code は試作データ（公開用ビルドでは常に null）
     resolve: (m) => getPopulationTimeseries(m.areaCode) ?? getPopulationTimeseriesTrial(m.areaCode),
-    renderVisualization: (data, _m, suppressComparison) => {
-      const c = data.row.r8_2026.comparison?.世帯数;
-      return (
-        <HouseholdCountCard
-          households={data.row.r8_2026.世帯数}
-          householdsPrior={data.row.r7_2025 ? data.row.r7_2025.世帯数 : null}
-          comparison={
-            !c || suppressComparison
-              ? undefined
-              : {
-                  rankText: tf("p-rank-national", { rank: `${c.rank}`, total: `${c.rank_out_of}` }),
-                  averageText: tf("p-similar-avg", { group: similarGroupLabel(c.group_code), amount: tf("p-households", { n: formatManUnit(Math.round(c.group_average)) }) }),
-                }
-          }
-        />
-      );
-    },
+    renderVisualization: (data, _m, suppressComparison) => (
+      <CountCard
+        kind="household"
+        total={data.row.r8_2026.世帯数}
+        prior={data.row.r7_2025?.世帯数 ?? null}
+        series={countSeries(data.row, "世帯数")}
+        comparison={muniNote(data.row.r8_2026.comparison?.世帯数, suppressComparison, (v) => tf("p-households", { n: formatManUnit(Math.round(v)) }))}
+      />
+    ),
+    renderDetails: (data) => <CountSeriesTable series={countSeries(data.row, "世帯数")} unitId="p-households" caption={t("card-households")} />,
   }),
-  defineCard<{ single: SingleHouseholdRow; aging: AgingRateRow } & { meta?: never }>({
+  defineCard<{ single: SingleHouseholdRow; aging: AgingRateRow; singlePeriod: string; agingPeriod: string }>({
     id: "m1-single-household-aging",
-    iconId: "demographic",
-    gridSize: "compact",
+    gridSize: "wide",
+    pick: true,
+    periodOf: () => undefined, // 2つの統計の時点が違うため、円の組ごとに時点を書く
     tab: "machi",
     order: 30,
-    title: t("card-one-person-ageing"),
+    title: t("card-age-household"),
     // 2026-09-21修正：旧「年1回〜（国勢調査は5年ごと）」は lib/staleness.ts の classifyCycle()
     // が"3年"→"5年"→"年1回/年次"の順で部分一致判定するため、"5年"にマッチして無条件に
     // 5年周期扱いになっていた（単身世帯割合側の年次相当の陳腐化を検知できないバグ）。
@@ -443,38 +544,35 @@ export const CARD_REGISTRY: CardDefinition<unknown>[] = [
         (d): d is string => Boolean(d),
       );
       return {
-        row: { single: single.row, aging: aging.row },
+        row: { single: single.row, aging: aging.row, singlePeriod: single.meta.periodLabel ?? "", agingPeriod: aging.meta.periodLabel ?? "" },
         meta: {
           updated: single.meta.updated >= aging.meta.updated ? single.meta.updated : aging.meta.updated,
           periodLabel,
           fetchedAt: fetchedCandidates.length ? fetchedCandidates.sort()[0] : undefined,
           sources: [...(single.meta.sources ?? []), ...(aging.meta.sources ?? [])],
+          links: [
+            { label: t("src-census"), url: single.meta.sourceUrl ?? pickSourceUrl(single.meta.sources?.at(-1)) },
+            { label: t("src-juki"), url: aging.meta.sourceUrl ?? pickSourceUrl(aging.meta.sources?.at(-1)) },
+          ],
         },
       };
     },
-    renderVisualization: (data, _m, suppressComparison) => {
-      const cs = data.row.single.comparison;
-      const ca = data.row.aging.comparison;
-      const note = (c: typeof cs, unit: string) =>
-        !c || suppressComparison
-          ? undefined
-          : {
-              rankText: tf("p-rank-national", { rank: `${c.rank}`, total: `${c.rank_out_of}` }),
-              averageText: tf("p-similar-avg", { group: similarGroupLabel(c.group_code), amount: `${c.group_average}${unit}` }),
-            };
+    renderVisualization: (data, m, suppressComparison) => {
+      const { single, aging, singlePeriod, agingPeriod } = data.row;
+      const of = (c: MuniStat | undefined | null, value: number, period: string) => ({ value, period, average: !c || suppressComparison ? null : c.group_average, comparison: muniNote(c, suppressComparison, (v) => `${v}%`) });
       return (
-        <SingleHouseholdAgingSummary
-          singleHouseholdRatio={data.row.single.単身世帯割合}
-          agingRate={data.row.aging.高齢化率}
-          singleHouseholdComparison={note(cs, "%")}
-          agingComparison={note(ca, "%")}
+        <AgeHouseholdCard
+          aging={of(aging.comparison, aging.高齢化率, agingPeriod)}
+          single={of(single.comparison, single.単身世帯割合, singlePeriod)}
+          avgLabel={t("cs-similar-avg")}
+          selfLabel={m.label}
+          selfCode={suppressComparison || m.kind === "ward" ? undefined : m.areaCode}
         />
       );
     },
   }),
   defineCard<IndustryRow>({
     id: "m1-industry-composition",
-    iconId: "pie",
     tab: "machi",
     order: 40,
     title: t("card-employment-by-industry"),
@@ -484,32 +582,21 @@ export const CARD_REGISTRY: CardDefinition<unknown>[] = [
     // 試作（D-24）：公開分に無い area_code は試作データ（公開用ビルドでは常に null）
     resolve: (m) => getIndustry(m.areaCode) ?? getIndustryTrial(m.areaCode),
     renderVisualization: (data, _m, suppressComparison) => {
-      const c = data.row.comparison;
-      const note = (v: { rank: number; rank_out_of: number; group_code: string; group_average: number } | undefined) =>
-        !v || suppressComparison
-          ? undefined
-          : {
-              rankText: tf("p-rank-national", { rank: `${v.rank}`, total: `${v.rank_out_of}` }),
-              averageText: tf("p-similar-avg", { group: similarGroupLabel(v.group_code), amount: `${v.group_average}%` }),
-            };
+      const r = data.row;
+      const note = (c: MuniStat | undefined) => muniNote(c, suppressComparison, (v) => `${v}%`);
       return (
         <IndustryCompositionSummary
-          primaryPct={data.row.第1次構成比}
-          secondaryPct={data.row.第2次構成比}
-          tertiaryPct={data.row.第3次構成比}
-          primaryCount={data.row.第1次就業者数}
-          secondaryCount={data.row.第2次就業者数}
-          tertiaryCount={data.row.第3次就業者数}
-          primaryComparison={note(c?.第1次構成比)}
-          secondaryComparison={note(c?.第2次構成比)}
-          tertiaryComparison={note(c?.第3次構成比)}
+          rows={[
+            { pct: r.第1次構成比, count: r.第1次就業者数, comparison: note(r.comparison?.第1次構成比) },
+            { pct: r.第2次構成比, count: r.第2次就業者数, comparison: note(r.comparison?.第2次構成比) },
+            { pct: r.第3次構成比, count: r.第3次就業者数, comparison: note(r.comparison?.第3次構成比) },
+          ]}
         />
       );
     },
   }),
   defineCard<IndustryRow>({
     id: "m1-top-industries",
-    iconId: "industry-bars",
     tab: "machi",
     order: 50,
     title: t("card-top3-industries"),
@@ -522,7 +609,6 @@ export const CARD_REGISTRY: CardDefinition<unknown>[] = [
   }),
   defineCard<DaynightRow>({
     id: "m1-daynight-ratio",
-    iconId: "daynight",
     tab: "machi",
     order: 60,
     title: t("card-day-night-ratio"),
@@ -530,22 +616,14 @@ export const CARD_REGISTRY: CardDefinition<unknown>[] = [
     sourceLabel: t("src-census"),
     // 試作（D-24）：公開分に無い area_code は試作データ（公開用ビルドでは常に null）
     resolve: (m) => getDaynight(m.areaCode) ?? getDaynightTrial(m.areaCode),
-    renderVisualization: (data, _m, suppressComparison) => {
-      const c = data.row.comparison;
-      return (
-        <DaynightRatioStat
-          ratio={data.row.昼夜間人口比率}
-          comparison={
-            !c || suppressComparison
-              ? undefined
-              : {
-                  rankText: tf("p-rank-national", { rank: `${c.rank}`, total: `${c.rank_out_of}` }),
-                  averageText: tf("p-similar-avg", { group: similarGroupLabel(c.group_code), amount: `${toFixedHalfUp(c.group_average, 1)}` }),
-                }
-          }
-        />
-      );
-    },
+    renderVisualization: (data, _m, suppressComparison) => (
+      <DaynightRatioStat
+        ratio={data.row.昼夜間人口比率}
+        average={suppressComparison ? undefined : data.row.comparison?.group_average}
+        averageLabel={t("cs-similar-avg")}
+        comparison={muniNote(data.row.comparison, suppressComparison, (v) => toFixedHalfUp(v, 1))}
+      />
+    ),
   }),
   defineCard<TaxableIncomeRow>({
     id: "m1-taxable-income",
@@ -556,29 +634,24 @@ export const CARD_REGISTRY: CardDefinition<unknown>[] = [
     sourceLabel: t("src-estat-municipal"),
     // 試作（D-24）：公開分に無い area_code は試作データ（公開用ビルドでは常に null）
     resolve: (m) => getTaxableIncome(m.areaCode) ?? getTaxableIncomeTrial(m.areaCode),
-    renderVisualization: (data, _m, suppressComparison) => {
-      const c = data.row.comparison;
-      return (
-        <TaxableIncomeCard
-          perCapitaTaxableIncomeManYen={data.row.一人あたり課税対象所得_万円}
-          comparison={
-            suppressComparison
-              ? undefined
-              : {
-                  rankText: tf("p-rank-national", { rank: `${c.rank}`, total: `${c.rank_out_of}` }),
-                  averageText: tf("p-similar-avg", { group: similarGroupLabel(c.group_code), amount: tf("p-man-yen", { amount: manYenAmount(toFixedHalfUp(c.group_average, 1)) }) }),
-                }
-          }
-        />
-      );
-    },
+    renderVisualization: (data, m, suppressComparison) => (
+      <TaxableIncomeCard
+        value={data.row.一人あたり課税対象所得_万円}
+        selfLabel={m.label}
+        average={suppressComparison ? undefined : data.row.comparison?.group_average}
+        averageLabel={t("cs-similar-avg")}
+        comparison={muniNote(data.row.comparison, suppressComparison, (v) => tf("p-man-yen", { amount: manYenAmount(toFixedHalfUp(v, 1)) }))}
+      />
+    ),
   }),
 
   // ── 行政（gyosei）§0.9 案A ──
   // 首長=order10 / 財政概況=20（後続Stage）/ 財政の健全性=30（後続Stage）/ M3=40。
   defineCard<ChiefRow>({
     id: "m2-chief",
-    iconId: "person",
+    gridSize: "wide",
+    titleOf: (m) => tf("card-mayor-of", { name: m.label }),
+    periodOf: (data) => tf("p-elected", { d: ymd(data.row.当選年月日) }),
     tab: "gyosei",
     order: 10,
     title: t("card-local-head"),
@@ -593,10 +666,10 @@ export const CARD_REGISTRY: CardDefinition<unknown>[] = [
   }),
   defineCard<FinanceOverviewRow>({
     id: "m2-finance-overview",
-    iconId: "gauge",
     tab: "gyosei",
     order: 20,
-    title: t("card-finance-overview"),
+    title: t("revenue"),
+    trendsTitle: t("card-finance-overview"),
     updateFrequency: t("freq-annual"),
     sourceLabel: t("src-mic-municipal-accounts"),
     // V1は普通会計1系統（統計比較のため国が統一集計した会計。一般会計を中核に含む）。特別会計・
@@ -621,10 +694,25 @@ export const CARD_REGISTRY: CardDefinition<unknown>[] = [
     },
     // 前年比は同一団体（§7.12 2-2e）。生値ゆえ加工主体明示（フッター③）は付与しない。
     resolve: (m) => getFinanceOverview(m.areaCode) ?? getFinanceOverviewTrial(m.areaCode),
-    renderVisualization: (data) => <FinanceOverviewCard data={data.row} />,
+    renderVisualization: (data) => <FinanceCard section={data.row.revenue} />,
+    renderDetails: (data) => <FinanceDetails section={data.row.revenue} caption={t("revenue")} />,
+  }),
+  // 歳出（2026-12-15：歳入と歳出を2枚に分けた。経年画面は歳入のカードと共通）
+  defineCard<FinanceOverviewRow>({
+    id: "m2-finance-expenditure",
+    tab: "gyosei",
+    order: 25,
+    title: t("expenditure"),
+    updateFrequency: t("freq-annual"),
+    sourceLabel: t("src-mic-municipal-accounts"),
+    trendsLink: "finance",
+    resolve: (m) => getFinanceOverview(m.areaCode) ?? getFinanceOverviewTrial(m.areaCode),
+    renderVisualization: (data) => <FinanceCard section={data.row.expenditure} />,
+    renderDetails: (data) => <FinanceDetails section={data.row.expenditure} caption={t("expenditure")} />,
   }),
   defineCard<FiscalHealthRow>({
     id: "m2-fiscal-health",
+    gridSize: "wide",
     tab: "gyosei",
     order: 30,
     title: t("card-fiscal-soundness"),
@@ -684,61 +772,14 @@ export const CARD_REGISTRY: CardDefinition<unknown>[] = [
       },
     },
     // 法定事実の提示ゆえ加工主体明示（フッター③）は付与しない（ui-vi §0.9・§4.5 I3）
-    resolve: (m) => getKenzenkaSingleYear(m.areaCode) ?? getKenzenkaSingleYearTrial(m.areaCode),
-    renderVisualization: (data) => {
-      const row = data.row;
-      const c = getKenzenkaStatutoryCommon();
-      const tokens = row.ratio_source_tokens;
-      // 順序は健全化判断比率の法定列挙順（実質赤字→連結実質赤字→実質公債費→将来負担。ui-vi §3.8）。
-      // 評価順ではない（D-4）。早期基準は 赤字系＝レコード別／比率系＝共通。将来負担の再生基準は null（§3.1）。
-      const indicators: FiscalHealthIndicator[] = [
-        {
-          plainLabel: t("fh-plain-real-deficit"),
-          formalLabel: t("ind-real-deficit"),
-          id: "実質赤字比率",
-          kind: "deficit",
-          value: row.実質赤字比率,
-          token: tokens.実質赤字比率,
-          earlyThreshold: row.実質赤字比率_早期健全化基準,
-          regenThreshold: c.実質赤字比率_財政再生基準_市区町村,
-        },
-        {
-          plainLabel: t("fh-plain-consolidated-deficit"),
-          formalLabel: t("ind-consolidated-real-deficit"),
-          id: "連結実質赤字比率",
-          kind: "deficit",
-          value: row.連結実質赤字比率,
-          token: tokens.連結実質赤字比率,
-          earlyThreshold: row.連結実質赤字比率_早期健全化基準,
-          regenThreshold: c.連結実質赤字比率_財政再生基準_市区町村,
-        },
-        {
-          plainLabel: t("fh-plain-debt-service"),
-          formalLabel: t("ind-real-debt-service"),
-          id: "実質公債費比率",
-          kind: "ratio",
-          value: row.実質公債費比率,
-          token: tokens.実質公債費比率,
-          earlyThreshold: c.実質公債費比率_早期健全化基準,
-          regenThreshold: c.実質公債費比率_財政再生基準,
-        },
-        {
-          plainLabel: t("fh-plain-future-burden"),
-          formalLabel: t("ind-future-burden"),
-          id: "将来負担比率",
-          kind: "ratio",
-          value: row.将来負担比率,
-          token: tokens.将来負担比率,
-          earlyThreshold: c.将来負担比率_早期健全化基準_市区町村,
-          regenThreshold: c.将来負担比率_財政再生基準,
-        },
-      ];
-      return <FiscalHealthCard indicators={indicators} />;
-    },
+    resolve: (m) => withLinks(getKenzenkaSingleYear(m.areaCode) ?? getKenzenkaSingleYearTrial(m.areaCode), soundnessLinks(t("src-mic-municipal-accounts"))),
+    renderVisualization: (data) => <FiscalHealthCard indicators={fiscalIndicators(data.row)} />,
+    renderDetails: (data) => <FiscalHealthDetails indicators={fiscalIndicators(data.row)} />,
   }),
   defineCard<ExpenditureRow>({
     id: "m3-expenditure",
-    iconId: "bars",
+    pick: true,
+    gridSize: "wide",
     tab: "gyosei",
     order: 40,
     title: t("card-expenditure-per-resident"),
@@ -768,7 +809,7 @@ export const CARD_REGISTRY: CardDefinition<unknown>[] = [
       },
     },
     resolve: (m) => getExpenditure(m.areaCode) ?? getExpenditureTrial(m.areaCode), // area_code 照合（試作県はあとから）
-    renderVisualization: (data, _m, suppressComparison) => {
+    renderVisualization: (data, m, suppressComparison) => {
       const r = data.row;
       // 試作県（D-24）は、その県のデータセットの県内平均を使う。岐阜は従来どおり。
       const trial = getExpenditureTrial(r.area_code);
@@ -803,14 +844,14 @@ export const CARD_REGISTRY: CardDefinition<unknown>[] = [
           prefectureAverage: nat(pa ? pa["普通建設事業費_円/人"] : null),
         },
       ];
-      return <ExpenditureBarChart data={chartData} prefectureName={trial?.prefecture?.prefecture} />;
+      return <ExpenditureBarChart data={chartData} selfLabel={m.label} compare={suppressComparison || m.kind === "ward" ? undefined : { selfCode: m.areaCode }} />;
     },
+    renderDetails: (_data, m) => <p>{tf("p-ex-note", { pref: prefLabel(m.prefectureName) })}</p>,
   }),
 
   // ── 議会（gikai）§0.10 案A・5枚 ──
   defineCard<GikaiCouncilRow>({
     id: "gikai-cho-fukucho",
-    iconId: "gikai-chair",
     tab: "gikai",
     order: 10,
     title: t("card-chair-vice"),
@@ -818,7 +859,7 @@ export const CARD_REGISTRY: CardDefinition<unknown>[] = [
     sourceLabel: t("src-assembly-websites"),
     // 英語版だけの注記（辞書の ja は空＝日本語版には出さない。2026-10-23 運営者裁定）
     note: t("note-family-name-first") || undefined,
-    resolve: (m) => getGikaiAssembly(m.areaCode) ?? getGikaiCouncilTrial(m.areaCode),
+    resolve: (m) => withLinks<GikaiCouncilRow>(getGikaiAssembly(m.areaCode) ?? getGikaiCouncilTrial(m.areaCode), chairLinks(m.label)),
     renderVisualization: (data, m) => (
       <GikaiChoFukuchoCard
         areaCode={m.areaCode}
@@ -830,32 +871,32 @@ export const CARD_REGISTRY: CardDefinition<unknown>[] = [
         previous={data.row.正副議長.直前}
       />
     ),
+    renderDetails: (data) => <ChairAsOf sinceAsOf={data.row.正副議長.就任日_基準日} />,
   }),
   defineCard<GikaiTeiinRow>({
     id: "gikai-teisu",
-    iconId: "gikai-seats",
+    // 日付は現員の横に出す（現員を議会の名簿から取った団体は、総務省の資料と日付が違うため）
+    periodOf: (data) => (data.row.現員数 === null ? data.meta.periodLabel : undefined),
     tab: "gikai",
     order: 20,
     title: t("card-assembly-seats"),
     updateFrequency: t("freq-annual"),
     sourceLabel: t("src-mic-assembly-seats"),
-    resolve: (m) => getGikaiAssembly(m.areaCode) ?? getGikaiTeiinTrial(m.areaCode),
+    resolve: (m) => withLinks<GikaiTeiinRow>(getGikaiAssembly(m.areaCode) ?? getGikaiTeiinTrial(m.areaCode), seatsLinks(m.label, t("src-mic-assembly-seats"))),
     renderVisualization: (data, _m, suppressComparison) => {
-      const c = data.row.comparison;
+      const c = suppressComparison ? null : data.row.comparison;
       return (
         <CouncilSeatsCard
-          cityName={muniLabel(data.row.area_code, data.row.市区町村名)}
           teisu={data.row.議員定数}
           genin={data.row.現員数}
-          nationalAverage={!c || suppressComparison ? null : c.national_average}
-          similarAverage={!c || suppressComparison ? null : c.group_average}
+          asOf={seatsAsOf(data.row.現員_時点)}
+          averages={c ? [{ label: t("col-national-avg"), value: c.national_average }, { label: t("cs-similar-avg"), value: c.group_average }] : undefined}
         />
       );
     },
   }),
   defineCard<GikaiCouncilRow>({
     id: "gikai-kaiha",
-    iconId: "gikai-kaiha",
     tab: "gikai",
     order: 30,
     title: t("card-political-groups"),
@@ -863,7 +904,8 @@ export const CARD_REGISTRY: CardDefinition<unknown>[] = [
     sourceLabel: t("src-assembly-websites"),
     // 英語版だけ、会派名を日本語のまま出す旨を足す（辞書の ja は空＝日本語版の注記は変わらない）
     note: [t("note-three-states"), t("note-kaiha-names-ja")].filter(Boolean).join(" "),
-    resolve: (m) => getGikaiAssembly(m.areaCode) ?? getGikaiCouncilTrial(m.areaCode),
+    periodOf: (data) => asOfText(data.row.会派.時点),
+    resolve: (m) => withLinks<GikaiCouncilRow>(getGikaiAssembly(m.areaCode) ?? getGikaiCouncilTrial(m.areaCode), kaihaLinks(m.label)),
     renderVisualization: (data) => (
       <KaihaCard
         status={data.row.会派.status}
@@ -875,7 +917,6 @@ export const CARD_REGISTRY: CardDefinition<unknown>[] = [
   // 議案と議決（2026-11-28 運営者指示）：議会費の位置に置き、議会費・議事録Web公開を後ろへ。最新の年の会期と一覧ページへの導線
   defineCard<GiketsuCardRow>({
     id: "gikai-giketsu",
-    iconId: "gikai-bills",
     tab: "gikai",
     order: 35,
     title: t("card-bills-votes"),
@@ -883,21 +924,24 @@ export const CARD_REGISTRY: CardDefinition<unknown>[] = [
     sourceLabel: t("src-assembly-websites"),
     resolve: (m) => {
       const latest = giketsuLatest(m.areaCode);
+      // 会期の資料に URL の記録が無い議会と、議決結果の一覧が公開されていない議会は、その議会の公式ページへ
+      const site = (getGikaiAssembly(m.areaCode) ?? getGikaiCouncilTrial(m.areaCode))?.row;
+      const links = [{ label: tf("p-src-council", { name: m.label }), url: latest?.sourceUrl ?? (site && chairLinks(m.label)(site)[0].url) }];
       if (latest) {
         return {
           row: { kind: "data", basePath: `/${m.prefSlug}/${m.slug}/gikai/giketsu`, year: latest.year, sessions: latest.sessions },
-          meta: { updated: latest.fetchedAt ?? "-", fetchedAt: latest.fetchedAt ?? undefined, sourceUrl: latest.sourceUrl ?? undefined, periodLabel: tf("gk-year-label", { year: String(latest.year) }) },
+          meta: { updated: latest.fetchedAt ?? "-", fetchedAt: latest.fetchedAt ?? undefined, sourceUrl: latest.sourceUrl ?? undefined, links, periodLabel: tf("gk-year-label", { year: String(latest.year) }) },
         };
       }
       const notice = giketsuNotice(m.areaCode);
       if (!notice) return null; // 未整備（試作の県など）
-      return { row: { kind: "notice", text: t(notice === "none-published" ? "gk-none-published" : "gk-none-unconfirmed") }, meta: { updated: "-" } };
+      return { row: { kind: "notice", text: t(notice === "none-published" ? "gk-none-published" : "gk-none-unconfirmed") }, meta: { updated: "-", links } };
     },
     renderVisualization: (data) => <GiketsuCard row={data.row} />,
   }),
   defineCard<GikaihiRow>({
     id: "gikai-hi",
-    iconId: "gikai-cost",
+    gridSize: "wide",
     tab: "gikai",
     order: 40,
     title: t("card-assembly-expenditure"),
@@ -912,10 +956,10 @@ export const CARD_REGISTRY: CardDefinition<unknown>[] = [
         breakdown={getCouncilBreakdown(m.areaCode, data.row.議会費_千円)}
       />
     ),
+    renderDetails: (data, m) => <GikaihiDetails current={data.row.議会費_千円} breakdown={getCouncilBreakdown(m.areaCode, data.row.議会費_千円)} />,
   }),
   defineCard<GikaiCouncilRow>({
     id: "gikai-gijiroku",
-    iconId: "gikai-minutes",
     tab: "gikai",
     order: 50,
     title: t("card-minutes-online"),
@@ -924,7 +968,7 @@ export const CARD_REGISTRY: CardDefinition<unknown>[] = [
     resolve: (m) => {
       const hit = getGikaiAssembly(m.areaCode) ?? getGikaiCouncilTrial(m.areaCode);
       // 試作県で会議録本文の公開を確認できなかった団体（議事録公開 null）は「データ未整備」
-      return hit && hit.row.議事録公開 ? hit : null;
+      return hit && hit.row.議事録公開 ? withLinks<GikaiCouncilRow>(hit, minutesLinks(m.label)) : null;
     },
     renderVisualization: (data) => (
       <GijirokuCard
@@ -947,8 +991,6 @@ export const CARD_REGISTRY: CardDefinition<unknown>[] = [
     resolve: (m) => getKodomoIryohi(m.areaCode) ?? getKodomoIryohiTrial(m.areaCode),
     renderVisualization: (data) => {
       const r = data.row;
-      // 試作県（D-24）は、その県のデータセットから数えた分布を使う。岐阜は従来どおり。
-      const trial = getKodomoIryohiTrial(r.area_code);
       return (
         <ChildMedicalSubsidyTable
           ageOutpatient={r.対象年齢_通院}
@@ -957,10 +999,14 @@ export const CARD_REGISTRY: CardDefinition<unknown>[] = [
           incomeLimitInpatient={r.所得制限_入院}
           copayOutpatient={r.一部自己負担_通院}
           copayInpatient={r.一部自己負担_入院}
-          distribution={trial ? trial.distribution : getKodomoIryohiDistribution()}
           studentMedical={r.学生医療}
         />
       );
+    },
+    renderDetails: (data) => {
+      // 試作県（D-24）は、その県のデータセットから数えた分布を使う。岐阜は従来どおり。
+      const trial = getKodomoIryohiTrial(data.row.area_code);
+      return <ChildMedicalDetails distribution={trial ? trial.distribution : getKodomoIryohiDistribution()} />;
     },
   }),
   defineCard<KaigoPremiumRow>({
@@ -976,21 +1022,61 @@ export const CARD_REGISTRY: CardDefinition<unknown>[] = [
     resolveSourceLabel: (m) => getKaigoPremiumSourceLabel(m.kaigoInsurerName),
     renderVisualization: (data, m, suppressComparison) => {
       const r = data.row;
-      // 公開分（岐阜）なら従来の平均。それ以外（試作の県）は、その県のデータセットの平均
-      const averages = getKaigoPremium(m.areaCode) ? getKaigoAverages() : getKaigoAveragesTrial(m.prefectureName);
       return (
         <KaigoPremiumSummary
-          cityName={m.label}
           insurerName={r.市区町村名}
-          premiumCurrent={r.第9期月額基準保険料_円}
-          premiumPrevious={r.第8期月額基準保険料_円}
+          current={r.第9期月額基準保険料_円}
+          previous={r.第8期月額基準保険料_円}
           growthRate={r.伸び率}
-          certificationRate={r.要介護認定率}
-          nationalAverage={suppressComparison ? null : averages.national}
-          prefectureAverage={suppressComparison ? null : averages.prefecture}
+          averages={suppressComparison ? NO_KAIGO_AVERAGES : kaigoAveragesOf(m)}
         />
       );
     },
+    renderDetails: (data, m, suppressComparison) => <KaigoDetails certificationRate={data.row.要介護認定率} averages={suppressComparison ? NO_KAIGO_AVERAGES : kaigoAveragesOf(m)} />,
+  }),
+  // 子ども医療費助成と介護保険料を、選んだ市町村と並べる（2026-12-15 UIプロトタイプ）。選択欄はこのカードに1つだけ
+  defineCard<{ kodomo: KodomoIryohiRow | null; kaigo: KaigoPremiumRow | null; kodomoPeriod: string; kaigoPeriod: string }>({
+    id: "kurashi-compare",
+    gridSize: "wide",
+    pick: true,
+    hideWhenEmpty: true,
+    tab: "kurashi",
+    order: 25,
+    title: t("card-life-compare"),
+    updateFrequency: t("freq-once-a-year"),
+    sourceLabel: `${t("src-cfa-child-medical")}${t("ui-list-sep")}${t("src-mhlw")}`,
+    periodOf: () => undefined,
+    resolve: (m) => {
+      if (m.kind === "ward") return null;
+      const a = getKodomoIryohi(m.areaCode) ?? getKodomoIryohiTrial(m.areaCode);
+      const b = getKaigoPremium(m.areaCode) ?? getKaigoPremiumTrial(m);
+      if (!a && !b) return null;
+      const metas = [a?.meta, b?.meta].flatMap((x) => (x ? [x] : []));
+      const fetched = metas.flatMap((x) => (x.fetchedAt ? [x.fetchedAt] : [])).sort();
+      return {
+        row: { kodomo: a?.row ?? null, kaigo: b?.row ?? null, kodomoPeriod: a?.meta.periodLabel ?? "", kaigoPeriod: b?.meta.periodLabel ?? "" },
+        meta: {
+          updated: metas.map((x) => x.updated).sort().at(-1) ?? "-",
+          fetchedAt: fetched[0],
+          links: [
+            ...(a ? [{ label: t("src-cfa-child-medical"), url: a.meta.sourceUrl ?? pickSourceUrl(a.meta.sources?.at(-1)) }] : []),
+            ...(b ? [{ label: t("src-mhlw"), url: b.meta.sourceUrl ?? pickSourceUrl(b.meta.sources?.at(-1)) }] : []),
+          ],
+        },
+      };
+    },
+    renderVisualization: (data, m, suppressComparison) => (
+      <LifeCompareCard
+        selfLabel={m.label}
+        selfCode={m.areaCode}
+        kodomo={data.row.kodomo}
+        kaigo={data.row.kaigo?.第9期月額基準保険料_円 ?? null}
+        averages={suppressComparison ? NO_KAIGO_AVERAGES : kaigoAveragesOf(m)}
+        kodomoPeriod={data.row.kodomoPeriod}
+        kaigoPeriod={data.row.kaigoPeriod}
+      />
+    ),
+    renderDetails: () => <p>{t("lc-note")}</p>,
   }),
   defineCard<FurusatoRow>({
     id: "m4-5-furusato",
@@ -1002,36 +1088,8 @@ export const CARD_REGISTRY: CardDefinition<unknown>[] = [
     note: t("note-furusato"),
     // 試作（D-24）：公開分に無い area_code は試作データ（公開用ビルドでは常に null）
     resolve: (m) => getFurusato(m.areaCode) ?? getFurusatoTrial(m.areaCode),
-    renderVisualization: (data, _m, suppressComparison) => {
-      const r = data.row;
-      const cIn = r.comparison.一人あたり受入額_円;
-      const cOut = r.comparison.一人あたり控除額_円;
-      const cmp = (c: typeof cIn) =>
-        suppressComparison
-          ? undefined
-          : {
-              rankSuffix: tf("p-rank-national", { rank: `${c.rank}`, total: `${c.rank_out_of}` }),
-              averageText: tf("p-similar-avg", { group: similarGroupLabel(c.group_code), amount: tf("p-yen", { amount: yenAmountMan(c.group_average) }) }),
-            };
-      return (
-        <FurusatoCard
-          intake={{
-            amountYen: r.受入_金額_円,
-            perCapitaYen: r.一人あたり受入額_円,
-            detailLabel: t("fu-count"),
-            detailValue: tf("p-fu-count", { n: formatManUnit(r.受入_件数) }),
-            comparison: cmp(cIn),
-          }}
-          deduction={{
-            amountYen: r.控除_市町村民税_控除額_円,
-            perCapitaYen: r.一人あたり控除額_円,
-            detailLabel: t("fu-people"),
-            detailValue: tf("p-people", { n: formatManUnit(r.控除_市町村民税_人数) }),
-            comparison: cmp(cOut),
-          }}
-        />
-      );
-    },
+    renderVisualization: (data, _m, suppressComparison) => <FurusatoCard {...furusatoBlocks(data.row, suppressComparison)} />,
+    renderDetails: (data, _m, suppressComparison) => <FurusatoDetails {...furusatoBlocks(data.row, suppressComparison)} />,
   }),
   // 森林環境譲与税（L-8）。読む県は forest-tax.ts がこのビルドに含まれる県だけに絞る。
   defineCard<ForestTaxRow>({
@@ -1042,7 +1100,7 @@ export const CARD_REGISTRY: CardDefinition<unknown>[] = [
     updateFrequency: t("freq-once-a-year"),
     sourceLabel: t("src-forest-municipal"),
     note: t("note-forest-municipal"),
-    resolve: (m) => getForestTax(m.areaCode),
+    resolve: (m) => withLinks(getForestTax(m.areaCode), forestLinks(m.label)),
     renderVisualization: (data) => {
       const r = data.row;
       return (
@@ -1055,10 +1113,12 @@ export const CARD_REGISTRY: CardDefinition<unknown>[] = [
         />
       );
     },
+    renderDetails: (data) => <ForestTaxDetails jouyoYen={data.row.jouyo_yen} katsuyoYen={data.row.katsuyo_yen} tsumitateYen={data.row.kikin_tsumitate_yen} />,
   }),
   // 次版の拡充（L-18・2026-11-08）：医療・保育所等・学校・園。最新値のみ（推移は trends/kurashi）。
   defineCard<{ items: FactItem[] }>({
     id: "l18-medical",
+    mark: "cross",
     tab: "kurashi",
     order: 50,
     title: t("card-medical"),
@@ -1066,21 +1126,24 @@ export const CARD_REGISTRY: CardDefinition<unknown>[] = [
     sourceLabel: t("src-ssds-estat"),
     note: t("tn-iryo"),
     resolve: (m) => getMedicalCard(m.areaCode),
-    renderVisualization: (data) => <FactGridCard items={data.row.items} />,
+    renderVisualization: (data) => <FactGridCard items={data.row.items} caption={t("card-medical")} />,
   }),
   defineCard<{ items: FactItem[] }>({
     id: "l18-nursery",
+    mark: "baby",
     tab: "kurashi",
     order: 60,
     title: t("card-nursery"),
     updateFrequency: t("freq-once-a-year"),
     sourceLabel: t("src-ssds-cfa"),
     note: `${t("tn-nursery")} ${t("tn-nursery-cap")}`,
-    resolve: (m) => getNurseryCard(m.areaCode),
-    renderVisualization: (data) => <FactGridCard items={data.row.items} />,
+    resolve: (m) => withLinks(getNurseryCard(m.areaCode), nurseryLinks),
+    renderVisualization: (data) => <FactGridCard items={data.row.items} caption={t("card-nursery")} />,
   }),
   defineCard<{ items: FactItem[] }>({
     id: "l18-school",
+    mark: "school",
+    periodOf: (data) => commonWhen(data.row.items),
     tab: "kurashi",
     order: 70,
     title: t("card-school"),
@@ -1088,7 +1151,7 @@ export const CARD_REGISTRY: CardDefinition<unknown>[] = [
     sourceLabel: t("src-ssds-estat"),
     note: t("tn-school"),
     resolve: (m) => getSchoolCard(m.areaCode),
-    renderVisualization: (data) => <FactGridCard items={data.row.items} />,
+    renderVisualization: (data) => <SchoolTable items={data.row.items} caption={t("card-school")} />,
   }),
 ];
 
@@ -1129,7 +1192,7 @@ export function listTrendsCategories(): TrendsCategoryMeta[] {
     category: c.trendsCategory!,
     tab: c.tab,
     tabLabel: ENTRANCE_TABS.find((et) => et.tab === c.tab)?.label ?? c.tab,
-    cardTitle: c.title,
+    cardTitle: c.trendsTitle ?? c.title,
     cardId: c.id,
   }));
 }

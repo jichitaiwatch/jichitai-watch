@@ -2889,6 +2889,595 @@
      "check": null
     }
    ]
+  },
+  {
+   "label": "令和元年第4回定例会",
+   "year": 2019,
+   "source": {
+    "file": "2019giketu.pdf",
+    "format": "text-pdf-table",
+    "sha256": "005b37f3c7f02a3b02cf44f91ab0fd444bd547311fb581252ce87c9796d810b3",
+    "kind": "議決書（平成31年・令和元年の一覧）",
+    "url": "https://www.town.shirakawa.lg.jp/_res/projects/default_project/_page_/001/002/064/2019giketu.pdf",
+    "page_url": "https://www.town.shirakawa.lg.jp/chousei/gikai/1002058/1002064.html",
+    "fetched_at": "2026-12-12"
+   },
+   "items": [
+    {
+     "no": "54",
+     "title": "白川町附属機関設置条例の制定について",
+     "date": "令和元年12月17日",
+     "result_orig": "原案可決",
+     "check": null
+    },
+    {
+     "no": "55",
+     "title": "白川町動物適正飼養条例の制定について",
+     "date": "令和元年12月17日",
+     "result_orig": "原案可決",
+     "check": null
+    },
+    {
+     "no": "56",
+     "title": "白川町常勤の特別職職員の給与に関する条例及び白川町議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部を改正する条例について",
+     "date": "令和元年12月17日",
+     "result_orig": "原案可決",
+     "check": null
+    },
+    {
+     "no": "57",
+     "title": "白川町職員の給与に関する条例の一部を改正する条例について",
+     "date": "令和元年12月17日",
+     "result_orig": "原案可決",
+     "check": null
+    },
+    {
+     "no": "58",
+     "title": "白川町会計年度任用職員の給与及び費用弁償に関する条例の一部を改正する条例について",
+     "date": "令和元年12月17日",
+     "result_orig": "原案可決",
+     "check": null
+    },
+    {
+     "no": "59",
+     "title": "地方公務員法及び地方自治法の一部を改正する法律の施行に伴う関係条例の整備に関する条例について",
+     "date": "令和元年12月17日",
+     "result_orig": "原案可決",
+     "check": null
+    },
+    {
+     "no": "60",
+     "title": "白川町国民健康保険条例の一部を改正する条例について",
+     "date": "令和元年12月17日",
+     "result_orig": "原案可決",
+     "check": null
+    },
+    {
+     "no": "61",
+     "title": "岐阜県市町村職員退職手当組合を組織する地方公共団体の数の減少及び岐阜県市町村職員退職手当組合規約の変更に関する協議について",
+     "date": "令和元年12月17日",
+     "result_orig": "原案可決",
+     "check": null
+    },
+    {
+     "no": "62",
+     "title": "町道路線の廃止について",
+     "date": "令和元年12月17日",
+     "result_orig": "原案可決",
+     "check": null
+    },
+    {
+     "no": "63",
+     "title": "町道路線の認定について",
+     "date": "令和元年12月17日",
+     "result_orig": "原案可決",
+     "check": null
+    },
+    {
+     "no": "64",
+     "title": "令和元年度白川町一般会計補正予算（第４号）",
+     "date": "令和元年12月18日",
+     "result_orig": "原案可決",
+     "check": null
+    },
+    {
+     "no": "65",
+     "title": "令和元年度白川町国民健康保険特別会計補正予算（第２号）",
+     "date": "令和元年12月18日",
+     "result_orig": "原案可決",
+     "check": null
+    },
+    {
+     "no": "66",
+     "title": "令和元年度白川町簡易水道特別会計補正予算（第２号）",
+     "date": "令和元年12月18日",
+     "result_orig": "原案可決",
+     "check": null
+    },
+    {
+     "no": "67",
+     "title": "令和元年度白川町介護保険特別会計補正予算（第２号）",
+     "date": "令和元年12月18日",
+     "result_orig": "原案可決",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和元年第4回臨時会",
+   "year": 2019,
+   "source": {
+    "file": "2019giketu.pdf",
+    "format": "text-pdf-table",
+    "sha256": "005b37f3c7f02a3b02cf44f91ab0fd444bd547311fb581252ce87c9796d810b3",
+    "kind": "議決書（平成31年・令和元年の一覧）",
+    "url": "https://www.town.shirakawa.lg.jp/_res/projects/default_project/_page_/001/002/064/2019giketu.pdf",
+    "page_url": "https://www.town.shirakawa.lg.jp/chousei/gikai/1002058/1002064.html",
+    "fetched_at": "2026-12-12"
+   },
+   "items": [
+    {
+     "no": "52",
+     "title": "白川町コミュニティバス条例の一部を改正する条例について",
+     "date": "令和元年11月11日",
+     "result_orig": "原案可決",
+     "check": null
+    },
+    {
+     "no": "53",
+     "title": "財産の取得について",
+     "date": "令和元年11月11日",
+     "result_orig": "原案可決",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和元年第3回定例会",
+   "year": 2019,
+   "source": {
+    "file": "2019giketu.pdf",
+    "format": "text-pdf-table",
+    "sha256": "005b37f3c7f02a3b02cf44f91ab0fd444bd547311fb581252ce87c9796d810b3",
+    "kind": "議決書（平成31年・令和元年の一覧）",
+    "url": "https://www.town.shirakawa.lg.jp/_res/projects/default_project/_page_/001/002/064/2019giketu.pdf",
+    "page_url": "https://www.town.shirakawa.lg.jp/chousei/gikai/1002058/1002064.html",
+    "fetched_at": "2026-12-12"
+   },
+   "items": [
+    {
+     "no": "35",
+     "title": "白川町印鑑条例の一部を改正する条例について",
+     "date": "令和元年9月11日",
+     "result_orig": "原案可決",
+     "check": null
+    },
+    {
+     "no": "36",
+     "title": "成年被後見人等の権利の制限に係る措置の適正化等を図るための関係法律の整備に関する法律の制定に伴う関係条例の整備に関する条例について",
+     "date": "令和元年9月11日",
+     "result_orig": "原案可決",
+     "check": null
+    },
+    {
+     "no": "37",
+     "title": "白川町福祉医療費助成に関する条例の一部を改正する条例について",
+     "date": "令和元年9月11日",
+     "result_orig": "原案可決",
+     "check": null
+    },
+    {
+     "no": "38",
+     "title": "白川町災害弔慰金の支給等に関する条例の一部を改正する条例について",
+     "date": "令和元年9月11日",
+     "result_orig": "原案可決",
+     "check": null
+    },
+    {
+     "no": "39",
+     "title": "白川町農業基盤整備事業分担金徴収条例の一部を改正する条例について",
+     "date": "令和元年9月11日",
+     "result_orig": "原案可決",
+     "check": null
+    },
+    {
+     "no": "40",
+     "title": "白川町水道給水条例の一部を改正する条例について",
+     "date": "令和元年9月11日",
+     "result_orig": "原案可決",
+     "check": null
+    },
+    {
+     "no": "41",
+     "title": "白川町会計年度任用職員の給与及び費用弁償に関する条例の制定について",
+     "date": "令和元年9月11日",
+     "result_orig": "原案可決",
+     "check": null
+    },
+    {
+     "no": "42",
+     "title": "白川町過疎地域自立促進計画の変更について",
+     "date": "令和元年9月11日",
+     "result_orig": "原案可決",
+     "check": null
+    },
+    {
+     "no": "43",
+     "title": "白川町辺地に係る公共的施設の総合整備計画の策定について",
+     "date": "令和元年9月11日",
+     "result_orig": "原案可決",
+     "check": null
+    },
+    {
+     "no": "44",
+     "title": "町有財産の無償貸付について",
+     "date": "令和元年9月11日",
+     "result_orig": "原案可決",
+     "check": null
+    },
+    {
+     "no": "45",
+     "title": "中濃地域農業共済事務組合規約の変更に関する協議について",
+     "date": "令和元年9月11日",
+     "result_orig": "原案可決",
+     "check": null
+    },
+    {
+     "no": "46",
+     "title": "中濃地域農業共済事務組合の解散に関する協議について",
+     "date": "令和元年9月11日",
+     "result_orig": "原案可決",
+     "check": null
+    },
+    {
+     "no": "47",
+     "title": "中濃地域農業共済事務組合の解散に伴う財産処分に関する協議について",
+     "date": "令和元年9月11日",
+     "result_orig": "原案可決",
+     "check": null
+    },
+    {
+     "no": "48",
+     "title": "令和元年度白川町一般会計補正予算（第３号）",
+     "date": "令和元年9月20日",
+     "result_orig": "原案可決",
+     "check": null
+    },
+    {
+     "no": "49",
+     "title": "令和元年度白川町国民健康保険特別会計補正予算（第１号）",
+     "date": "令和元年9月20日",
+     "result_orig": "原案可決",
+     "check": null
+    },
+    {
+     "no": "50",
+     "title": "令和元年度白川町簡易水道特別会計補正予算（第１号）",
+     "date": "令和元年9月20日",
+     "result_orig": "原案可決",
+     "check": null
+    },
+    {
+     "no": "51",
+     "title": "令和元年度白川町介護保険特別会計補正予算（第１号）",
+     "date": "令和元年9月20日",
+     "result_orig": "原案可決",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和元年第3回臨時会",
+   "year": 2019,
+   "source": {
+    "file": "2019giketu.pdf",
+    "format": "text-pdf-table",
+    "sha256": "005b37f3c7f02a3b02cf44f91ab0fd444bd547311fb581252ce87c9796d810b3",
+    "kind": "議決書（平成31年・令和元年の一覧）",
+    "url": "https://www.town.shirakawa.lg.jp/_res/projects/default_project/_page_/001/002/064/2019giketu.pdf",
+    "page_url": "https://www.town.shirakawa.lg.jp/chousei/gikai/1002058/1002064.html",
+    "fetched_at": "2026-12-12"
+   },
+   "items": [
+    {
+     "no": "34",
+     "title": "白川町環境条例の一部を改正する条例について",
+     "date": "令和元年8月8日",
+     "result_orig": "原案可決",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和元年第2回定例会",
+   "year": 2019,
+   "source": {
+    "file": "2019giketu.pdf",
+    "format": "text-pdf-table",
+    "sha256": "005b37f3c7f02a3b02cf44f91ab0fd444bd547311fb581252ce87c9796d810b3",
+    "kind": "議決書（平成31年・令和元年の一覧）",
+    "url": "https://www.town.shirakawa.lg.jp/_res/projects/default_project/_page_/001/002/064/2019giketu.pdf",
+    "page_url": "https://www.town.shirakawa.lg.jp/chousei/gikai/1002058/1002064.html",
+    "fetched_at": "2026-12-12"
+   },
+   "items": [
+    {
+     "no": "27",
+     "title": "白川町森林環境譲与税基金条例の制定について",
+     "date": "令和元年6月18日",
+     "result_orig": "原案可決",
+     "check": null
+    },
+    {
+     "no": "28",
+     "title": "白川町非常勤の特別職職員の報酬及び費用弁償に関する条例の一部を改正する条例について",
+     "date": "令和元年6月18日",
+     "result_orig": "原案可決",
+     "check": null
+    },
+    {
+     "no": "29",
+     "title": "白川町小学校及び中学校の設置等に関する条例及び白川町学校給食共同調理場条例の一部を改正する条例について",
+     "date": "令和元年6月18日",
+     "result_orig": "原案可決",
+     "check": null
+    },
+    {
+     "no": "30",
+     "title": "消費税率及び地方消費税率の改正に伴う関係条例の整備に関する条例について",
+     "date": "令和元年6月18日",
+     "result_orig": "原案可決",
+     "check": null
+    },
+    {
+     "no": "31",
+     "title": "白川町公民館条例等の一部を改正する条例について",
+     "date": "令和元年6月18日",
+     "result_orig": "原案可決",
+     "check": null
+    },
+    {
+     "no": "32",
+     "title": "白川町デイサービスセンターの設置及び管理に関する条例の全部を改正する条例について",
+     "date": "令和元年6月18日",
+     "result_orig": "原案可決",
+     "check": null
+    },
+    {
+     "no": "33",
+     "title": "令和元年度白川町一般会計補正予算（第１号）",
+     "date": "令和元年6月19日",
+     "result_orig": "原案可決",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "平成31年第2回臨時会",
+   "year": 2019,
+   "source": {
+    "file": "2019giketu.pdf",
+    "format": "text-pdf-table",
+    "sha256": "005b37f3c7f02a3b02cf44f91ab0fd444bd547311fb581252ce87c9796d810b3",
+    "kind": "議決書（平成31年・令和元年の一覧）",
+    "url": "https://www.town.shirakawa.lg.jp/_res/projects/default_project/_page_/001/002/064/2019giketu.pdf",
+    "page_url": "https://www.town.shirakawa.lg.jp/chousei/gikai/1002058/1002064.html",
+    "fetched_at": "2026-12-12"
+   },
+   "items": [
+    {
+     "no": "25",
+     "title": "ブロック塀・冷房設備対応臨時特例交付金事業白川北・蘇原・黒川・佐見小学校空調設備設置工事請負契約の締結について",
+     "date": "平成31年4月15日",
+     "result_orig": "原案可決",
+     "check": null
+    },
+    {
+     "no": "26",
+     "title": "ブロック塀・冷房設備対応臨時特例交付金事業中学校空調設備設置工事請負契約の締結について",
+     "date": "平成31年4月15日",
+     "result_orig": "原案可決",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "平成31年第1回定例会",
+   "year": 2019,
+   "source": {
+    "file": "2019giketu.pdf",
+    "format": "text-pdf-table",
+    "sha256": "005b37f3c7f02a3b02cf44f91ab0fd444bd547311fb581252ce87c9796d810b3",
+    "kind": "議決書（平成31年・令和元年の一覧）",
+    "url": "https://www.town.shirakawa.lg.jp/_res/projects/default_project/_page_/001/002/064/2019giketu.pdf",
+    "page_url": "https://www.town.shirakawa.lg.jp/chousei/gikai/1002058/1002064.html",
+    "fetched_at": "2026-12-12"
+   },
+   "items": [
+    {
+     "no": "2",
+     "title": "平成３１年度白川町一般会計予算",
+     "date": "平成31年3月15日",
+     "result_orig": "原案可決",
+     "check": null
+    },
+    {
+     "no": "3",
+     "title": "平成３１年度白川町国民健康保険特別会計予算",
+     "date": "平成31年3月15日",
+     "result_orig": "原案可決",
+     "check": null
+    },
+    {
+     "no": "4",
+     "title": "平成３１年度白川町簡易水道特別会計予算",
+     "date": "平成31年3月15日",
+     "result_orig": "原案可決",
+     "check": null
+    },
+    {
+     "no": "5",
+     "title": "平成３１年度白川町地域振興券交付事業特別会計予算",
+     "date": "平成31年3月15日",
+     "result_orig": "原案可決",
+     "check": null
+    },
+    {
+     "no": "6",
+     "title": "平成３１年度白川町介護保険特別会計予算",
+     "date": "平成31年3月15日",
+     "result_orig": "原案可決",
+     "check": null
+    },
+    {
+     "no": "7",
+     "title": "平成３１年度白川町後期高齢者医療特別会計予算",
+     "date": "平成31年3月15日",
+     "result_orig": "原案可決",
+     "check": null
+    },
+    {
+     "no": "8",
+     "title": "白川町出産育児給付金等の支給に関する条例の全部を改正する条例について",
+     "date": "平成31年3月4日",
+     "result_orig": "原案可決",
+     "check": null
+    },
+    {
+     "no": "9",
+     "title": "白川町議会の議決すべき事件に関する条例の一部を改正する条例について",
+     "date": "平成31年3月4日",
+     "result_orig": "原案可決",
+     "check": null
+    },
+    {
+     "no": "10",
+     "title": "白川町職員の勤務時間、休暇等に関する条例の一部を改正する条例について",
+     "date": "平成31年3月4日",
+     "result_orig": "原案可決",
+     "check": null
+    },
+    {
+     "no": "11",
+     "title": "白川町職員の自己啓発等休業に関する条例の一部を改正する条例について",
+     "date": "平成31年3月4日",
+     "result_orig": "原案可決",
+     "check": null
+    },
+    {
+     "no": "12",
+     "title": "美濃白川楽集館の設置及び管理に関する条例の一部を改正する条例について",
+     "date": "平成31年3月4日",
+     "result_orig": "原案可決",
+     "check": null
+    },
+    {
+     "no": "13",
+     "title": "白川町福祉医療費助成に関する条例の一部を改正する条例について",
+     "date": "平成31年3月4日",
+     "result_orig": "原案可決",
+     "check": null
+    },
+    {
+     "no": "14",
+     "title": "白川町災害弔慰金の支給等に関する条例の一部を改正する条例について",
+     "date": "平成31年3月4日",
+     "result_orig": "原案可決",
+     "check": null
+    },
+    {
+     "no": "15",
+     "title": "白川町国民健康保険条例の一部を改正する条例について",
+     "date": "平成31年3月4日",
+     "result_orig": "原案可決",
+     "check": null
+    },
+    {
+     "no": "16",
+     "title": "白川町クオーレふれあいの里の設置及び管理に関する条例の一部を改正する条例について",
+     "date": "平成31年3月4日",
+     "result_orig": "原案可決",
+     "check": null
+    },
+    {
+     "no": "17",
+     "title": "せせらぎの里美濃白川ふるさと体験村の設置及び管理に関する条例の一部を改正する条例について",
+     "date": "平成31年3月4日",
+     "result_orig": "原案可決",
+     "check": null
+    },
+    {
+     "no": "18",
+     "title": "白川町農園付きコテージ設置及び管理に関する条例の一部を改正する条例について",
+     "date": "平成31年3月4日",
+     "result_orig": "原案可決",
+     "check": null
+    },
+    {
+     "no": "19",
+     "title": "新白川温泉施設の設置及び管理に関する条例の一部を改正する条例について",
+     "date": "平成31年3月4日",
+     "result_orig": "原案可決",
+     "check": null
+    },
+    {
+     "no": "20",
+     "title": "白川町水道布設工事監督者の配置基準及び資格基準並びに水道技術管理者の資格基準に関する条例の一部を改正する条例について",
+     "date": "平成31年3月4日",
+     "result_orig": "原案可決",
+     "check": null
+    },
+    {
+     "no": "21",
+     "title": "白川町介護予防拠点施設の設置及び管理に関する条例の全部廃止について",
+     "date": "平成31年3月4日",
+     "result_orig": "原案可決",
+     "check": null
+    },
+    {
+     "no": "22",
+     "title": "公の施設の指定管理者の指定について",
+     "date": "平成31年3月4日",
+     "result_orig": "原案可決",
+     "check": null
+    },
+    {
+     "no": "23",
+     "title": "平成３０年度白川町一般会計補正予算（第７号）",
+     "date": "平成31年3月4日",
+     "result_orig": "原案可決",
+     "check": null
+    },
+    {
+     "no": "24",
+     "title": "平成３０年度白川町簡易水道特別会計補正予算（第３号）",
+     "date": "平成31年3月4日",
+     "result_orig": "原案可決",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "平成31年第1回臨時会",
+   "year": 2019,
+   "source": {
+    "file": "2019giketu.pdf",
+    "format": "text-pdf-table",
+    "sha256": "005b37f3c7f02a3b02cf44f91ab0fd444bd547311fb581252ce87c9796d810b3",
+    "kind": "議決書（平成31年・令和元年の一覧）",
+    "url": "https://www.town.shirakawa.lg.jp/_res/projects/default_project/_page_/001/002/064/2019giketu.pdf",
+    "page_url": "https://www.town.shirakawa.lg.jp/chousei/gikai/1002058/1002064.html",
+    "fetched_at": "2026-12-12"
+   },
+   "items": [
+    {
+     "no": "1",
+     "title": "平成３０年度白川町一般会計補正予算（第６号）",
+     "date": "平成31年2月21日",
+     "result_orig": "原案可決",
+     "check": null
+    }
+   ]
   }
  ]
 }

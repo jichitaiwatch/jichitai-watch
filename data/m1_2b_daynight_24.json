@@ -1,0 +1,547 @@
+{
+  "sources": [
+    {
+      "source_url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000032214141&fileKind=0",
+      "source_page": "https://www.e-stat.go.jp/stat-search/files?page=1&layout=dataset&toukei=00200521&tstat=000001136464&tclass1=000001136469&stat_infid=000032214141",
+      "stat_name": "令和2年国勢調査 従業地・通学地による人口・就業状態等集計",
+      "table_title": "第１－１表　男女，年齢（5歳階級），常住地又は従業地・通学地別人口及び昼夜間人口比率－全国，都道府県，市区町村",
+      "statInfId": "000032214141",
+      "fetched_at": "2026-08-28T20:03:48+09:00",
+      "source_file_hash": "8c1a3b731617c421ddae723439531985308332d8941849e8a9b6dfa6b72b37a5"
+    }
+  ],
+  "period": "令和2年(2020)国勢調査",
+  "updated": "2026-10-17",
+  "notes": [
+    "昼夜間人口比率は統計表に算出済みの値（男女=『0_総数』・年齢=『00_総数』の行）をそのまま格納した。自前計算していない。",
+    "100が昼夜均衡。単位表記は原表にも無い。全国は100。",
+    "対象は三重県内の市区町村29件（自治体マスタ data/municipality_master_24.json の団体。政令指定都市の区の行は含めない）。都道府県行・全国行は含まない。D-24 の試作（公開しない）。",
+    "地域コードは国勢調査の5桁（例 21201=岐阜市、21000=岐阜県、00000=全国）。住民基本台帳の6桁体系（例 212016）とは別体系であり、data/m1_1a_population_timeseries.json の 市区町村コード と直接結合できない（先頭5桁での結合が必要）。",
+    "入力は取得済みのローカルファイルのみを使用し、本ファイル生成時に再ダウンロードはしていない。",
+    "comparison（全国平均・類似団体平均・全国順位・百分位）は2026-09-26追加（F-5・A-14）。docs/similar-group-aggregation-design.md §3・§4の集計段の定義に従う。母集団M = 区分マスタ（総務省 類似団体別市町村財政指数表・1741団体）∩ 全国集約ファイル（本ファイル冒頭sourcesと同一の統計表ID000032214141）に数値がある団体 = 1740団体。national_average は母集団Mの単純算術平均、group_average は束ね後区分ごとの単純算術平均（average_method=\"unweighted_mean\"）。束ね写像：政令指定都市・中核市・施行時特例市・特別区は『大都市』に統合。それ以外は類団区分の原ラベルをそのまま使う（一般市・町村で同一ラベルの区分は同一グループとして束ねる）。content-spec-v1.md §7.2の定義どおり本指標の主比較は類似団体平均（比較=類団）。rank は母集団M内での値の降順順位（1=最大値。同値は同順位・次の順位を飛ばすcompetition ranking）。percentile = (rank_out_of − rank + 1) / rank_out_of × 100（小数第1位）。評価語・評価色・複合スコアは付与していない（20260808_decisions.md D-4／D-6／D-18）。"
+  ],
+  "data": [
+    {
+      "area_code": "242012",
+      "市区町村コード": "24201",
+      "都道府県": "三重県",
+      "市区町村名": "津市",
+      "昼夜間人口比率": 102.84843,
+      "comparison": {
+        "value": 102.84843,
+        "national_average": 98.4,
+        "group_code": "Ⅳ－３",
+        "group_average": 92.2,
+        "rank": 335,
+        "rank_out_of": 1740,
+        "percentile": 80.8,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1740市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、本統計に数値がある団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。"
+      }
+    },
+    {
+      "area_code": "242021",
+      "市区町村コード": "24202",
+      "都道府県": "三重県",
+      "市区町村名": "四日市市",
+      "昼夜間人口比率": 104.70461,
+      "comparison": {
+        "value": 104.70461,
+        "national_average": 98.4,
+        "group_code": "大都市",
+        "group_average": 115.8,
+        "rank": 223,
+        "rank_out_of": 1740,
+        "percentile": 87.2,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1740市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、本統計に数値がある団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。"
+      }
+    },
+    {
+      "area_code": "242039",
+      "市区町村コード": "24203",
+      "都道府県": "三重県",
+      "市区町村名": "伊勢市",
+      "昼夜間人口比率": 100.15803,
+      "comparison": {
+        "value": 100.15803,
+        "national_average": 98.4,
+        "group_code": "Ⅲ－３",
+        "group_average": 94.0,
+        "rank": 562,
+        "rank_out_of": 1740,
+        "percentile": 67.8,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1740市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、本統計に数値がある団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。"
+      }
+    },
+    {
+      "area_code": "242047",
+      "市区町村コード": "24204",
+      "都道府県": "三重県",
+      "市区町村名": "松阪市",
+      "昼夜間人口比率": 95.69386,
+      "comparison": {
+        "value": 95.69386,
+        "national_average": 98.4,
+        "group_code": "Ⅳ－２",
+        "group_average": 95.5,
+        "rank": 961,
+        "rank_out_of": 1740,
+        "percentile": 44.8,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1740市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、本統計に数値がある団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。"
+      }
+    },
+    {
+      "area_code": "242055",
+      "市区町村コード": "24205",
+      "都道府県": "三重県",
+      "市区町村名": "桑名市",
+      "昼夜間人口比率": 92.75032,
+      "comparison": {
+        "value": 92.75032,
+        "national_average": 98.4,
+        "group_code": "Ⅲ－２",
+        "group_average": 95.3,
+        "rank": 1186,
+        "rank_out_of": 1740,
+        "percentile": 31.9,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1740市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、本統計に数値がある団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。"
+      }
+    },
+    {
+      "area_code": "242071",
+      "市区町村コード": "24207",
+      "都道府県": "三重県",
+      "市区町村名": "鈴鹿市",
+      "昼夜間人口比率": 94.64609,
+      "comparison": {
+        "value": 94.64609,
+        "national_average": 98.4,
+        "group_code": "Ⅳ－２",
+        "group_average": 95.5,
+        "rank": 1049,
+        "rank_out_of": 1740,
+        "percentile": 39.8,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1740市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、本統計に数値がある団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。"
+      }
+    },
+    {
+      "area_code": "242080",
+      "市区町村コード": "24208",
+      "都道府県": "三重県",
+      "市区町村名": "名張市",
+      "昼夜間人口比率": 88.36713,
+      "comparison": {
+        "value": 88.36713,
+        "national_average": 98.4,
+        "group_code": "Ⅱ－２",
+        "group_average": 97.3,
+        "rank": 1411,
+        "rank_out_of": 1740,
+        "percentile": 19.0,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1740市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、本統計に数値がある団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。"
+      }
+    },
+    {
+      "area_code": "242098",
+      "市区町村コード": "24209",
+      "都道府県": "三重県",
+      "市区町村名": "尾鷲市",
+      "昼夜間人口比率": 102.96579,
+      "comparison": {
+        "value": 102.96579,
+        "national_average": 98.4,
+        "group_code": "Ⅰ－３",
+        "group_average": 97.4,
+        "rank": 321,
+        "rank_out_of": 1740,
+        "percentile": 81.6,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1740市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、本統計に数値がある団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。"
+      }
+    },
+    {
+      "area_code": "242101",
+      "市区町村コード": "24210",
+      "都道府県": "三重県",
+      "市区町村名": "亀山市",
+      "昼夜間人口比率": 99.85552,
+      "comparison": {
+        "value": 99.85552,
+        "national_average": 98.4,
+        "group_code": "Ⅰ－２",
+        "group_average": 102.2,
+        "rank": 602,
+        "rank_out_of": 1740,
+        "percentile": 65.5,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1740市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、本統計に数値がある団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。"
+      }
+    },
+    {
+      "area_code": "242110",
+      "市区町村コード": "24211",
+      "都道府県": "三重県",
+      "市区町村名": "鳥羽市",
+      "昼夜間人口比率": 106.00856,
+      "comparison": {
+        "value": 106.00856,
+        "national_average": 98.4,
+        "group_code": "Ⅰ－１",
+        "group_average": 99.5,
+        "rank": 179,
+        "rank_out_of": 1740,
+        "percentile": 89.8,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1740市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、本統計に数値がある団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。"
+      }
+    },
+    {
+      "area_code": "242128",
+      "市区町村コード": "24212",
+      "都道府県": "三重県",
+      "市区町村名": "熊野市",
+      "昼夜間人口比率": 101.81021,
+      "comparison": {
+        "value": 101.81021,
+        "national_average": 98.4,
+        "group_code": "Ⅰ－３",
+        "group_average": 97.4,
+        "rank": 415,
+        "rank_out_of": 1740,
+        "percentile": 76.2,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1740市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、本統計に数値がある団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。"
+      }
+    },
+    {
+      "area_code": "242144",
+      "市区町村コード": "24214",
+      "都道府県": "三重県",
+      "市区町村名": "いなべ市",
+      "昼夜間人口比率": 110.40847,
+      "comparison": {
+        "value": 110.40847,
+        "national_average": 98.4,
+        "group_code": "Ⅰ－２",
+        "group_average": 102.2,
+        "rank": 92,
+        "rank_out_of": 1740,
+        "percentile": 94.8,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1740市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、本統計に数値がある団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。"
+      }
+    },
+    {
+      "area_code": "242152",
+      "市区町村コード": "24215",
+      "都道府県": "三重県",
+      "市区町村名": "志摩市",
+      "昼夜間人口比率": 93.39514,
+      "comparison": {
+        "value": 93.39514,
+        "national_average": 98.4,
+        "group_code": "Ⅰ－１",
+        "group_average": 99.5,
+        "rank": 1145,
+        "rank_out_of": 1740,
+        "percentile": 34.3,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1740市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、本統計に数値がある団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。"
+      }
+    },
+    {
+      "area_code": "242161",
+      "市区町村コード": "24216",
+      "都道府県": "三重県",
+      "市区町村名": "伊賀市",
+      "昼夜間人口比率": 106.92157,
+      "comparison": {
+        "value": 106.92157,
+        "national_average": 98.4,
+        "group_code": "Ⅱ－０",
+        "group_average": 98.7,
+        "rank": 156,
+        "rank_out_of": 1740,
+        "percentile": 91.1,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1740市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、本統計に数値がある団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。"
+      }
+    },
+    {
+      "area_code": "243035",
+      "市区町村コード": "24303",
+      "都道府県": "三重県",
+      "市区町村名": "木曽岬町",
+      "昼夜間人口比率": 95.16852,
+      "comparison": {
+        "value": 95.16852,
+        "national_average": 98.4,
+        "group_code": "Ⅱ－１",
+        "group_average": 96.9,
+        "rank": 1006,
+        "rank_out_of": 1740,
+        "percentile": 42.2,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1740市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、本統計に数値がある団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。"
+      }
+    },
+    {
+      "area_code": "243248",
+      "市区町村コード": "24324",
+      "都道府県": "三重県",
+      "市区町村名": "東員町",
+      "昼夜間人口比率": 87.01132,
+      "comparison": {
+        "value": 87.01132,
+        "national_average": 98.4,
+        "group_code": "Ⅴ－１",
+        "group_average": 94.6,
+        "rank": 1477,
+        "rank_out_of": 1740,
+        "percentile": 15.2,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1740市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、本統計に数値がある団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。"
+      }
+    },
+    {
+      "area_code": "243418",
+      "市区町村コード": "24341",
+      "都道府県": "三重県",
+      "市区町村名": "菰野町",
+      "昼夜間人口比率": 84.61007,
+      "comparison": {
+        "value": 84.61007,
+        "national_average": 98.4,
+        "group_code": "Ⅴ－１",
+        "group_average": 94.6,
+        "rank": 1569,
+        "rank_out_of": 1740,
+        "percentile": 9.9,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1740市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、本統計に数値がある団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。"
+      }
+    },
+    {
+      "area_code": "243434",
+      "市区町村コード": "24343",
+      "都道府県": "三重県",
+      "市区町村名": "朝日町",
+      "昼夜間人口比率": 83.15035,
+      "comparison": {
+        "value": 83.15035,
+        "national_average": 98.4,
+        "group_code": "Ⅲ－２",
+        "group_average": 95.3,
+        "rank": 1610,
+        "rank_out_of": 1740,
+        "percentile": 7.5,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1740市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、本統計に数値がある団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。"
+      }
+    },
+    {
+      "area_code": "243442",
+      "市区町村コード": "24344",
+      "都道府県": "三重県",
+      "市区町村名": "川越町",
+      "昼夜間人口比率": 95.19275,
+      "comparison": {
+        "value": 95.19275,
+        "national_average": 98.4,
+        "group_code": "Ⅳ－１",
+        "group_average": 98.1,
+        "rank": 1003,
+        "rank_out_of": 1740,
+        "percentile": 42.4,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1740市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、本統計に数値がある団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。"
+      }
+    },
+    {
+      "area_code": "244414",
+      "市区町村コード": "24441",
+      "都道府県": "三重県",
+      "市区町村名": "多気町",
+      "昼夜間人口比率": 104.48613,
+      "comparison": {
+        "value": 104.48613,
+        "national_average": 98.4,
+        "group_code": "Ⅲ－１",
+        "group_average": 98.5,
+        "rank": 230,
+        "rank_out_of": 1740,
+        "percentile": 86.8,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1740市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、本統計に数値がある団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。"
+      }
+    },
+    {
+      "area_code": "244422",
+      "市区町村コード": "24442",
+      "都道府県": "三重県",
+      "市区町村名": "明和町",
+      "昼夜間人口比率": 88.2691,
+      "comparison": {
+        "value": 88.2691,
+        "national_average": 98.4,
+        "group_code": "Ⅴ－１",
+        "group_average": 94.6,
+        "rank": 1414,
+        "rank_out_of": 1740,
+        "percentile": 18.8,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1740市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、本統計に数値がある団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。"
+      }
+    },
+    {
+      "area_code": "244431",
+      "市区町村コード": "24443",
+      "都道府県": "三重県",
+      "市区町村名": "大台町",
+      "昼夜間人口比率": 95.98523,
+      "comparison": {
+        "value": 95.98523,
+        "national_average": 98.4,
+        "group_code": "Ⅱ－２",
+        "group_average": 97.3,
+        "rank": 944,
+        "rank_out_of": 1740,
+        "percentile": 45.8,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1740市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、本統計に数値がある団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。"
+      }
+    },
+    {
+      "area_code": "244619",
+      "市区町村コード": "24461",
+      "都道府県": "三重県",
+      "市区町村名": "玉城町",
+      "昼夜間人口比率": 96.50289,
+      "comparison": {
+        "value": 96.50289,
+        "national_average": 98.4,
+        "group_code": "Ⅳ－１",
+        "group_average": 98.1,
+        "rank": 904,
+        "rank_out_of": 1740,
+        "percentile": 48.1,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1740市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、本統計に数値がある団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。"
+      }
+    },
+    {
+      "area_code": "244708",
+      "市区町村コード": "24470",
+      "都道府県": "三重県",
+      "市区町村名": "度会町",
+      "昼夜間人口比率": 78.27195,
+      "comparison": {
+        "value": 78.27195,
+        "national_average": 98.4,
+        "group_code": "Ⅱ－１",
+        "group_average": 96.9,
+        "rank": 1710,
+        "rank_out_of": 1740,
+        "percentile": 1.8,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1740市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、本統計に数値がある団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。"
+      }
+    },
+    {
+      "area_code": "244716",
+      "市区町村コード": "24471",
+      "都道府県": "三重県",
+      "市区町村名": "大紀町",
+      "昼夜間人口比率": 90.19834,
+      "comparison": {
+        "value": 90.19834,
+        "national_average": 98.4,
+        "group_code": "Ⅱ－２",
+        "group_average": 97.3,
+        "rank": 1317,
+        "rank_out_of": 1740,
+        "percentile": 24.4,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1740市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、本統計に数値がある団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。"
+      }
+    },
+    {
+      "area_code": "244724",
+      "市区町村コード": "24472",
+      "都道府県": "三重県",
+      "市区町村名": "南伊勢町",
+      "昼夜間人口比率": 94.29429,
+      "comparison": {
+        "value": 94.29429,
+        "national_average": 98.4,
+        "group_code": "Ⅲ－０",
+        "group_average": 95.4,
+        "rank": 1083,
+        "rank_out_of": 1740,
+        "percentile": 37.8,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1740市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、本統計に数値がある団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。"
+      }
+    },
+    {
+      "area_code": "245437",
+      "市区町村コード": "24543",
+      "都道府県": "三重県",
+      "市区町村名": "紀北町",
+      "昼夜間人口比率": 96.67214,
+      "comparison": {
+        "value": 96.67214,
+        "national_average": 98.4,
+        "group_code": "Ⅲ－２",
+        "group_average": 95.3,
+        "rank": 892,
+        "rank_out_of": 1740,
+        "percentile": 48.8,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1740市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、本統計に数値がある団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。"
+      }
+    },
+    {
+      "area_code": "245615",
+      "市区町村コード": "24561",
+      "都道府県": "三重県",
+      "市区町村名": "御浜町",
+      "昼夜間人口比率": 95.70491,
+      "comparison": {
+        "value": 95.70491,
+        "national_average": 98.4,
+        "group_code": "Ⅱ－０",
+        "group_average": 98.7,
+        "rank": 960,
+        "rank_out_of": 1740,
+        "percentile": 44.9,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1740市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、本統計に数値がある団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。"
+      }
+    },
+    {
+      "area_code": "245623",
+      "市区町村コード": "24562",
+      "都道府県": "三重県",
+      "市区町村名": "紀宝町",
+      "昼夜間人口比率": 87.20085,
+      "comparison": {
+        "value": 87.20085,
+        "national_average": 98.4,
+        "group_code": "Ⅲ－２",
+        "group_average": 95.3,
+        "rank": 1470,
+        "rank_out_of": 1740,
+        "percentile": 15.6,
+        "average_method": "unweighted_mean",
+        "source_note": "全国1740市区町村中の順位（母集団=類似団体区分マスタ登載団体1741のうち、本統計に数値がある団体）。類似団体平均は総務省の類似団体区分（束ね後）の単純算術平均。"
+      }
+    }
+  ]
+}

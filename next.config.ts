@@ -1,4 +1,8 @@
 import type { NextConfig } from "next";
+import { execFileSync } from "node:child_process";
+
+// 他の市町村との比較の値（県ごとに1つの JSON）を public/compare/ に作り直す（dev・build の開始時。scripts/compare/gen-compare.mjs）
+execFileSync(process.execPath, ["scripts/compare/gen-compare.mjs"], { stdio: "inherit" });
 
 // 英語版のビルド（NEXT_PUBLIC_JICHITAI_LOCALE=en。lib/locale.ts）は /en の下に置く（frontend-architecture.md §5.8）。
 const EN = process.env.NEXT_PUBLIC_JICHITAI_LOCALE === 'en';

@@ -1,0 +1,58 @@
+{
+ "pref_dir": "23",
+ "fetched_at": "2026-11-30",
+ "flex": true,
+ "area_code": "232301",
+ "council": "日進市議会",
+ "manifest": "_ai-out/giketsu-batch/aichi/232301/manifest.tsv",
+ "pdf_dir": "_ai-out/giketsu-batch/aichi/232301/pdf",
+ "out": "data/giketsu/23/232301.json",
+ "report": "_ai-out/giketsu-batch/aichi/232301/report.txt",
+ "kind": "議案の議決結果・議員別賛否（運営者側で取得したPDF）",
+ "layouts": [
+  {
+   "col0": [
+    ""
+   ],
+   "no_col": 1,
+   "title_col": 2,
+   "member_start": 5,
+   "result_col": 4,
+   "names_rows": [
+    0
+   ],
+   "group_row": -1,
+   "data_start": 1
+  },
+  {
+   "col0": [
+    "議案名"
+   ],
+   "no_col": 0,
+   "title_col": 1,
+   "member_start": 4,
+   "result_col": 3,
+   "names_rows": [
+    0
+   ],
+   "group_row": -1,
+   "data_start": 1
+  }
+ ],
+ "label_sub": [
+  [
+   " *議案一覧表$",
+   ""
+  ],
+  [
+   "日進市議会",
+   ""
+  ]
+ ],
+ "legend": {
+  "×": "反対",
+  "✕": "反対"
+ },
+ "legend_note": "日進市議会の議案表決態度一覧の凡例：「○は賛成 ×は反対」。「議長は採決に加わらない」（記号「-」）。付託委員会の欄は取り込んでいない。",
+ "granularity": "全議案の議員別賛否"
+}

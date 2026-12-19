@@ -1,0 +1,961 @@
+{
+ "area_code": "235636",
+ "council": "豊根村議会",
+ "schema": "giketsu-v0-draft",
+ "granularity": "議案×議決結果のみ（議員別の賛否なし・議案番号なし）",
+ "roster_verified": null,
+ "legend_note": "とよね議会だより第35〜42号（令和6年6月号〜令和8年3月号）の「議決・報告等」の欄を目で読んで書き写した。議案ごとに題名と「（全員賛成）」などの語だけが印刷され、議案番号・議員別の賛否は無い。公開されているのはこの8号だけで、令和6年3月定例会以降の9会期（臨時会を含む）。新年度予算は題名が誌面に無く項目にしていない。",
+ "sessions": [
+  {
+   "label": "令和6年第1回定例会",
+   "year": 2024,
+   "source": {
+    "file": "gikaidayori35.pdf",
+    "format": "image-transcribed",
+    "sha256": "f9eab000e85475a3d58c354b1a8f29afc9ed41f97ef8ba6d08d7abdfcbc41680",
+    "kind": "とよね議会だより第35号の「議決・報告等」",
+    "fetched_at": "2026-12-07",
+    "page_url": "https://www.vill.toyone.aichi.jp/soshiki/gikai/gikaidayori/764.html",
+    "url": "https://www.vill.toyone.aichi.jp/material/files/group/2/gikaidayori35.pdf"
+   },
+   "members": [],
+   "notes": [
+    "会期：3月7日〜15日（9日間）",
+    "令和6年度予算（会計予算）7件は題名が誌面に無く、項目にしていない（見出し文は「条例の制定等11件、令和6年度会計予算7件、令和5年度一般会計補正予算及び特別会計補正予算3件、人事案件2件、その他2件、計25件をいずれも原案のとおり全会一致で可決」）。",
+    "「豊根村特別職の職員で常勤のものの給与及び旅費に関する条例の一部改正」は議案の撤回。専決処分（令和5年度一般会計第7号補正予算）は専決処分と印刷され、議決の語は無い。",
+    "とよね議会だより第35号の「議決・報告等」（p4〜5）を、高解像度の画像で目で読んで書き写した。誌面に議案番号は無い。議員別の賛否は無い（「全員賛成」などの語だけ）。"
+   ],
+   "items": [
+    {
+     "no": null,
+     "category": "条例の制定",
+     "title": "豊根村組織機構改革に伴う関係条例の整備に関する条例の制定",
+     "result_orig": "全員賛成",
+     "check": null
+    },
+    {
+     "no": null,
+     "category": "条例の制定",
+     "title": "豊根村行政手続における押印見直しのための関係条例の整理に関する条例の制定",
+     "result_orig": "全員賛成",
+     "check": null
+    },
+    {
+     "no": null,
+     "category": "条例の制定",
+     "title": "豊根村移住交流体験施設の設置及び管理に関する条例の制定",
+     "result_orig": "全員賛成",
+     "check": null
+    },
+    {
+     "no": null,
+     "category": "条例の一部改正",
+     "title": "豊根村議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部改正",
+     "result_orig": "全員賛成",
+     "check": null
+    },
+    {
+     "no": null,
+     "category": "条例の一部改正",
+     "title": "豊根村特別職の職員で非常勤のものの報酬及び費用弁償に関する条例の一部改正",
+     "result_orig": "全員賛成",
+     "check": null
+    },
+    {
+     "no": null,
+     "category": "条例の一部改正",
+     "title": "豊根村パートタイム会計年度任用職員の給与及び費用弁償に関する条例の一部改正",
+     "result_orig": "全員賛成",
+     "check": null
+    },
+    {
+     "no": null,
+     "category": "条例の一部改正",
+     "title": "豊根村フルタイム会計年度任用職員の給与に関する条例の一部改正",
+     "result_orig": "全員賛成",
+     "check": null
+    },
+    {
+     "no": null,
+     "category": "条例の一部改正",
+     "title": "豊根村職員の育児休業等に関する条例の一部改正",
+     "result_orig": "全員賛成",
+     "check": null
+    },
+    {
+     "no": null,
+     "category": "条例の一部改正",
+     "title": "豊根村職員の旅費に関する条例の一部改正",
+     "result_orig": "全員賛成",
+     "check": null
+    },
+    {
+     "no": null,
+     "category": "条例の廃止",
+     "title": "北設楽郡地域情報化基盤整備事業に係る豊根村区域特別対策事業分担金徴収条例の廃止",
+     "result_orig": "全員賛成",
+     "check": null
+    },
+    {
+     "no": null,
+     "category": "条例の廃止",
+     "title": "中山間地域活性化推進基金の設置及び管理に関する条例の廃止",
+     "result_orig": "全員賛成",
+     "check": null
+    },
+    {
+     "no": null,
+     "category": "人事",
+     "title": "豊根村固定資産評価審査委員会委員の選任について",
+     "result_orig": "全員賛成",
+     "check": null
+    },
+    {
+     "no": null,
+     "category": "人事",
+     "title": "副村長の選任について",
+     "result_orig": "全員賛成",
+     "check": null
+    },
+    {
+     "no": null,
+     "category": "その他の議案",
+     "title": "辺地に係る公共的施設の総合整備計画の変更",
+     "result_orig": "全員賛成",
+     "check": null
+    },
+    {
+     "no": null,
+     "category": "その他の議案",
+     "title": "豊根村過疎地域持続的発展計画の変更",
+     "result_orig": "全員賛成",
+     "check": null
+    },
+    {
+     "no": null,
+     "category": "補正予算",
+     "title": "令和5年度豊根村一般会計歳入歳出補正予算（第8号）",
+     "result_orig": "全員賛成",
+     "check": "見出しが誌面で切れており、下の表（一般会計第8号・全員賛成）と本文から付けた。令和5年度は本文の見出し文による"
+    },
+    {
+     "no": null,
+     "category": "補正予算",
+     "title": "令和5年度豊根村国民健康保険特別会計歳入歳出補正予算（第4号）",
+     "result_orig": "全員賛成",
+     "check": "見出しが誌面で切れており、下の表（国民健康保険第4号・全員賛成）から付けた"
+    },
+    {
+     "no": null,
+     "category": "補正予算",
+     "title": "令和5年度豊根村診療所特別会計歳入歳出補正予算（第5号）",
+     "result_orig": "全員賛成",
+     "check": "見出しが誌面で切れており、下の表（診療所第5号・全員賛成）から付けた"
+    }
+   ]
+  },
+  {
+   "label": "令和6年第2回定例会",
+   "year": 2024,
+   "source": {
+    "file": "gikaidayori36.pdf",
+    "format": "image-transcribed",
+    "sha256": "5fce85aad540cbad06533e590ea3e3d5b7bae75b9453e40eaf9a355756e36d65",
+    "kind": "とよね議会だより第36号の「議決・報告等」",
+    "fetched_at": "2026-12-07",
+    "page_url": "https://www.vill.toyone.aichi.jp/soshiki/gikai/gikaidayori/764.html",
+    "url": "https://www.vill.toyone.aichi.jp/material/files/group/2/gikaidayori36.pdf"
+   },
+   "members": [],
+   "notes": [
+    "会期：6月（14日まで・8日間）",
+    "会期の開始日は誌面の字が切れていて読めなかった（「…日から14日までの8日間」）。",
+    "補正予算4件の見出しの左端が誌面で切れており、題名は下の表の会計名と号（一般会計第2号・国民健康保険第1号・診療所第1号・簡易水道事業第1号）から付けた。",
+    "とよね議会だより第36号の「議決・報告等」（p2）を、高解像度の画像で目で読んで書き写した。誌面に議案番号は無い。議員別の賛否は無い（「全員賛成」などの語だけ）。"
+   ],
+   "items": [
+    {
+     "no": null,
+     "category": "報告",
+     "title": "繰越明許費繰越計算書の報告",
+     "result_orig": "全員賛成",
+     "check": "報告だが題名のあとに「（全員賛成）」と印刷されている"
+    },
+    {
+     "no": null,
+     "category": "専決処分の承認",
+     "title": "専決第1号 令和5年度豊根村一般会計歳入歳出補正予算（第9号）",
+     "result_orig": "全員賛成",
+     "check": null
+    },
+    {
+     "no": null,
+     "category": "専決処分の承認",
+     "title": "専決第2号 豊根村村税条例の一部を改正する条例",
+     "result_orig": "全員賛成",
+     "check": null
+    },
+    {
+     "no": null,
+     "category": "専決処分の承認",
+     "title": "専決第3号 豊根村国民健康保険税条例の一部を改正する条例",
+     "result_orig": "全員賛成",
+     "check": null
+    },
+    {
+     "no": null,
+     "category": "専決処分の承認",
+     "title": "専決第4号 令和6年度豊根村一般会計歳入歳出補正予算（第1号）",
+     "result_orig": "全員賛成",
+     "check": null
+    },
+    {
+     "no": null,
+     "category": "条例の一部改正",
+     "title": "豊根村いこいの里簡易宿泊施設の設置及び管理に関する条例の一部を改正する条例",
+     "result_orig": "全員賛成",
+     "check": null
+    },
+    {
+     "no": null,
+     "category": "その他の議案",
+     "title": "財産の取得について",
+     "result_orig": "全員賛成",
+     "check": null
+    },
+    {
+     "no": null,
+     "category": "補正予算",
+     "title": "令和6年度豊根村一般会計歳入歳出補正予算（第2号）",
+     "result_orig": "全員賛成",
+     "check": "題名の左端が誌面で切れており、下の表（一般会計第2号・全員賛成）から付けた"
+    },
+    {
+     "no": null,
+     "category": "補正予算",
+     "title": "令和6年度豊根村国民健康保険特別会計歳入歳出補正予算（第1号）",
+     "result_orig": "全員賛成",
+     "check": "題名の左端が誌面で切れており、下の表（国民健康保険第1号）から付けた"
+    },
+    {
+     "no": null,
+     "category": "補正予算",
+     "title": "令和6年度豊根村診療所特別会計歳入歳出補正予算（第1号）",
+     "result_orig": "全員賛成",
+     "check": "題名の左端が誌面で切れており、下の表（診療所第1号）から付けた"
+    },
+    {
+     "no": null,
+     "category": "補正予算",
+     "title": "令和6年度豊根村簡易水道事業会計補正予算（第1号）",
+     "result_orig": "全員賛成",
+     "check": "題名の左端が誌面で切れており、下の表（簡易水道事業第1号）から付けた"
+    }
+   ]
+  },
+  {
+   "label": "令和6年第3回定例会",
+   "year": 2024,
+   "source": {
+    "file": "gikaidayori37.pdf",
+    "format": "image-transcribed",
+    "sha256": "dbf8b2863f8ed441f04a366bbc182667962fc85b544be6f04dba39143e1f9e4b",
+    "kind": "とよね議会だより第37号の「議決・報告等」",
+    "fetched_at": "2026-12-07",
+    "page_url": "https://www.vill.toyone.aichi.jp/soshiki/gikai/gikaidayori/764.html",
+    "url": "https://www.vill.toyone.aichi.jp/material/files/group/2/gikaidayori37.pdf"
+   },
+   "members": [],
+   "notes": [
+    "会期：9月（17日まで・12日間）",
+    "会期の開始日は誌面の字が切れていて読めなかった（「…日から17日までの12日間」）。報告2件（令和5年度健全化判断比率及び資金不足比率、一般社団法人茶臼山高原協会の事業及び決算の状況）は議決が無いので項目にしていない。",
+    "とよね議会だより第37号の「議決・報告等」（p2）を、高解像度の画像で目で読んで書き写した。誌面に議案番号は無い。議員別の賛否は無い（「全員賛成」などの語だけ）。"
+   ],
+   "items": [
+    {
+     "no": null,
+     "category": "決算認定",
+     "title": "令和5年度豊根村一般会計及び各特別会計歳入歳出決算並びに豊根村簡易水道事業会計決算の認定",
+     "result_orig": "全員賛成",
+     "check": null
+    },
+    {
+     "no": null,
+     "category": "補正予算",
+     "title": "令和6年度豊根村一般会計歳入歳出補正予算（第3号）",
+     "result_orig": "全員賛成",
+     "check": null
+    },
+    {
+     "no": null,
+     "category": "補正予算",
+     "title": "令和6年度豊根村国民健康保険特別会計歳入歳出補正予算（第2号）",
+     "result_orig": "全員賛成",
+     "check": null
+    },
+    {
+     "no": null,
+     "category": "補正予算",
+     "title": "令和6年度豊根村村営バス事業特別会計歳入歳出補正予算（第1号）",
+     "result_orig": "全員賛成",
+     "check": null
+    },
+    {
+     "no": null,
+     "category": "補正予算",
+     "title": "令和6年度豊根村診療所特別会計歳入歳出補正予算（第2号）",
+     "result_orig": "全員賛成",
+     "check": null
+    },
+    {
+     "no": null,
+     "category": "補正予算",
+     "title": "令和6年度豊根村後期高齢者医療特別会計歳入歳出補正予算（第1号）",
+     "result_orig": "全員賛成",
+     "check": null
+    },
+    {
+     "no": null,
+     "category": "補正予算",
+     "title": "令和6年度豊根村簡易水道事業会計補正予算（第2号）",
+     "result_orig": "全員賛成",
+     "check": null
+    },
+    {
+     "no": null,
+     "category": "人事",
+     "title": "豊根村固定資産評価審査委員会委員の選任同意について",
+     "result_orig": "全員賛成",
+     "check": null
+    },
+    {
+     "no": null,
+     "category": "人事",
+     "title": "教育委員の任命同意について",
+     "result_orig": "全員賛成",
+     "check": null
+    },
+    {
+     "no": null,
+     "category": "その他の議案",
+     "title": "財産の取得について",
+     "result_orig": "全員賛成",
+     "check": null
+    },
+    {
+     "no": null,
+     "category": "その他の議案",
+     "title": "愛知県後期高齢者医療広域連合規約の変更",
+     "result_orig": "全員賛成",
+     "check": null
+    },
+    {
+     "no": null,
+     "category": "条例の一部改正",
+     "title": "豊根村行政手続における特定の個人を識別するための番号の利用等に関する法律に基づく個人番号の利用に関する条例の一部を改正する条例について",
+     "result_orig": "全員賛成",
+     "check": null
+    },
+    {
+     "no": null,
+     "category": "条例の一部改正",
+     "title": "豊根村国民健康保険条例の一部を改正する条例について",
+     "result_orig": "全員賛成",
+     "check": null
+    },
+    {
+     "no": null,
+     "category": "意見書",
+     "title": "第1号 定数改善計画の早期策定・実施と義務教育費国庫負担制度の堅持及び拡充を求める意見書",
+     "result_orig": "採択",
+     "check": "題名のあとに「（採択）」と印刷。見出し文は「いずれも原案のとおり全会一致で可決」"
+    }
+   ]
+  },
+  {
+   "label": "令和6年第4回定例会",
+   "year": 2024,
+   "source": {
+    "file": "gikaidayori38.pdf",
+    "format": "image-transcribed",
+    "sha256": "fbacae251238612fdb593cceb413e007a4b98c71f6f5da6997c45d7b6ec91946",
+    "kind": "とよね議会だより第38号の「議決・報告等」",
+    "fetched_at": "2026-12-07",
+    "page_url": "https://www.vill.toyone.aichi.jp/soshiki/gikai/gikaidayori/764.html",
+    "url": "https://www.vill.toyone.aichi.jp/material/files/group/2/gikaidayori38.pdf"
+   },
+   "members": [],
+   "notes": [
+    "会期：12月6日〜13日（8日間）",
+    "とよね議会だより第38号の「議決・報告等」（p2）を、高解像度の画像で目で読んで書き写した。誌面に議案番号は無い。議員別の賛否は無い（「全員賛成」などの語だけ）。"
+   ],
+   "items": [
+    {
+     "no": null,
+     "category": "専決処分の承認",
+     "title": "専決第5号 令和6年度豊根村一般会計歳入歳出補正予算（第4号）",
+     "result_orig": "全員承認",
+     "check": null
+    },
+    {
+     "no": null,
+     "category": "条例の一部改正",
+     "title": "豊根村村税条例等の一部を改正する条例",
+     "result_orig": "全員賛成",
+     "check": null
+    },
+    {
+     "no": null,
+     "category": "補正予算",
+     "title": "令和6年度豊根村一般会計歳入歳出補正予算（第5号）",
+     "result_orig": "全員賛成",
+     "check": null
+    },
+    {
+     "no": null,
+     "category": "補正予算",
+     "title": "令和6年度豊根村国民健康保険特別会計歳入歳出補正予算（第3号）",
+     "result_orig": "全員賛成",
+     "check": null
+    },
+    {
+     "no": null,
+     "category": "補正予算",
+     "title": "令和6年度豊根村後期高齢者医療特別会計歳入歳出補正予算（第2号）",
+     "result_orig": "全員賛成",
+     "check": null
+    },
+    {
+     "no": null,
+     "category": "補正予算",
+     "title": "令和6年度豊根村簡易水道事業会計補正予算（第3号）",
+     "result_orig": "全員賛成",
+     "check": null
+    },
+    {
+     "no": null,
+     "category": "人事",
+     "title": "豊根村人権擁護委員の推薦につき意見を求めることについて",
+     "result_orig": "全員賛成",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和7年1月臨時会",
+   "year": 2025,
+   "source": {
+    "file": "gikaidayori39.pdf",
+    "format": "image-transcribed",
+    "sha256": "7011fdf338078340c2b6308884630ad05e51e1b199de45f264281360add9ce4d",
+    "kind": "とよね議会だより第39号の「議決・報告等」",
+    "fetched_at": "2026-12-07",
+    "page_url": "https://www.vill.toyone.aichi.jp/soshiki/gikai/gikaidayori/827.html",
+    "url": "https://www.vill.toyone.aichi.jp/material/files/group/2/gikaidayori39.pdf"
+   },
+   "members": [],
+   "notes": [
+    "会期：1月（日付は誌面に無い）",
+    "誌面の見出しは「1月臨時会で決まったこと」。",
+    "とよね議会だより第39号の「議決・報告等」（p3）を、高解像度の画像で目で読んで書き写した。誌面に議案番号は無い。議員別の賛否は無い（「全員賛成」などの語だけ）。"
+   ],
+   "items": [
+    {
+     "no": null,
+     "category": "条例の一部改正",
+     "title": "豊根村議会議員の議員報酬、費用弁償及び期末手当に関する条例について",
+     "result_orig": "全員賛成",
+     "check": null
+    },
+    {
+     "no": null,
+     "category": "条例の一部改正",
+     "title": "豊根村特別職の職員で常勤のものの給与及び旅費に関する条例の一部を改正する条例について",
+     "result_orig": "全員賛成",
+     "check": null
+    },
+    {
+     "no": null,
+     "category": "条例の一部改正",
+     "title": "豊根村職員の給与に関する条例の一部を改正する条例について",
+     "result_orig": "全員賛成",
+     "check": null
+    },
+    {
+     "no": null,
+     "category": "補正予算",
+     "title": "令和6年度豊根村一般会計歳入歳出補正予算（第6号）",
+     "result_orig": "全員賛成",
+     "check": null
+    },
+    {
+     "no": null,
+     "category": "補正予算",
+     "title": "令和6年度豊根村国民健康保険特別会計歳入歳出補正予算（第4号）",
+     "result_orig": "全員賛成",
+     "check": null
+    },
+    {
+     "no": null,
+     "category": "補正予算",
+     "title": "令和6年度豊根村村営バス事業特別会計歳入歳出補正予算（第2号）",
+     "result_orig": "全員賛成",
+     "check": null
+    },
+    {
+     "no": null,
+     "category": "補正予算",
+     "title": "令和6年度豊根村診療所特別会計歳入歳出補正予算（第3号）",
+     "result_orig": "全員賛成",
+     "check": null
+    },
+    {
+     "no": null,
+     "category": "補正予算",
+     "title": "令和6年度豊根村簡易水道事業会計補正予算（第4号）",
+     "result_orig": "全員賛成",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和7年第1回定例会",
+   "year": 2025,
+   "source": {
+    "file": "gikaidayori39.pdf",
+    "format": "image-transcribed",
+    "sha256": "7011fdf338078340c2b6308884630ad05e51e1b199de45f264281360add9ce4d",
+    "kind": "とよね議会だより第39号の「議決・報告等」",
+    "fetched_at": "2026-12-07",
+    "page_url": "https://www.vill.toyone.aichi.jp/soshiki/gikai/gikaidayori/827.html",
+    "url": "https://www.vill.toyone.aichi.jp/material/files/group/2/gikaidayori39.pdf"
+   },
+   "members": [],
+   "notes": [
+    "会期：3月6日〜14日（9日間）",
+    "令和7年度予算7件は題名が誌面に無く（広報とよね4月号を見るよう書いてある）、項目にしていない。見出し文は「条例13件、新年度予算7件、補正予算3件、その他3件、最終日に追加上程した議会発議の条例改正案1件を、いずれも原案のとおり全会一致で可決」。",
+    "とよね議会だより第39号の「議決・報告等」（p2〜3）を、高解像度の画像で目で読んで書き写した。誌面に議案番号は無い。議員別の賛否は無い（「全員賛成」などの語だけ）。"
+   ],
+   "items": [
+    {
+     "no": null,
+     "category": "条例の制定",
+     "title": "刑法等の一部を改正する法律の施行に伴う関係条例の整理に関する条例",
+     "result_orig": "全員賛成",
+     "check": null
+    },
+    {
+     "no": null,
+     "category": "条例の制定",
+     "title": "豊根村会計年度任用職員の給与及び費用弁償等に関する条例",
+     "result_orig": "全員賛成",
+     "check": null
+    },
+    {
+     "no": null,
+     "category": "条例の一部改正",
+     "title": "豊根村職員の勤務時間、休暇等に関する条例の一部改正",
+     "result_orig": "全員賛成",
+     "check": null
+    },
+    {
+     "no": null,
+     "category": "条例の一部改正",
+     "title": "豊根村職員の育児休業等に関する条例の一部改正",
+     "result_orig": "全員賛成",
+     "check": null
+    },
+    {
+     "no": null,
+     "category": "条例の一部改正",
+     "title": "豊根村職員の給与に関する条例の一部改正",
+     "result_orig": "全員賛成",
+     "check": null
+    },
+    {
+     "no": null,
+     "category": "条例の一部改正",
+     "title": "豊根村職員の旅費に関する条例の一部改正",
+     "result_orig": "全員賛成",
+     "check": null
+    },
+    {
+     "no": null,
+     "category": "条例の一部改正",
+     "title": "豊根村消防団員等公務災害補償条例の一部改正",
+     "result_orig": "全員賛成",
+     "check": null
+    },
+    {
+     "no": null,
+     "category": "条例の一部改正",
+     "title": "豊根村非常勤消防団員に係る退職報償金の支給に関する条例の一部改正",
+     "result_orig": "全員賛成",
+     "check": null
+    },
+    {
+     "no": null,
+     "category": "条例の一部改正",
+     "title": "湯〜らんどパルとよねの設置及び管理に関する条例の一部改正",
+     "result_orig": "全員賛成",
+     "check": null
+    },
+    {
+     "no": null,
+     "category": "条例の一部改正",
+     "title": "豊根村国民健康保険税条例の一部改正",
+     "result_orig": "全員賛成",
+     "check": null
+    },
+    {
+     "no": null,
+     "category": "条例の一部改正",
+     "title": "豊根村坂宇場地区農村広場の設置及び管理に関する条例の一部改正",
+     "result_orig": "全員賛成",
+     "check": null
+    },
+    {
+     "no": null,
+     "category": "条例の一部改正",
+     "title": "豊根村定住促進住宅管理条例の一部改正",
+     "result_orig": "全員賛成",
+     "check": null
+    },
+    {
+     "no": null,
+     "category": "条例の一部改正",
+     "title": "豊根村議会の個人情報保護に関する条例の一部改正",
+     "result_orig": "全員賛成",
+     "check": null
+    },
+    {
+     "no": null,
+     "category": "条例の廃止",
+     "title": "豊根村ヘリポート整備基金条例の廃止",
+     "result_orig": "全員賛成",
+     "check": null
+    },
+    {
+     "no": null,
+     "category": "補正予算",
+     "title": "令和6年度豊根村一般会計歳入歳出補正予算（第7号）",
+     "result_orig": "全員賛成",
+     "check": null
+    },
+    {
+     "no": null,
+     "category": "補正予算",
+     "title": "令和6年度豊根村村営バス事業特別会計歳入歳出補正予算（第3号）",
+     "result_orig": "全員賛成",
+     "check": null
+    },
+    {
+     "no": null,
+     "category": "補正予算",
+     "title": "令和6年度豊根村診療所特別会計歳入歳出補正予算（第4号）",
+     "result_orig": "全員賛成",
+     "check": null
+    },
+    {
+     "no": null,
+     "category": "その他の議案",
+     "title": "辺地に係る公共的施設の総合整備計画の策定について",
+     "result_orig": "全員賛成",
+     "check": null
+    },
+    {
+     "no": null,
+     "category": "その他の議案",
+     "title": "豊根村過疎地域持続的発展計画の変更について",
+     "result_orig": "全員賛成",
+     "check": null
+    },
+    {
+     "no": null,
+     "category": "その他の議案",
+     "title": "東三河広域連合規約の変更について",
+     "result_orig": "全員賛成",
+     "check": null
+    },
+    {
+     "no": null,
+     "category": "意見書",
+     "title": "刑事訴訟法における再審請求手続に関する規定の改正を求める意見書について",
+     "result_orig": "採択",
+     "check": "題名のあとに「採択」と印刷（全員賛成の語は無い）"
+    }
+   ]
+  },
+  {
+   "label": "令和7年第2回定例会",
+   "year": 2025,
+   "source": {
+    "file": "gikaidayori40.pdf",
+    "format": "image-transcribed",
+    "sha256": "ecfe414d46e40225cf0f0ea9b0e4b68fc8439a47e26a3f4042f46bc39bb11857",
+    "kind": "とよね議会だより第40号の「議決・報告等」",
+    "fetched_at": "2026-12-07",
+    "page_url": "https://www.vill.toyone.aichi.jp/soshiki/gikai/gikaidayori/827.html",
+    "url": "https://www.vill.toyone.aichi.jp/material/files/group/2/gikaidayori40.pdf"
+   },
+   "members": [],
+   "notes": [
+    "会期：6月12日〜19日（8日間）",
+    "とよね議会だより第40号の「議決・報告等」（p2）を、高解像度の画像で目で読んで書き写した。誌面に議案番号は無い。議員別の賛否は無い（「全員賛成」などの語だけ）。"
+   ],
+   "items": [
+    {
+     "no": null,
+     "category": "補正予算",
+     "title": "令和7年度豊根村一般会計歳入歳出補正予算（第1号）",
+     "result_orig": "全員賛成",
+     "check": null
+    },
+    {
+     "no": null,
+     "category": "補正予算",
+     "title": "令和7年度豊根村国民健康保険特別会計歳入歳出補正予算（第1号）",
+     "result_orig": "全員賛成",
+     "check": null
+    },
+    {
+     "no": null,
+     "category": "補正予算",
+     "title": "令和7年度豊根村村営バス事業特別会計歳入歳出補正予算（第1号）",
+     "result_orig": "全員賛成",
+     "check": null
+    },
+    {
+     "no": null,
+     "category": "補正予算",
+     "title": "令和7年度豊根村診療所特別会計歳入歳出補正予算（第1号）",
+     "result_orig": "全員賛成",
+     "check": null
+    },
+    {
+     "no": null,
+     "category": "人事",
+     "title": "豊根村人権擁護委員の推薦につき意見を求めることについて",
+     "result_orig": "全員賛成",
+     "check": null
+    },
+    {
+     "no": null,
+     "category": "その他の議案",
+     "title": "豊根村の特定の事務を取り扱う郵便局の指定について",
+     "result_orig": "全員賛成",
+     "check": null
+    },
+    {
+     "no": null,
+     "category": "発議",
+     "title": "議員定数・報酬検討特別委員会設置に関する決議について",
+     "result_orig": "全員賛成",
+     "check": null
+    },
+    {
+     "no": null,
+     "category": "契約",
+     "title": "工事請負契約の締結並びに専決処分の委任について（新井住宅（仮称）建設工事）",
+     "result_orig": "全員賛成",
+     "check": "最終日に追加上程された契約案件"
+    }
+   ]
+  },
+  {
+   "label": "令和7年第3回定例会",
+   "year": 2025,
+   "source": {
+    "file": "gikaidayori41.pdf",
+    "format": "image-transcribed",
+    "sha256": "d8e588be4490edd4c34d09d422534fd0a5f2faed26e4d54b00395d567dfcf6e5",
+    "kind": "とよね議会だより第41号の「議決・報告等」",
+    "fetched_at": "2026-12-07",
+    "page_url": "https://www.vill.toyone.aichi.jp/soshiki/gikai/gikaidayori/827.html",
+    "url": "https://www.vill.toyone.aichi.jp/material/files/group/2/gikaidayori41.pdf"
+   },
+   "members": [],
+   "notes": [
+    "会期：9月5日〜12日（8日間）",
+    "報告2件（令和6年度健全化判断比率及び資金不足比率、一般財団法人茶臼山高原協会の事業及び決算の状況）は議決が無いので項目にしていない。",
+    "とよね議会だより第41号の「議決・報告等」（p2）を、高解像度の画像で目で読んで書き写した。誌面に議案番号は無い。議員別の賛否は無い（「全員賛成」などの語だけ）。"
+   ],
+   "items": [
+    {
+     "no": null,
+     "category": "条例の一部改正",
+     "title": "豊根村営バスの設置及び管理に関する条例の一部を改正する条例",
+     "result_orig": "全員賛成",
+     "check": null
+    },
+    {
+     "no": null,
+     "category": "条例の一部改正",
+     "title": "豊根村職員の勤務時間、休暇等に関する条例の一部を改正する条例",
+     "result_orig": "全員賛成",
+     "check": null
+    },
+    {
+     "no": null,
+     "category": "条例の一部改正",
+     "title": "豊根村職員の育児休業等に関する条例の一部を改正する条例",
+     "result_orig": "全員賛成",
+     "check": null
+    },
+    {
+     "no": null,
+     "category": "決算認定",
+     "title": "令和6年度豊根村一般会計及び各特別会計歳入歳出決算並びに豊根村簡易水道事業会計決算の認定",
+     "result_orig": "全員賛成",
+     "check": null
+    },
+    {
+     "no": null,
+     "category": "補正予算",
+     "title": "令和7年度豊根村一般会計歳入歳出補正予算（第2号）",
+     "result_orig": "全員賛成",
+     "check": null
+    },
+    {
+     "no": null,
+     "category": "補正予算",
+     "title": "令和7年度豊根村国民健康保険特別会計歳入歳出補正予算（第2号）",
+     "result_orig": "全員賛成",
+     "check": null
+    },
+    {
+     "no": null,
+     "category": "補正予算",
+     "title": "令和7年度豊根村村営バス事業特別会計歳入歳出補正予算（第2号）",
+     "result_orig": "全員賛成",
+     "check": null
+    },
+    {
+     "no": null,
+     "category": "補正予算",
+     "title": "令和7年度豊根村診療所特別会計歳入歳出補正予算（第2号）",
+     "result_orig": "全員賛成",
+     "check": null
+    },
+    {
+     "no": null,
+     "category": "補正予算",
+     "title": "令和7年度豊根村後期高齢者医療特別会計歳入歳出補正予算（第1号）",
+     "result_orig": "全員賛成",
+     "check": null
+    },
+    {
+     "no": null,
+     "category": "人事",
+     "title": "教育委員の任命について",
+     "result_orig": "全員賛成",
+     "check": null
+    },
+    {
+     "no": null,
+     "category": "意見書",
+     "title": "第2号 定数改善計画の早期策定・実施と義務教育費国庫負担制度の堅持及び拡充を求める意見書",
+     "result_orig": "全員賛成で採択",
+     "check": null
+    },
+    {
+     "no": null,
+     "category": "その他の議案",
+     "title": "辺地に係る公共的施設の総合整備計画の変更について",
+     "result_orig": "全員賛成",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和7年8月臨時会",
+   "year": 2025,
+   "source": {
+    "file": "gikaidayori41.pdf",
+    "format": "image-transcribed",
+    "sha256": "d8e588be4490edd4c34d09d422534fd0a5f2faed26e4d54b00395d567dfcf6e5",
+    "kind": "とよね議会だより第41号の「議決・報告等」",
+    "fetched_at": "2026-12-07",
+    "page_url": "https://www.vill.toyone.aichi.jp/soshiki/gikai/gikaidayori/827.html",
+    "url": "https://www.vill.toyone.aichi.jp/material/files/group/2/gikaidayori41.pdf"
+   },
+   "members": [],
+   "notes": [
+    "会期：8月（日付は誌面に無い）",
+    "誌面の見出しは「8月第4回臨時会で決まったこと」。",
+    "とよね議会だより第41号の「議決・報告等」（p2）を、高解像度の画像で目で読んで書き写した。誌面に議案番号は無い。議員別の賛否は無い（「全員賛成」などの語だけ）。"
+   ],
+   "items": [
+    {
+     "no": null,
+     "category": "契約",
+     "title": "工事請負契約の締結並びに専決処分の委任について（石堂消防詰所建設工事）",
+     "result_orig": "全員賛成",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和7年第4回定例会",
+   "year": 2025,
+   "source": {
+    "file": "gikaidayori42.pdf",
+    "format": "image-transcribed",
+    "sha256": "b5e7d750bcdda1c005b755c3499c975fc92ef286b0b9072c965a1900a9f66f2d",
+    "kind": "とよね議会だより第42号の「議決・報告等」",
+    "fetched_at": "2026-12-07",
+    "page_url": "https://www.vill.toyone.aichi.jp/soshiki/gikai/gikaidayori/827.html",
+    "url": "https://www.vill.toyone.aichi.jp/material/files/group/2/gikaidayori42.pdf"
+   },
+   "members": [],
+   "notes": [
+    "会期：12月5日〜12日（8日間）",
+    "とよね議会だより第42号の「議決・報告等」（p2）を、高解像度の画像で目で読んで書き写した。誌面に議案番号は無い。議員別の賛否は無い（「全員賛成」などの語だけ）。"
+   ],
+   "items": [
+    {
+     "no": null,
+     "category": "条例の一部改正",
+     "title": "豊根村火入れに関する条例の一部を改正する条例",
+     "result_orig": "全員賛成",
+     "check": null
+    },
+    {
+     "no": null,
+     "category": "条例の一部改正",
+     "title": "豊根村営住宅管理条例の一部を改正する条例",
+     "result_orig": "全員賛成",
+     "check": null
+    },
+    {
+     "no": null,
+     "category": "補正予算",
+     "title": "令和7年度豊根村一般会計歳入歳出補正予算（第3号）",
+     "result_orig": "全員賛成",
+     "check": null
+    },
+    {
+     "no": null,
+     "category": "補正予算",
+     "title": "令和7年度豊根村国民健康保険特別会計歳入歳出補正予算（第3号）",
+     "result_orig": "全員賛成",
+     "check": null
+    },
+    {
+     "no": null,
+     "category": "補正予算",
+     "title": "令和7年度豊根村後期高齢者医療特別会計歳入歳出補正予算（第2号）",
+     "result_orig": "全員賛成",
+     "check": null
+    },
+    {
+     "no": null,
+     "category": "補正予算",
+     "title": "令和7年度豊根村簡易水道事業会計補正予算（第1号）",
+     "result_orig": "全員賛成",
+     "check": null
+    }
+   ]
+  }
+ ]
+}

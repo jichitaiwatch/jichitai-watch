@@ -3,10 +3,13 @@ import type { Metadata } from "next";
 import { pageMeta, pageTitle } from "@/lib/site";
 import { t, tf } from "@/lib/i18n";
 import { PREFECTURES } from "@/lib/prefectures";
+import Link from "@/components/SiteLink";
+import { SITE_UPDATES } from "@/lib/site-updates";
+import { ymd } from "@/lib/ymd";
 
-// 日本地図（トップの「地域から探す」）は県が複数のビルドだけに出る。出るときだけ出典の文を足す（岐阜のみの公開用ビルドは変わらない）。
+// 日本地図（トップの「地域から探す」）は県が7以上のときだけ出る（app/page.tsx）。出るときだけ出典の文を足す。
 const MAP_CREDIT =
-  PREFECTURES.length > 1
+  PREFECTURES.length > 6
     ? t("dt-map-credit")
     : "";
 import { readFileSync } from "node:fs";
@@ -84,8 +87,13 @@ export default function DataPage() {
         <p>{t("dt-processed-p")}</p>
       </DocSection>
 
+      <DocSection heading={t("dt-h-giketsu")}>
+        <p>{t("dt-giketsu-p")}</p>
+      </DocSection>
+
       <DocSection heading={t("dt-h-ai")}>
         <p>{t("dt-ai-p")}</p>
+        <p>{t("dt-translation-p")}</p>
       </DocSection>
 
       <DocSection heading={t("dt-h-license")} id="license">
@@ -125,6 +133,15 @@ export default function DataPage() {
             { head: "MITライセンス（Feather由来のアイコン分）　著作権表示：Copyright (c) 2013-present Cole Bemis", paras: MIT_BODY_JA },
           ]}
         />
+      </DocSection>
+
+      <DocSection heading={t("dt-h-updates")} id="updates">
+        <p>{t("dt-updates-p")}<Link href="/corrections" className="underline underline-offset-2">{t("co-h-log")}</Link>{t("dt-updates-p2")}</p>
+        <ul className="space-y-2">
+          {SITE_UPDATES.map((u) => (
+            <li key={u.textId}><strong>{ymd(u.date)}</strong>{t("ui-label-space")}{t(u.textId)}</li>
+          ))}
+        </ul>
       </DocSection>
     </SitePageShell>
   );

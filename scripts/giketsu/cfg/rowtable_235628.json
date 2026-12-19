@@ -1,0 +1,13 @@
+{
+ "area_code": "235628",
+ "council": "東栄町議会",
+ "pdf_dir": "_ai-out/giketsu-batch/aichi/235628/pdf",
+ "out": "data/giketsu/23/235628.json",
+ "fetched_at": "2026-12-03",
+ "page_url": "https://www.town.toei.aichi.jp/1167.htm",
+ "kind": "議会だよりの議員別の賛否の表（町のサイトのPDF。運営者が手で保存）",
+ "granularity": "議会だよりに載る議員別賛否（No.144〜）",
+ "legend_note": "凡例は各号の資料の文のとおり（各会期の notes）。会期名は表紙の「第3回定例会【９月】」、年は表紙の発行日（例 2023.11.1）から。会期の月が発行の月より後のときは前の年とした（会期は発行より前のため）。",
+ "min_members": 6,
+ "label_cover": true
+}

@@ -1,0 +1,53 @@
+{
+ "pref_dir": "24",
+ "fetched_at": "2026-11-30",
+ "flex": true,
+ "area_code": "242055",
+ "council": "桑名市議会",
+ "manifest": "_ai-out/giketsu-batch/mie/242055/manifest.tsv",
+ "pdf_dir": "_ai-out/giketsu-batch/mie/242055/pdf",
+ "out": "data/giketsu/24/242055.json",
+ "report": "_ai-out/giketsu-batch/mie/242055/report.txt",
+ "kind": "議員別表決結果（全議案）",
+ "yes_tail": true,
+ "tail_regex": "賛成者数|賛|者数|合計",
+ "layouts": [
+  {
+   "col0": [
+    ""
+   ],
+   "no_col": 1,
+   "title_col": 2,
+   "member_start": 3,
+   "result_col": null,
+   "names_rows": [
+    0
+   ],
+   "group_row": -1,
+   "data_start": 1,
+   "tail_row": -1
+  },
+  {
+   "col0": [
+    "区分"
+   ],
+   "no_col": 1,
+   "title_col": 2,
+   "member_start": 3,
+   "result_col": null,
+   "names_rows": [
+    0
+   ],
+   "group_row": -1,
+   "data_start": 1
+  }
+ ],
+ "legend": {
+  "×": "反対",
+  "継": null,
+  "／": null,
+  "除": "除斥"
+ },
+ "legend_note": "桑名市議会の議員別表決結果の凡例：「○」賛成、「×」反対、「除」除斥、「欠」欠席、「退」退席、**空欄は「賛成でない」（賛成の記号が無い）**。議長は採決に加わらないため「－」（注記に氏名）。簡易採決の案件は全議員を「○」で表示、起立採決は議長を除き賛成でない議員が空欄。「継」は凡例に説明が無く統一語を付けていない。右端に賛成者数（古い資料は賛成・反対の人数）が印字され、読んだ記号の数と照合した。",
+ "granularity": "全議案の議員別賛否（空欄＝賛成でない）"
+}

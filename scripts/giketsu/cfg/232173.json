@@ -1,0 +1,60 @@
+{
+ "pref_dir": "23",
+ "fetched_at": "2026-11-30",
+ "flex": true,
+ "area_code": "232173",
+ "council": "江南市議会",
+ "manifest": "_ai-out/giketsu-batch/aichi/232173/manifest.tsv",
+ "pdf_dir": "_ai-out/giketsu-batch/aichi/232173/pdf",
+ "out": "data/giketsu/23/232173.json",
+ "report": "_ai-out/giketsu-batch/aichi/232173/report.txt",
+ "kind": "議案の議決結果・議員別賛否（運営者が手で保存したPDF）",
+ "layouts": [
+  {
+   "col0": [
+    "議案番号"
+   ],
+   "no_col": 0,
+   "title_col": 1,
+   "member_start": 2,
+   "result_col": null,
+   "names_rows": [
+    0
+   ],
+   "group_row": -1,
+   "data_start": 1
+  },
+  {
+   "col0": [
+    ""
+   ],
+   "no_col": 0,
+   "title_col": 1,
+   "member_start": 2,
+   "result_col": null,
+   "names_rows": [
+    0
+   ],
+   "group_row": -1,
+   "data_start": 1,
+   "tail_row": -1
+  }
+ ],
+ "tail_regex": "決月日|決結果",
+ "label_sub": [
+  [
+   "令和８年３定例会",
+   "令和８年３月定例会"
+  ]
+ ],
+ "legend": {
+  "×": "反対",
+  "※議": "議長",
+  "※○": null,
+  "-": null,
+  "－": null,
+  "―": null
+ },
+ "legend_note": "江南市議会の議案等の賛否PDFの注記：「※議長のため表決に加わりません。」（記号「※議」）。付託された議案・請願は委員長報告の結果に対する賛否を記載（PDF注記）。「※○」は意味の説明が無いので記号のまま。",
+ "granularity": "全議案の議員別賛否（付託議案は委員長報告への賛否）"
+}

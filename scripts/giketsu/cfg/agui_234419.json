@@ -1,0 +1,136 @@
+{
+ "area_code": "234419",
+ "council": "阿久比町議会",
+ "dir": "_ai-out/giketsu-batch/aichi/234419",
+ "site": "https://www.town.agui.lg.jp/",
+ "out": "data/giketsu/23/234419.json",
+ "fetched_at": "2026-12-06",
+ "granularity": "議案×議員別の賛否（議会だよりの「賛否」表。号によって全議案または賛否の分かれた議案のみ）",
+ "legend_note": "議会だよりの賛否の表（議員名×議案。○賛成・╳反対・欠欠席・除除斥・−議長）。議席番号は資料に無く、seat は各会期の議員の並びの通し番号。会派は資料に無い。結果の語は資料の字のまま。",
+ "files": {
+  "gikai174.pdf": [
+   4
+  ],
+  "gikai175.pdf": [
+   3
+  ],
+  "gikai176.pdf": [
+   3,
+   4
+  ],
+  "gikai177.pdf": [
+   5
+  ],
+  "gikai178.pdf": [
+   3
+  ],
+  "gikai179.pdf": [
+   3
+  ],
+  "gikai180.pdf": [
+   4
+  ],
+  "gikai181.pdf": [
+   5
+  ],
+  "gikai182.pdf": [
+   5
+  ],
+  "gikai183.pdf": [
+   3
+  ],
+  "gikai184.pdf": [
+   4
+  ],
+  "gikai185.pdf": [
+   7
+  ],
+  "gikai186.pdf": [
+   4
+  ],
+  "gikai187.pdf": [
+   2,
+   4
+  ],
+  "gikai188.pdf": [
+   3
+  ],
+  "gikai189.pdf": [
+   5
+  ],
+  "gikai190.pdf": [
+   4
+  ],
+  "gikai191.pdf": [
+   3
+  ],
+  "gikai192.pdf": [
+   3
+  ],
+  "gikai193.pdf": [
+   4,
+   5
+  ],
+  "gikai194.pdf": [
+   3
+  ],
+  "gikai195.pdf": [
+   2
+  ],
+  "gikai196.pdf": [
+   3
+  ],
+  "gikai197.pdf": [
+   5
+  ],
+  "gikai198.pdf": [
+   4,
+   5
+  ],
+  "gikai199.pdf": [
+   2
+  ],
+  "gikai200.pdf": [
+   4
+  ],
+  "gikai201.pdf": [
+   6
+  ],
+  "gikai202.pdf": [
+   2
+  ],
+  "gikai203.pdf": [
+   5
+  ],
+  "gikai204.pdf": [
+   4
+  ],
+  "gikai205.pdf": [
+   6
+  ],
+  "gikai206.pdf": [
+   6
+  ],
+  "gikai207.pdf": [
+   4
+  ],
+  "gikai208.pdf": [
+   3
+  ],
+  "gikai209.pdf": [
+   6
+  ],
+  "gikai210.pdf": [
+   3
+  ],
+  "gikai211.pdf": [
+   5
+  ]
+ },
+ "cid_as": {
+  "gikai178.pdf": {
+   "(cid:186)": "×"
+  }
+ },
+ "cid_as_note": "gikai178.pdf の3ページの表は反対の記号が文字コード (cid:186) だけで取れる。画像で第26号（竹内強）・第31号（澤田道孝・小柳みゆき・竹内強）の欄が × であることを確かめた（2026-12-10）。凡例は「╳反対」。"
+}

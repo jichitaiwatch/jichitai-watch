@@ -27,7 +27,8 @@
    ],
    "source_url": "https://www.city.gifu.lg.jp/_res/projects/default_project/_page_/001/007/770/r6kessanjoukyou2.pdf",
    "check": "整合",
-   "note": "資料の合計「うち当該年度の森林環境譲与税」64,375千円（6事業の合計と同額）。基金積立の行なし（外部AI2系統が確認）"
+   "note": "資料の合計「うち当該年度の森林環境譲与税」64,375千円（6事業の合計と同額）。基金積立の行なし（外部AI2系統が確認）",
+   "source_page_url": "https://www.city.gifu.lg.jp/info/zaisei/1007766/1007770.html"
   },
   {
    "area_code": "212024",
@@ -77,7 +78,8 @@
    ],
    "source_url": "https://www.city.takayama.lg.jp/_res/projects/default_project/_page_/001/013/034/joyozei_r7.pdf",
    "check": "整合",
-   "note": "資料の「うち森林環境譲与税充当額」計267,027千円。基金の行は「森林環境整備積立金 -」（外部AI2系統が確認）"
+   "note": "資料の「うち森林環境譲与税充当額」計267,027千円。基金の行は「森林環境整備積立金 -」（外部AI2系統が確認）",
+   "source_page_url": "https://www.city.takayama.lg.jp/shisei/1000067/1002665/1013034.html"
   },
   {
    "area_code": "212041",
@@ -127,7 +129,8 @@
    ],
    "source_url": "https://www.city.seki.lg.jp/cmsfiles/contents/0000016/16023/R6jyouyozei.pdf",
    "check": "不一致（資料の値のまま）",
-   "note": "資料の合計「うち森林環境譲与税」100,672,000円。資料の「令和6年度森林環境譲与税額」は98,537千円で合計と異なる。基金積立の行なし。外部AI2系統が確認"
+   "note": "資料の合計「うち森林環境譲与税」100,672,000円。資料の「令和6年度森林環境譲与税額」は98,537千円で合計と異なる。基金積立の行なし。外部AI2系統が確認",
+   "source_page_url": "https://www.city.seki.lg.jp/0000016023.html"
   },
   {
    "area_code": "212067",
@@ -152,7 +155,8 @@
    ],
    "source_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/39/R6_shinrin-kankyo-jyoyozei.pdf",
    "check": "整合",
-   "note": "資料の合計「うち森林環境譲与税」131,625,000円。令和7年度に繰り越して執行する事業10,395,000円を含む。基金積立の行なし。外部AI2系統が確認"
+   "note": "資料の合計「うち森林環境譲与税」131,625,000円。令和7年度に繰り越して執行する事業10,395,000円を含む。基金積立の行なし。外部AI2系統が確認",
+   "source_page_url": "https://www.city.nakatsugawa.lg.jp/works/forest/1/3409.html"
   },
   {
    "area_code": "212075",
@@ -177,7 +181,8 @@
    ],
    "source_url": "https://www.city.mino.gifu.jp/fs/3/1/9/9/3/8/_/R6.pdf",
    "check": "不一致（資料の値のまま）",
-   "note": "資料は事業費のみで譲与税の列がない。8事業の事業費の合計（機械の足し算）。資料の譲与額34,328千円、基金積立4,780千円。外部AI2系統が確認"
+   "note": "資料は事業費のみで譲与税の列がない。8事業の事業費の合計（機械の足し算）。資料の譲与額34,328千円、基金積立4,780千円。外部AI2系統が確認",
+   "source_page_url": "https://www.city.mino.gifu.jp/docs/1334.html"
   },
   {
    "area_code": "212083",
@@ -202,7 +207,8 @@
    ],
    "source_url": "https://www.city.mizunami.lg.jp/_res/projects/default_project/_page_/001/007/322/r6sito.pdf",
    "check": "整合",
-   "note": "基金積立を除く5事業の「うち当該年度の森林環境譲与税」の合計（機械の足し算）。資料の合計22,168千円と一致。千円未満は四捨五入の注記（外部AI2系統が確認）"
+   "note": "基金積立を除く5事業の「うち当該年度の森林環境譲与税」の合計（機械の足し算）。資料の合計22,168千円と一致。千円未満は四捨五入の注記（外部AI2系統が確認）",
+   "source_page_url": "https://www.city.mizunami.lg.jp/sangyou_business/sangyou/1007322/index.html"
   },
   {
    "area_code": "212091",
@@ -223,7 +229,8 @@
    ],
    "source_url": "https://www.city.hashima.lg.jp/secure/2241/kankyozyoyozeikouhyou.pdf",
    "check": "不一致（資料の値のまま）",
-   "note": "表題は令和6年度決算だが、列見出しは「うち令５年度の森林環境譲与税」。値は資料のまま。外部AI2系統が確認"
+   "note": "表題は令和6年度決算だが、列見出しは「うち令５年度の森林環境譲与税」。値は資料のまま。外部AI2系統が確認",
+   "source_page_url": "https://www.city.hashima.lg.jp/2200.html"
   },
   {
    "area_code": "212105",
@@ -248,7 +255,8 @@
    ],
    "source_url": "https://www.city.ena.lg.jp/material/files/group/20/R6zyouyozeisito.pdf",
    "check": "不一致（資料の値のまま）",
-   "note": "資料の「活用額」119,374,000円、譲与額123,941,000円。基金積立の行なし。外部AI1系統が入口のリンクから到達し、読み取りは外部AI1系統"
+   "note": "資料の「活用額」119,374,000円、譲与額123,941,000円。基金積立の行なし。外部AI1系統が入口のリンクから到達し、読み取りは外部AI1系統",
+   "source_page_url": "https://www.city.ena.lg.jp/soshikiichiran/norimbu/hayashiseika/keikaku/7384.html"
   },
   {
    "area_code": "212113",
@@ -273,7 +281,8 @@
    ],
    "source_url": "https://www.city.minokamo.lg.jp/uploaded/attachment/18687.pdf",
    "check": "不一致（資料の値のまま）",
-   "note": "資料の「森林環境譲与税充当実績」13,166千円。資料の譲与額も13,166千円で、総務省の額（12,918千円）と異なる。基金積立の行なし。外部AI2系統が確認"
+   "note": "資料の「森林環境譲与税充当実績」13,166千円。資料の譲与額も13,166千円で、総務省の額（12,918千円）と異なる。基金積立の行なし。外部AI2系統が確認",
+   "source_page_url": "https://www.city.minokamo.lg.jp/soshiki/13/1650.html"
   },
   {
    "area_code": "212121",
@@ -310,7 +319,8 @@
    "main_uses": [],
    "source_url": "https://www.city.kakamigahara.lg.jp/_res/projects/default_project/_page_/001/001/562/reiwa6.pdf",
    "check": "整合",
-   "note": "資料の「うち森林環境譲与税充当額」19,293千円。事業ごとの譲与税の内訳が資料に無く、主な使途の金額は載せない（事業費：新特別支援学校内装木質化事業79,246千円ほか）。基金積立の行なし（外部AI2系統が確認）"
+   "note": "資料の「うち森林環境譲与税充当額」19,293千円。事業ごとの譲与税の内訳が資料に無く、主な使途の金額は載せない（事業費：新特別支援学校内装木質化事業79,246千円ほか）。基金積立の行なし（外部AI2系統が確認）",
+   "source_page_url": "https://www.city.kakamigahara.lg.jp/life/zeikin/1001562.html"
   },
   {
    "area_code": "212148",
@@ -335,7 +345,8 @@
    ],
    "source_url": "https://www.city.kani.lg.jp/secure/27947/R6joyozei_kohyo.pdf",
    "check": "整合",
-   "note": "資料の合計「うち森林環境譲与税充当額」21,860千円。「令和6年度は、基金への積立はありません」（外部AI2系統が確認）"
+   "note": "資料の合計「うち森林環境譲与税充当額」21,860千円。「令和6年度は、基金への積立はありません」（外部AI2系統が確認）",
+   "source_page_url": "https://www.city.kani.lg.jp/25532.htm"
   },
   {
    "area_code": "212156",
@@ -381,7 +392,8 @@
    ],
    "source_url": "https://www.city.mizuho.lg.jp/secure/3380/R6sinrin.pdf",
    "check": "整合",
-   "note": "事業1件（事業総額3,199千円のうち当該年度の森林環境譲与税1,613千円）と基金積立（外部AI2系統が確認）"
+   "note": "事業1件（事業総額3,199千円のうち当該年度の森林環境譲与税1,613千円）と基金積立（外部AI2系統が確認）",
+   "source_page_url": "https://www.city.mizuho.lg.jp/3685.htm"
   },
   {
    "area_code": "212172",
@@ -406,7 +418,8 @@
    ],
    "source_url": "https://www.city.hida.gifu.jp/uploaded/attachment/32502.pdf",
    "check": "整合",
-   "note": "資料の「うち森林環境譲与税充当額」62,907千円、積立額22,400千円、譲与税額85,251千円。外部AI2系統が確認"
+   "note": "資料の「うち森林環境譲与税充当額」62,907千円、積立額22,400千円、譲与税額85,251千円。外部AI2系統が確認",
+   "source_page_url": "https://www.city.hida.gifu.jp/soshiki/20/66429.html"
   },
   {
    "area_code": "212181",
@@ -431,7 +444,8 @@
    ],
    "source_url": "https://www.city.motosu.lg.jp/cmsfiles/contents/0000003/3203/R06_kessan.pdf",
    "check": "不一致（資料の値のまま）",
-   "note": "決算の「(A)うち森林環境譲与税」9行の合計（機械の足し算）。調査表に譲与額の欄なし。積立の行なし。外部AI2系統が確認"
+   "note": "決算の「(A)うち森林環境譲与税」9行の合計（機械の足し算）。調査表に譲与額の欄なし。積立の行なし。外部AI2系統が確認",
+   "source_page_url": "https://www.city.motosu.lg.jp/0000003203.html"
   },
   {
    "area_code": "212199",
@@ -456,7 +470,8 @@
    ],
    "source_url": "https://www.city.gujo.gifu.jp/business/docs/6c895bc581f2837f8b69cd321ce41d96642fb045.pdf",
    "check": "不一致（資料の値のまま）",
-   "note": "資料の合計（積立金を含まない）の「うち譲与税」317,405,441円。基金積立は「その他特目基金積立 森づくり振興基金」（外部AI2系統が確認）"
+   "note": "資料の合計（積立金を含まない）の「うち譲与税」317,405,441円。基金積立は「その他特目基金積立 森づくり振興基金」（外部AI2系統が確認）",
+   "source_page_url": "https://www.city.gujo.gifu.jp/business/cat1107/"
   },
   {
    "area_code": "212202",
@@ -468,7 +483,8 @@
    "main_uses": [],
    "source_url": "https://www.city.gero.lg.jp/uploaded/life/17613_78930_misc.pdf",
    "check": "確定できない",
-   "note": "基金積立を除く活用額を確定できない（読み取れた数値：令和6年度交付額217,958千円・令和6年度譲与税事業のうち税122,956千円・令和5年度繰越36,738千円・決算額合計のうち税159,694千円・基金への積み立て事業のうち譲与税45,430千円・基金の令和6年度末現在高18,374千円。決算額合計に基金への積み立て45,430千円が含まれるか資料から確定できない）。外部AI2系統が確認"
+   "note": "基金積立を除く活用額を確定できない（読み取れた数値：令和6年度交付額217,958千円・令和6年度譲与税事業のうち税122,956千円・令和5年度繰越36,738千円・決算額合計のうち税159,694千円・基金への積み立て事業のうち譲与税45,430千円・基金の令和6年度末現在高18,374千円。決算額合計に基金への積み立て45,430千円が含まれるか資料から確定できない）。外部AI2系統が確認",
+   "source_page_url": "https://www.city.gero.lg.jp/soshiki/15/17613.html"
   },
   {
    "area_code": "212211",
@@ -493,7 +509,8 @@
    ],
    "source_url": "https://www.city.kaizu.lg.jp/kurashi/cmsfiles/contents/0000000/181/R6jyouyozeishito.pdf",
    "check": "整合",
-   "note": "資料に「活用額 8,039,000円」とあり、4事業の「うち森林環境譲与税」の合計と同額。基金積立の行なし（外部AI2系統が確認）"
+   "note": "資料に「活用額 8,039,000円」とあり、4事業の「うち森林環境譲与税」の合計と同額。基金積立の行なし（外部AI2系統が確認）",
+   "source_page_url": "https://www.city.kaizu.lg.jp/kurashi/0000000181.html"
   },
   {
    "area_code": "213021",
@@ -514,7 +531,8 @@
    ],
    "source_url": "https://www.town.ginan.lg.jp/secure/3387/03_%E7%9C%8C%E5%85%AC%E8%A1%A8%E6%A7%98%E5%BC%8F(R6).pdf",
    "check": "不一致（資料の値のまま）",
-   "note": "事業1件（事業総額2,035千円のうち当該年度の森林環境譲与税1,500千円）と基金積立（2,956千円のうち2,901千円）。基金取崩額の列は空。2行の合計4,401千円は総務省の譲与額2,901千円と異なる（資料の値のまま）。外部AI2系統が確認"
+   "note": "事業1件（事業総額2,035千円のうち当該年度の森林環境譲与税1,500千円）と基金積立（2,956千円のうち2,901千円）。基金取崩額の列は空。2行の合計4,401千円は総務省の譲与額2,901千円と異なる（資料の値のまま）。外部AI2系統が確認",
+   "source_page_url": "https://www.town.ginan.lg.jp/3105.htm"
   },
   {
    "area_code": "213039",
@@ -535,7 +553,8 @@
    ],
    "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2020032400027/file_contents/R6sitokouhyou.pdf",
    "check": "整合",
-   "note": "事業1件と基金積立（実績の基金積立額2,245,250円）（外部AI2系統が確認）"
+   "note": "事業1件と基金積立（実績の基金積立額2,245,250円）（外部AI2系統が確認）",
+   "source_page_url": "http://www.town.kasamatsu.gifu.jp/docs/2020032400027/"
   },
   {
    "area_code": "213411",
@@ -560,7 +579,8 @@
    ],
    "source_url": "https://www.town.yoro.gifu.jp/_res/projects/default_project/_page_/001/002/458/6.pdf",
    "check": "不一致（資料の値のまま）",
-   "note": "資料の「活用額」7,315,600円、譲与額5,850,000円。基金積立の行なし。外部AI1系統が入口のリンクから到達"
+   "note": "資料の「活用額」7,315,600円、譲与額5,850,000円。基金積立の行なし。外部AI1系統が入口のリンクから到達",
+   "source_page_url": "https://www.town.yoro.gifu.jp/government/administration/1002457/1002458.html"
   },
   {
    "area_code": "213616",
@@ -585,7 +605,8 @@
    ],
    "source_url": "https://www.town.tarui.lg.jp/uploaded/attachment/12154.pdf",
    "check": "不一致（資料の値のまま）",
-   "note": "画像のPDFで、外部AI1系統が画面から読み取り（文字層なし）。基金積立を除く10行の「うち当該年度の森林環境譲与税」の合計が資料の活用額10,082千円と一致。資料の見出しは「（円）」だが数字は千円単位で、総務省の額と同じ。基金積立の行は読み取れず額は確定できない。外部AI2系統が確認"
+   "note": "画像のPDFで、外部AI1系統が画面から読み取り（文字層なし）。基金積立を除く10行の「うち当該年度の森林環境譲与税」の合計が資料の活用額10,082千円と一致。資料の見出しは「（円）」だが数字は千円単位で、総務省の額と同じ。基金積立の行は読み取れず額は確定できない。外部AI2系統が確認",
+   "source_page_url": "https://www.town.tarui.lg.jp/page/1469.html"
   },
   {
    "area_code": "213624",
@@ -610,7 +631,8 @@
    ],
    "source_url": "https://www.town.sekigahara.gifu.jp/secure/6299/R6torikumi.pdf",
    "check": "不一致（資料の値のまま）",
-   "note": "資料は事業費のみ（4事業の事業費の合計・機械の足し算）。補助金7,124千円には他の財源27千円を含む。譲与額・基金積立の記載なし（外部AI2系統が確認）"
+   "note": "資料は事業費のみ（4事業の事業費の合計・機械の足し算）。補助金7,124千円には他の財源27千円を含む。譲与額・基金積立の記載なし（外部AI2系統が確認）",
+   "source_page_url": "https://www.town.sekigahara.gifu.jp/4991.htm"
   },
   {
    "area_code": "213811",
@@ -652,7 +674,8 @@
    ],
    "source_url": "https://town.wanouchi.gifu.jp/wp-content/uploads/6caa4a27c47c77e0ee9a5a8118285515.pdf",
    "check": "不一致（資料の値のまま）",
-   "note": "資料は3行のみで、合計行・譲与額の行が無い。基金積立を除く2事業の「うち当該年度の森林環境譲与税」の合計（機械の足し算）。外部AI2系統が確認"
+   "note": "資料は3行のみで、合計行・譲与額の行が無い。基金積立を除く2事業の「うち当該年度の森林環境譲与税」の合計（機械の足し算）。外部AI2系統が確認",
+   "source_page_url": "https://town.wanouchi.gifu.jp/portal/life-process/tax/post0062861/"
   },
   {
    "area_code": "213837",
@@ -664,7 +687,8 @@
    "main_uses": [],
    "source_url": "https://www.town.anpachi.lg.jp/cmsfiles/contents/0000000/420/R6jyouyozi.pdf",
    "check": "確定できない",
-   "note": "表の列が崩れ、機械で事業ごとの金額を確定できない（読み取れた数値：基金積立の行に1,610 1,610千円）。外部AI2系統が確認"
+   "note": "表の列が崩れ、機械で事業ごとの金額を確定できない（読み取れた数値：基金積立の行に1,610 1,610千円）。外部AI2系統が確認",
+   "source_page_url": "https://www.town.anpachi.lg.jp/0000000420.html"
   },
   {
    "area_code": "214019",
@@ -710,7 +734,8 @@
    ],
    "source_url": "https://www.town-ono.jp/cmsfiles/contents/0000001/1380/R6.pdf",
    "check": "不一致（資料の値のまま）",
-   "note": "資料の計3,912千円。繰入額511千円（森林環境譲与税基金より）を含む。譲与額3,401千円（外部AI2系統が確認）"
+   "note": "資料の計3,912千円。繰入額511千円（森林環境譲与税基金より）を含む。譲与額3,401千円（外部AI2系統が確認）",
+   "source_page_url": "https://www.town-ono.jp/0000001380.html"
   },
   {
    "area_code": "214043",
@@ -735,7 +760,8 @@
    ],
    "source_url": "https://www.town.gifu-ikeda.lg.jp/cmsfiles/contents/0000002/2201/reiwa6.pdf",
    "check": "不一致（資料の値のまま）",
-   "note": "資料の計「内譲与税額」6,373千円（4事業の合計と同額）。資料の譲与額6,373千円は総務省の額と異なる。基金積立の行なし。外部AI2系統が確認"
+   "note": "資料の計「内譲与税額」6,373千円（4事業の合計と同額）。資料の譲与額6,373千円は総務省の額と異なる。基金積立の行なし。外部AI2系統が確認",
+   "source_page_url": "https://www.town.gifu-ikeda.lg.jp/0000002201.html"
   },
   {
    "area_code": "214213",
@@ -807,7 +833,8 @@
    ],
    "source_url": "https://www.kawabe-gifu.jp/wp-content/uploads/2025/09/%E8%AD%B2%E4%B8%8E%E7%A8%8E%E3%81%AE%E4%BD%BF%E9%80%94.pdf",
    "check": "整合",
-   "note": "掲載は1事業のみ。列「当年度基金への積立額」は0。譲与額の記載なし。外部AI1系統が入口のリンクから到達"
+   "note": "掲載は1事業のみ。列「当年度基金への積立額」は0。譲与額の記載なし。外部AI1系統が入口のリンクから到達",
+   "source_page_url": "https://www.kawabe-gifu.jp/?page_id=45658"
   },
   {
    "area_code": "215040",
@@ -832,7 +859,8 @@
    ],
    "source_url": "http://www.hichiso.jp/wp-content/uploads/2025b/R6%E6%A3%AE%E6%9E%97%E7%92%B0%E5%A2%83%E8%AD%B2%E4%B8%8E%E7%A8%8E%E3%81%AE%E4%BD%BF%E9%80%94.pdf",
    "check": "不一致（資料の値のまま）",
-   "note": "資料の「活用額」29,502,000円、譲与額24,379,000円。基金積立の行なし。外部AI2系統が確認"
+   "note": "資料の「活用額」29,502,000円、譲与額24,379,000円。基金積立の行なし。外部AI2系統が確認",
+   "source_page_url": "https://www.hichiso.jp/top/sangyo/t-tax/"
   },
   {
    "area_code": "215058",
@@ -857,7 +885,8 @@
    ],
    "source_url": "https://www.town.yaotsu.lg.jp/secure/9201/R6_kouhyou.pdf",
    "check": "整合",
-   "note": "基金積立を除く7事業の「うち当該年度の森林環境譲与税」の合計（機械の足し算）。基金積立の行は0（外部AI2系統が確認）"
+   "note": "基金積立を除く7事業の「うち当該年度の森林環境譲与税」の合計（機械の足し算）。基金積立の行は0（外部AI2系統が確認）",
+   "source_page_url": "https://www.town.yaotsu.lg.jp/6407.htm"
   },
   {
    "area_code": "215066",
@@ -882,7 +911,8 @@
    ],
    "source_url": "https://www.town.shirakawa.lg.jp/_res/projects/default_project/_page_/001/002/141/r6shinrin.pdf",
    "check": "不一致（資料の値のまま）",
-   "note": "基金積立を除く9事業の「森林環境譲与税」列の合計（機械の足し算）。資料に合計行・譲与額の記載なし。基金積立は「公共施設木質化基金積立」。外部AI2系統が確認"
+   "note": "基金積立を除く9事業の「森林環境譲与税」列の合計（機械の足し算）。資料に合計行・譲与額の記載なし。基金積立は「公共施設木質化基金積立」。外部AI2系統が確認",
+   "source_page_url": "https://www.town.shirakawa.lg.jp/chousei/zaimu/1002141.html"
   },
   {
    "area_code": "215074",
@@ -924,7 +954,8 @@
    ],
    "source_url": "https://www.town.mitake.lg.jp/wp-content/uploads/4dde6c38cd7dc3bce0153f4859d3b984.pdf",
    "check": "整合",
-   "note": "「活用額 0」。明細は基金積立のみ（事業費6,393千円のうち森林環境譲与税5,767千円）。入口は404で、Wayback Machineの記録から現行ファイルに到達。外部AI1系統が到達"
+   "note": "「活用額 0」。明細は基金積立のみ（事業費6,393千円のうち森林環境譲与税5,767千円）。入口は404で、Wayback Machineの記録から現行ファイルに到達。外部AI1系統が到達",
+   "source_page_url": "https://www.town.mitake.lg.jp/portal/life-process/land-park-road-traffic/post0027167/"
   },
   {
    "area_code": "216046",
@@ -941,7 +972,8 @@
    ],
    "source_url": "https://www.vill.shirakawa.lg.jp/Docs/%E4%BB%A4%E5%92%8C%EF%BC%96%E5%B9%B4%E5%BA%A6%E6%A3%AE%E6%9E%97%E7%92%B0%E5%A2%83%E8%AD%B2%E4%B8%8E%E7%A8%8E%E4%BD%BF%E9%80%94.pdf",
    "check": "整合",
-   "note": "本文に「今年度の森林環境譲与税の全額は、基金に積み立てることとなりました」。事業充当の行なし（外部AI2系統が確認）"
+   "note": "本文に「今年度の森林環境譲与税の全額は、基金に積み立てることとなりました」。事業充当の行なし（外部AI2系統が確認）",
+   "source_page_url": "https://www.vill.shirakawa.lg.jp/1375.htm"
   }
  ]
 }

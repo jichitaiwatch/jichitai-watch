@@ -1,8 +1,11 @@
 import type { Metadata } from "next";
-import { Breadcrumb } from "@/components/Breadcrumb";
 import Link from "@/components/SiteLink";
+import { Breadcrumb } from "@/components/Breadcrumb";
+import { Arrow, Hall, Mark } from "@/components/ui/Parts";
 import { notFound } from "next/navigation";
-import { giketsuMeta, giketsuYears } from "@/lib/giketsu";
+import { giketsuMeta, giketsuYear, giketsuYears, warekiLabel } from "@/lib/giketsu";
+import { sessionShorts } from "@/lib/giketsu-session";
+import { LOCALE } from "@/lib/locale";
 import { giketsuGov, giketsuGovs } from "@/lib/giketsu-gov";
 import { govPath, pageMeta, pageTitleIn } from "@/lib/site";
 import { t, tf } from "@/lib/i18n";
@@ -34,29 +37,55 @@ export default async function GiketsuIndexPage({ params }: { params: Promise<Pag
   const meta = giketsuMeta(m.areaCode)!;
   const gikai = ENTRANCE_TABS.find((et) => et.tab === "gikai")?.label ?? "";
   const base = `/${m.prefSlug}/${m.slug}`;
+  // 数字だけを大きく出すため、文型から単位の語を取り出す（「{year}年」「{n}件」）
+  const yearUnit = tf("gk-year-label", { year: "" }).trim();
+  const itemUnit = tf("gk-n-items", { n: "" }).trim();
   return (
-    <main id="main" tabIndex={-1} className={`focus:outline-none min-h-screen bg-[var(--page)] px-3 py-6 sm:px-8 sm:py-10 type-large${m.isPref ? " gov-pref" : ""}`}>
-      <div className="mx-auto max-w-5xl">
-        <Breadcrumb items={[
-          ...m.crumbs,
-          { label: gikai, href: `${base}/gikai` },
-          { label: t("gk-card-link") },
-        ]} />
-        <Link href={`${base}/gikai`} className="mt-1 inline-block py-1.5 fs-back hover:underline">{tf("gk-back-gikai", { name: m.label })}</Link>
-        <h1 className="mt-2 text-xl font-bold text-[var(--identity)] sm:text-2xl">{tf("gk-index-h1", { name: m.label })}</h1>
-        <p className="mt-1 fs-label text-[var(--muted)]">{t(meta.groupLevel ? "gk-index-lead-group" : "gk-index-lead")}</p>
-        {meta.resultOnly && <p className="mt-2 fs-label">{t("gk-members-none")}</p>}
-        <ul className="mt-5 grid grid-cols-1 gap-2 sm:grid-cols-2">
-          {years.map((y) => (
-            <li key={y.year} className="rounded-xl border border-[var(--line)] bg-white">
-              <Link href={`${base}/gikai/giketsu/${y.year}`} className="flex flex-wrap items-baseline justify-between gap-2 px-4 py-3 hover:bg-[var(--identity-soft)]">
-                <span className="fs-key font-bold text-[var(--identity)]">{tf("gk-year-label", { year: String(y.year) })}</span>
-                <span className="fs-sub text-[var(--muted)]">{tf("gk-index-count", { sessions: String(y.sessions), items: String(y.items) })}</span>
-              </Link>
-            </li>
-          ))}
+    <main id="main" tabIndex={-1} className={`ui focus:outline-none min-h-screen${m.isPref ? " gov-pref" : ""}`}>
+      <div className="ui-wrap">
+        {/* 2026-12-15 UIプロトタイプ（records.js の indexYears）の形：パンくず → 見出しと議事堂の絵 → 年を1行ずつ */}
+        <Breadcrumb items={[...m.crumbs, { label: gikai, href: `${base}/gikai` }, { label: t("gk-card-h1") }]} />
+        <div className="ui-rhead">
+          <div>
+            <p className="ui-place">{tf("gk-assembly", { name: m.label })}</p>
+            <h1>
+              <span className="sr-only">{m.label} </span>
+              {t("gk-card-h1")}
+            </h1>
+            <p>{t(meta.resultOnly ? "gk-index-short-result" : meta.groupLevel ? "gk-index-short-group" : "gk-index-short")}</p>
+          </div>
+          <Hall />
+        </div>
+        <div className="ui-icap">
+          <h2>{t("gk-choose-year")}</h2>
+          <small>{t("gk-index-count-head")}</small>
+        </div>
+        <ul className="ui-archive">
+          {years.map((y) => {
+            const shorts = sessionShorts(giketsuYear(m.areaCode, y.year)?.sessions.map((s) => s.label) ?? []);
+            return (
+              <li key={y.year}>
+                <Link href={`${base}/gikai/giketsu/${y.year}`}>
+                  <span className="ui-yr">
+                    <Mark k="calendar" />
+                    <b>{y.year}{yearUnit && <em>{yearUnit}</em>}</b>
+                    {LOCALE === "ja" && <small>{warekiLabel(y.year)}</small>}
+                  </span>
+                  {/* 会期名は英語版でも日本語のまま。印は1つずつ付ける（入れ子だと check-english-out が読み取れない） */}
+                  <span className="ui-ses-line">{shorts.map((x, i) => <span key={i} lang="ja">{x}</span>)}</span>
+                  <span className="ui-total">
+                    {tf("gk-n-sessions", { n: String(y.sessions) })} <b>{y.items}</b>{itemUnit}
+                  </span>
+                  <Arrow />
+                </Link>
+              </li>
+            );
+          })}
         </ul>
-        <p className="mt-5 fs-note text-[var(--muted)]">{t("gk-note-neutral")}</p>
+        <div className="ui-under">
+          <Link href={`${base}/gikai`}>← {tf("gk-back-gikai", { name: m.label })}</Link>
+        </div>
+        <p className="ui-small">{t("gk-note-neutral")}</p>
       </div>
     </main>
   );

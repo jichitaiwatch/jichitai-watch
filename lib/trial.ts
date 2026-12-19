@@ -12,7 +12,7 @@
  * 公開用リポジトリへ載せるデータは `publish/allowlist.txt` の除外（!data/…_NN.json）を外して合わせる。
  * 食い違いは `publish/check.py` が検出して止める（docs/launch-backlog.md L-9）。
  */
-export const PUBLISHED_TRIAL_PREF_CODES: string[] = [];
+export const PUBLISHED_TRIAL_PREF_CODES: string[] = ["23", "24"];
 
 const FROM_ENV: string[] = (process.env.JICHITAI_TRIAL_PREFS ?? "")
   .split(",")

@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef } from "react";
+import { useRef } from "react";
 import type { ReactElement } from "react";
 import {
   LineChart,
@@ -13,6 +13,7 @@ import {
 } from "recharts";
 import { SrOnlyDataTable } from "./SrOnlyDataTable";
 import { useScrollRegion, SCROLL_REGION_FOCUS } from "./useScrollRegion";
+import { useBoxWidth } from "./useBoxWidth";
 import { m, mf, type Msgs } from "@/lib/i18n-client";
 
 /**
@@ -28,11 +29,11 @@ export interface KenzenkaTrendSeries {
 }
 
 /** 系列の識別色（中立ティール）。基準線は事実色、超過点のみテラコッタ（§3.4/§5.9） */
-const LINE = "#0f766e";
+const LINE = "#087569";
 const BASE = "#57534e";
 const OVER = "#b5533f";
 
-const POINT_PITCH = 64;
+const POINT_PITCH = 16; // 1年あたりの最小の幅。収まるときはカードの幅いっぱいに描く
 const CHART_HEIGHT = 220;
 
 function formatValue(value: unknown, noData: string): string {
@@ -74,13 +75,10 @@ function SeriesChart({ s, msgs }: { s: KenzenkaTrendSeries; msgs: Msgs }) {
     scrollRef,
     mf(msgs, "p-scroll-region", { label: mf(msgs, "p-kz-graph", { label: s.plainLabel }) }),
   );
+  const box = useBoxWidth(scrollRef);
   const noData = m(msgs, "val-no-data");
   const fmt = (value: unknown) => formatValue(value, noData);
   const fy = (label: unknown) => formatLabel(label, msgs);
-  useEffect(() => {
-    const el = scrollRef.current;
-    if (el) el.scrollLeft = el.scrollWidth;
-  }, []);
 
   // y軸最大は「データ最大」と「法定基準」の大きい方を必ず上回るように取る（§5.9 3：基準線を必ず見せる）
   const nums = s.points
@@ -89,7 +87,7 @@ function SeriesChart({ s, msgs }: { s: KenzenkaTrendSeries; msgs: Msgs }) {
   const dataMax = nums.length ? Math.max(...nums) : 0;
   const top = Math.max(dataMax, s.early, s.regen ?? 0);
   const yMax = Math.max(5, Math.ceil((top * 1.1) / 5) * 5);
-  const width = Math.max(s.points.length * POINT_PITCH + 100, 420);
+  const width = Math.max(s.points.length * POINT_PITCH + 100, 280, box);
 
   return (
     <div className="flex flex-col gap-1">
@@ -179,9 +177,11 @@ export function KenzenkaTrendsChart({ series, msgs }: { series: KenzenkaTrendSer
         <span className="text-stone-600">{m(msgs, "fh-legend-dashed")}</span>{m(msgs, "kz-legend-3")}
         <span style={{ color: OVER }}>{m(msgs, "kz-legend-terracotta")}</span>{m(msgs, "kz-legend-4")}
       </p>
-      {series.map((s) => (
-        <SeriesChart key={s.formalLabel} s={s} msgs={msgs} />
-      ))}
+      <div className="ui-tpair">
+        {series.map((s) => (
+          <SeriesChart key={s.formalLabel} s={s} msgs={msgs} />
+        ))}
+      </div>
     </div>
   );
 }

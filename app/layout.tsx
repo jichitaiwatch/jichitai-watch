@@ -1,9 +1,8 @@
 import type { Metadata } from "next";
 import "./globals.css";
-import { SITE_NAME, SITE_URL, pageTitle } from "@/lib/site";
-import { t, tf } from "@/lib/i18n";
-import { BILINGUAL, LOCALE } from "@/lib/locale";
-import { LanguageLink } from "@/components/LanguageLink";
+import { SITE_NAME, SITE_URL } from "@/lib/site";
+import { t } from "@/lib/i18n";
+import { LOCALE } from "@/lib/locale";
 import { WebAnalytics } from "@/components/WebAnalytics";
 
 // metadataBase＝正規ホスト（lib/site.ts）。各ページの canonical はこの基準からの相対パスで書く（D-2）。
@@ -33,15 +32,7 @@ export default function RootLayout({
           >
             {t("ui-skip-to-main")}
           </a>
-          {/* 言語の切り替えリンク（日本語版と英語版をまとめて作ったときだけ。公開用ビルドでは何も出さない） */}
-          {BILINGUAL && (
-            <LanguageLink
-              native={t("ui-lang-switch-native")}
-              paren={tf("p-lang-switch-paren", { x: t("ui-lang-switch-local") })}
-              label={t("ui-aria-lang-switch")}
-              notFoundTitle={pageTitle(t("ui-404-title"))}
-            />
-          )}
+          {/* 言語の切り替えリンクは、サイト共通のヘッダー（components/SiteHeader.tsx）に移した（2026-12-14 UI改修） */}
         </>
         {children}
         {/* アクセス解析（D-3）。トークン未設定・開発サーバーでは何も出さない（lib/analytics.ts）。 */}

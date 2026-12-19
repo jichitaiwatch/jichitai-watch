@@ -45,7 +45,7 @@ const INDUSTRY_ICONS: Record<string, IndustryIconDef> = {
     ),
   },
   "鉱業，採石業，砂利採取業": {
-    color: "#a97a4a",
+    color: "#857060",
     bg: "#f2e8dc",
     path: (
       <>
@@ -56,7 +56,7 @@ const INDUSTRY_ICONS: Record<string, IndustryIconDef> = {
     ),
   },
   建設業: {
-    color: "#cf7a3f",
+    color: "#a3784f",
     bg: "#faeade",
     path: (
       <>
@@ -67,7 +67,7 @@ const INDUSTRY_ICONS: Record<string, IndustryIconDef> = {
     ),
   },
   製造業: {
-    color: "#4d76a3",
+    color: "#7b8894",
     bg: "#e3ebf3",
     path: (
       <>
@@ -96,7 +96,7 @@ const INDUSTRY_ICONS: Record<string, IndustryIconDef> = {
     ),
   },
   "運輸業，郵便業": {
-    color: "#c0604f",
+    color: "#4a8fb5",
     bg: "#f6e3e0",
     path: (
       <>
@@ -106,7 +106,7 @@ const INDUSTRY_ICONS: Record<string, IndustryIconDef> = {
     ),
   },
   "卸売業，小売業": {
-    color: "#3f7d68",
+    color: "#d98a3d",
     bg: "#e4f0ea",
     path: (
       <>
@@ -154,7 +154,7 @@ const INDUSTRY_ICONS: Record<string, IndustryIconDef> = {
     ),
   },
   "宿泊業，飲食サービス業": {
-    color: "#d1745f",
+    color: "#a8508f",
     bg: "#f8e6e1",
     path: (
       <>
@@ -167,7 +167,7 @@ const INDUSTRY_ICONS: Record<string, IndustryIconDef> = {
     ),
   },
   "生活関連サービス業，娯楽業": {
-    color: "#a8508f",
+    color: "#c97aa5",
     bg: "#f3e1ee",
     path: (
       <>
@@ -180,7 +180,7 @@ const INDUSTRY_ICONS: Record<string, IndustryIconDef> = {
     ),
   },
   "教育，学習支援業": {
-    color: "#4a68ab",
+    color: "#5d66b0",
     bg: "#e3e8f3",
     path: (
       <>
@@ -191,7 +191,7 @@ const INDUSTRY_ICONS: Record<string, IndustryIconDef> = {
     ),
   },
   "医療，福祉": {
-    color: "#d1607e",
+    color: "#cf5f5c",
     bg: "#f8e3e9",
     path: (
       <>

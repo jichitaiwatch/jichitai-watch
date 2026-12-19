@@ -1,0 +1,21 @@
+{
+ "pref_dir": "23",
+ "fetched_at": "2026-11-30",
+ "type": "tokoname",
+ "area_code": "232165",
+ "council": "常滑市議会",
+ "manifest": "_ai-out/giketsu-batch/aichi/232165/manifest.tsv",
+ "pdf_dir": "_ai-out/giketsu-batch/aichi/232165/pdf",
+ "out": "data/giketsu/23/232165.json",
+ "report": "_ai-out/giketsu-batch/aichi/232165/report.txt",
+ "kind": "議案の審議結果・議員別賛否（運営者が手で保存したPDF）",
+ "legend": {
+  "×": "反対",
+  "✕": "反対",
+  "除斥": "除斥"
+ },
+ "legend_note": "常滑市議会の審議結果PDFの凡例：「賛否の状況（○：賛成 ×：反対 退：退席 欠：欠席）」。議長は記号「―」（注記：議長は採決に加わらない）。",
+ "granularity": "全議案の議員別賛否",
+ "unsupported": "^令和４年第１回定例会",
+ "unsupported_note": "議長のほか副議長（議長代理）も採決に加わらない会期で、記号の欄と氏名の対応を文字の行から決められない（記号16個・氏名17人）"
+}

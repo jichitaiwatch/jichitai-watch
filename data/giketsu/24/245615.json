@@ -1,0 +1,4366 @@
+{
+ "area_code": "245615",
+ "council": "御浜町議会",
+ "schema": "giketsu-v0-draft",
+ "granularity": "議案×議決結果のみ（議員別の賛否なし。議会だよりの列挙で、議案番号・議決の日付は無い）",
+ "roster_verified": null,
+ "legend_note": "町の議会だより（第109〜134号）の会期ごとの枠にある「議案名・・・可決」の列挙。結果の語は資料の字のまま（可決・承認・否決・採択・不採択・「○○氏の選任に同意」など）。議案番号・議決の日付・議員別の賛否は資料に無い。会期名は枠の見出し（例「第2回定例会（令和6年6月4日から6月20日まで）」）から「令和6年第2回定例会」とした。条例名などの件名は議会だよりの表記で、正式な議案名と一部違う（「について」の省略など）ことがある。",
+ "sessions": [
+  {
+   "label": "令和8年第3回臨時会",
+   "year": 2026,
+   "source": {
+    "file": "mihamagikai134.pdf",
+    "format": "text-pdf-dayori-list",
+    "sha256": "b3e240c72d14269d3b5fb48054c8584b94498b2e65a9f3a095666ed26ebc6d8a",
+    "kind": "御浜町議会だよりの会期ごとの議案・発議・請願の結果の列挙（町のサイトの議会だより第109〜134号のPDF。調査用の UA で取得）",
+    "fetched_at": "2026-12-06",
+    "page_url": "https://www.town.mihama.mie.jp/gyoseijoho/mihamachogikai/gikaidayori/1262.html",
+    "url": "https://www.town.mihama.mie.jp/material/files/group/11/mihamagikai134.pdf",
+    "issue": "みはま議会だより第134号"
+   },
+   "members": [],
+   "notes": [
+    "議会だよりの枠の見出し「第3回臨時会(令和8年7月29日)」。議会だよりの列挙には議案番号・議決の日付・議員別の賛否が無い。"
+   ],
+   "items": [
+    {
+     "no": "",
+     "title": "専決処分(令和8年度一般会計補正予算(第1号))",
+     "category": null,
+     "result_orig": "承認",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "専決処分(令和8年度水道事業会計補正予算(第1号))",
+     "category": null,
+     "result_orig": "承認",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "市木消防車庫建設に係る公金損失等調査特別委員会設置に関する決議(案)",
+     "category": null,
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "随意契約等調査特別委員会設置に関する決議(案)",
+     "category": null,
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町長に対する問責決議(案)",
+     "category": null,
+     "result_orig": "可決",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和8年第3回定例会",
+   "year": 2026,
+   "source": {
+    "file": "mihamagikai134.pdf",
+    "format": "text-pdf-dayori-list",
+    "sha256": "b3e240c72d14269d3b5fb48054c8584b94498b2e65a9f3a095666ed26ebc6d8a",
+    "kind": "御浜町議会だよりの会期ごとの議案・発議・請願の結果の列挙（町のサイトの議会だより第109〜134号のPDF。調査用の UA で取得）",
+    "fetched_at": "2026-12-06",
+    "page_url": "https://www.town.mihama.mie.jp/gyoseijoho/mihamachogikai/gikaidayori/1262.html",
+    "url": "https://www.town.mihama.mie.jp/material/files/group/11/mihamagikai134.pdf",
+    "issue": "みはま議会だより第134号"
+   },
+   "members": [],
+   "notes": [
+    "議会だよりの枠の見出し「第3回定例会(令和8年9月1日から9月19日まで)」。議会だよりの列挙には議案番号・議決の日付・議員別の賛否が無い。"
+   ],
+   "items": [
+    {
+     "no": "",
+     "title": "義務教育費国庫負担制度の充実を求める請願について",
+     "category": "請願",
+     "result_orig": "採択",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "防災対策の充実を求める請願について",
+     "category": "請願",
+     "result_orig": "採択",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "教職員定数改善計画の策定・実施と教育予算拡充を求める請願について",
+     "category": "請願",
+     "result_orig": "採択",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "子どもの貧困対策の推進と就学・修学支援に関わる制度の拡充を求める請願について",
+     "category": "請願",
+     "result_orig": "採択",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "義務教育費国庫負担制度の充実を求める意見書",
+     "category": "発議",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "防災対策の充実を求める意見書",
+     "category": "発議",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "教職員定数改善計画の策定・実施と教育予算拡充を求める意見書",
+     "category": "発議",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "子どもの貧困対策の推進と就学・修学支援に関わる制度の拡充を求める意見書",
+     "category": "発議",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町工事請負契約の変更",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和8年度一般会計補正予算(第2号)",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町行政手続きにおける特定の個人を識別するための番号の利用等に関する法律に基づく条例の一部を改正する条例",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町消防団員等公務災害補償条例の一部改正",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部改正",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町乳幼児等通園支援事業の設備及び運営に関する基準を定める条例の一部改正",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和8年度一般会計補正予算(第3号)",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和8年度御浜町国民健康保険特別会計補正予算(第1号)",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和8年度御浜町後期高齢者医療特別会計補正予算(第1号)",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和7年度御浜町一般会計歳入歳出決算",
+     "category": "議案",
+     "result_orig": "不認定",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和7年度御浜町国民健康保険特別会計歳入歳出決算",
+     "category": "議案",
+     "result_orig": "認定",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和7年度御浜町後期高齢者医療特別会計歳入歳出決算",
+     "category": "議案",
+     "result_orig": "認定",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和7年度尾呂志診療所事業特別会計歳入歳出決算",
+     "category": "議案",
+     "result_orig": "認定",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和7年度御浜町水道事業会計決算",
+     "category": "議案",
+     "result_orig": "認定",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和7年度御浜町下水事業会計決算",
+     "category": "議案",
+     "result_orig": "認定",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和8年第2回臨時会",
+   "year": 2026,
+   "source": {
+    "file": "mihamagikai132.pdf",
+    "format": "text-pdf-dayori-list",
+    "sha256": "a74cd093ef1b3b7db3a7a0765d7825cb2aad120320aab00bf7cca769581fcd22",
+    "kind": "御浜町議会だよりの会期ごとの議案・発議・請願の結果の列挙（町のサイトの議会だより第109〜134号のPDF。調査用の UA で取得）",
+    "fetched_at": "2026-12-06",
+    "page_url": "https://www.town.mihama.mie.jp/gyoseijoho/mihamachogikai/gikaidayori/1262.html",
+    "url": "https://www.town.mihama.mie.jp/material/files/group/11/mihamagikai132.pdf",
+    "issue": "みはま議会だより第132号"
+   },
+   "members": [],
+   "notes": [
+    "議会だよりの枠の見出し「第2回臨時会(令和8年3月30日)」。議会だよりの列挙には議案番号・議決の日付・議員別の賛否が無い。"
+   ],
+   "items": [
+    {
+     "no": "",
+     "title": "令和8年度御浜町一般会計予算",
+     "category": null,
+     "result_orig": "可決",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和8年第2回定例会",
+   "year": 2026,
+   "source": {
+    "file": "mihamagikai133.pdf",
+    "format": "text-pdf-dayori-list",
+    "sha256": "ae703c0eaeb2f498956abcad9c202893c777f528116a3cc78b5c032f4e8a81ef",
+    "kind": "御浜町議会だよりの会期ごとの議案・発議・請願の結果の列挙（町のサイトの議会だより第109〜134号のPDF。調査用の UA で取得）",
+    "fetched_at": "2026-12-06",
+    "page_url": "https://www.town.mihama.mie.jp/gyoseijoho/mihamachogikai/gikaidayori/1262.html",
+    "url": "https://www.town.mihama.mie.jp/material/files/group/11/mihamagikai133.pdf",
+    "issue": "みはま議会だより第133号"
+   },
+   "members": [],
+   "notes": [
+    "議会だよりの枠の見出し「第2回定例会(令和8年6月3日から6月18日まで)」。議会だよりの列挙には議案番号・議決の日付・議員別の賛否が無い。"
+   ],
+   "items": [
+    {
+     "no": "",
+     "title": "専決処分(御浜町町税条例の一部改正)",
+     "category": "議案",
+     "result_orig": "承認",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "専決処分(御浜町国民健康保険税条例の一部改正)",
+     "category": "議案",
+     "result_orig": "承認",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町教育委員会委員の選任",
+     "category": "議案",
+     "result_orig": "中西真理子氏(下市木)の選任に同意",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "工事請負契約の変更",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "工事請負契約の締結",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和8年第1回臨時会",
+   "year": 2026,
+   "source": {
+    "file": "mihamagikai132.pdf",
+    "format": "text-pdf-dayori-list",
+    "sha256": "a74cd093ef1b3b7db3a7a0765d7825cb2aad120320aab00bf7cca769581fcd22",
+    "kind": "御浜町議会だよりの会期ごとの議案・発議・請願の結果の列挙（町のサイトの議会だより第109〜134号のPDF。調査用の UA で取得）",
+    "fetched_at": "2026-12-06",
+    "page_url": "https://www.town.mihama.mie.jp/gyoseijoho/mihamachogikai/gikaidayori/1262.html",
+    "url": "https://www.town.mihama.mie.jp/material/files/group/11/mihamagikai132.pdf",
+    "issue": "みはま議会だより第132号"
+   },
+   "members": [],
+   "notes": [
+    "議会だよりの枠の見出し「第1回臨時会(令和8年1月30日)」。議会だよりの列挙には議案番号・議決の日付・議員別の賛否が無い。"
+   ],
+   "items": [
+    {
+     "no": "",
+     "title": "専決処分(令和7年度御浜町一般会計補正予算(第7号))",
+     "category": null,
+     "result_orig": "承認",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和8年度御浜町一般会計補正予算(第8号)",
+     "category": null,
+     "result_orig": "可決",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和8年第1回定例会",
+   "year": 2026,
+   "source": {
+    "file": "mihamagikai132.pdf",
+    "format": "text-pdf-dayori-list",
+    "sha256": "a74cd093ef1b3b7db3a7a0765d7825cb2aad120320aab00bf7cca769581fcd22",
+    "kind": "御浜町議会だよりの会期ごとの議案・発議・請願の結果の列挙（町のサイトの議会だより第109〜134号のPDF。調査用の UA で取得）",
+    "fetched_at": "2026-12-06",
+    "page_url": "https://www.town.mihama.mie.jp/gyoseijoho/mihamachogikai/gikaidayori/1262.html",
+    "url": "https://www.town.mihama.mie.jp/material/files/group/11/mihamagikai132.pdf",
+    "issue": "みはま議会だより第132号"
+   },
+   "members": [],
+   "notes": [
+    "議会だよりの枠の見出し「第1回定例会(令和8年3月3日から3月19日まで)」。議会だよりの列挙には議案番号・議決の日付・議員別の賛否が無い。"
+   ],
+   "items": [
+    {
+     "no": "",
+     "title": "御浜町議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部改正(案)",
+     "category": "発議",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "人権擁護委員候補者の推薦",
+     "category": "発議",
+     "result_orig": "山㟢知寿美氏(下市木)を適任と答申",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町固定資産評価審査委員会委員の選任",
+     "category": "議案",
+     "result_orig": "中垣和香氏(阿田和)の選任に同意",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町教育委員会委員の任命",
+     "category": "議案",
+     "result_orig": "宇井真美氏(阿田和)の任命に同意",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "工事請負契約の変更",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町行政手続条例の一部改正",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町消防団員等公務災害補償条例の一部改正",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和7年度御浜町一般会計補正予算(第9号)",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和7年度御浜町後期高齢者医療特別会計補正予算(第3号)",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和7年度尾呂志診療所事業特別会計補正予算(第1号)",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和7年度御浜町水道事業会計補正予算(第3号)",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和8年度御浜町一般会計予算",
+     "category": "議案",
+     "result_orig": "否決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和8年度御浜町国民健康保険特別会計予算",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和8年度御浜町後期高齢者医療特別会計予算",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和8年度御浜町立尾呂志診療所事業特別会計予算",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和8年度御浜町水道事業会計予算",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和8年度御浜町下水道事業会計予算",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "工事請負契約の締結",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和7年第4回定例会",
+   "year": 2025,
+   "source": {
+    "file": "mihamagikaidayori11111.pdf",
+    "format": "text-pdf-dayori-list",
+    "sha256": "a4801744b6f461800f93f932cbe1290279470f88e276ad23ba8e3b47cb4b8469",
+    "kind": "御浜町議会だよりの会期ごとの議案・発議・請願の結果の列挙（町のサイトの議会だより第109〜134号のPDF。調査用の UA で取得）",
+    "fetched_at": "2026-12-06",
+    "page_url": "https://www.town.mihama.mie.jp/gyoseijoho/mihamachogikai/gikaidayori/1262.html",
+    "url": "https://www.town.mihama.mie.jp/material/files/group/11/mihamagikaidayori11111.pdf",
+    "issue": "みはま議会だより第131号"
+   },
+   "members": [],
+   "notes": [
+    "議会だよりの枠の見出し「第4回定例会(令和7年12月5日から12月22日まで)」。議会だよりの列挙には議案番号・議決の日付・議員別の賛否が無い。"
+   ],
+   "items": [
+    {
+     "no": "",
+     "title": "紀南介護保険広域連合議会議員の選挙",
+     "category": null,
+     "result_orig": "宇城公子議員、野地本隆議員、南州計議員を選出",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "紀南環境衛生施設事務組合議会議員の選挙",
+     "category": null,
+     "result_orig": "端地常浩議員、山本章議員を選出",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "紀南病院組合議会議員の選挙",
+     "category": null,
+     "result_orig": "磯﨑薫子議員、池上勝生議員、松本有希議員を選出",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "東紀州環境施設組合議会議員の選挙",
+     "category": null,
+     "result_orig": "南州計議員、安田圭太郎議員を選出",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "人権擁護委員候補者の推薦",
+     "category": null,
+     "result_orig": "南慶造氏(志原)を適任と答申",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "人権擁護委員候補者の推薦",
+     "category": null,
+     "result_orig": "阪口典久氏(下市木)を適任と答申",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "専決処分(令和7年度御浜町一般会計補正予算第4号)",
+     "category": "議案",
+     "result_orig": "承認",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町監査委員の選任",
+     "category": "議案",
+     "result_orig": "中村正男氏(下市木)の選任に同意",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町教育委員会の委員の選任",
+     "category": "議案",
+     "result_orig": "南慶造氏(志原)の選任に同意",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町教育委員会の委員の選任",
+     "category": "議案",
+     "result_orig": "服部扶美佳氏(下市木)の選任に同意",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "工事請負契約の変更",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部改正",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "委員会の委員等の報酬及び費用弁償に関する条例の一部改正",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町長及び副町長の給料及び旅費等に関する条例の一部改正",
+     "category": "議案",
+     "result_orig": "修正案可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町教育長の給与及び勤務時間等に関する条例の一部改正",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町職員の給与に関する条例の一部改正",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "現業職員の給与の種類及び基準に関する条例の一部改正",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町会計年度任用職員の給与及び費用弁償に関する条例の一部改正",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町乳児等通園支援事業の設備及び運営に関する基準を定める条例の制定",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "児童福祉法等の一部改正に伴う関係条例の整備に関する条例の制定",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町水道事業給水条例の一部改正",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "指定管理者の指定について",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和7年度御浜町一般会計補正予算(第5号)",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和7年度御浜町国民健康保険特別会計補正予算(第2号)",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和7年度御浜町後期高齢者医療特別会計補正予算(第2号)",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和7年度御浜町水道事業会計補正予算(第2号)",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和7年度御浜町下水道事業会計補正予算(第2号)",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町監査委員の選任",
+     "category": "議案",
+     "result_orig": "池上勝生氏(下市木)の選任に同意",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和7年度御浜町一般会計補正予算(第6号)",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和7年第3回定例会",
+   "year": 2025,
+   "source": {
+    "file": "mihamagikai130.pdf",
+    "format": "text-pdf-dayori-list",
+    "sha256": "c33db538ec0275ab5fd5697b076719fa45e1010c63d5cd0bdc1e2a823ac562d2",
+    "kind": "御浜町議会だよりの会期ごとの議案・発議・請願の結果の列挙（町のサイトの議会だより第109〜134号のPDF。調査用の UA で取得）",
+    "fetched_at": "2026-12-06",
+    "page_url": "https://www.town.mihama.mie.jp/gyoseijoho/mihamachogikai/gikaidayori/1262.html",
+    "url": "https://www.town.mihama.mie.jp/material/files/group/11/mihamagikai130.pdf",
+    "issue": "みはま議会だより第130号"
+   },
+   "members": [],
+   "notes": [
+    "議会だよりの枠の見出し「第3回定例会(令和7年9月2日から9月19日まで)」。議会だよりの列挙には議案番号・議決の日付・議員別の賛否が無い。"
+   ],
+   "items": [
+    {
+     "no": "",
+     "title": "義務教育費国庫負担制度の充実を求める請願について",
+     "category": "請願",
+     "result_orig": "採択",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "防災対策の充実を求める請願について",
+     "category": "請願",
+     "result_orig": "採択",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "教職員の欠員を速やかに解消する施策の実行および教職員定数改善計画の策定・実施と教育予算拡充を求める請願について",
+     "category": "請願",
+     "result_orig": "採択",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "子どもの貧困対策の推進と就学・修学支援に関わる制度の拡充を求める請願について",
+     "category": "請願",
+     "result_orig": "採択",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "義務教育費国庫負担制度の充実を求める意見書",
+     "category": "発議",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "防災対策の充実を求める意見書",
+     "category": "発議",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "教職員の欠員を速やかに解消する施策の実行および教職員定数改善計画の策定・実施と教育予算拡充を求める意見書",
+     "category": "発議",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "子どもの貧困対策の推進と就学・修学支援に関わる制度の拡充を求める意見書",
+     "category": "発議",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町公平委員会の委員の選任こじょうのりふみ",
+     "category": "議案",
+     "result_orig": "古城式史氏(下市木)の選任に同意",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町議会議員及び御浜町長の選挙における選挙運動の公営に関する条例の一部を改正する条例",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町職員の勤務時間、休暇等に関する条例の一部を改正する条例",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町職員の育児休業等に関する条例の一部を改正する条例",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和7年度御浜町一般会計補正予算(第3号)",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和7年度御浜町国民健康保険特別会計補正予算(第1号)",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和7年度御浜町後期高齢者医療特別会計補正予算(第1号)",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和7年度御浜町水道事業会計補正予算(第1号)",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和7年度御浜町下水道事業会計補正予算(第1号)",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和6年度御浜町一般会計歳入歳出決算",
+     "category": "議案",
+     "result_orig": "認定",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和6年度御浜町国民健康保険特別会計歳入歳出決算",
+     "category": "議案",
+     "result_orig": "認定",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和6年度御浜町後期高齢者医療特別会計歳入歳出決算",
+     "category": "議案",
+     "result_orig": "認定",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和6年度御浜町水道事業会計決算",
+     "category": "議案",
+     "result_orig": "認定",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和6年度御浜町下水事業会計決算",
+     "category": "議案",
+     "result_orig": "認定",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "工事請負契約の締結",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "工事請負契約の締結",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和7年第2回定例会",
+   "year": 2025,
+   "source": {
+    "file": "mihamagikai129.pdf",
+    "format": "text-pdf-dayori-list",
+    "sha256": "90d55bf9169a4962732a81d5d7f4aabd2cfe6c683bf23b3dfe0260baa0676446",
+    "kind": "御浜町議会だよりの会期ごとの議案・発議・請願の結果の列挙（町のサイトの議会だより第109〜134号のPDF。調査用の UA で取得）",
+    "fetched_at": "2026-12-06",
+    "page_url": "https://www.town.mihama.mie.jp/gyoseijoho/mihamachogikai/gikaidayori/1262.html",
+    "url": "https://www.town.mihama.mie.jp/material/files/group/11/mihamagikai129.pdf",
+    "issue": "みはま議会だより第129号"
+   },
+   "members": [],
+   "notes": [
+    "議会だよりの枠の見出し「第2回定例会(令和7年6月4日から6月19日まで)」。議会だよりの列挙には議案番号・議決の日付・議員別の賛否が無い。"
+   ],
+   "items": [
+    {
+     "no": "",
+     "title": "御浜町議会議員報酬に関する調査特別委員会の設置に関する決議(案)について",
+     "category": "発議",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "専決処分(御浜町町税条例の一部改正)",
+     "category": "議案",
+     "result_orig": "承認",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "専決処分(御浜町半島振興対策実施地域における固定資産税の特例措置に関する条例の一部改正)",
+     "category": "議案",
+     "result_orig": "承認",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "専決処分(御浜町国民健康保険税条例の一部改正)",
+     "category": "議案",
+     "result_orig": "承認",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "専決処分(御浜町後期高齢者医療に関する条例の一部改正)",
+     "category": "議案",
+     "result_orig": "承認",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町固定資産評価審査委員会委員の選任",
+     "category": "議案",
+     "result_orig": "城内利夫氏(上市木)の選任に同意",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "工事請負契約の締結",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "工事請負契約の締結",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "財産の取得",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "行政手続きにおける特定の個人を識別するための番号の利用等に関する法律の改正に伴う関係条例の整理に関する条例の制定",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "委員会の委員等の報酬及び費用弁償に関する条例の一部改正",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町福祉医療費の助成に関する条例の一部改正",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町水道事業布設工事監督者の配置基準及び資格基準並びに水道技術管理者の資格基準に関する条例の一部改正",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和7年度御浜町一般会計補正予算(第1号)",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和7年第1回臨時会",
+   "year": 2025,
+   "source": {
+    "file": "mihamagikai130.pdf",
+    "format": "text-pdf-dayori-list",
+    "sha256": "c33db538ec0275ab5fd5697b076719fa45e1010c63d5cd0bdc1e2a823ac562d2",
+    "kind": "御浜町議会だよりの会期ごとの議案・発議・請願の結果の列挙（町のサイトの議会だより第109〜134号のPDF。調査用の UA で取得）",
+    "fetched_at": "2026-12-06",
+    "page_url": "https://www.town.mihama.mie.jp/gyoseijoho/mihamachogikai/gikaidayori/1262.html",
+    "url": "https://www.town.mihama.mie.jp/material/files/group/11/mihamagikai130.pdf",
+    "issue": "みはま議会だより第130号"
+   },
+   "members": [],
+   "notes": [
+    "議会だよりの枠の見出し「第1回臨時会(令和7年7月8日)」。議会だよりの列挙には議案番号・議決の日付・議員別の賛否が無い。"
+   ],
+   "items": [
+    {
+     "no": "",
+     "title": "令和7年度御浜町一般会計補正予算(第2号)",
+     "category": null,
+     "result_orig": "可決",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和7年第1回定例会",
+   "year": 2025,
+   "source": {
+    "file": "mihamagikaidayori-128.pdf",
+    "format": "text-pdf-dayori-list",
+    "sha256": "9fbbddcbf96104157a66323627b5e6bff9565347db9df822a89106787e18f809",
+    "kind": "御浜町議会だよりの会期ごとの議案・発議・請願の結果の列挙（町のサイトの議会だより第109〜134号のPDF。調査用の UA で取得）",
+    "fetched_at": "2026-12-06",
+    "page_url": "https://www.town.mihama.mie.jp/gyoseijoho/mihamachogikai/gikaidayori/1262.html",
+    "url": "https://www.town.mihama.mie.jp/material/files/group/11/mihamagikaidayori-128.pdf",
+    "issue": "みはま議会だより第128号"
+   },
+   "members": [],
+   "notes": [
+    "議会だよりの枠の見出し「第1回定例会(令和7年3月4日から3月21日まで)」。議会だよりの列挙には議案番号・議決の日付・議員別の賛否が無い。"
+   ],
+   "items": [
+    {
+     "no": "",
+     "title": "再審法改正を求める意見書(案)",
+     "category": "発議",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "人権保障を担う保育・障害・介護現場で働く職員自身の人権が護られ、働き続けられる福祉職場にするために賃金の引き上げと職員増員のための財政措置を求める意見書(案)",
+     "category": "発議",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "人権擁護委員候補者の推薦",
+     "category": "発議",
+     "result_orig": "芝﨑浩氏(上",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "専決処分(令和6年度御浜町一般会計補正予算(第5号))",
+     "category": "議案",
+     "result_orig": "承認",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町農業委員会委員の選任(19件)",
+     "category": "議案",
+     "result_orig": "同意",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "消防車の更新に係る財産の取得",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町副町長の選任",
+     "category": "議案",
+     "result_orig": "東地正登氏(下市木)",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町職員の勤務時間、休暇等に関する条例の一部改正",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町職員の育児休業等に関する条例の一部改正",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町職員の給与に関する条例等の一部改正",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "現業職員の給与の種類及び基準に関する条例のの一部改正",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町会計年度任用職員の給与及び費用弁償関する条例の一部改正",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "刑法等の一部を改正する法律の施行に伴う関係条例の整理に関する条例の制定",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町犯罪被害者等支援条例の制定",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町消防団員等公務災害補償条例の一部改正",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町非常勤消防団員に係る退職報償金の支給に関する条例の一部改正",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町家庭的保育事業等の設備及び運営に関する基準の一部改正",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町立尾呂志診療所設置条例の制定",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町立尾呂志診療所使用料及び手数料条例の制定",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町立尾呂志診療所事業特別会計条例の制定",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町河川管理条例の一部改正",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "辺地に係る公共施設の総合整備計画の変更",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "紀南介護広域連合規約の一部変更に関する協議",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和6年度御浜町一般会計補正予算(第6号)",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和6年度御浜町国民健康保険特別会計補正予算(第3号)",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和6年度御浜町後期高齢者医療特別会計補正予算(第2号)",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和7年度御浜町一般会計予算",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和7年度御浜町国民健康保険特別会計予算",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和7年度御浜町後期高齢者医療特別会計予算",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和7年度御浜町立尾呂志診療所事業特別会計予算",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和7年度御浜町水道事業会計予算",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和7年度御浜町下水道事業会計予算",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和6年度御浜町一般会計補正予算(第7号)",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和6年度御浜町後期高齢者医療特別会計補正予算(第3号)",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和6年第4回定例会",
+   "year": 2024,
+   "source": {
+    "file": "mihamagikaidayori.pdf",
+    "format": "text-pdf-dayori-list",
+    "sha256": "551c5b1412a2eaab8fbedba8ad1970336d26e91b66866627d3f894bdf4577932",
+    "kind": "御浜町議会だよりの会期ごとの議案・発議・請願の結果の列挙（町のサイトの議会だより第109〜134号のPDF。調査用の UA で取得）",
+    "fetched_at": "2026-12-06",
+    "page_url": "https://www.town.mihama.mie.jp/gyoseijoho/mihamachogikai/gikaidayori/1262.html",
+    "url": "https://www.town.mihama.mie.jp/material/files/group/11/mihamagikaidayori.pdf",
+    "issue": "みはま議会だより第127号"
+   },
+   "members": [],
+   "notes": [
+    "議会だよりの枠の見出し「第4回定例会(令和6年12月3日から12月18日まで)」。議会だよりの列挙には議案番号・議決の日付・議員別の賛否が無い。"
+   ],
+   "items": [
+    {
+     "no": "",
+     "title": "指定管理者の指定について",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町行政手続きにおける特定の個人を識別するための番号の利用等に関する法律に基づく個人番号の利用に関する条例の一部改正",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部改正",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町長及び副町長の給料及び旅費等に関する条例の一部改正",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町職員の給与に関する条例の一部改正",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "現業職員の給与の種類及び基準に関する条例の一部改正",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町会計年度任用職員の給与及び費用弁償に関する条例の一部改正",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "指定管理者の指定について",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和6年度御浜町一般会計補正予算(第4号)",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和6年度御浜町国民健康保険特別会計補正予算(第2号)",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和6年度御浜町後期高齢者医療特別会計補正予算(第1号)",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和6年度御浜町水道事業会計補正予算(第1号)",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和6年度御浜町下水道事業会計補正予算(第2号)について",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和6年第3回定例会",
+   "year": 2024,
+   "source": {
+    "file": "mihamagikaidayori126.pdf",
+    "format": "text-pdf-dayori-list",
+    "sha256": "bee3f45d10ab743107e3b62203a592d2ec9951210163545634243522a14f5487",
+    "kind": "御浜町議会だよりの会期ごとの議案・発議・請願の結果の列挙（町のサイトの議会だより第109〜134号のPDF。調査用の UA で取得）",
+    "fetched_at": "2026-12-06",
+    "page_url": "https://www.town.mihama.mie.jp/gyoseijoho/mihamachogikai/gikaidayori/1262.html",
+    "url": "https://www.town.mihama.mie.jp/material/files/group/11/mihamagikaidayori126.pdf",
+    "issue": "みはま議会だより第126号"
+   },
+   "members": [],
+   "notes": [
+    "議会だよりの枠の見出し「第3回定例会(令和6年9月3日から9月19日まで)」。議会だよりの列挙には議案番号・議決の日付・議員別の賛否が無い。"
+   ],
+   "items": [
+    {
+     "no": "",
+     "title": "子どもの貧困対策の推進と就学・修学支援に関わる制度の拡充を求める請願について",
+     "category": "請願",
+     "result_orig": "採択",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "教職員の欠員や不補充を速やかに解消する施策の実行および教職員定数改善計画の策定・実施と教育予算拡充を求める請願について",
+     "category": "請願",
+     "result_orig": "採択",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "防災・減災対策の充実を求める請願について",
+     "category": "請願",
+     "result_orig": "採択",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "義務教育費国庫負担制度の充実を求める請願について",
+     "category": "請願",
+     "result_orig": "採択",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "子どもの貧困対策の推進と就学・修学支援に関わる制度の拡充を求める意見書(案)",
+     "category": "発議",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "教職員の欠員や不補充を速やかに解消する施策の実行および教職員定数改善計画の策定・実施と教育予算拡充を求める意見書(案)",
+     "category": "発議",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "防災・減災対策の充実を求める意見書(案)",
+     "category": "発議",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "義務教育費国庫負担制度の充実を求める意見書(案)",
+     "category": "発議",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町公平委員会委員の選任",
+     "category": "議案",
+     "result_orig": "筒井道夫氏",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "塵芥収集車の更新に係る財産の取得",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部を改正する条例",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "三重県後期高齢者医療広域連合規約の一部変更に関する協議",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和6年度御浜町一般会計補正予算(第2号)",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和6年度御浜町下水道事業会計補正予算(第1号)",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和5年度御浜町一般会計歳入歳出決算",
+     "category": "議案",
+     "result_orig": "認定",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和5年度御浜町国民健康保険特別会計歳入歳出決算",
+     "category": "議案",
+     "result_orig": "認定",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和5年度御浜町後期高齢者医療特別会計歳入歳出決算",
+     "category": "議案",
+     "result_orig": "認定",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和5年度御浜町下水道特別会計歳入歳出決算",
+     "category": "議案",
+     "result_orig": "認定",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和5年度御浜町水道事業会計決算",
+     "category": "議案",
+     "result_orig": "認定",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和6年第2回定例会",
+   "year": 2024,
+   "source": {
+    "file": "mihamagikaidayori125.pdf",
+    "format": "text-pdf-dayori-list",
+    "sha256": "c5e6fdf041c076a78b2e901d7cade9129ef6c4dae59a16df122dcaf2f2d68640",
+    "kind": "御浜町議会だよりの会期ごとの議案・発議・請願の結果の列挙（町のサイトの議会だより第109〜134号のPDF。調査用の UA で取得）",
+    "fetched_at": "2026-12-06",
+    "page_url": "https://www.town.mihama.mie.jp/gyoseijoho/mihamachogikai/gikaidayori/1262.html",
+    "url": "https://www.town.mihama.mie.jp/material/files/group/11/mihamagikaidayori125.pdf",
+    "issue": "みはま議会だより第125号"
+   },
+   "members": [],
+   "notes": [
+    "議会だよりの枠の見出し「第2回定例会(令和6年6月4日から6月20日まで)」。議会だよりの列挙には議案番号・議決の日付・議員別の賛否が無い。"
+   ],
+   "items": [
+    {
+     "no": "",
+     "title": "防災・減災、国土強靱化対策の拡充を求める意見書(案)について",
+     "category": "発議",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "専決処分(御浜町町税条例の一部改正)",
+     "category": "議案",
+     "result_orig": "承認",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "専決処分(御浜町国民健康保険税条例の一部改正)",
+     "category": "議案",
+     "result_orig": "承認",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町固定資産評価審査委員会委員の選任",
+     "category": "議案",
+     "result_orig": "立嶋慶太氏(神木)の選任に同意",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町教育委員会の教育長の任命",
+     "category": "議案",
+     "result_orig": "辻本誠一氏(阿田和)の任命に同意",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "塵芥収集車による接触事故に係る和解及び損害賠償の額",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町行政手続きにおける特定の個人を識別するための番号の利用等に関する法律に基づく個人番号の利用に関する条例の一部改正",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町給食センター設置条例の一部改正",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和6年度御浜町国民健康保険特別会計補正予算(第1号)",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和6年度御浜町一般会計補正予算(第1号)",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和6年第1回臨時会",
+   "year": 2024,
+   "source": {
+    "file": "mihamagikaidayori.pdf",
+    "format": "text-pdf-dayori-list",
+    "sha256": "551c5b1412a2eaab8fbedba8ad1970336d26e91b66866627d3f894bdf4577932",
+    "kind": "御浜町議会だよりの会期ごとの議案・発議・請願の結果の列挙（町のサイトの議会だより第109〜134号のPDF。調査用の UA で取得）",
+    "fetched_at": "2026-12-06",
+    "page_url": "https://www.town.mihama.mie.jp/gyoseijoho/mihamachogikai/gikaidayori/1262.html",
+    "url": "https://www.town.mihama.mie.jp/material/files/group/11/mihamagikaidayori.pdf",
+    "issue": "みはま議会だより第127号"
+   },
+   "members": [],
+   "notes": [
+    "議会だよりの枠の見出し「第1回臨時会(令和6年11月18日)」。議会だよりの列挙には議案番号・議決の日付・議員別の賛否が無い。"
+   ],
+   "items": [
+    {
+     "no": "",
+     "title": "専決処分(令和6年度御浜町一般会計補正予算(第3号))",
+     "category": null,
+     "result_orig": "承認",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "工事請負契約の締結",
+     "category": null,
+     "result_orig": "可決",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和6年第1回定例会",
+   "year": 2024,
+   "source": {
+    "file": "mihamagikaidayori124.pdf",
+    "format": "text-pdf-dayori-list",
+    "sha256": "004fd7ac85c8b043b96b6d3ea38e4c26875bc7c2b97a570b05077e896ad7b5a0",
+    "kind": "御浜町議会だよりの会期ごとの議案・発議・請願の結果の列挙（町のサイトの議会だより第109〜134号のPDF。調査用の UA で取得）",
+    "fetched_at": "2026-12-06",
+    "page_url": "https://www.town.mihama.mie.jp/gyoseijoho/mihamachogikai/gikaidayori/1262.html",
+    "url": "https://www.town.mihama.mie.jp/material/files/group/11/mihamagikaidayori124.pdf",
+    "issue": "みはま議会だより第124号"
+   },
+   "members": [],
+   "notes": [
+    "議会だよりの枠の見出し「第1回定例会(令和6年3月5日から3月21日まで)」。議会だよりの列挙には議案番号・議決の日付・議員別の賛否が無い。"
+   ],
+   "items": [
+    {
+     "no": "",
+     "title": "議会だより特別委員会の設置に関する決議(案)について",
+     "category": "発議",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "専決処分(令和5年度御浜町一般会計補正予算(第7号))",
+     "category": "議案",
+     "result_orig": "承認",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "専決処分(御浜町手数料条例の一部を改正する条例)",
+     "category": "議案",
+     "result_orig": "承認",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町町税条例の一部改正",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町監査委員条例の一部改正",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町職員の育児休業等に関する条例の一部改正",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町会計年度任用職員の給与及び費用弁償に関する条例の一部改正",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町災害弔慰金の支給等に関する条例の一部改正",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町消防団員等公務災害補償条例の一部改正",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町小中学校体育施設の開放に関する条例の一部改正",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町水道事業給水条例の一部改正",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町水道事業布設工事監督者の配置基準及び資格基準並びに水道技術管理者の資格基準に関1する条例の一部改正",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "三重地方税管理回収機構規約の変更に関する協議",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和5年度御浜町一般会計補正予算(第8号)",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和5年度御浜町国民健康保険特別会計補正予算(第3号)",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和5年度御浜町後期高齢者医療特別会計補正予算(第3号)",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和6年度御浜町一般会計予算",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和6年度御浜町国民健康保険特別会計予算",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和6年度御浜町後期高齢者医療特別会計予算",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和6年度御浜町水道事業会計予算",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和6年度御浜町下水道事業会計予算",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和5年度御浜町一般会計補正予算(第9号)",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和5年度御浜町後期高齢者医療特別会計補正予算(第4号)",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和5年度御浜町下水道特別会計補正予算(第4号)",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和5年度御浜町水道事業会計補正予算(第3号)",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "子どものために「保育士配置基準の引き上げ」と、「賃金・労働条件改善による保育士増員」を求める意見書",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和5年第4回定例会",
+   "year": 2023,
+   "source": {
+    "file": "123.pdf",
+    "format": "text-pdf-dayori-list",
+    "sha256": "fd7d766d8539260bce36a18f057446954488a947556ae3d86a312569a0b809fb",
+    "kind": "御浜町議会だよりの会期ごとの議案・発議・請願の結果の列挙（町のサイトの議会だより第109〜134号のPDF。調査用の UA で取得）",
+    "fetched_at": "2026-12-06",
+    "page_url": "https://www.town.mihama.mie.jp/gyoseijoho/mihamachogikai/gikaidayori/1262.html",
+    "url": "https://www.town.mihama.mie.jp/material/files/group/11/123.pdf",
+    "issue": "みはま議会だより第123号"
+   },
+   "members": [],
+   "notes": [
+    "議会だよりの枠の見出し「第4回定例会(令和5年12月5日から12月20日まで)」。議会だよりの列挙には議案番号・議決の日付・議員別の賛否が無い。"
+   ],
+   "items": [
+    {
+     "no": "",
+     "title": "紀南病院組合議会議員の選挙",
+     "category": null,
+     "result_orig": "髙岡洋議員、池上勝生議員を選出",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町監査委員条例の一部改正",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町職員の高齢者部分休業に関する条例の制定",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部改正",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町長及び副町長の給料及び旅費等に関する条例の一部改正",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町職員の給与に関する条例の一部改正",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "現業職員の給与の種類及び基準に関する条例の一部改正",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町会計年度任用職員の給与及び費用弁償に関する条例の一部改正",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町国民健康保険税条例の一部改正",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町下水道事業の設置等に関する条例の制定",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町下水道事業の利益及び資本剰余金の処分等に関する条例の制定",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "辺地に係る公共的施設の総合整備計画の策定",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "土地改良事業の計画変更",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町指定金融機関の指定",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和5年度御浜町一般会計補正予算(第5号)",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和5年度御浜町国民健康保険特別会計補正予算(第2号)",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和5年度御浜町後期高齢者医療特別会計補正予算(第2号)",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和5年度御浜町下水道特別会計補正予算(第3号)",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和5年度御浜町水道事業会計補正予算(第2号)",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和5年度御浜町一般会計補正予算(第6号)",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "健康保険証の存続を求める意見書",
+     "category": "議案",
+     "result_orig": "否決",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和5年第3回定例会",
+   "year": 2023,
+   "source": {
+    "file": "122.pdf",
+    "format": "text-pdf-dayori-list",
+    "sha256": "b5f34e9aa86fa542003d6e703d91d7e1e256e692ccee6a6fdceda51567dd477c",
+    "kind": "御浜町議会だよりの会期ごとの議案・発議・請願の結果の列挙（町のサイトの議会だより第109〜134号のPDF。調査用の UA で取得）",
+    "fetched_at": "2026-12-06",
+    "page_url": "https://www.town.mihama.mie.jp/gyoseijoho/mihamachogikai/gikaidayori/1262.html",
+    "url": "https://www.town.mihama.mie.jp/material/files/group/11/122.pdf",
+    "issue": "みはま議会だより第122号"
+   },
+   "members": [],
+   "notes": [
+    "議会だよりの枠の見出し「第3回定例会(令和5年9月5日から9月21日まで)」。議会だよりの列挙には議案番号・議決の日付・議員別の賛否が無い。"
+   ],
+   "items": [
+    {
+     "no": "",
+     "title": "紀南介護保険広域連合議会議員の選挙",
+     "category": null,
+     "result_orig": "野地本隆議員を選出",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "子どもの貧困対策の推進と就学・修学支援に関わる制度の拡充を求める請願について",
+     "category": "請願",
+     "result_orig": "採択",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "教職員の欠員や不補充を速やかに解消する施策の実行および教職員定数改善計画の策定・実施と教育予算拡充を求める請願について",
+     "category": "請願",
+     "result_orig": "採択",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "防災・減災対策の充実を求める請願について",
+     "category": "請願",
+     "result_orig": "採択",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "義務教育費国庫負担制度の充実を求める請願について",
+     "category": "請願",
+     "result_orig": "採択",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町ふるさと応援基金条例の制定",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部改正",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部改正",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和5年度御浜町一般会計補正予算(第4号)",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和5年度御浜町国民健康保険特別会計補正予算(第1号)",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和5年度御浜町後期高齢者医療特別会計補正予算(第1号)",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和5年度御浜町下水道特別会計補正予算(第2号)",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和4年度御浜町一般会計歳入歳出決算",
+     "category": "議案",
+     "result_orig": "認定",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和4年度御浜町国民健康保険特別会計歳入歳出決算",
+     "category": "議案",
+     "result_orig": "認定",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和4年度御浜町後期高齢者医療特別会計歳入歳出決算",
+     "category": "議案",
+     "result_orig": "認定",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和4年度御浜町下水道特別会計歳入歳出決算",
+     "category": "議案",
+     "result_orig": "認定",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和4年度御浜町水道事業会計決算",
+     "category": "議案",
+     "result_orig": "認定",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "子どもの貧困対策の推進と就学・修学支援に関わる制度の拡充を求める意見書",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "教職員の欠員や不補充を速やかに解消する施策の実行および教職員定数改善計画の策定・実施と教育予算拡充を求める意見書",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "防災・減災対策の充実を求める意見書",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "義務教育費国庫負担制度の充実を求める意見書",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "「核兵器禁止条約」に署名・批准を求める意見書",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和5年第2回定例会",
+   "year": 2023,
+   "source": {
+    "file": "121.pdf",
+    "format": "text-pdf-dayori-list",
+    "sha256": "c19789b1b7f8e8bf03bf07a4a3b0d0a8f259cab190ee7d9e3a0c92da965d3f99",
+    "kind": "御浜町議会だよりの会期ごとの議案・発議・請願の結果の列挙（町のサイトの議会だより第109〜134号のPDF。調査用の UA で取得）",
+    "fetched_at": "2026-12-06",
+    "page_url": "https://www.town.mihama.mie.jp/gyoseijoho/mihamachogikai/gikaidayori/1262.html",
+    "url": "https://www.town.mihama.mie.jp/material/files/group/11/121.pdf",
+    "issue": "みはま議会だより第121号"
+   },
+   "members": [],
+   "notes": [
+    "議会だよりの枠の見出し「第2回定例会(令和5年6月6日から6月21日まで)」。議会だよりの列挙には議案番号・議決の日付・議員別の賛否が無い。"
+   ],
+   "items": [
+    {
+     "no": "",
+     "title": "適格請求書等保存方式(インボイス制度)の延期・見直しを求める意見書(案)について",
+     "category": "発議",
+     "result_orig": "否決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "専決処分(御浜町町税条例の一部改正)",
+     "category": "議案",
+     "result_orig": "承認",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "専決処分(御浜町国民健康保険税条例の一部改正)",
+     "category": "議案",
+     "result_orig": "承認",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "専決処分(令和5年度御浜町一般会計補正予算(第1号))",
+     "category": "議案",
+     "result_orig": "承認",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "専決処分(令和5年度御浜町一般会計補正予算(第2号))",
+     "category": "議案",
+     "result_orig": "承認",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "工事委託契約の締結",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町半島振興対策実施地域における固定資産税の特例措置に関する条例の一部改正",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和5年度御浜町一般会計補正予算(第3号)",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和5年度御浜町下水道特別会計補正予算(第1号)",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和5年度御浜町水道事業会計補正予算(第1号)",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和5年第1回定例会",
+   "year": 2023,
+   "source": {
+    "file": "_0413-mihama-gikai-120_2023-05.pdf",
+    "format": "text-pdf-dayori-list",
+    "sha256": "2bb96c9d998fd18e7d9a47cbbb420396a079396a25bb57084ed059255d959ae2",
+    "kind": "御浜町議会だよりの会期ごとの議案・発議・請願の結果の列挙（町のサイトの議会だより第109〜134号のPDF。調査用の UA で取得）",
+    "fetched_at": "2026-12-06",
+    "page_url": "https://www.town.mihama.mie.jp/gyoseijoho/mihamachogikai/gikaidayori/1262.html",
+    "url": "https://www.town.mihama.mie.jp/material/files/group/11/_0413-mihama-gikai-120_2023-05.pdf",
+    "issue": "みはま議会だより第120号"
+   },
+   "members": [],
+   "notes": [
+    "議会だよりの枠の見出し「第1回定例会(令和5年2月28日から3月15日まで)」。議会だよりの列挙には議案番号・議決の日付・議員別の賛否が無い。"
+   ],
+   "items": [
+    {
+     "no": "",
+     "title": "御浜町固定資産評価審査委員会委員の選任",
+     "category": "議案",
+     "result_orig": "中垣和香氏(阿田和)の選任に同意",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "財産の取得について",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町副町長の選任につき同意を求めることについて",
+     "category": "議案",
+     "result_orig": "林源次郎氏(鈴鹿市)の選任に",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町個人情報の保護に関する法律施行条例の制定",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町情報公開・個人情報保護審査会条例の制定",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町情報公開条例の一部改正",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町国民健康保険条例の一部改正",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部改正",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町家庭的保育事業等の設備及び運営に関する基準を定める条例の一部改正",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部改正",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町町道路線の廃止",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町町道路線の認定",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和4年度御浜町一般会計補正予算(第6号)",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和5年度御浜町一般会計予算",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和5年度御浜町国民健康保険特別会計予算",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和5年度御浜町後期高齢者医療特別会計予算",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和5年度御浜町下水道特別会計予算",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和5年度御浜町水道事業会計予算",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和4年度御浜町一般会計補正予算(第7号)",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和4年度御浜町後期高齢者医療特別会計補正予算(第3号)",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和4年度御浜町下水道特別会計補正予算(第3号)",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和4年度御浜町水道事業会計補正予算(第3号)",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町議会の個人情報の保護に関する条例(案)について",
+     "category": "発議",
+     "result_orig": "可決",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和4年第4回定例会",
+   "year": 2022,
+   "source": {
+    "file": "119045.pdf",
+    "format": "text-pdf-dayori-list",
+    "sha256": "6fcebea4693e24c3d86e3444349657d889d588ca0039f7814f9f71ce16d6e360",
+    "kind": "御浜町議会だよりの会期ごとの議案・発議・請願の結果の列挙（町のサイトの議会だより第109〜134号のPDF。調査用の UA で取得）",
+    "fetched_at": "2026-12-06",
+    "page_url": "https://www.town.mihama.mie.jp/gyoseijoho/mihamachogikai/gikaidayori/1262.html",
+    "url": "https://www.town.mihama.mie.jp/material/files/group/11/119045.pdf",
+    "issue": "みはま議会だより第119号"
+   },
+   "members": [],
+   "notes": [
+    "議会だよりの枠の見出し「第4回定例会(令和4年12月6日から12月21日まで)」。議会だよりの列挙には議案番号・議決の日付・議員別の賛否が無い。"
+   ],
+   "items": [
+    {
+     "no": "",
+     "title": "三重県後期高齢者医療広域連合議会議員の選挙",
+     "category": null,
+     "result_orig": "大畑覚町長を選出",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "保育・障害・高齢職場で働くすべての職員が賃金を引き上げられる補助金を求める意見書(案)について",
+     "category": "発議",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "専決処分(令和4年度御浜町一般会計補正予算(第3号))",
+     "category": "議案",
+     "result_orig": "承認",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町公平委員会の委員の選任",
+     "category": "議案",
+     "result_orig": "宮向井ちとせ(上野)の選任に同意",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町教育委員会の委員の選任",
+     "category": "議案",
+     "result_orig": "宮本厚志(上野)の選任に同意",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部改正",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町長及び副町長の給料及び旅費等に関する条例の一部改正",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町職員の給与に関する条例等の一部改正",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "職員の定年等に関する条例の一部改正",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町職員の給与に関する条例の一部改正",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "職員の定年の引上げ等に伴う関係条例の整備に関する条例の制定",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町消防団員の定員任免給与服務等に関する条例の一部改正",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町国民健康保険税条例の一部改正",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "三重県市町総合事務組合規約の変更に関する協議",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和4年度御浜町一般会計補正予算(第4号)",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和4年度御浜町国民健康保険特別会計補正予算(第2号)",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和4年度御浜町後期高齢者医療特別会計補正予算(第2号)",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和4年度御浜町下水道特別会計補正予算(第2号)",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和4年度御浜町水道事業会計補正予算(第2号)",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和4年度御浜町一般会計補正予算(第5号)",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和4年第3回定例会",
+   "year": 2022,
+   "source": {
+    "file": "118mihamagikaiDAYORI.pdf",
+    "format": "text-pdf-dayori-list",
+    "sha256": "1618bfb975dad1545b1ed2b17fe415b79526331a607edc6fb577e9af5feeeea9",
+    "kind": "御浜町議会だよりの会期ごとの議案・発議・請願の結果の列挙（町のサイトの議会だより第109〜134号のPDF。調査用の UA で取得）",
+    "fetched_at": "2026-12-06",
+    "page_url": "https://www.town.mihama.mie.jp/gyoseijoho/mihamachogikai/gikaidayori/1262.html",
+    "url": "https://www.town.mihama.mie.jp/material/files/group/11/118mihamagikaiDAYORI.pdf",
+    "issue": "みはま議会だより第118号"
+   },
+   "members": [],
+   "notes": [
+    "議会だよりの枠の見出し「第3回定例会(令和4年8月26日から9月15日まで)」。議会だよりの列挙には議案番号・議決の日付・議員別の賛否が無い。"
+   ],
+   "items": [
+    {
+     "no": "",
+     "title": "子どもの貧困対策の推進と就学・修学支援に関わる制度の拡充を求める請願について",
+     "category": "請願",
+     "result_orig": "採択",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "教職員定数改善計画の策定・実施と教育予算拡充を求める請願について",
+     "category": "請願",
+     "result_orig": "採択",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "防災・減災対策の充実を求める請願について",
+     "category": "請願",
+     "result_orig": "採択",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "義務教育費国庫負担制度の充実を求める請願について",
+     "category": "請願",
+     "result_orig": "採択",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "人権擁護委員候補者の推薦",
+     "category": "請願",
+     "result_orig": "池上勝生氏(下市木)を適任と答申",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "人権擁護委員候補者の推薦",
+     "category": "請願",
+     "result_orig": "南慶造氏(志原)を適任と答申",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町議会議員及び御浜町長の選挙における選挙運動の公営に関する条例の一部改正",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町職員の育児休業等に関する条例の一部改正",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町情報通信技術を活用した行政の推進に関する条例の制定",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町半島振興対策実施地域における固定資産税の特例措置に関する条例の一部改正",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町町道路線の廃止",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町町道路線の認定",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和4年度御浜町一般会計補正予算(第2号)",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和4年度御浜町国民健康保険特別会計補正予算(第1号)",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和4年度御浜町後期高齢者医療特別会計補正予算(第1号)",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和4年度御浜町下水道特別会計補正予算(第1号)",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和4年度御浜町水道事業会計補正予算(第1号)",
+     "category": "議案",
+     "result_orig": null,
+     "check": "機械が結果を見つけられなかった（次の項目が始まるまで「・・・」が見つからない）"
+    },
+    {
+     "no": "",
+     "title": "令和3年度御浜町一般会計歳入歳出決算",
+     "category": "議案",
+     "result_orig": "認定",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和3年度御浜町国民健康保険特別会計歳入歳出決算",
+     "category": "議案",
+     "result_orig": "認定",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和3年度御浜町後期高齢者医療特別会計歳入歳出決算",
+     "category": "議案",
+     "result_orig": "認定",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和3年度御浜町下水道特別会計歳入歳出決算",
+     "category": "議案",
+     "result_orig": "認定",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和3年度御浜町水道事業会計決算",
+     "category": "議案",
+     "result_orig": "認定",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "子どもの貧困対策の推進と就学・修学支援に関わる制度の拡充を求める意見書",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "教職員定数改善計画の策定・実施と教育予算拡充を求める意見書",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "防災・減災対策の充実を求める意見書",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "義務教育費国庫負担制度の充実を求める意見書",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和4年第2回定例会",
+   "year": 2022,
+   "source": {
+    "file": "117mihamagikaiDAYORI.pdf",
+    "format": "text-pdf-dayori-list",
+    "sha256": "1987f616cfb2e30cb252e7a0404d3ce8a5f9cb48ae559e106db101682d2fd1c9",
+    "kind": "御浜町議会だよりの会期ごとの議案・発議・請願の結果の列挙（町のサイトの議会だより第109〜134号のPDF。調査用の UA で取得）",
+    "fetched_at": "2026-12-06",
+    "page_url": "https://www.town.mihama.mie.jp/gyoseijoho/mihamachogikai/gikaidayori/1262.html",
+    "url": "https://www.town.mihama.mie.jp/material/files/group/11/117mihamagikaiDAYORI.pdf",
+    "issue": "みはま議会だより第117号"
+   },
+   "members": [],
+   "notes": [
+    "議会だよりの枠の見出し「第2回定例会(令和4年6月2日から17日まで)」。議会だよりの列挙には議案番号・議決の日付・議員別の賛否が無い。"
+   ],
+   "items": [
+    {
+     "no": "",
+     "title": "専決処分(御浜町町税条例等の一部を改正する条例)",
+     "category": "議案",
+     "result_orig": "承認",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "専決処分(御浜町国民健康保険税条例の一部を改正する条例)",
+     "category": "議案",
+     "result_orig": "承認",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町固定資産評価審査委員会委員の選任",
+     "category": "議案",
+     "result_orig": "城内利夫氏(上市木)の選任に同意",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "財産の取得",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和4年度御浜町一般会計補正予算(第1号)",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "工事請負契約の締結",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和4年第1回定例会",
+   "year": 2022,
+   "source": {
+    "file": "116mihamagikaiDAYORI.pdf",
+    "format": "text-pdf-dayori-list",
+    "sha256": "5dee5fc04d0ef60006f6d926c2d7c7a0b35fe55d2ba4fee2ad0eb766b1619bc2",
+    "kind": "御浜町議会だよりの会期ごとの議案・発議・請願の結果の列挙（町のサイトの議会だより第109〜134号のPDF。調査用の UA で取得）",
+    "fetched_at": "2026-12-06",
+    "page_url": "https://www.town.mihama.mie.jp/gyoseijoho/mihamachogikai/gikaidayori/1262.html",
+    "url": "https://www.town.mihama.mie.jp/material/files/group/11/116mihamagikaiDAYORI.pdf",
+    "issue": "みはま議会だより第116号"
+   },
+   "members": [],
+   "notes": [
+    "議会だよりの枠の見出し「第1回定例会(令和4年3月1日から15日まで)」。議会だよりの列挙には議案番号・議決の日付・議員別の賛否が無い。"
+   ],
+   "items": [
+    {
+     "no": "",
+     "title": "御浜町選挙管理委員会委員及び同補充員の選挙【選挙管理委員会委員】山田裕一氏(川瀬)石垣愼吾氏(下市木)板津呂邦利氏(上野)山本美代氏(志原)【選挙管理委員会委員補充員】眞砂英司氏(阿田和)久保利真由美氏(下市木)岡鼻峰明氏(阿田和)林義尊氏(下市木)",
+     "category": null,
+     "result_orig": null,
+     "check": "機械が結果を見つけられなかった（「・・・」が見つからない）"
+    },
+    {
+     "no": "",
+     "title": "御浜町地域活性化調査研究特別委員会の設置に関する決議(案)について",
+     "category": "発議",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "ロシアによるウクライナ侵攻に厳重に抗議する決議(案)について",
+     "category": "発議",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "人権擁護委員候補者の推薦",
+     "category": "発議",
+     "result_orig": "山田芳弘氏(川瀬)を適任と答申",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "専決処分(令和3年度御浜町一般会計補正予算(第8号))",
+     "category": "議案",
+     "result_orig": "承認",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町教育委員会の委員の選任",
+     "category": "議案",
+     "result_orig": "宇井真美氏(阿田和)の選任に同意",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町農業委員会委員の選任(19名)",
+     "category": "議案",
+     "result_orig": "同意",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町職員の育児休業等に関する条例の一部改正",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部改正",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町長及び副町長の給料及び旅費等に関する条例の一部改正",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町職員の給与に関する条例の一部改正",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町会計年度任用職員の給与及び費用弁償に関する条例の一部改正",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町消防団員等公務災害補償条例の一部改正",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町消防団員の定員任免給与服務等に関する条例の一部改正",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町町税条例等の一部改正",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町国民健康保険税条例の一部改正",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町町道路線の廃止",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町町道路線の認定",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和3年度御浜町一般会計補正予算(第9号)",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和3年度御浜町後期高齢者医療特別会計補正予算(第2号)",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和4年度御浜町一般会計予算",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和4年度御浜町国民健康保険特別会計予算",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和4年度御浜町後期高齢者医療特別会計予算",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和4年度御浜町下水道特別会計予算",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和4年度御浜町水道事業会計予算",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和3年度御浜町一般会計補正予算(第10号)",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和3年度御浜町後期高齢者医療特別会計補正予算(第3号)",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和3年度御浜町下水道特別会計補正予算(第3号)",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和3年度御浜町水道事業会計補正予算2(第2号)",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和3年第4回定例会",
+   "year": 2021,
+   "source": {
+    "file": "2115.pdf",
+    "format": "text-pdf-dayori-list",
+    "sha256": "d9e5dc766597c698ce8b05129df9fd6247486c6089f66b83ced10a3588be7757",
+    "kind": "御浜町議会だよりの会期ごとの議案・発議・請願の結果の列挙（町のサイトの議会だより第109〜134号のPDF。調査用の UA で取得）",
+    "fetched_at": "2026-12-06",
+    "page_url": "https://www.town.mihama.mie.jp/gyoseijoho/mihamachogikai/gikaidayori/1262.html",
+    "url": "https://www.town.mihama.mie.jp/material/files/group/11/2115.pdf",
+    "issue": "みはま議会だより第115号"
+   },
+   "members": [],
+   "notes": [
+    "議会だよりの枠の見出し「第4回定例会(令和3年12月7日から22日まで)」。議会だよりの列挙には議案番号・議決の日付・議員別の賛否が無い。"
+   ],
+   "items": [
+    {
+     "no": "",
+     "title": "障害職場の一人夜勤をなくし、常時複数配置ができる基準にすることを国に対し求める意見書(案)について",
+     "category": "発議",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "専決処分の承認を求めることについて",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "専決処分の承認を求めることについて",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町監査委員の選任",
+     "category": "議案",
+     "result_orig": "東地邦一氏(下市木)の選任に同意",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町教育委員会の委員の選任",
+     "category": "議案",
+     "result_orig": "南慶造氏(志原)の選任に同意",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町教育委員会の委員の選任",
+     "category": "議案",
+     "result_orig": "服部扶美佳氏(下市木)の選任に同意",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町国民健康保険条例の一部を改正する条例",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和3年度御浜町一般会計補正予算(第7号)について",
+     "category": "議案",
+     "result_orig": null,
+     "check": "機械が結果を見つけられなかった（次の項目が始まるまで「・・・」が見つからない）"
+    },
+    {
+     "no": "",
+     "title": "令和3年度御浜町国民健康保険特別会計補正予算(第2号)",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和3年度御浜町下水道特別会計補正予算(第2号)",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和3年度御浜町水道事業会計補正予算(第1号)",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町監査委員の選任",
+     "category": "議案",
+     "result_orig": "宇戸平正敏氏(片川)の選任に同意",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和3年第3回定例会",
+   "year": 2021,
+   "source": {
+    "file": "3114.pdf",
+    "format": "text-pdf-dayori-list",
+    "sha256": "2e7f7b276b276f7c7f97c3ecf8b61fab20b8b5362f089b897c0d1c71fe26c3cc",
+    "kind": "御浜町議会だよりの会期ごとの議案・発議・請願の結果の列挙（町のサイトの議会だより第109〜134号のPDF。調査用の UA で取得）",
+    "fetched_at": "2026-12-06",
+    "page_url": "https://www.town.mihama.mie.jp/gyoseijoho/mihamachogikai/gikaidayori/1262.html",
+    "url": "https://www.town.mihama.mie.jp/material/files/group/11/3114.pdf",
+    "issue": "みはま議会だより第114号"
+   },
+   "members": [],
+   "notes": [
+    "議会だよりの枠の見出し「第3回定例会(令和3年8月31日から9月15日まで)」。議会だよりの列挙には議案番号・議決の日付・議員別の賛否が無い。"
+   ],
+   "items": [
+    {
+     "no": "",
+     "title": "子どもの貧困対策の推進と就学・修学支援に関わる制度の拡充を求める請願について",
+     "category": "請願",
+     "result_orig": "採択",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "教職員定数改善計画の策定・実施と教育予算拡充を求める請願について",
+     "category": "請願",
+     "result_orig": "採択",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "防災・減災対策の充実を求める請願について",
+     "category": "請願",
+     "result_orig": "採択",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "義務教育費国庫負担制度の充実を求める請願について",
+     "category": "請願",
+     "result_orig": "採択",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "国道42号(近畿自動車道紀勢線)「紀宝熊野道路」におけるパーキングエリア設置要望に関する決議について",
+     "category": "発議",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "人権擁護委員候補者の推薦",
+     "category": "発議",
+     "result_orig": "仲美代氏(阿田和)を適任と答申",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "専決処分(令和3年度御浜町一般会計補正予算(第3号))",
+     "category": "議案",
+     "result_orig": "承認",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町公平委員会の委員の選任",
+     "category": "議案",
+     "result_orig": "平野力氏(志原)の選任に同意",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町手数料条例の一部改正",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和3年度御浜町一般会計補正予算(第4号)",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和3年度御浜町国民健康保険特別会計補正予算(第1号)",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和3年度御浜町後期高齢者医療特別会計補正予算(第1号)",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和2年度御浜町一般会計歳入歳出決算",
+     "category": "議案",
+     "result_orig": "認定",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和2年度御浜町国民健康保険特別会計歳入歳出決算",
+     "category": "議案",
+     "result_orig": "認定",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和2年度御浜町後期高齢者医療特別会計歳入歳出決算",
+     "category": "議案",
+     "result_orig": "認定",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和2年度御浜町下水道特別会計歳入歳出決算",
+     "category": "議案",
+     "result_orig": "認定",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和2年度御浜町水道事業会計決算",
+     "category": "議案",
+     "result_orig": "認定",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "子どもの貧困対策の推進と就学・修学支援に関わる制度の拡充を求める意見書",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "教職員定数改善計画の策定・実施と教育予算拡充を求める意見書",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "防災・減災対策の充実を求める意見書",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "義務教育費国庫負担制度の充実を求める意見書",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "コロナ禍による厳しい財政状況に対処し地方税財源の充実を求める意見書",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "沖縄戦戦没者の遺骨等を含む土砂を埋立てに使用しないよう求める意見書について",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和3年第2回臨時会",
+   "year": 2021,
+   "source": {
+    "file": "3113.pdf",
+    "format": "text-pdf-dayori-list",
+    "sha256": "6fff8c1e75d1a23aaec355759ae8b4cd8a4ac8f92d33f0ad77a2cf0c7a749bbb",
+    "kind": "御浜町議会だよりの会期ごとの議案・発議・請願の結果の列挙（町のサイトの議会だより第109〜134号のPDF。調査用の UA で取得）",
+    "fetched_at": "2026-12-06",
+    "page_url": "https://www.town.mihama.mie.jp/gyoseijoho/mihamachogikai/gikaidayori/1262.html",
+    "url": "https://www.town.mihama.mie.jp/material/files/group/11/3113.pdf",
+    "issue": "みはま議会だより第113号"
+   },
+   "members": [],
+   "notes": [
+    "議会だよりの枠の見出し「第2回臨時会(令和3年4月12日)」。議会だよりの列挙には議案番号・議決の日付・議員別の賛否が無い。"
+   ],
+   "items": [
+    {
+     "no": "",
+     "title": "東紀州環境施設組合議会議員の選挙について",
+     "category": null,
+     "result_orig": null,
+     "check": "機械が結果を見つけられなかった（次の項目が始まるまで「・・・」が見つからない）"
+    },
+    {
+     "no": "",
+     "title": "専決処分(御浜町町税条例等の一部改正)",
+     "category": null,
+     "result_orig": "承認",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和3年第2回定例会",
+   "year": 2021,
+   "source": {
+    "file": "3113.pdf",
+    "format": "text-pdf-dayori-list",
+    "sha256": "6fff8c1e75d1a23aaec355759ae8b4cd8a4ac8f92d33f0ad77a2cf0c7a749bbb",
+    "kind": "御浜町議会だよりの会期ごとの議案・発議・請願の結果の列挙（町のサイトの議会だより第109〜134号のPDF。調査用の UA で取得）",
+    "fetched_at": "2026-12-06",
+    "page_url": "https://www.town.mihama.mie.jp/gyoseijoho/mihamachogikai/gikaidayori/1262.html",
+    "url": "https://www.town.mihama.mie.jp/material/files/group/11/3113.pdf",
+    "issue": "みはま議会だより第113号"
+   },
+   "members": [],
+   "notes": [
+    "議会だよりの枠の見出し「第2回定例会(令和3年6月1日から16日まで)」。議会だよりの列挙には議案番号・議決の日付・議員別の賛否が無い。"
+   ],
+   "items": [
+    {
+     "no": "",
+     "title": "御浜町議会会議規則の一部改正",
+     "category": "発議",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "専決処分(令和3年度御浜町一般会計補正予算(第1号))",
+     "category": "議案",
+     "result_orig": "承認",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町固定資産評価審査委員会委員の選任",
+     "category": "議案",
+     "result_orig": "立嶋慶太氏(神木)の選任に同意",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町教育委員会の教育長の任命",
+     "category": "議案",
+     "result_orig": "辻本誠一氏(阿田和)の任命に同意",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町半島振興対策実施地域における固定資産税の特例措置に関する条例の一部改正",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和3年度御浜町一般会計補正予算(第2号)",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和3年度御浜町下水道特別会計補正予算(第1号)",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "工事請負契約の締結",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "工事委託契約の締結",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "東紀州環境施設組合議会議員の選挙",
+     "category": "議案",
+     "result_orig": "野地本隆議員、山本章議員を選出",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和3年第1回臨時会",
+   "year": 2021,
+   "source": {
+    "file": "3112.pdf",
+    "format": "text-pdf-dayori-list",
+    "sha256": "cd91c744a8144b2bcf01531be5f5020134b583cce9b42eb296c519944d6856a3",
+    "kind": "御浜町議会だよりの会期ごとの議案・発議・請願の結果の列挙（町のサイトの議会だより第109〜134号のPDF。調査用の UA で取得）",
+    "fetched_at": "2026-12-06",
+    "page_url": "https://www.town.mihama.mie.jp/gyoseijoho/mihamachogikai/gikaidayori/1262.html",
+    "url": "https://www.town.mihama.mie.jp/material/files/group/11/3112.pdf",
+    "issue": "みはま議会だより第112号"
+   },
+   "members": [],
+   "notes": [
+    "議会だよりの枠の見出し「第1回臨時会(令和3年2月9日)」。議会だよりの列挙には議案番号・議決の日付・議員別の賛否が無い。"
+   ],
+   "items": [
+    {
+     "no": "",
+     "title": "専決処分(令和2年度御浜町一般会計補正予算(第9号))",
+     "category": null,
+     "result_orig": "承認",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町国民健康保険税条例の一部改正",
+     "category": null,
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "東紀州環境施設組合の設置",
+     "category": null,
+     "result_orig": "可決",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和3年第1回定例会",
+   "year": 2021,
+   "source": {
+    "file": "3112.pdf",
+    "format": "text-pdf-dayori-list",
+    "sha256": "cd91c744a8144b2bcf01531be5f5020134b583cce9b42eb296c519944d6856a3",
+    "kind": "御浜町議会だよりの会期ごとの議案・発議・請願の結果の列挙（町のサイトの議会だより第109〜134号のPDF。調査用の UA で取得）",
+    "fetched_at": "2026-12-06",
+    "page_url": "https://www.town.mihama.mie.jp/gyoseijoho/mihamachogikai/gikaidayori/1262.html",
+    "url": "https://www.town.mihama.mie.jp/material/files/group/11/3112.pdf",
+    "issue": "みはま議会だより第112号"
+   },
+   "members": [],
+   "notes": [
+    "議会だよりの枠の見出し「第1回定例会(令和3年3月2日から17日まで)」。議会だよりの列挙には議案番号・議決の日付・議員別の賛否が無い。"
+   ],
+   "items": [
+    {
+     "no": "",
+     "title": "令和2年度御浜町一般会計補正予算(第10号)",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町国民健康保険条例の一部を改正する条例",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和2年度御浜町一般会計補正予算(第11号)",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和2年度御浜町国民健康保険特別会計補正予算(第4号)",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和2年度御浜町後期高齢者医療特別会計補正予算(第3号)",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和3年度御浜町一般会計予算",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和3年度御浜町国民健康保険特別会計予算",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和3年度御浜町後期高齢者医療特別会計予算",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和3年度御浜町下水道特別会計予算",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和3年度御浜町水道事業会計予算",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和2年度御浜町一般会計補正予算(第12号)について",
+     "category": "議案",
+     "result_orig": null,
+     "check": "機械が結果を見つけられなかった（次の項目が始まるまで「・・・」が見つからない）"
+    },
+    {
+     "no": "",
+     "title": "令和2年度御浜町国民健康保険特別会計補正予算(第5号)について",
+     "category": "議案",
+     "result_orig": null,
+     "check": "機械が結果を見つけられなかった（次の項目が始まるまで「・・・」が見つからない）"
+    },
+    {
+     "no": "",
+     "title": "令和2年度御浜町後期高齢者医療特別会計補正予算(第4号)について",
+     "category": "議案",
+     "result_orig": null,
+     "check": "機械が結果を見つけられなかった（次の項目が始まるまで「・・・」が見つからない）"
+    },
+    {
+     "no": "",
+     "title": "令和2年度御浜町下水道特別会計補正予算(第3号)について",
+     "category": "議案",
+     "result_orig": null,
+     "check": "機械が結果を見つけられなかった（次の項目が始まるまで「・・・」が見つからない）"
+    },
+    {
+     "no": "",
+     "title": "令和2年度御浜町水道事業会計補正予算(第3号)について収益的支出の予定額2億6,627万5千円資本的収入の予定額1億3,745万5千円資本的支出の予定額2億3,056万4千円",
+     "category": "議案",
+     "result_orig": null,
+     "check": "機械が結果を見つけられなかった（次の項目が始まるまで「・・・」が見つからない）"
+    },
+    {
+     "no": "",
+     "title": "御浜町副町長の選任につき同意を求めることについて",
+     "category": "議案",
+     "result_orig": "丹羽要樹氏(津市)の選任に同意",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町教育委員会の教育長の任命につき同意を求めることについて",
+     "category": "議案",
+     "result_orig": "辻本誠一氏(阿田和)の選任に同意",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和2年第7回臨時会",
+   "year": 2020,
+   "source": {
+    "file": "3111.pdf",
+    "format": "text-pdf-dayori-list",
+    "sha256": "d150614c231c6e09f66bd628d65201eeea579225fdebd39dea972d474d036ebd",
+    "kind": "御浜町議会だよりの会期ごとの議案・発議・請願の結果の列挙（町のサイトの議会だより第109〜134号のPDF。調査用の UA で取得）",
+    "fetched_at": "2026-12-06",
+    "page_url": "https://www.town.mihama.mie.jp/gyoseijoho/mihamachogikai/gikaidayori/1262.html",
+    "url": "https://www.town.mihama.mie.jp/material/files/group/11/3111.pdf",
+    "issue": "みはま議会だより第111号"
+   },
+   "members": [],
+   "notes": [
+    "議会だよりの枠の見出し「第7回臨時会(令和2年11月27日)」。議会だよりの列挙には議案番号・議決の日付・議員別の賛否が無い。"
+   ],
+   "items": [
+    {
+     "no": "",
+     "title": "御浜町議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部を改正する条例について",
+     "category": null,
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町長及び副町長の給料及び旅費等に関する条例の一部を改正する条例について",
+     "category": null,
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町職員の給与に関する条例の一部を改正する条例について",
+     "category": null,
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "財産の取得について",
+     "category": null,
+     "result_orig": "可決",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和2年第6回臨時会",
+   "year": 2020,
+   "source": {
+    "file": "3111.pdf",
+    "format": "text-pdf-dayori-list",
+    "sha256": "d150614c231c6e09f66bd628d65201eeea579225fdebd39dea972d474d036ebd",
+    "kind": "御浜町議会だよりの会期ごとの議案・発議・請願の結果の列挙（町のサイトの議会だより第109〜134号のPDF。調査用の UA で取得）",
+    "fetched_at": "2026-12-06",
+    "page_url": "https://www.town.mihama.mie.jp/gyoseijoho/mihamachogikai/gikaidayori/1262.html",
+    "url": "https://www.town.mihama.mie.jp/material/files/group/11/3111.pdf",
+    "issue": "みはま議会だより第111号"
+   },
+   "members": [],
+   "notes": [
+    "議会だよりの枠の見出し「第6回臨時会(令和2年10月30日)」。議会だよりの列挙には議案番号・議決の日付・議員別の賛否が無い。"
+   ],
+   "items": [
+    {
+     "no": "",
+     "title": "令和2年度御浜町一般会計補正予算(第7号)",
+     "category": null,
+     "result_orig": "可決",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和2年第5回臨時会",
+   "year": 2020,
+   "source": {
+    "file": "3111.pdf",
+    "format": "text-pdf-dayori-list",
+    "sha256": "d150614c231c6e09f66bd628d65201eeea579225fdebd39dea972d474d036ebd",
+    "kind": "御浜町議会だよりの会期ごとの議案・発議・請願の結果の列挙（町のサイトの議会だより第109〜134号のPDF。調査用の UA で取得）",
+    "fetched_at": "2026-12-06",
+    "page_url": "https://www.town.mihama.mie.jp/gyoseijoho/mihamachogikai/gikaidayori/1262.html",
+    "url": "https://www.town.mihama.mie.jp/material/files/group/11/3111.pdf",
+    "issue": "みはま議会だより第111号"
+   },
+   "members": [],
+   "notes": [
+    "議会だよりの枠の見出し「第5回臨時会(令和2年10月6日)」。議会だよりの列挙には議案番号・議決の日付・議員別の賛否が無い。"
+   ],
+   "items": [
+    {
+     "no": "",
+     "title": "財産の取得について",
+     "category": null,
+     "result_orig": "可決",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和2年第4回臨時会",
+   "year": 2020,
+   "source": {
+    "file": "2110.pdf",
+    "format": "text-pdf-dayori-list",
+    "sha256": "7ad62ed3dc5b32380836235142fd627b61b989d69a1938295f9047a45865ea35",
+    "kind": "御浜町議会だよりの会期ごとの議案・発議・請願の結果の列挙（町のサイトの議会だより第109〜134号のPDF。調査用の UA で取得）",
+    "fetched_at": "2026-12-06",
+    "page_url": "https://www.town.mihama.mie.jp/gyoseijoho/mihamachogikai/gikaidayori/1262.html",
+    "url": "https://www.town.mihama.mie.jp/material/files/group/11/2110.pdf",
+    "issue": "みはま議会だより第110号"
+   },
+   "members": [],
+   "notes": [
+    "議会だよりの枠の見出し「第4回臨時会(令和2年7月22日)」。議会だよりの列挙には議案番号・議決の日付・議員別の賛否が無い。"
+   ],
+   "items": [
+    {
+     "no": "",
+     "title": "令和2年度御浜町一般会計補正予算(第5号)",
+     "category": null,
+     "result_orig": "可決",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和2年第4回定例会",
+   "year": 2020,
+   "source": {
+    "file": "3111.pdf",
+    "format": "text-pdf-dayori-list",
+    "sha256": "d150614c231c6e09f66bd628d65201eeea579225fdebd39dea972d474d036ebd",
+    "kind": "御浜町議会だよりの会期ごとの議案・発議・請願の結果の列挙（町のサイトの議会だより第109〜134号のPDF。調査用の UA で取得）",
+    "fetched_at": "2026-12-06",
+    "page_url": "https://www.town.mihama.mie.jp/gyoseijoho/mihamachogikai/gikaidayori/1262.html",
+    "url": "https://www.town.mihama.mie.jp/material/files/group/11/3111.pdf",
+    "issue": "みはま議会だより第111号"
+   },
+   "members": [],
+   "notes": [
+    "議会だよりの枠の見出し「第4回定例会(令和2年12月1日から12月16日まで)」。議会だよりの列挙には議案番号・議決の日付・議員別の賛否が無い。"
+   ],
+   "items": [
+    {
+     "no": "",
+     "title": "福祉保育職場の配置基準と賃金の引き上げの実現を求める意見書",
+     "category": null,
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町議会議員及び御浜町長の選挙における選挙運動の公営に関する条例の制定",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "委員会の委員等の報酬及び費用弁償に関する条例の一部を改正する条例",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町国民健康保険税条例の一部を改正する条例",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "指定管理者の指定",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町指定金融機関の指定",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和2年度御浜町一般会計補正予算(第8号)",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和2年度御浜町国民健康保険特別会計補正予算(第3号)",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和2年度御浜町後期高齢者医療特別会計補正予算(第2号)",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和2年度御浜町下水道特別会計補正予算(第2号)",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "工事請負契約の締結について",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和2年第3回臨時会",
+   "year": 2020,
+   "source": {
+    "file": "109.pdf",
+    "format": "text-pdf-dayori-list",
+    "sha256": "1376009d87b2085c49818b3edd21a2a91f2766cbac5aa4527e33111f3d87e826",
+    "kind": "御浜町議会だよりの会期ごとの議案・発議・請願の結果の列挙（町のサイトの議会だより第109〜134号のPDF。調査用の UA で取得）",
+    "fetched_at": "2026-12-06",
+    "page_url": "https://www.town.mihama.mie.jp/gyoseijoho/mihamachogikai/gikaidayori/1262.html",
+    "url": "https://www.town.mihama.mie.jp/material/files/group/11/109.pdf",
+    "issue": "みはま議会だより第109号"
+   },
+   "members": [],
+   "notes": [
+    "議会だよりの枠の見出し「第3回臨時会(令和2年6月26日)」。議会だよりの列挙には議案番号・議決の日付・議員別の賛否が無い。"
+   ],
+   "items": [
+    {
+     "no": "",
+     "title": "令和2年度御浜町一般会計補正予算(第4号)",
+     "category": null,
+     "result_orig": "可決",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和2年第3回定例会",
+   "year": 2020,
+   "source": {
+    "file": "2110.pdf",
+    "format": "text-pdf-dayori-list",
+    "sha256": "7ad62ed3dc5b32380836235142fd627b61b989d69a1938295f9047a45865ea35",
+    "kind": "御浜町議会だよりの会期ごとの議案・発議・請願の結果の列挙（町のサイトの議会だより第109〜134号のPDF。調査用の UA で取得）",
+    "fetched_at": "2026-12-06",
+    "page_url": "https://www.town.mihama.mie.jp/gyoseijoho/mihamachogikai/gikaidayori/1262.html",
+    "url": "https://www.town.mihama.mie.jp/material/files/group/11/2110.pdf",
+    "issue": "みはま議会だより第110号"
+   },
+   "members": [],
+   "notes": [
+    "議会だよりの枠の見出し「第3回定例会(令和2年9月1日から9月16日まで)」。議会だよりの列挙には議案番号・議決の日付・議員別の賛否が無い。"
+   ],
+   "items": [
+    {
+     "no": "",
+     "title": "子どもの貧困対策の推進と就学・修学支援に関わる制度の拡充を求める請願について",
+     "category": "請願",
+     "result_orig": "採択",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "教職員定数改善計画の策定・実施と教育予算拡充を求める請願について",
+     "category": "請願",
+     "result_orig": "採択",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "防災・減災対策の充実を求める請願について",
+     "category": "請願",
+     "result_orig": "採択",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "義務教育費国庫負担制度の充実を求める請願について",
+     "category": "請願",
+     "result_orig": "採択",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "子どもの貧困対策の推進と就学・修学支援に関わる制度の拡充を求める意見書",
+     "category": "請願",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "教職員定数改善計画の策定・実施と教育予算拡充を求める意見書",
+     "category": "請願",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "防災・減災対策の充実を求める意見書",
+     "category": "請願",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "義務教育費国庫負担制度の充実を求める意見書",
+     "category": "請願",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "新型コロナウイルス感染症の影響に伴う地方財政の急激な悪化に対し地方税財源の確保を求める意見書",
+     "category": "請願",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "防災・減災、国土強靱化対策の継続及び拡充を求める意見書(案)について",
+     "category": "請願",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町公平委員会の委員の選任",
+     "category": "議案",
+     "result_orig": "筒井道夫氏(柿原)の選任に同意",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "工事委託契約の変更",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "紀南環境衛生施設事務組合規約の変更に関する協議",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町町道路線の廃止",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町町道路線の認定",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和2年度御浜町一般会計補正予算(第6号)",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和2年度御浜町国民健康保険特別会計補正予算(第2号)",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和2年度御浜町後期高齢者医療特別会計補正予算(第1号)",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和2年度御浜町下水道特別会計補正予算(第1号)",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和2年度御浜町水道事業会計補正予算(第2号)",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和元年度御浜町一般会計歳入歳出決算",
+     "category": "議案",
+     "result_orig": "認定",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和元年度御浜町国民健康保険特別会計歳入歳出決算",
+     "category": "議案",
+     "result_orig": "認定",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和元年度御浜町後期高齢者医療特別会計歳入歳出決算",
+     "category": "議案",
+     "result_orig": "認定",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和元年度御浜町下水道特別会計歳入歳出決算",
+     "category": "議案",
+     "result_orig": "認定",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和元年度御浜町水道事業会計決算",
+     "category": "議案",
+     "result_orig": "認定",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和2年第2回臨時会",
+   "year": 2020,
+   "source": {
+    "file": "109.pdf",
+    "format": "text-pdf-dayori-list",
+    "sha256": "1376009d87b2085c49818b3edd21a2a91f2766cbac5aa4527e33111f3d87e826",
+    "kind": "御浜町議会だよりの会期ごとの議案・発議・請願の結果の列挙（町のサイトの議会だより第109〜134号のPDF。調査用の UA で取得）",
+    "fetched_at": "2026-12-06",
+    "page_url": "https://www.town.mihama.mie.jp/gyoseijoho/mihamachogikai/gikaidayori/1262.html",
+    "url": "https://www.town.mihama.mie.jp/material/files/group/11/109.pdf",
+    "issue": "みはま議会だより第109号"
+   },
+   "members": [],
+   "notes": [
+    "議会だよりの枠の見出し「第2回臨時会(令和2年4月27日)」。議会だよりの列挙には議案番号・議決の日付・議員別の賛否が無い。"
+   ],
+   "items": [
+    {
+     "no": "",
+     "title": "発議町長の専決処分事項の指定",
+     "category": null,
+     "result_orig": "可決",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和2年第2回定例会",
+   "year": 2020,
+   "source": {
+    "file": "109.pdf",
+    "format": "text-pdf-dayori-list",
+    "sha256": "1376009d87b2085c49818b3edd21a2a91f2766cbac5aa4527e33111f3d87e826",
+    "kind": "御浜町議会だよりの会期ごとの議案・発議・請願の結果の列挙（町のサイトの議会だより第109〜134号のPDF。調査用の UA で取得）",
+    "fetched_at": "2026-12-06",
+    "page_url": "https://www.town.mihama.mie.jp/gyoseijoho/mihamachogikai/gikaidayori/1262.html",
+    "url": "https://www.town.mihama.mie.jp/material/files/group/11/109.pdf",
+    "issue": "みはま議会だより第109号"
+   },
+   "members": [],
+   "notes": [
+    "議会だよりの枠の見出し「第2回定例会(令和2年6月2日から17日まで)」。議会だよりの列挙には議案番号・議決の日付・議員別の賛否が無い。"
+   ],
+   "items": [
+    {
+     "no": "",
+     "title": "専決処分(御浜町後期高齢者医療に関する条例の一部を改正する条例)",
+     "category": "議案",
+     "result_orig": "承認",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "専決処分(御浜町一般会計補正予算(第1号))",
+     "category": "議案",
+     "result_orig": "承認",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "専決処分(御浜町一般会計補正予算(第2号))",
+     "category": "議案",
+     "result_orig": "承認",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "専決処分(御浜町水道事業会計補正予算(第1号))",
+     "category": "議案",
+     "result_orig": "承認",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町消防団員等公務災害補償条例の一部改正",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町手数料条例の一部改正",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町町税条例の一部改正",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "御浜町国民健康保険条例の一部改正",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和2年度御浜町一般会計補正予算(第3号)",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "令和2年度御浜町国民健康保険特別会計補正予算(第1号)",
+     "category": "議案",
+     "result_orig": "可決",
+     "check": null
+    }
+   ]
+  },
+  {
+   "label": "令和2年第1回臨時会",
+   "year": 2020,
+   "source": {
+    "file": "109.pdf",
+    "format": "text-pdf-dayori-list",
+    "sha256": "1376009d87b2085c49818b3edd21a2a91f2766cbac5aa4527e33111f3d87e826",
+    "kind": "御浜町議会だよりの会期ごとの議案・発議・請願の結果の列挙（町のサイトの議会だより第109〜134号のPDF。調査用の UA で取得）",
+    "fetched_at": "2026-12-06",
+    "page_url": "https://www.town.mihama.mie.jp/gyoseijoho/mihamachogikai/gikaidayori/1262.html",
+    "url": "https://www.town.mihama.mie.jp/material/files/group/11/109.pdf",
+    "issue": "みはま議会だより第109号"
+   },
+   "members": [],
+   "notes": [
+    "議会だよりの枠の見出し「第1回臨時会(令和2年4月23日)」。議会だよりの列挙には議案番号・議決の日付・議員別の賛否が無い。"
+   ],
+   "items": [
+    {
+     "no": "",
+     "title": "専決処分(御浜町町税条例の一部改正)",
+     "category": null,
+     "result_orig": "承認",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "専決処分(御浜町国民健康保険税条例一部改正)",
+     "category": null,
+     "result_orig": "承認",
+     "check": null
+    },
+    {
+     "no": "",
+     "title": "工事請負契約の変更について",
+     "category": null,
+     "result_orig": "否決",
+     "check": null
+    }
+   ]
+  }
+ ]
+}

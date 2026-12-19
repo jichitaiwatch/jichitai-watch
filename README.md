@@ -1,7 +1,7 @@
 # 自治体Watch（jichitai-watch）
 
 日本の地方自治体の基本的な情報を、誰もが簡単に見られるようにするためのウェブサイト「自治体Watch」（https://jichitaiwatch.jp）のソースコードとデータです。
-まず岐阜県と県内42市町村を対象に、人口・財政・議会・くらしの指標を、公的な統計から集めて掲載しています。
+現在は岐阜県・愛知県・三重県と、県内の全125市町村を対象に、人口・産業、財政、議会、くらしの情報を、国の統計と、自治体や議会の公開資料から集めて掲載しています。
 
 - 広告は掲載しません。特定の政党・企業・団体の利害から独立した、中立的なデータ提供を目指しています。
 - 議会活動などは評価・採点をせず、事実の記録として示します。
@@ -57,7 +57,7 @@ npm run build
 
 ## English
 
-Jichitai Watch (https://jichitaiwatch.jp) publishes basic information about local governments in Japan, starting with Gifu Prefecture and its 42 municipalities, using public statistics. It carries no advertising and aims to stay neutral; council activity is recorded as facts, not scored.
+Jichitai Watch (https://jichitaiwatch.jp) publishes basic information about local governments in Japan, currently covering Gifu, Aichi and Mie Prefectures and all 125 of their municipalities, using public statistics and material published by local governments and assemblies. It carries no advertising and aims to stay neutral; assembly activity is recorded as facts, not scored.
 
 - **Code**: MIT License. See [LICENSE](./LICENSE). Copyright (c) 2026 自治体Watch Project
 - **Data**: Sourced from Japanese government open data and governed by each source's own terms, not by the MIT License. See [docs/licenses.md](./docs/licenses.md).

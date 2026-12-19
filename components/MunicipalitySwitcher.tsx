@@ -71,7 +71,7 @@ export function MunicipalitySwitcher({
 
       {open && (
         <div
-          className="absolute left-0 z-30 mt-2 max-h-[70vh] w-64 overflow-y-auto overscroll-contain rounded-xl border bg-white p-2 shadow-lg"
+          className="absolute left-0 z-30 mt-2 max-h-[70vh] w-64 overflow-y-auto overscroll-contain rounded-xl border bg-[var(--surface)] p-2 shadow-lg"
           style={{ borderColor: "var(--line)" }}
           role="listbox"
           aria-label={m(msgs, "sw-list-label")}

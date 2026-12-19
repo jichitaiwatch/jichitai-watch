@@ -1,0 +1,42 @@
+{
+ "pref_dir": "24",
+ "kind": "議案一覧及び議員別表決結果",
+ "fetched_at": "2026-11-29",
+ "flex": true,
+ "area_code": "242110",
+ "council": "鳥羽市議会",
+ "manifest": "_ai-out/giketsu-batch/mie/242110/manifest.tsv",
+ "pdf_dir": "_ai-out/giketsu-batch/mie/242110/pdf",
+ "out": "data/giketsu/24/242110.json",
+ "report": "_ai-out/giketsu-batch/mie/242110/report.txt",
+ "only": "議員別表決結果",
+ "label_sub": [
+  [
+   "^.*?[〜～].*?(?:4月|４月) ",
+   ""
+  ],
+  [
+   " 議案一覧及び議員別表決結果$",
+   ""
+  ]
+ ],
+ "head_markers": [
+  "議案番号"
+ ],
+ "member_start": 4,
+ "result_col": 3,
+ "date_col": 2,
+ "legend": {
+  "×": "反対",
+  "－": "欠席等",
+  "-": "欠席等",
+  "―": "欠席等",
+  "除斥": "除斥",
+  "議長に*": "議長",
+  "議長の職務*": "議長",
+  "@chars:議長表決": "議長",
+  "※": null
+ },
+ "legend_note": "議案一覧及び議員別表決結果の凡例（資料の文字）：○：賛成　×：反対　－：欠席もしくは棄権。議長の列は『議長につき表決なし』と書かれ、その列の下の行は空欄（結合セル）。「－」（欠席もしくは棄権）は統一語「欠席等」に当てた。会派の列は無い。",
+ "granularity": "全議案の議員別賛否（会議ごとのPDF）"
+}

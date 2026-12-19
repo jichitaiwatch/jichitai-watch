@@ -13,11 +13,16 @@
 // - 本番のビルド（npm run build＝scripts/build-site.mjs）は、lib/publish-languages.ts の ENGLISH_PUBLISHED が true のときこのスクリプトを呼ぶ。
 // 使い方（リポジトリのルートで）：node scripts/build-bilingual.mjs
 import { spawnSync } from "node:child_process";
-import { cpSync, existsSync, renameSync, rmSync } from "node:fs";
+import { cpSync, existsSync, renameSync } from "node:fs";
+import { removePath } from "./remove-path.mjs"; // rmSync はこの PC で日本語の場所を消さない（remove-path.mjs）
 import { join } from "node:path";
 
 const OUT = "out";
 const TMP = ".bilingual-tmp";
+
+// 決めた訳語と食い違う英訳があれば、ビルドの前に止める（2026-12-17 運営者承認）
+const terms = spawnSync("node", [join("scripts", "check-glossary-terms.mjs")], { stdio: "inherit" });
+if (terms.status !== 0) process.exit(1);
 
 function build(locale) {
   const env = { ...process.env, NEXT_PUBLIC_JICHITAI_BILINGUAL: "1" };
@@ -25,9 +30,9 @@ function build(locale) {
   else delete env.NEXT_PUBLIC_JICHITAI_LOCALE;
   console.log(`[build-bilingual] ${locale === "en" ? "英語版" : "日本語版"}をビルドします`);
   // .next の中身は言語ごとに違うので、毎回消してから作る
-  rmSync(".next", { recursive: true, force: true });
+  removePath(".next");
   // 前回の出力の残りを消してから作る（out/ に古いページが残ると、配信するファイルが不必要に増える）
-  rmSync(OUT, { recursive: true, force: true });
+  removePath(OUT);
   const r = spawnSync("npx", ["next", "build"], { stdio: "inherit", env, shell: true });
   if (r.status !== 0) {
     console.error(`[build-bilingual] 失敗：${locale} のビルドが止まった`);
@@ -40,7 +45,7 @@ function build(locale) {
   }
 }
 
-rmSync(TMP, { recursive: true, force: true });
+removePath(TMP);
 
 build("en");
 renameSync(OUT, TMP);
@@ -53,7 +58,7 @@ if (existsSync(EN)) {
   process.exit(1);
 }
 renameSync(TMP, EN);
-for (const f of ["robots.txt", "sitemap.xml", "_headers"]) rmSync(join(EN, f), { force: true });
+for (const f of ["robots.txt", "sitemap.xml", "_headers"]) removePath(join(EN, f));
 cpSync(join(EN, "index.html"), join(OUT, "en.html"));
 // 英語版の訳し漏れを機械で確かめる
 const check = spawnSync("node", [join("scripts", "check-english-out.mjs"), EN], { stdio: "inherit" });

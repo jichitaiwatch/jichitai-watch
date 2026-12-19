@@ -12,6 +12,7 @@
 //     pref_assembly / pref_fiscal_indicators）：pref_code（2桁）で一致。
 
 import type {
+  AsOf,
   DataMeta,
   DataSourceEntry,
   ChiefRow,
@@ -485,8 +486,10 @@ interface PrefAssemblyRecord {
     議長就任日_出典?: string | null;
     副議長就任日_出典?: string | null;
     就任日_基準日?: string;
+    出典_grok?: string;
   };
-  会派: { 会派一覧_grok?: string | null; status?: string };
+  現員_時点?: AsOf | null;
+  会派: { 会派一覧_grok?: string | null; status?: string; 時点?: AsOf | null; 出典_grok?: string };
   議事録公開: { status?: string; 公開形式?: string | null; url?: string | string[] | null };
 }
 const prefAssemblyDataset = prefAssemblyRaw as unknown as {
@@ -501,9 +504,12 @@ const prefAssemblyDataset = prefAssemblyRaw as unknown as {
  */
 function parseKaihaGrok(raw: string | null | undefined): { list: KaihaEntry[]; memo?: string } {
   if (!raw) return { list: [] };
-  const noteMatch = raw.match(/（([^）]*)）/);
+  // 補足メモは文字列の最後の括弧だけ（例「…:7（令和8年6月11日更新・欠員5）」）。会派名の中の括弧
+  // （例「無所属（県政自民クラブ）」）は名前の一部として残す（2026-12-14 修正：以前は括弧を全部消していたため、
+  // 愛知・東京・奈良で「無所属」が重複し、メモにも会派名が入っていた）
+  const noteMatch = raw.match(/（([^）]*)）\s*$/);
   const memo = noteMatch ? noteMatch[1].trim() : undefined;
-  const stripped = raw.replace(/（[^）]*）/g, "").replace(/：/g, ":").trim();
+  const stripped = raw.replace(/（[^）]*）\s*$/, "").replace(/：/g, ":").trim();
   const list: KaihaEntry[] = [];
   for (const seg of stripped.split(";")) {
     const s = seg.trim();
@@ -538,6 +544,7 @@ export function getPrefGikaiAssembly(
     議長就任日_出典: r.正副議長?.議長就任日_出典,
     副議長就任日_出典: r.正副議長?.副議長就任日_出典,
     就任日_基準日: r.正副議長?.就任日_基準日,
+    出典: r.正副議長?.出典_grok,
   };
 
   const { list, memo } = parseKaihaGrok(r.会派?.会派一覧_grok);
@@ -545,6 +552,8 @@ export function getPrefGikaiAssembly(
     status: toKaihaStatus(r.会派?.status),
     会派一覧: list.length > 0 ? list : null,
     参考メモ: memo,
+    時点: r.会派?.時点,
+    出典: r.会派?.出典_grok,
   };
 
   const g = r.議事録公開 ?? {};
@@ -560,6 +569,7 @@ export function getPrefGikaiAssembly(
     正副議長: chofuku,
     議員定数: r.議員定数,
     現員数: r.現員数,
+    現員_時点: r.現員_時点,
     会派: kaiha,
     議事録公開: gijiroku,
   };

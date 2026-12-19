@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { SiteFooter } from "@/components/SiteFooter";
+import { SiteHeader } from "@/components/SiteHeader";
 import { SearchExtraPagesProvider, type ExtraPages } from "@/components/SearchExtraPages";
 import searchIndex from "@/data/search_index.json";
 import { MUNICIPALITIES, WARDS } from "@/lib/municipalities";
@@ -84,6 +85,7 @@ export default function SearchLayout({ children }: { children: React.ReactNode }
   const pages = extraPages();
   return (
     <>
+      <SiteHeader />
       <MessagesProvider msgs={msgsFor(SEARCH_MSG_IDS)}>
         {LOCALE === "en" ? (
           <SearchEnglishProvider value={searchEnglish()}>

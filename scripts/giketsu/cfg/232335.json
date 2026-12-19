@@ -1,0 +1,22 @@
+{
+ "pref_dir": "23",
+ "fetched_at": "2026-12-01",
+ "type": "dayori",
+ "area_code": "232335",
+ "council": "清須市議会",
+ "manifest": "_ai-out/giketsu-batch/aichi/232335/manifest_dayori.tsv",
+ "pdf_dir": "_ai-out/giketsu-batch/aichi/232335/pdf",
+ "out": "data/giketsu/23/232335.json",
+ "report": "_ai-out/giketsu-batch/aichi/232335/report.txt",
+ "kind": "議会だより（議案ごとの議員別賛否の表）",
+ "merge_same_label": true,
+ "merge_down": [
+  "議長",
+  "※"
+ ],
+ "legend": {
+  "×": "反対"
+ },
+ "legend_note": "清須市議会の議会だよりの表。議員名は表の見出しのとおり。議案番号は無く表の順に番号を付けた。直近4号（第80〜83号）のうち取り込めた表のみ。",
+ "granularity": "全議案の議員別賛否（議会だより・直近4号）"
+}

@@ -1,6 +1,7 @@
 """関市議会だより「すぱっと」準備号〜第11号の賛否表を作り直す（見開きで同じ文字層が2ページ分あるため重複を除く）。
 表の列: 議決結果(◎可決/×否決)・議長(-)・議員21名の○×欠。会期名は各号の発行月と見出しから確定。
-使い方: python3 -I seki_build.py <PDFのあるフォルダ> <212059.json>"""
+使い方: python3 -I seki_build.py <PDFのあるフォルダ> <212059.json>
+注意: sessions を丸ごと置き換える。見開きの相手ページを読んで番号などがずれるので、実行した場合は続けて seki_old_build.py --write を実行する。"""
 import sys, glob, json, os, re, hashlib, unicodedata
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'adapters'))
 import seki
