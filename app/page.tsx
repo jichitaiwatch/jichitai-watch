@@ -18,6 +18,7 @@ import { FieldIcon, type FieldId } from "@/components/FieldIcon";
 import { PREFECTURE_OUTLINES } from "@/lib/prefecture-outlines";
 import { Arrow } from "@/components/ui/Parts";
 import { SiteHeader } from "@/components/SiteHeader";
+import { MULTI_MAX, compareOn } from "@/lib/multi-max";
 
 // app/page.tsx — トップページ。2026-12-14 UI改修：UIプロトタイプ（東海版）に準拠し、風景の絵・県のカード・4分野の紹介に組み替えた（L-19）。
 // 旧：トップページ（岐阜県版・V1）。正本＝ui-vi §2.1、design/mock 岐阜県版トップ。
@@ -140,6 +141,16 @@ export default function Home() {
                 </div>
               </li>
             ))}
+            {/* まちを並べて見る（2026-12-19 運営者の指示）。この項目だけページへのリンク。公開の切り替えは lib/multi-max.ts */}
+            {compareOn() && <li>
+              <Link href="/compare">
+                <FieldIcon id="compare" />
+                <div>
+                  <h3>{t("mc-title")}</h3>
+                  <small>{tf("p-mc-entry", { n: `${MULTI_MAX}` })}</small>
+                </div>
+              </Link>
+            </li>}
           </ul>
           <p className="ui-about-note">{t("home-field-note")}</p>
         </section>

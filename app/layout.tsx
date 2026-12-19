@@ -4,6 +4,8 @@ import { SITE_NAME, SITE_URL } from "@/lib/site";
 import { t } from "@/lib/i18n";
 import { LOCALE } from "@/lib/locale";
 import { WebAnalytics } from "@/components/WebAnalytics";
+import { UsageCounter } from "@/components/UsageCounter";
+import { countMode, measurementOn } from "@/lib/measure";
 
 // metadataBase＝正規ホスト（lib/site.ts）。各ページの canonical はこの基準からの相対パスで書く（D-2）。
 // canonical はここ（ルート）には置かない：置くと子ページへ継承され、全ページが "/" を正規URLと名乗ってしまう。
@@ -37,6 +39,8 @@ export default function RootLayout({
         {children}
         {/* アクセス解析（D-3）。トークン未設定・開発サーバーでは何も出さない（lib/analytics.ts）。 */}
         <WebAnalytics />
+        {/* 操作の回数（measurement-plan.md §3-2）。入れ切り lib/measure.ts が off の本番には出さない */}
+        {measurementOn() && <UsageCounter mode={countMode()} />}
       </body>
     </html>
   );

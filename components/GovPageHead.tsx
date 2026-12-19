@@ -1,6 +1,7 @@
 import Link from "@/components/SiteLink";
 import { Breadcrumb, type BreadcrumbItem } from "@/components/Breadcrumb";
 import { Chev } from "@/components/ui/Parts";
+import { FieldIcon } from "@/components/FieldIcon";
 import { t } from "@/lib/i18n";
 
 // components/GovPageHead.tsx — 市町村・県のページの頭（2026-12-14 UI改修・UIプロトタイプに準拠）。
@@ -23,7 +24,10 @@ export function GovPageHead({
   tabs,
   currentTab,
   titleAs = "h1",
+  compare,
 }: {
+  /** 「まちを並べて見る」の入口（タブの列の右端。スマホは下の段）。市町村のページだけ（2026-12-19 運営者の指示） */
+  compare?: { href: string; label: string };
   breadcrumb: BreadcrumbItem[];
   name: string;
   /** 見出しの読み上げにだけ足す語（例：タブの名前）。画面には出さない */
@@ -53,13 +57,21 @@ export function GovPageHead({
         </Link>
       </div>
       {tabs && tabs.length > 0 && (
-        <nav aria-label={t("gv-tabs")} className="ui-tabs">
-          {tabs.map((x) => (
-            <Link key={x.tab} href={x.href} aria-current={x.tab === currentTab ? "page" : undefined}>
-              {x.label}
+        <div className={compare ? "ui-tabrow" : undefined}>
+          <nav aria-label={t("gv-tabs")} className="ui-tabs">
+            {tabs.map((x) => (
+              <Link key={x.tab} href={x.href} aria-current={x.tab === currentTab ? "page" : undefined}>
+                {x.label}
+              </Link>
+            ))}
+          </nav>
+          {compare && (
+            <Link href={compare.href} className="ui-mc-entry">
+              <FieldIcon id="compare" />
+              {compare.label}
             </Link>
-          ))}
-        </nav>
+          )}
+        </div>
       )}
     </div>
   );

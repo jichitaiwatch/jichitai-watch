@@ -1,4 +1,5 @@
 import { prefLabel } from "@/lib/place-names";
+import { compareOn } from "@/lib/multi-max";
 import type { Metadata } from "next";
 import Link from "@/components/SiteLink";
 import { MUNICIPALITIES, getWardsOf } from "@/lib/municipalities";
@@ -11,6 +12,7 @@ import { Breadcrumb } from "@/components/Breadcrumb";
 import { PrefMunicipalityPicker, type PickerArea, type PickerItem } from "@/components/PrefMunicipalityPicker";
 import { getPrefAreas } from "@/lib/pref-areas";
 import { Arrow } from "@/components/ui/Parts";
+import { FieldIcon } from "@/components/FieldIcon";
 import { PREFECTURE_OUTLINES } from "@/lib/prefecture-outlines";
 import { normalizeSearchKey } from "@/lib/search-normalize";
 import municipalityKana from "@/data/municipality_kana.json";
@@ -115,6 +117,15 @@ export default async function PrefPage({
           placeholder={t("pr-filter")}
           noneLabel={t("pr-filter-none")}
           areas={areas}
+          // 「まちを並べて見る」（app/compare）。空の状態で開く（比べる相手の初期値は置かない＝運営者裁定④）。2026-12-19 運営者の指示で見出しの横へ
+          extra={
+            compareOn() ? (
+              <Link href="/compare" className="ui-mc-entry">
+                <FieldIcon id="compare" />
+                {t("mc-title")}
+              </Link>
+            ) : undefined
+          }
         />
       </div>
     </main>

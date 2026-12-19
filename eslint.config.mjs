@@ -13,6 +13,7 @@ const eslintConfig = defineConfig([
     "out/**",
     "scripts/**",
     "data/**",
+    "**/.wrangler/**", // wrangler dev の手元の作業物（計測の Worker を手元で試したときにできる）
   ]),
   // next/link を直接使わない（先読みを止めた共通部品 components/SiteLink.tsx を使う。D-26）。
   {

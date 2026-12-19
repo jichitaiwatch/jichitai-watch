@@ -11,6 +11,7 @@
 // - URL は凍結（frontend-architecture.md §5.1）。ここで作るパスは各ルートの generateStaticParams と同じ集合で、
 //   ビルド後の `out/` と一致することを検査で確認する（一致しなければ D-2 の受入れ不可）。
 
+import { compareOn } from "@/lib/multi-max";
 import { giketsuYears, hasGiketsu } from "@/lib/giketsu";
 import { prefLabel } from "@/lib/place-names";
 import { BILINGUAL, LOCALE, localePath } from "@/lib/locale";
@@ -142,6 +143,7 @@ export function publicPaths(): string[] {
     "/data",
     "/corrections",
     "/search",
+    ...(compareOn() ? ["/compare"] : []), // まだ公開しない間はサイトマップに出さない（lib/multi-max.ts）
     ...PREFECTURES.map((p) => regionPath(p.prefSlug)),
     ...govs,
     ...govs.flatMap((g) => ENTRANCE_TABS.map(({ tab }) => `${g}/${tab}`)),

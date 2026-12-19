@@ -25,6 +25,7 @@ import searchIndex from "@/data/search_index.json";
 import { normalizeSearchKey } from "@/lib/search-normalize";
 import { useMsgs } from "@/components/MessagesProvider";
 import { m, mf } from "@/lib/i18n-client";
+import { count } from "@/lib/count";
 
 interface SearchRecord {
   area_code: string;
@@ -104,7 +105,7 @@ function ResultCard({ rec }: { rec: SearchRecord }) {
   return (
     <li>
       {rec.published && rec.url ? (
-        <Link href={rec.url}>{inner}<Chev /></Link>
+        <Link href={rec.url} onClick={() => count("search", rec.area_code)}>{inner}<Chev /></Link>
       ) : (
         <div>{inner}<em>{m(msgs, "val-in-preparation")}</em></div>
       )}

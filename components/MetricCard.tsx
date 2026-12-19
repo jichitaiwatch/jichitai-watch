@@ -73,7 +73,7 @@ export function MetricCard({
           <div className="ui-cap-r">
             {periodLabel && <span className="ui-small">{periodLabel}</span>}
             {trendHref && (
-              <Link href={trendHref} className="ui-trend" aria-label={`${title}${t("ui-label-sep")}${t("db-trend")}`}>
+              <Link href={trendHref} data-count="trend" className="ui-trend" aria-label={`${title}${t("ui-label-sep")}${t("db-trend")}`}>
                 {t("db-trend")}
                 <Arrow />
               </Link>
@@ -101,7 +101,7 @@ export function MetricCard({
               <Fragment key={s.label}>
                 {i > 0 && t("ui-list-sep")}
                 {s.url ? (
-                  <a href={s.url} target="_blank" rel="noreferrer">
+                  <a href={s.url} data-count="source" target="_blank" rel="noreferrer">
                     {s.label}
                     {/* 英語版だけ：リンク先は日本語のページ（日本語版は空） */}
                     {t("frame-ja-page")}

@@ -12,6 +12,8 @@ interface EntranceCardProps {
   /** 何が分かるかの短い説明（2026-12-14 UI改修・予期の導線） */
   desc?: string;
   summary?: EntranceSummaryItem[];
+  /** 横幅いっぱい（「まちを並べて見る」の入口。2026-12-19） */
+  wide?: boolean;
 }
 
 /**
@@ -21,9 +23,9 @@ interface EntranceCardProps {
  * 並び順はENTRANCE_TABS配列順・summary配列順であって優劣ではない（D-4/D-6/D-12）。
  * 要約は事実の文字列のみで、強調色・信号色・順位バッジ・矢印色分け等は付けない。
  */
-export function EntranceCard({ href, label, icon, desc, summary }: EntranceCardProps) {
+export function EntranceCard({ href, label, icon, desc, summary, wide }: EntranceCardProps) {
   return (
-    <Link href={href} className="ui-tile">
+    <Link href={href} className={wide ? "ui-tile ui-tile-wide" : "ui-tile"}>
       {icon && <FieldIcon id={icon} />}
       <div className="min-w-0">
         <h3>{label}</h3>

@@ -18,7 +18,7 @@ export interface ChildMedicalProps {
  * 年齢ごとの団体数の一覧の年齢（データの「18歳年度末」「上記以外」）。日本語版はそのまま、英語版は辞書で引く。
  * 知らない形はビルドを止める（訳し漏れを出さない）
  */
-function ageListLabel(label: string): string {
+export function ageListLabel(label: string): string {
   if (LOCALE === "ja") return label;
   const m = label.match(/^(\d+)歳年度末$/);
   if (m) return tf("p-cm-age-list", { n: m[1] });
@@ -36,7 +36,7 @@ function Age({ age }: { age: string }) {
 
 const yn = (v: "有" | "無") => t(v === "有" ? "cm-has" : "cm-hasnt");
 /** 通院と入院で同じなら1語、違えば「通院 あり・入院 なし」 */
-const both = (o: "有" | "無", i: "有" | "無") => (o === i ? yn(o) : `${t("cm-outpatient")} ${yn(o)}${t("ui-list-sep")}${t("cm-inpatient")} ${yn(i)}`);
+export const bothLabel = (o: "有" | "無", i: "有" | "無") => (o === i ? yn(o) : `${t("cm-outpatient")} ${yn(o)}${t("ui-list-sep")}${t("cm-inpatient")} ${yn(i)}`);
 
 /** 子ども医療費助成（UIプロトタイプ）：対象年齢を大きく、所得制限と一部自己負担の有無。評価の色は付けない（D-4/D-6/D-18） */
 export function ChildMedicalSubsidyTable(p: ChildMedicalProps) {
@@ -58,8 +58,8 @@ export function ChildMedicalSubsidyTable(p: ChildMedicalProps) {
       <table className="ui-table">
         <caption className="sr-only">{t("card-child-medical")}</caption>
         <tbody>
-          <tr><th scope="row">{t("cm-income-limit")}</th><td className="is-main">{both(p.incomeLimitOutpatient, p.incomeLimitInpatient)}</td></tr>
-          <tr><th scope="row">{t("cm-copay")}</th><td className="is-main">{both(p.copayOutpatient, p.copayInpatient)}</td></tr>
+          <tr><th scope="row">{t("cm-income-limit")}</th><td className="is-main">{bothLabel(p.incomeLimitOutpatient, p.incomeLimitInpatient)}</td></tr>
+          <tr><th scope="row">{t("cm-copay")}</th><td className="is-main">{bothLabel(p.copayOutpatient, p.copayInpatient)}</td></tr>
         </tbody>
       </table>
       {p.studentMedical && <p className="ui-note" style={{ marginTop: 10 }}>{t("cm-student-note")}</p>}

@@ -13,15 +13,18 @@ const INK = "#173737"; // UIプロトタイプの見出しの色
 export function SitePageShell({
   title,
   children,
+  wide = false,
 }: {
   title: string;
   children: React.ReactNode;
+  /** 広い本文（複数のまちを並べるページ app/compare。文書ページは狭いまま） */
+  wide?: boolean;
 }) {
   return (
     <div>
       <SiteHeader />
 
-      <main id="main" tabIndex={-1} className="focus:outline-none ui mx-auto w-[90%] max-w-3xl pb-8 pt-10">
+      <main id="main" tabIndex={-1} className={`focus:outline-none ui mx-auto w-[90%] ${wide ? "max-w-5xl" : "max-w-3xl"} pb-8 pt-10`}>
         <h1 className="text-[26px] font-bold sm:text-[36px]" style={{ color: INK }}>{title}</h1>
         <div className="mt-8">{children}</div>
       </main>

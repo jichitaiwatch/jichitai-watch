@@ -183,7 +183,7 @@ function Row({ s, r, labels, onMember }: { s: GiketsuSessionData; r: GiketsuRowD
   if (!(r.marks.length > 0 || r.note)) return <li><div className="ui-rrow">{cells}</div></li>;
   return (
     <li>
-      <details onToggle={(e) => setOpen((e.currentTarget as HTMLDetailsElement).open)}>
+      <details data-count="giketsu" onToggle={(e) => setOpen((e.currentTarget as HTMLDetailsElement).open)}>
         <summary className="ui-rrow ui-open">{cells}<Mark k="down" className="ui-down" /></summary>
         {open && <Detail s={s} r={r} labels={labels} onMember={onMember} />}
       </details>
@@ -211,7 +211,7 @@ function GroupMembers({ s, labels }: { s: GiketsuSessionData; labels: GiketsuLab
 /** 会期の資料へのリンク（見出しの右）。資料の正確な名前は、下の「資料と表記について」に書く。URL が無い会期は資料の名前を出す */
 function SourceLink({ s, labels }: { s: GiketsuSessionData; labels: GiketsuLabels }) {
   if (!s.sourceUrl) return <span className="ui-small">{labels.sourcePrefix}<span lang="ja">{s.source}</span></span>;
-  return <a className="ui-src" href={s.sourceUrl} target="_blank" rel="noreferrer"><Mark k="book" />{labels.sourceLink} ↗</a>;
+  return <a className="ui-src" data-count="source" href={s.sourceUrl} target="_blank" rel="noreferrer"><Mark k="book" />{labels.sourceLink} ↗</a>;
 }
 
 // 検索：議案番号・件名（日本語の原文と英訳）に、入れた語が含まれる議案（全角・半角、大文字・小文字、空白の違いは無視）
@@ -383,11 +383,11 @@ export function GiketsuYear({ sessions, labels, groupLevel = false, notes }: { s
             <p key={s.anchor}>
               <span lang="ja">{s.label}</span>{" "}
               {labels.sourcePrefix}
-              {s.sourceUrl ? <a href={s.sourceUrl} target="_blank" rel="noreferrer"><span lang="ja">{s.source}</span></a> : <span lang="ja">{s.source}</span>}
+              {s.sourceUrl ? <a href={s.sourceUrl} data-count="source" target="_blank" rel="noreferrer"><span lang="ja">{s.source}</span></a> : <span lang="ja">{s.source}</span>}
               {s.resultSource && (
                 <>
                   {" ／ "}
-                  {s.resultSource.url ? <a href={s.resultSource.url} target="_blank" rel="noreferrer"><span lang="ja">{s.resultSource.label}</span></a> : <span lang="ja">{s.resultSource.label}</span>}
+                  {s.resultSource.url ? <a href={s.resultSource.url} data-count="source" target="_blank" rel="noreferrer"><span lang="ja">{s.resultSource.label}</span></a> : <span lang="ja">{s.resultSource.label}</span>}
                 </>
               )}
             </p>

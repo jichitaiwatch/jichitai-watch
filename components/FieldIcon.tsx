@@ -1,8 +1,9 @@
 // components/FieldIcon.tsx — 4分野（まち・行政・議会・くらし）の絵（2026-12-14 UI改修）。
 // 原画は UIプロトタイプ（ChatGPT との相談の成果・2026-12-13）の places.js。トップの紹介と市町村の入口で同じ絵を使う。
-// 分野を見分けるための絵であって、評価を表すものではない（D-4/D-6）。サーバーでもクライアントでも使える（状態を持たない）。
+// 分野を見分けるための絵であって、評価を表すものではない（D-4/D-6）。
+// compare＝「まちを並べて見る」（2026-12-19）：同じ大きさの家を3つ横に並べた絵（大小・高低をつけない＝順位に見せない）。サーバーでもクライアントでも使える（状態を持たない）。
 
-export type FieldId = "machi" | "gyosei" | "gikai" | "kurashi";
+export type FieldId = "machi" | "gyosei" | "gikai" | "kurashi" | "compare";
 
 const SHAPES: Record<FieldId, React.ReactNode> = {
   machi: (
@@ -35,6 +36,15 @@ const SHAPES: Record<FieldId, React.ReactNode> = {
       <path fill="#b1d7ca" d="M8 55h76v17H8z" />
       <path fill="#f3af63" d="M28 59h36v16H28z" />
       <path d="M48 55l7-9h4" />
+    </>
+  ),
+  compare: (
+    <>
+      <path fill="#fffaf1" d="M6 72V44l12-10 12 10v28z" />
+      <path fill="#b1d7ca" d="M34 72V44l12-10 12 10v28z" />
+      <path fill="#fffaf1" d="M62 72V44l12-10 12 10v28z" />
+      <path fill="#f3af63" d="M3 46l15-13 15 13zM31 46l15-13 15 13zM59 46l15-13 15 13z" />
+      <path d="M14 72v-9h8v9M42 72v-9h8v9M70 72v-9h8v9M3 72h86" />
     </>
   ),
   kurashi: (

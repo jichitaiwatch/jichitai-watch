@@ -415,7 +415,7 @@ function furusatoBlocks(r: FurusatoRow, suppress: boolean | undefined): { intake
 
 /** 財政の健全性の4指標。順序は法定の列挙順（実質赤字→連結実質赤字→実質公債費→将来負担。ui-vi §3.8）で、評価順ではない（D-4）。
  *  早期健全化基準は 赤字系＝団体別／比率系＝共通。将来負担比率の財政再生基準は無い（§3.1） */
-function fiscalIndicators(row: FiscalHealthRow): FiscalHealthIndicator[] {
+export function fiscalIndicators(row: FiscalHealthRow): FiscalHealthIndicator[] {
   const c = getKenzenkaStatutoryCommon();
   const tokens = row.ratio_source_tokens;
   return [

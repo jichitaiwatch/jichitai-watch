@@ -17,6 +17,7 @@
 
 - 都道府県ページは市区町村指標の集計ではなく、都道府県自身の統治データ層（CLAUDE.md 2026-08-04確定、再検討不要）。
 - `output: 'export'`必須。ISR・API Routes・Server Actions・Middlewareは使用しない（ホスティング非依存の原則）。
+  - 例外ではなく確認（2026-12-19）：ビルドのときに1回だけ静的なファイルを書き出す Route Handler（`export const dynamic = "force-static"`・GET だけ・リクエストを読まない・`dynamicParams = false`）は、配信のときにサーバーの処理が動かないので、この原則に当たらない。使っているのは `app/compare/data/[file]/route.ts`（「まちを並べて見る」の県ごとの値）。リクエストを読む・配信のときに動く Route Handler は使わない。
 
 ---
 
@@ -189,6 +190,8 @@ parse_error      : 取得はできたが構造解析に失敗
 /{pref}/{gov}/                   政府入口（4入口）     app/{pref}/{gov}/page.tsx
 /{pref}/{gov}/{tab}/             各入口情報            tab ∈ machi|gyosei|gikai|kurashi
 /{pref}/{gov}/trends/{cardKey}/  経年（カード従属）
+/compare                         まちを並べて見る（#{pref}/{gov},… をクライアント読取。§5.6.4）
+/compare/data/{県コード}.json     その県の並べる値（ビルド時に書き出す静的なファイル。§0）
 /search/                         検索結果（#q= をクライアント読取。§7。2026-10-06 ?q= から変更＝検索語を外へ送らないため・launch-backlog.md D-5。旧形式 ?q= も読む）
 ```
 - V1は `{pref}`=`gifu-pref` 固定リテラルのまま可（完全動的化は `pre-launch-blockers.md` #2）。本節は構造確定であって固定リテラル解消の前倒しではない（D-17）。
@@ -203,7 +206,8 @@ parse_error      : 取得はできたが構造解析に失敗
 **5.6.4 予約セグメント**
 - `trends`・`search`・県接尾辞 `-pref`/`-to`/`-do`/`-fu`/`-ken` は予約語。`{gov-slug}`/`{tab}`/`{cardKey}` に流用しない。
 - 市区町村接尾辞（-shi/-ku/-cho/-machi/-son/-mura）と県接尾辞は重複しないため、`{gov-slug}` 内で県庁と市区町村は衝突しない。
-- 言語の印（`en`・`ko`・`zh-hans` 等。§5.8）も予約語。URL の最初の部分には、県・自治体・ページの名前として使わない（現行の最初の部分 `gifu-pref`・`about`・`corrections`・`data`・`search` とは重ならない）。
+- 言語の印（`en`・`ko`・`zh-hans` 等。§5.8）も予約語。URL の最初の部分には、県・自治体・ページの名前として使わない（現行の最初の部分 `gifu-pref`・`about`・`corrections`・`data`・`search`・`compare` とは重ならない）。
+- `compare`（2026-12-19・`launch-backlog.md` L-20 の4）：「まちを並べて見る」のページ `/compare`（同日、題を「複数のまちを並べて見る」から改めた）と、その県ごとの値 `/compare/data/{県コード}.json`。選んだまちは `#{pref-slug}/{gov-slug},…` の形で `#` の後ろに入れる（団体コードは入れない＝§5.0。`#` の後ろはサーバーへ送られない）。ページは1つだけ（`app/compare/page.tsx`）。
 
 
 ---

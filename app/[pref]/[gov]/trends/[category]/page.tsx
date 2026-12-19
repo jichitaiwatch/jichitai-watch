@@ -148,6 +148,7 @@ export default async function TrendsPage({
           {rendered.sourceUrl ? (
             <a
               href={rendered.sourceUrl}
+              data-count="source"
               target="_blank"
               rel="noreferrer"
 
@@ -284,7 +285,7 @@ function GyoseiTrendView({ municipality }: { municipality: NonNullable<ReturnTyp
               <p className="!mt-3">
                 {t("frame-source")}{" "}
                 {s.sourceUrl ? (
-                  <a href={s.sourceUrl} target="_blank" rel="noreferrer">
+                  <a href={s.sourceUrl} data-count="source" target="_blank" rel="noreferrer">
                     {s.sourceLabel}
                   </a>
                 ) : (

@@ -21,7 +21,7 @@ export function GijirokuCard({ status, format, url }: { status: "有" | "無"; f
         </span>
       </div>
       {urls.map((u, i) => (
-        <a key={u} href={u} target="_blank" rel="noopener noreferrer" className="ui-go">
+        <a key={u} href={u} data-count="source" target="_blank" rel="noopener noreferrer" className="ui-go">
           {urls.length > 1 ? `${t("gj-open")}（${i + 1}）` : t("gj-open")}
           <Arrow />
         </a>

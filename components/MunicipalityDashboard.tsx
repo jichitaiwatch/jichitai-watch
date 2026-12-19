@@ -7,6 +7,7 @@ import { GovPageHead, type GovTabLink } from "./GovPageHead";
 import type { MunicipalityConfig } from "@/lib/municipalities";
 import { isStale, shouldSuppressComparison } from "@/lib/staleness";
 import { pickSourceUrl } from "@/lib/metrics";
+import { multiCompareHref } from "@/lib/compare";
 import { findUnderReview } from "@/lib/under-review";
 import { TAB_TREND_KEYS, type TabTrendKey } from "@/lib/tab-trends";
 import { groupBySection } from "@/lib/tab-sections";
@@ -89,6 +90,8 @@ export function MunicipalityDashboard<E = MunicipalityConfig>({
   const muni = municipality as unknown as MunicipalityConfig;
   const resolvedDisplayName = displayName ?? muni.label;
   const resolvedBackHref = backHref ?? `/${muni.prefSlug}/${muni.slug}`;
+  // 「まちを並べて見る」の入口（市町村だけ。県・政令市の区は null）。2026-12-19 運営者の指示
+  const compareHref = multiCompareHref(areaCodeOf(municipality));
 
   // 区の注記（運営者裁定 2026-10-17）。順位＝区の値を全国の市区町村の値と並べたときの位置、類似団体平均＝親の市の区分
   const wardParent = isWard ? (muni.parentLabel ?? "") : "";
@@ -149,6 +152,7 @@ export function MunicipalityDashboard<E = MunicipalityConfig>({
           changeLabel={changeLabel ?? t("gv-change-muni")}
           tabs={tabs ?? entranceTabsFor(muni).map((x) => ({ tab: x.tab, label: x.label, href: `${resolvedBackHref}/${x.tab}` }))}
           currentTab={tab}
+          compare={compareHref && displayName === undefined ? { href: compareHref, label: t("mc-title") } : undefined}
         />
         {/* スマホだけ：節へ移るボタン（UIプロトタイプ） */}
         {sections.filter((s) => s.id).length > 1 && (
@@ -166,7 +170,7 @@ export function MunicipalityDashboard<E = MunicipalityConfig>({
                   {t(sec.id)}
                 </h2>
                 {i === 0 && tabTrendHref && (
-                  <Link href={tabTrendHref} className="ui-more">
+                  <Link href={tabTrendHref} data-count="trend" className="ui-more">
                     {t("db-trend-all")}
                     <Arrow />
                   </Link>

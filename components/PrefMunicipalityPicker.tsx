@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useMemo, useState, type ReactNode } from "react";
 import Link from "@/components/SiteLink";
 import { Chev, SearchIcon } from "@/components/ui/Parts";
 import { normalizeSearchKey } from "@/lib/search-normalize";
@@ -33,7 +33,10 @@ export function PrefMunicipalityPicker({
   placeholder,
   noneLabel,
   areas,
+  extra,
 }: {
+  /** 見出しの横に置くもの（「まちを並べて見る」の入口。2026-12-19） */
+  extra?: ReactNode;
   heading: string;
   totalLabel: string;
   placeholder: string;
@@ -56,6 +59,7 @@ export function PrefMunicipalityPicker({
           {heading}
           <small>{totalLabel}</small>
         </h2>
+        {extra}
         <label className="ui-find">
           <SearchIcon />
           <input type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder={placeholder} aria-label={placeholder} />

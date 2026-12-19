@@ -1,4 +1,6 @@
 import { prefLabel } from "@/lib/place-names";
+import { multiCompareHref } from "@/lib/compare";
+import { MULTI_MAX } from "@/lib/multi-max";
 import type { Metadata } from "next";
 
 import { notFound } from "next/navigation";
@@ -121,6 +123,7 @@ export default async function GovEntrancePage({
 
   const parent = getWardParent(municipality); // 政令市の区（試作）のときだけ親の市
   const wards = getWardsOf(municipality); // 区を持つ市（試作）のときだけ区の一覧
+  const compareHref = multiCompareHref(municipality.areaCode);
   return (
     <main id="main" tabIndex={-1} className="ui focus:outline-none min-h-screen">
       <div className="ui-wrap">
@@ -153,6 +156,10 @@ export default async function GovEntrancePage({
                 summary={getEntranceSummary(tab, municipality)}
               />
             )),
+            // 「まちを並べて見る」（2026-12-19 運営者の指示）：このまちが入った状態で開く。政令市の区は並べられないので出さない
+            ...(compareHref
+              ? [<EntranceCard key="compare" wide href={compareHref} label={t("mc-title")} icon="compare" desc={tf("p-mc-entry", { n: `${MULTI_MAX}` })} />]
+              : []),
             // 区を持つ市（試作）：区のページへの導線。区を持たない市では何も足さない
             ...(wards.length > 0
               ? [

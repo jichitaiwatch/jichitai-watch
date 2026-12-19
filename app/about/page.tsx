@@ -6,6 +6,9 @@ import { PREFECTURES } from "@/lib/prefectures";
 import { MUNICIPALITIES } from "@/lib/municipalities";
 import { CONTACT_EMAIL, contactFormEnabled } from "@/lib/contact";
 import { SitePageShell, DocSection } from "@/components/SitePageShell";
+import { MEASUREMENT_START, measurementOn } from "@/lib/measure";
+import { LOCALE } from "@/lib/locale";
+import { enDate } from "@/lib/format-en";
 
 // app/about/page.tsx — 「自治体Watchとは」＋ブランド公開文①②③を集約。
 // 本文はすべて確定稿の転記：ui-vi-handoff §2.8「自治体Watchとは」／
@@ -25,6 +28,10 @@ const IS_TOKAI = [...PREFECTURES.map((p) => p.prefSlug)].sort().join() === "aich
 
 export default function AboutPage() {
   const form = contactFormEnabled();
+  // 回B（操作の回数・投稿のリンク・アンケート。about-privacy-revision-20261219.md）は計測の第2段と同時に出す（lib/measure.ts・線6）
+  const b = measurementOn();
+  const [y, mo, d] = MEASUREMENT_START.split("-").map(Number);
+  const startDate = LOCALE === "en" ? enDate(MEASUREMENT_START) : `${y}年${mo}月${d}日`;
   return (
     <SitePageShell title={t("ui-nav-about")}>
       <DocSection>
@@ -62,24 +69,33 @@ export default function AboutPage() {
       </DocSection>
 
       <DocSection heading={t("ab-h-privacy")} id="privacy">
-        <p>{t("ab-pr-intro")}</p>
+        <p>{t(b ? "ab-pr-intro-b" : "ab-pr-intro")}</p>
         <ul className="space-y-3">
-          {form ? (
+          {b ? (
+            <li><strong>{t("ab-l-form-only-b")}</strong>{t(form ? "ab-form-only-v-b" : "ab-no-input-v-b")}</li>
+          ) : form ? (
             <li><strong>{t("ab-l-form-only")}</strong>{t("ab-form-only-v")}</li>
           ) : (
             <li><strong>{t("ab-l-no-input")}</strong>{t("ab-no-input-v")}</li>
           )}
-          <li><strong>{t("ab-l-search")}</strong>{t("ab-search-v")}</li>
+          <li><strong>{t("ab-l-search")}</strong>{t(b ? "ab-search-v-b" : "ab-search-v")}</li>
           <li><strong>{t("ab-l-analytics")}</strong>{t("ab-analytics-v")}</li>
-          <li><strong>{t("ab-l-purpose")}</strong>{t("ab-purpose-v")}</li>
-          <li><strong>{t("ab-l-server")}</strong>{t("ab-server-1")}<a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noreferrer" className="underline underline-offset-2">{t("ab-server-link")}</a>{t("ab-server-2")}</li>
+          {b && (
+            <>
+              <li><strong>{t("ab-l-usage")}</strong>{t("ab-usage-v")}</li>
+              <li><strong>{t("ab-l-via")}</strong>{t("ab-via-v")}</li>
+              <li><strong>{t("ab-l-survey")}</strong>{t("ab-survey-v")}</li>
+            </>
+          )}
+          <li><strong>{t("ab-l-purpose")}</strong>{t(b ? "ab-purpose-v-b" : "ab-purpose-v")}</li>
+          <li><strong>{t("ab-l-server")}</strong>{t("ab-server-1")}<a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noreferrer" className="underline underline-offset-2">{t("ab-server-link")}</a>{t(b ? "ab-server-2-b" : "ab-server-2")}</li>
           {form ? (
             <li><strong>{t("ab-l-mail-form")}</strong>{t("ab-mail-form-v")}</li>
           ) : (
             <li><strong>{t("ab-l-mail")}</strong>{t("ab-mail-v")}</li>
           )}
           <li><strong>{t("ab-l-external")}</strong>{t("ab-external-v")}</li>
-          <li><strong>{t("ab-l-applied")}</strong>{t("ab-applied-v")}</li>
+          <li><strong>{t("ab-l-applied")}</strong>{b ? tf("p-ab-applied-b", { date: startDate }) : t("ab-applied-v")}</li>
         </ul>
         <p>{t("ab-pr-change")}</p>
       </DocSection>

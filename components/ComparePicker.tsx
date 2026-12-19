@@ -2,6 +2,7 @@
 
 import { useEffect, useMemo, useState, type ReactNode } from "react";
 import { LOCALE } from "@/lib/locale";
+import { count } from "@/lib/count";
 
 // components/ComparePicker.tsx — 「{団体}と比べる」の選択欄。比べるカードで共通に使う部品。
 // 2026-12-15 運営者指示：都道府県と市町村の2つの欄を最初から並べて出す。名前での絞り込みはやめた。
@@ -103,7 +104,7 @@ export function useCompare({ selfCode, selfLabel, prefs, msgs, mode = "muni" }: 
   const picker = active ? (
     <div className="ui-pick">
       <span>{fillTpl(msgs.compareWith, { self: selfLabel })}</span>
-      <select aria-label={msgs.choosePref} className="ui-select" value={prefCode} onChange={(e) => { setMuniCode(""); setPrefCode(e.target.value); }}>
+      <select aria-label={msgs.choosePref} className="ui-select" value={prefCode} onChange={(e) => { setMuniCode(""); setPrefCode(e.target.value); if (mode === "pref" && e.target.value) count("compare"); }}>
         {mode === "pref" && <option value="">{msgs.choosePref}</option>}
         {prefGroups.map((g) => (
           <optgroup key={g.heading} label={g.heading}>
@@ -112,7 +113,7 @@ export function useCompare({ selfCode, selfLabel, prefs, msgs, mode = "muni" }: 
         ))}
       </select>
       {mode === "muni" && (
-        <select aria-label={msgs.chooseMuni} className="ui-select" value={muniCode} onChange={(e) => setMuniCode(e.target.value)}>
+        <select aria-label={msgs.chooseMuni} className="ui-select" value={muniCode} onChange={(e) => { setMuniCode(e.target.value); if (e.target.value) count("compare"); }}>
           <option value="">{file || failed === want ? msgs.chooseMuni : msgs.loading}</option>
           {groups.map((g) => {
             const items = g.items.map((m) => <option key={m[0]} value={m[0]}>{rowName(m)}</option>);
