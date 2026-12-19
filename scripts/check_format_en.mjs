@@ -46,7 +46,9 @@ const walk = (x, k) => {
   else if (x && typeof x === "object") Object.entries(x).forEach(([kk, v]) => walk(v, kk));
   else if (typeof x === "string" && (k === "period" || k === "year_label")) periods.add(x);
 };
-for (const f of fs.readdirSync("data").filter((f) => f.endsWith(".json"))) {
+// exp_*.json（推移の系列。L-18）は対象外：期間の文字列は説明の文で、画面に出す部品（lib/tab-trends.ts など）は使っていない（2026-12-19 確認・台帳 K-8）。
+// 画面に出すようになって訳し漏れがあれば、ビルドの scripts/check-english-out.mjs が止める。出すようにするときはここの除外も外す。
+for (const f of fs.readdirSync("data").filter((f) => f.endsWith(".json") && !f.startsWith("exp_"))) {
   walk(JSON.parse(fs.readFileSync(path.join("data", f), "utf-8")));
 }
 for (const p of [...periods].sort()) {

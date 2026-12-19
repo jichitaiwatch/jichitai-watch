@@ -71,6 +71,7 @@ export default function AboutPage() {
           )}
           <li><strong>{t("ab-l-search")}</strong>{t("ab-search-v")}</li>
           <li><strong>{t("ab-l-analytics")}</strong>{t("ab-analytics-v")}</li>
+          <li><strong>{t("ab-l-purpose")}</strong>{t("ab-purpose-v")}</li>
           <li><strong>{t("ab-l-server")}</strong>{t("ab-server-1")}<a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noreferrer" className="underline underline-offset-2">{t("ab-server-link")}</a>{t("ab-server-2")}</li>
           {form ? (
             <li><strong>{t("ab-l-mail-form")}</strong>{t("ab-mail-form-v")}</li>
@@ -78,6 +79,7 @@ export default function AboutPage() {
             <li><strong>{t("ab-l-mail")}</strong>{t("ab-mail-v")}</li>
           )}
           <li><strong>{t("ab-l-external")}</strong>{t("ab-external-v")}</li>
+          <li><strong>{t("ab-l-applied")}</strong>{t("ab-applied-v")}</li>
         </ul>
         <p>{t("ab-pr-change")}</p>
       </DocSection>
