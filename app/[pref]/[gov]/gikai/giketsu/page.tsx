@@ -7,7 +7,8 @@ import { giketsuMeta, giketsuYear, giketsuYears, warekiLabel } from "@/lib/giket
 import { sessionShorts } from "@/lib/giketsu-session";
 import { LOCALE } from "@/lib/locale";
 import { giketsuGov, giketsuGovs } from "@/lib/giketsu-gov";
-import { govPath, pageMeta, pageTitleIn } from "@/lib/site";
+import { govPath, pageMeta, pageTitle } from "@/lib/site";
+import { giketsuIndexMeta } from "@/lib/page-meta";
 import { t, tf } from "@/lib/i18n";
 import { ENTRANCE_TABS } from "@/lib/card-registry";
 
@@ -22,9 +23,11 @@ export async function generateMetadata({ params }: { params: Promise<PageParams>
   const { pref, gov } = await params;
   const m = giketsuGov(pref, gov);
   if (!m) return {};
+  // 見出しと説明に年の範囲と会期の数を入れる（lib/page-meta.ts。件数は議会ごとに意味が違うので入れない）
+  const withFacts = giketsuIndexMeta(m.label, m.areaCode);
   return pageMeta({
-    title: pageTitleIn(tf("gk-index-h1", { name: m.label }), m.label),
-    description: tf("gk-desc-index", { name: m.label }),
+    title: pageTitle(withFacts ? withFacts.title : tf("gk-index-h1", { name: m.label })),
+    description: withFacts ? withFacts.description : tf("gk-desc-index", { name: m.label }),
     path: `${govPath(m.prefSlug, m.slug)}/gikai/giketsu`,
   });
 }

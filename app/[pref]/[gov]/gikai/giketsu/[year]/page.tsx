@@ -6,7 +6,8 @@ import { giketsuYear, giketsuYears, giketsuMeta } from "@/lib/giketsu";
 import { GiketsuYearSelect } from "@/components/GiketsuYearSelect";
 import { giketsuGov, giketsuGovs } from "@/lib/giketsu-gov";
 import { GiketsuYearView } from "@/components/GiketsuView";
-import { govPath, pageMeta, pageTitleIn } from "@/lib/site";
+import { govPath, pageMeta, pageTitle } from "@/lib/site";
+import { giketsuYearMeta } from "@/lib/page-meta";
 import { t, tf } from "@/lib/i18n";
 import { LOCALE } from "@/lib/locale";
 import { ENTRANCE_TABS } from "@/lib/card-registry";
@@ -22,9 +23,11 @@ export async function generateMetadata({ params }: { params: Promise<PageParams>
   const { pref, gov, year } = await params;
   const m = giketsuGov(pref, gov);
   if (!m) return {};
+  // 見出しと説明にその年の会期の数を入れる（lib/page-meta.ts）
+  const withFacts = giketsuYearMeta(m.label, m.areaCode, Number(year));
   return pageMeta({
-    title: pageTitleIn(tf("gk-year-h1", { name: m.label, year }), m.label),
-    description: tf("gk-desc-year", { name: m.label, year }),
+    title: pageTitle(withFacts ? withFacts.title : tf("gk-year-h1", { name: m.label, year })),
+    description: withFacts ? withFacts.description : tf("gk-desc-year", { name: m.label, year }),
     path: `${govPath(m.prefSlug, m.slug)}/gikai/giketsu/${year}`,
   });
 }

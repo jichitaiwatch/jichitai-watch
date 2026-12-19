@@ -9,7 +9,8 @@ import { MUNICIPALITIES, WARDS, getMunicipalityBySlug, getWardParent } from "@/l
 import { PREFECTURES, getPrefectureByGovSlug } from "@/lib/prefectures";
 import { PREF_TAB_TREND_KEYS, buildPrefTabTrend, type PrefTabTrendKey } from "@/lib/pref-tab-trends";
 
-import { SITE_NAME, govPath, pageMeta, pageTitleIn, tabDescription } from "@/lib/site";
+import { SITE_NAME, govPath, pageMeta, pageTitle, pageTitleIn, tabDescription } from "@/lib/site";
+import { muniTabFacts, prefTabFacts, tabTitleAndDescription } from "@/lib/page-meta";
 
 type PageParams = { pref: string; gov: string; tab: string };
 
@@ -37,26 +38,25 @@ export async function generateMetadata({
   const prefecture = getPrefectureByGovSlug(gov);
   if (!tabDef) return { title: SITE_NAME }; // dynamicParams=false のため到達しない
   // 説明文のカード名は、そのページに実際に載るカード（県＝prefCardsForTab／市区町村＝cardsForTab）から取る
+  // 見出しと説明に、まちの名前とそのページの主な数字を入れる（lib/page-meta.ts・launch-backlog.md L-20 作業の順の1）。
+  // 数字が1つも無いときは従来の文（タブ名とカード名だけ）に戻す（D-25）
   if (prefecture) {
+    const name = prefLabel(prefecture.prefectureName);
+    const cards = prefCardsForTab(tabDef.tab).map((c) => c.title);
+    const withFacts = cards.length > 0 ? tabTitleAndDescription(name, prefTabFacts(tabDef.tab, prefecture), cards) : null;
     return pageMeta({
-      title: pageTitleIn(tabDef.label, prefLabel(prefecture.prefectureName)),
-      description: tabDescription(
-        prefLabel(prefecture.prefectureName),
-        tabDef.label,
-        prefCardsForTab(tabDef.tab).map((c) => c.title),
-      ),
+      title: withFacts ? pageTitle(withFacts.title) : pageTitleIn(tabDef.label, name),
+      description: withFacts ? withFacts.description : tabDescription(name, tabDef.label, cards),
       path: `${govPath(prefecture.prefSlug, prefecture.govSlug)}/${tab}`,
     });
   }
   const municipality = getMunicipalityBySlug(gov, pref);
   if (!municipality) return { title: SITE_NAME };
+  const cards = cardsForTab(tabDef.tab).map((c) => c.title);
+  const withFacts = tabTitleAndDescription(municipality.label, muniTabFacts(tabDef.tab, municipality), cards);
   return pageMeta({
-    title: pageTitleIn(tabDef.label, municipality.label),
-    description: tabDescription(
-      municipality.label,
-      tabDef.label,
-      cardsForTab(tabDef.tab).map((c) => c.title),
-    ),
+    title: withFacts ? pageTitle(withFacts.title) : pageTitleIn(tabDef.label, municipality.label),
+    description: withFacts ? withFacts.description : tabDescription(municipality.label, tabDef.label, cards),
     path: `${govPath(municipality.prefSlug, municipality.slug)}/${tab}`,
   });
 }

@@ -5,6 +5,7 @@ import { MUNICIPALITIES, getWardsOf } from "@/lib/municipalities";
 import { notFound } from "next/navigation";
 import { PREFECTURES, getPrefectureBySlug } from "@/lib/prefectures";
 import { SITE_NAME, pageMeta, pageTitle, regionPath } from "@/lib/site";
+import { regionMeta } from "@/lib/page-meta";
 import { t, tf } from "@/lib/i18n";
 import { Breadcrumb } from "@/components/Breadcrumb";
 import { PrefMunicipalityPicker, type PickerArea, type PickerItem } from "@/components/PrefMunicipalityPicker";
@@ -36,9 +37,11 @@ export async function generateMetadata({
   const { pref } = await params;
   const prefecture = getPrefectureBySlug(pref);
   if (!prefecture) return { title: SITE_NAME }; // dynamicParams=false のため到達しない
+  // 見出しと説明に市町村の数を入れる（lib/page-meta.ts）
+  const meta = regionMeta(prefecture, MUNICIPALITIES.filter((m) => m.prefSlug === prefecture.prefSlug).length);
   return pageMeta({
-    title: pageTitle(prefLabel(prefecture.prefectureName)),
-    description: tf("p-desc-region", { pref: prefLabel(prefecture.prefectureName) }),
+    title: pageTitle(meta.title),
+    description: meta.description,
     path: regionPath(prefecture.prefSlug),
   });
 }

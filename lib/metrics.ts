@@ -497,6 +497,8 @@ export interface FinanceOverviewRow {
   市区町村名: string;
   revenue: FinanceSection;
   expenditure: FinanceSection;
+  /** 決算の年度（データの year のまま。例「2024年度（令和6年度）」）。カードは使わず、検索結果の見出しと説明（lib/page-meta.ts）が使う */
+  fiscalYear?: string;
 }
 
 /** 財政規模（経年）1年度分。歳入・歳出は決算総額（千円・生値）。人口は同年度の住基人口 */
@@ -766,6 +768,8 @@ const chiefDataset = chiefRaw as unknown as {
 // DataSourceEntry 互換（role/source_url/source_page/fetched_at/source_file_hash）。
 export interface FinanceDataset {
   updated: string;
+  /** 決算の年度（例「2024年度（令和6年度）」） */
+  year?: string;
   statutory_criteria_common: KenzenkaStatutoryCommon;
   /** 歳入款キーの並び（R6/R5で款が異なる：R5のみ「特別地方消費税交付金」が残る等） */
   revenue_kan_keys_r6: string[];
@@ -999,6 +1003,12 @@ export function getKenzenkaTimeseries(
  * area_code（6桁）で照合する。元データの市区町村コードが5桁/6桁で不揃いでも、
  * 名寄せで付与した area_code に統一している。
  */
+/** 人口のカードが「現在」として出す年の時点（例「令和8年1月1日」。言語に合わせて整える）。県の人口も同じ年キーを使う。検索結果の見出しと説明（lib/page-meta.ts）が使う */
+export function populationCurrentPeriodLabel(): string | undefined {
+  const currentSource = populationTimeseriesDataset.sources?.find((s) => s.year_key === POPULATION_CURRENT_YEAR_KEY);
+  return formatPeriodLabel(currentSource?.year_label);
+}
+
 export function getPopulationTimeseries(
   areaCode: string,
 ): { row: PopulationTimeseriesRow; meta: DataMeta } | null {
@@ -1288,6 +1298,7 @@ export function buildFinanceOverview(
       priorTotal: sumBy(raw.expenditure_purpose_r5, ds.expenditure_purpose_keys),
       items: itemsBy(raw.expenditure_purpose_r6, ds.expenditure_purpose_keys),
     },
+    fiscalYear: ds.year,
   };
 
   return {

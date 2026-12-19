@@ -148,9 +148,16 @@ const pref1bDataset = pref1bRaw as unknown as {
 };
 const pref1cDataset = pref1cRaw as unknown as {
   updated?: string;
+  /** 時点（例「令和8年1月1日時点（住民基本台帳）」） */
+  period?: string;
   data: PrefAgingRateRow[];
   sources?: DataSourceEntry[];
 };
+
+/** 県の高齢化率の時点（データの period のまま）。検索結果の見出しと説明（lib/page-meta.ts）が使う */
+export function prefAgingRatePeriod(): string | undefined {
+  return pref1cDataset.period;
+}
 const pref1dDataset = pref1dRaw as unknown as {
   updated?: string;
   data: PrefTaxableIncomeRow[];
@@ -296,6 +303,8 @@ interface PrefKessanRecord {
 }
 const prefKessanDataset = prefKessanRaw as unknown as {
   updated?: string;
+  /** 決算の年度（例「2024年度（令和6年度）」） */
+  year?: string;
   // 歳出の目的キーは R6/R5 で款目が異なる（R5のみ「特別地方消費税交付金」を含む等）。
   revenue_kan_keys_r6: string[];
   revenue_kan_keys_r5: string[];
@@ -333,6 +342,7 @@ export function getPrefFinanceOverview(
       priorTotal: sumBy(r.expenditure_purpose_r5, prefKessanDataset.expenditure_purpose_keys_r5),
       items: itemsBy(r.expenditure_purpose_r6, prefKessanDataset.expenditure_purpose_keys_r6),
     },
+    fiscalYear: prefKessanDataset.year,
   };
   return { row, meta: prefMeta(prefKessanDataset) };
 }

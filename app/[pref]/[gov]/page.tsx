@@ -12,6 +12,7 @@ import { MUNICIPALITIES, WARDS, getMunicipalityBySlug, getWardParent, getWardsOf
 import { PREFECTURES, getPrefectureByGovSlug } from "@/lib/prefectures";
 
 import { SITE_NAME, govPath, pageMeta, pageTitle } from "@/lib/site";
+import { entranceTitleAndDescription, muniEntranceFacts, prefEntranceFacts } from "@/lib/page-meta";
 import { t, tf } from "@/lib/i18n";
 
 type PageParams = { pref: string; gov: string };
@@ -36,17 +37,24 @@ export async function generateMetadata({
   const prefecture = getPrefectureByGovSlug(gov);
   if (prefecture) {
     // 地域ページ（/gifu-pref・title「岐阜県」）と同名にならないよう県庁は「庁」付き（WCAG 2.4.2・C-7）
+    // 見出しと説明に主な数字を入れる（lib/page-meta.ts）。数字が無ければ従来の文
+    // 数字は県の数字なので、文の主語は県の名前（「岐阜県庁の人口」と読めないように）
+    const govName = tf("p-pref-gov", { pref: prefLabel(prefecture.prefectureName) });
+    const withFacts = entranceTitleAndDescription(prefLabel(prefecture.prefectureName), prefEntranceFacts(prefecture));
     return pageMeta({
-      title: pageTitle(tf("p-pref-gov", { pref: prefLabel(prefecture.prefectureName) })),
-      description: entranceDescription(prefLabel(prefecture.prefectureName)),
+      title: pageTitle(withFacts ? withFacts.title : govName),
+      description: withFacts ? withFacts.description : entranceDescription(prefLabel(prefecture.prefectureName)),
       path: govPath(prefecture.prefSlug, prefecture.govSlug),
     });
   }
   const municipality = getMunicipalityBySlug(gov, pref);
   if (!municipality) return { title: SITE_NAME }; // dynamicParams=false のため到達しない
+  const withFacts = entranceTitleAndDescription(municipality.label, muniEntranceFacts(municipality));
+  // 政令市の区の入口は「まちのすがた」だけなので、見出しに「財政・議会・くらし」を書かない（名前のまま。説明文だけ数字を入れる）
+  const ward = municipality.kind === "ward";
   return pageMeta({
-    title: pageTitle(municipality.label),
-    description: entranceDescription(municipality.label, entranceTabsFor(municipality)),
+    title: pageTitle(withFacts && !ward ? withFacts.title : municipality.label),
+    description: withFacts ? withFacts.description : entranceDescription(municipality.label, entranceTabsFor(municipality)),
     path: govPath(municipality.prefSlug, municipality.slug),
   });
 }

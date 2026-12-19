@@ -1,7 +1,8 @@
 import { prefLabel } from "@/lib/place-names";
 import { LOCALE } from "@/lib/locale";
 import type { Metadata } from "next";
-import { REGION_DESCRIPTION, SITE_NAME, pageMeta } from "@/lib/site";
+import { REGION_LABEL, SITE_NAME, pageMeta } from "@/lib/site";
+import { homeMeta } from "@/lib/page-meta";
 import { msgsFor, t, tf } from "@/lib/i18n";
 import { HOME_SEARCH_MSG_IDS, REGION_PICKER_MSG_IDS } from "@/lib/i18n-ids";
 import { MUNICIPALITIES } from "@/lib/municipalities";
@@ -23,9 +24,11 @@ import { SiteHeader } from "@/components/SiteHeader";
 // 全国版（日本地図・地域から探す）は §2.6 で V1 スコープ外。V1 は「現在公開中の地域＝
 // 岐阜県カード1枚」で対応範囲を正直に示す。色は mock 実測（navy/teal 系）に準拠。
 
+// 見出しと説明に公開中の市町村と県の数を入れる（lib/page-meta.ts・launch-backlog.md L-20 作業の順の1）
+const HOME_META = homeMeta(REGION_LABEL, MUNICIPALITIES.length, PREFECTURES.length);
 export const metadata: Metadata = pageMeta({
-  title: tf("p-title-home", { site: SITE_NAME, page: t("ui-nav-search") }),
-  description: REGION_DESCRIPTION,
+  title: tf("p-title-home", { site: SITE_NAME, page: HOME_META.title }),
+  description: HOME_META.description,
   path: "/",
 });
 
