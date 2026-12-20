@@ -6,7 +6,7 @@
 // MEASUREMENT_START を公開日にする。/about の回B（線6）と計測の開始は同じ公開で出す。
 // サーバー側の部品からだけ使う（process.env.JICHITAI_STAGING はブラウザでは読めない）。
 
-export const MEASUREMENT_LIVE = false;
+export const MEASUREMENT_LIVE = true; // 2026-12-20 公開（運営者の指示。本番の Worker に TURNSTILE_SECRET を入れたことを確かめてから on）
 
 /** 計測の第2段を始めた日（/about の「適用の開始」に出す。公開の日に書き換える） */
 export const MEASUREMENT_START = "2026-12-20";
