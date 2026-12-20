@@ -16,6 +16,7 @@ const tokaiDate =
   (PREFECTURES.length > 1 ? new Date(Date.now() + 9 * 3600 * 1000).toISOString().slice(0, 10) : null);
 
 export const SITE_UPDATES: { date: string; textId: string }[] = [
+  { date: "2026-12-20", textId: "up-compare" },
   ...(tokaiDate ? [{ date: tokaiDate, textId: "up-tokai" }] : []),
   { date: "2026-11-29", textId: "up-giketsu" },
   { date: "2026-11-08", textId: "up-trends" },

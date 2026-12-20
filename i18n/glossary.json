@@ -1902,6 +1902,17 @@
       "gloss_en": ""
     },
     {
+      "id": "up-compare",
+      "ja": "「まちを並べて見る」のページを追加（選んだ市町村の数字を並べて見られる）",
+      "en": "\"Municipalities side by side\" page added, for viewing figures for the municipalities you choose together",
+      "kind": "ui",
+      "official": false,
+      "source": "",
+      "decided_by": "運営者",
+      "decided_on": "2026-12-20",
+      "gloss_en": ""
+    },
+    {
       "id": "up-tokai",
       "ja": "愛知県・三重県と、両県の全市町村を追加",
       "en": "Aichi Prefecture, Mie Prefecture and all their municipalities added",
