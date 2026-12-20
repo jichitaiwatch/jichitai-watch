@@ -240,7 +240,8 @@
   .ui-table { border-collapse: collapse; width: 100%; font-size: 15px; font-variant-numeric: tabular-nums; color: #243e43; }
   .ui-table th, .ui-table td { padding: 9px 0; text-align: right; font-weight: 500; }
   .ui-table td { padding-left: 10px; }
-  .ui-table tbody th { text-align: left; font-weight: 400; }
+  /* 行の見出しは、入りきらないときだけ語のまとまりの途中でも折り返す（auto-phrase だと長い事業名が1語扱いになり、スマホ幅で表が枠から出た＝A-33） */
+  .ui-table tbody th { text-align: left; font-weight: 400; overflow-wrap: anywhere; }
   .ui-table thead th { color: #50655f; font-size: 14px; }
   .ui-table thead th:first-child { text-align: left; }
   .ui-table td.is-main, .ui-table td .is-main { font-weight: 680; }
