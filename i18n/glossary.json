@@ -629,6 +629,10 @@
     "pm-t-home": "トップのページ名（p-title-home に入れる）（2026-12-19 検索結果の見出しと説明に、まちの名前と主な数字を入れる。launch-backlog.md L-20 作業の順の1）",
     "pm-years": "議決の年の範囲（2026-12-19 検索結果の見出しと説明に、まちの名前と主な数字を入れる。launch-backlog.md L-20 作業の順の1）",
     "pm-t-gk": "議決の一覧と年のページ名。件数は入れない（議会ごとに件数の意味が違うため。2026-12-19 運営者）（2026-12-19 検索結果の見出しと説明に、まちの名前と主な数字を入れる。launch-backlog.md L-20 作業の順の1）",
+    "pm-t-gk-votes": "議決の一覧と年のページ名（賛否のある議会）。議会の名前「〇〇市議会」と賛否の単位を入れる（2026-12-21 検索で打たれる語に寄せる。docs/search-visibility-plan-20261221.md 案C）",
+    "pm-votes-member": "議決のページ名に入れる賛否の単位。画面の列名 gk-col-votes（Votes by member）と同じ語（2026-12-21 検索で打たれる語に寄せる。docs/search-visibility-plan-20261221.md 案C）",
+    "pm-votes-group": "議決のページ名に入れる賛否の単位（会派ごとの資料の議会）（2026-12-21 検索で打たれる語に寄せる。docs/search-visibility-plan-20261221.md 案C）",
+    "pm-t-trends": "経年のページ名。まちの名前を先頭に置く（2026-12-21 検索で打たれる語に寄せる。docs/search-visibility-plan-20261221.md 案C）",
     "pm-d-tab": "4入口のページの説明文（カード名は載っているカードから取る）（2026-12-19 検索結果の見出しと説明に、まちの名前と主な数字を入れる。launch-backlog.md L-20 作業の順の1）",
     "pm-d-tab-ranked": "まちのすがたの説明文（全国順位と類似団体平均を出しているときだけ。D-6 改訂の範囲）（2026-12-19 検索結果の見出しと説明に、まちの名前と主な数字を入れる。launch-backlog.md L-20 作業の順の1）",
     "pm-d-entrance": "まち・県庁の入口の説明文（2026-12-19 検索結果の見出しと説明に、まちの名前と主な数字を入れる。launch-backlog.md L-20 作業の順の1）",
@@ -2383,6 +2387,50 @@
       "source": "",
       "decided_by": "運営者",
       "decided_on": "2026-12-19",
+      "gloss_en": ""
+    },
+    {
+      "id": "pm-t-gk-votes",
+      "ja": "{name}の議案と議決結果・{votes}（{years}・{sessions}）",
+      "en": "Bills, voting results and {votes}: {name} ({years}, {sessions})",
+      "kind": "pattern",
+      "official": false,
+      "source": "",
+      "decided_by": "運営者",
+      "decided_on": "2026-12-21",
+      "gloss_en": ""
+    },
+    {
+      "id": "pm-votes-member",
+      "ja": "議員別の賛否",
+      "en": "votes by member",
+      "kind": "pattern",
+      "official": false,
+      "source": "",
+      "decided_by": "運営者",
+      "decided_on": "2026-12-21",
+      "gloss_en": ""
+    },
+    {
+      "id": "pm-votes-group",
+      "ja": "会派別の賛否",
+      "en": "votes by political group",
+      "kind": "pattern",
+      "official": false,
+      "source": "",
+      "decided_by": "運営者",
+      "decided_on": "2026-12-21",
+      "gloss_en": ""
+    },
+    {
+      "id": "pm-t-trends",
+      "ja": "{name}の{card}の推移",
+      "en": "{name}: {card} over time",
+      "kind": "pattern",
+      "official": false,
+      "source": "",
+      "decided_by": "運営者",
+      "decided_on": "2026-12-21",
       "gloss_en": ""
     },
     {

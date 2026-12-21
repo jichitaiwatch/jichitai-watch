@@ -19,7 +19,7 @@ import { yenAmount } from "@/lib/format-units";
 import { toFixedHalfUp } from "@/lib/format-decimal";
 import { formatPeriodLabel, shouldSuppressComparison } from "@/lib/staleness";
 import { seatsAsOf } from "@/lib/source-links";
-import { giketsuYears } from "@/lib/giketsu";
+import { giketsuMeta, giketsuYears } from "@/lib/giketsu";
 import { CARD_REGISTRY, type IaTab } from "@/lib/card-registry";
 import { PREF_CARD_REGISTRY } from "@/lib/pref-card-registry";
 import type { MunicipalityConfig } from "@/lib/municipalities";
@@ -331,6 +331,18 @@ function sessionsLabel(n: number): string {
   return n === 1 ? t("pm-one-session") : tf("gk-n-sessions", { n: `${n}` });
 }
 
+/**
+ * 議決のページ名の主語と賛否の単位（docs/search-visibility-plan-20261221.md 案C）。
+ * 検索で打たれる「〇〇市議会」の形にし、賛否のある議会は「議員別の賛否」「会派別の賛否」を添える（画面にあるものだけ）。
+ */
+function giketsuTitle(name: string, areaCode: string, years: string, sessions: string): string {
+  const meta = giketsuMeta(areaCode);
+  const assembly = tf("gk-assembly", { name });
+  if (!meta || meta.resultOnly) return tf("pm-t-gk", { name: assembly, years, sessions });
+  const votes = t(meta.groupLevel ? "pm-votes-group" : "pm-votes-member");
+  return tf("pm-t-gk-votes", { name: assembly, votes, years, sessions });
+}
+
 /** 議決の一覧：年の範囲と会期の数（件数は議会ごとに意味が違うので入れない） */
 export function giketsuIndexMeta(name: string, areaCode: string): { title: string; description: string } | null {
   const years = giketsuYears(areaCode);
@@ -341,7 +353,7 @@ export function giketsuIndexMeta(name: string, areaCode: string): { title: strin
   const sessions = sessionsLabel(years.reduce((s, y) => s + y.sessions, 0));
   return {
     // 1年分だけの議会は、年のページ（{年}・{n}会期）と同じ見出しにならないよう、会期の数を書かない
-    title: from === to ? tf("gk-year-h1", { name, year: `${from}` }) : tf("pm-t-gk", { name, years: range, sessions }),
+    title: from === to ? tf("gk-year-h1", { name, year: `${from}` }) : giketsuTitle(name, areaCode, range, sessions),
     description: tf("pm-d-gk-index", { name, years: range, sessions }),
   };
 }
@@ -352,7 +364,7 @@ export function giketsuYearMeta(name: string, areaCode: string, year: number): {
   if (!y) return null;
   const sessions = sessionsLabel(y.sessions);
   return {
-    title: tf("pm-t-gk", { name, years: tf("gk-year-label", { year: `${year}` }), sessions }),
+    title: giketsuTitle(name, areaCode, tf("gk-year-label", { year: `${year}` }), sessions),
     description: tf("pm-d-gk-year", { name, year: `${year}`, sessions }),
   };
 }

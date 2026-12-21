@@ -1,6 +1,7 @@
 import Link from "@/components/SiteLink";
 import { Chev } from "@/components/ui/Parts";
 import { t } from "@/lib/i18n";
+import { BreadcrumbJsonLd } from "@/components/JsonLd";
 
 // components/Breadcrumb.tsx
 // パンくず（ui-vi-handoff §2.5「各段はリンク・任意階層へジャンプ」／§0.8.4「入口名・カテゴリ名の段を増やす」）。
@@ -27,6 +28,8 @@ export function Breadcrumb({ items }: { items: BreadcrumbItem[] }) {
           );
         })}
       </ol>
+      {/* 検索エンジン向けの同じ組（JSON-LD）。nav の最後に置く（ほかの部品の位置を変えないため） */}
+      <BreadcrumbJsonLd items={items} />
     </nav>
   );
 }

@@ -6,7 +6,7 @@ import { notFound } from "next/navigation";
 import { MUNICIPALITIES, getMunicipalityBySlug } from "@/lib/municipalities";
 import { getTrendsCard, getTrendsCategory, listTrendsCategories } from "@/lib/card-registry";
 import { shouldSuppressComparison } from "@/lib/staleness";
-import { SITE_NAME, govPath, pageMeta, pageTitleIn } from "@/lib/site";
+import { SITE_NAME, govPath, pageMeta, pageTitle } from "@/lib/site";
 import { t, tf } from "@/lib/i18n";
 import { TabTrendChart } from "@/components/TabTrendChart";
 import { TAB_TREND_KEYS, buildTabTrend, type TabTrendKey } from "@/lib/tab-trends";
@@ -56,7 +56,7 @@ export async function generateMetadata({
     const tabLabel = ENTRANCE_TABS.find((et) => et.tab === category)?.label ?? "";
     const name = prefLabel(prefecture.prefectureName);
     return pageMeta({
-      title: pageTitleIn(tf("p-trends", { card: tabLabel }), name),
+      title: pageTitle(tf("pm-t-trends", { name, card: tabLabel })),
       description: tf("p-desc-trends", { name, card: tabLabel }),
       path: `${govPath(prefecture.prefSlug, prefecture.govSlug)}/trends/${category}`,
     });
@@ -64,7 +64,7 @@ export async function generateMetadata({
   if (municipality && isTabTrend(category)) {
     const tabLabel = ENTRANCE_TABS.find((et) => et.tab === category)?.label ?? "";
     return pageMeta({
-      title: pageTitleIn(tf("p-trends", { card: tabLabel }), municipality.label),
+      title: pageTitle(tf("pm-t-trends", { name: municipality.label, card: tabLabel })),
       description: tf("p-desc-trends", { name: municipality.label, card: tabLabel }),
       path: `${govPath(municipality.prefSlug, municipality.slug)}/trends/${category}`,
     });
@@ -72,7 +72,7 @@ export async function generateMetadata({
   const cat = getTrendsCategory(category);
   if (!municipality || !cat) return { title: SITE_NAME }; // dynamicParams=false のため到達しない
   return pageMeta({
-    title: pageTitleIn(tf("p-trends", { card: cat.cardTitle }), municipality.label),
+    title: pageTitle(tf("pm-t-trends", { name: municipality.label, card: cat.cardTitle })),
     description: tf("p-desc-trends", { name: municipality.label, card: cat.cardTitle }),
     path: `${govPath(municipality.prefSlug, municipality.slug)}/trends/${category}`,
   });

@@ -1,4 +1,5 @@
 import { prefLabel } from "@/lib/place-names";
+import { SiteJsonLd } from "@/components/JsonLd";
 import { LOCALE } from "@/lib/locale";
 import type { Metadata } from "next";
 import { REGION_LABEL, SITE_NAME, pageMeta } from "@/lib/site";
@@ -157,6 +158,8 @@ export default function Home() {
       </main>
 
       <SiteFooter dates />
+      {/* 検索エンジン向けのサイト名（JSON-LD）。最後に置く（ほかの部品の位置を変えないため） */}
+      <SiteJsonLd />
     </div>
   );
 }

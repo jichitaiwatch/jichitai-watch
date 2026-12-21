@@ -43,7 +43,9 @@ export async function generateMetadata({
   if (prefecture) {
     const name = prefLabel(prefecture.prefectureName);
     const cards = prefCardsForTab(tabDef.tab).map((c) => c.title);
-    const withFacts = cards.length > 0 ? tabTitleAndDescription(name, prefTabFacts(tabDef.tab, prefecture), cards) : null;
+    // 議会のタブは「〇〇県議会」を主語にする（検索で打たれる形。docs/search-visibility-plan-20261221.md 案C）
+    const subject = tabDef.tab === "gikai" ? tf("gk-assembly", { name }) : name;
+    const withFacts = cards.length > 0 ? tabTitleAndDescription(subject, prefTabFacts(tabDef.tab, prefecture), cards) : null;
     return pageMeta({
       title: withFacts ? pageTitle(withFacts.title) : pageTitleIn(tabDef.label, name),
       description: withFacts ? withFacts.description : tabDescription(name, tabDef.label, cards),
@@ -53,7 +55,8 @@ export async function generateMetadata({
   const municipality = getMunicipalityBySlug(gov, pref);
   if (!municipality) return { title: SITE_NAME };
   const cards = cardsForTab(tabDef.tab).map((c) => c.title);
-  const withFacts = tabTitleAndDescription(municipality.label, muniTabFacts(tabDef.tab, municipality), cards);
+  const subject = tabDef.tab === "gikai" ? tf("gk-assembly", { name: municipality.label }) : municipality.label;
+  const withFacts = tabTitleAndDescription(subject, muniTabFacts(tabDef.tab, municipality), cards);
   return pageMeta({
     title: withFacts ? pageTitle(withFacts.title) : pageTitleIn(tabDef.label, municipality.label),
     description: withFacts ? withFacts.description : tabDescription(municipality.label, tabDef.label, cards),
