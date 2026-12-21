@@ -335,11 +335,16 @@ function sessionsLabel(n: number): string {
  * 議決のページ名の主語と賛否の単位（docs/search-visibility-plan-20261221.md 案C）。
  * 検索で打たれる「〇〇市議会」の形にし、賛否のある議会は「議員別の賛否」「会派別の賛否」を添える（画面にあるものだけ）。
  */
-function giketsuTitle(name: string, areaCode: string, years: string, sessions: string): string {
+function giketsuVotes(areaCode: string): string | null {
   const meta = giketsuMeta(areaCode);
+  if (!meta || meta.resultOnly) return null;
+  return t(meta.groupLevel ? "pm-votes-group" : "pm-votes-member");
+}
+
+function giketsuTitle(name: string, areaCode: string, years: string, sessions: string): string {
   const assembly = tf("gk-assembly", { name });
-  if (!meta || meta.resultOnly) return tf("pm-t-gk", { name: assembly, years, sessions });
-  const votes = t(meta.groupLevel ? "pm-votes-group" : "pm-votes-member");
+  const votes = giketsuVotes(areaCode);
+  if (!votes) return tf("pm-t-gk", { name: assembly, years, sessions });
   return tf("pm-t-gk-votes", { name: assembly, votes, years, sessions });
 }
 
@@ -354,7 +359,9 @@ export function giketsuIndexMeta(name: string, areaCode: string): { title: strin
   return {
     // 1年分だけの議会は、年のページ（{年}・{n}会期）と同じ見出しにならないよう、会期の数を書かない
     title: from === to ? tf("gk-year-h1", { name, year: `${from}` }) : giketsuTitle(name, areaCode, range, sessions),
-    description: tf("pm-d-gk-index", { name, years: range, sessions }),
+    description: giketsuVotes(areaCode)
+      ? tf("pm-d-gk-index-votes", { name: tf("gk-assembly", { name }), votes: giketsuVotes(areaCode)!, years: range, sessions })
+      : tf("pm-d-gk-index", { name, years: range, sessions }),
   };
 }
 
@@ -365,7 +372,32 @@ export function giketsuYearMeta(name: string, areaCode: string, year: number): {
   const sessions = sessionsLabel(y.sessions);
   return {
     title: giketsuTitle(name, areaCode, tf("gk-year-label", { year: `${year}` }), sessions),
-    description: tf("pm-d-gk-year", { name, year: `${year}`, sessions }),
+    description: giketsuVotes(areaCode)
+      ? tf("pm-d-gk-year-votes", { name: tf("gk-assembly", { name }), votes: giketsuVotes(areaCode)!, year: `${year}`, sessions })
+      : tf("pm-d-gk-year", { name, year: `${year}`, sessions }),
+  };
+}
+
+/**
+ * 経年のページの見出しと説明（docs/search-visibility-plan-20261221.md §8）。
+ * items＝そのページに実際に出ているグラフの見出し（複数グラフの推移のページ）。カード1枚の推移は source（出典の名前）を説明に入れる。
+ * 年の範囲は入れない（ページにより年・年度・期と単位が違い、機械で同じ形にそろえられないため）。
+ */
+export function trendsMeta(name: string, card: string, items: string[], source?: string): { title: string; description: string } {
+  const list = [...new Set(items)].filter((x) => x && x !== card);
+  if (list.length > 0) {
+    // 見出しの中に「・」があるので、見出しどうしは「、」で区切る。日本語は見出しに3つ・説明文に8つまで（残りは「など」）。
+    // 英語は項目名が長く、前の形でも長さは足りていたので、見出しに項目を入れず、説明文も3つまで
+    const upTo = (n: number) => list.slice(0, n).join(t("pm-sep-group")) + (list.length > n ? t("pm-etc") : "");
+    const en = LOCALE === "en";
+    return {
+      title: en ? tf("pm-t-trends", { name, card }) : tf("pm-t-trends-items", { name, card, items: upTo(3) }),
+      description: tf("pm-d-trends-items", { name, items: upTo(en ? 3 : 8) }),
+    };
+  }
+  return {
+    title: tf("pm-t-trends", { name, card }),
+    description: source ? tf("pm-d-trends-src", { name, card, source }) : tf("p-desc-trends", { name, card }),
   };
 }
 

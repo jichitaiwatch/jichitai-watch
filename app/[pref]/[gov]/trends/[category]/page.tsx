@@ -15,6 +15,7 @@ import { PREF_TAB_TREND_KEYS, buildPrefTabTrend, type PrefTabTrendKey } from "@/
 import { PREFECTURES, getPrefectureByGovSlug } from "@/lib/prefectures";
 import { prefLabel } from "@/lib/place-names";
 import { ENTRANCE_TABS } from "@/lib/card-registry";
+import { trendsMeta } from "@/lib/page-meta";
 
 const isPrefTabTrend = (c: string): c is PrefTabTrendKey => (PREF_TAB_TREND_KEYS as readonly string[]).includes(c);
 const isTabTrend = (c: string): c is TabTrendKey => (TAB_TREND_KEYS as readonly string[]).includes(c);
@@ -55,25 +56,32 @@ export async function generateMetadata({
   if (!municipality && prefecture && prefecture.prefSlug === pref && isPrefTabTrend(category)) {
     const tabLabel = ENTRANCE_TABS.find((et) => et.tab === category)?.label ?? "";
     const name = prefLabel(prefecture.prefectureName);
+    const meta = trendsMeta(name, tabLabel, buildPrefTabTrend(category, prefecture.prefCode)?.sections.map((s) => s.chart.title) ?? []);
     return pageMeta({
-      title: pageTitle(tf("pm-t-trends", { name, card: tabLabel })),
-      description: tf("p-desc-trends", { name, card: tabLabel }),
+      title: pageTitle(meta.title),
+      description: meta.description,
       path: `${govPath(prefecture.prefSlug, prefecture.govSlug)}/trends/${category}`,
     });
   }
   if (municipality && isTabTrend(category)) {
     const tabLabel = ENTRANCE_TABS.find((et) => et.tab === category)?.label ?? "";
+    // グラフの見出し（行政はカード別の経年、ほかは系列の節）
+    const items = category === "gyosei"
+      ? gyoseiTrendSections(municipality).map((s) => s.title)
+      : buildTabTrend(category, municipality)?.sections.map((s) => s.chart.title) ?? [];
+    const meta = trendsMeta(municipality.label, tabLabel, items);
     return pageMeta({
-      title: pageTitle(tf("pm-t-trends", { name: municipality.label, card: tabLabel })),
-      description: tf("p-desc-trends", { name: municipality.label, card: tabLabel }),
+      title: pageTitle(meta.title),
+      description: meta.description,
       path: `${govPath(municipality.prefSlug, municipality.slug)}/trends/${category}`,
     });
   }
   const cat = getTrendsCategory(category);
   if (!municipality || !cat) return { title: SITE_NAME }; // dynamicParams=false のため到達しない
+  const meta = trendsMeta(municipality.label, cat.cardTitle, [], getTrendsCard(category)?.trends?.sourceLabel);
   return pageMeta({
-    title: pageTitle(tf("pm-t-trends", { name: municipality.label, card: cat.cardTitle })),
-    description: tf("p-desc-trends", { name: municipality.label, card: cat.cardTitle }),
+    title: pageTitle(meta.title),
+    description: meta.description,
     path: `${govPath(municipality.prefSlug, municipality.slug)}/trends/${category}`,
   });
 }
