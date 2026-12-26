@@ -136,9 +136,20 @@ export function giketsuYears(areaCode: string): { year: number; sessions: number
   return [...m].map(([year, v]) => ({ year, ...v })).sort((a, b) => b.year - a.year);
 }
 
+/**
+ * 賛否が公開されているが、まだ取り込んでいない議会（2026-12-26。docs/launch-backlog.md L-22）。
+ * 北方町・半田市・豊川市（会派別）・大口町。「公開資料に無い」とも「賛否を見られる」とも書かないため。賛否を取り込んだらここから外す。
+ */
+const VOTES_NOT_LOADED = ["214213", "232050", "232076", "233617"];
+
 export function giketsuMeta(areaCode: string) {
   const d = load(areaCode);
-  return d ? { council: d.council, legendNote: d.legend_note ?? "", resultOnly: (d.granularity ?? "").includes("のみ（議員別の賛否なし）"), groupLevel: (d.granularity ?? "").includes("議案×会派"),
+  const votesNotLoaded = VOTES_NOT_LOADED.includes(areaCode);
+  // 「議員別の賛否なし」の後ろに補足が続く議会（豊根村・御浜町）もあるので、閉じ括弧までは見ない
+  const resultOnly = votesNotLoaded || (d?.granularity ?? "").includes("のみ（議員別の賛否なし");
+  // 議決結果だけの資料に、別の資料から一部の議案の賛否を足した議会（菰野町・川越町）
+  const votesPartial = resultOnly && Boolean(d?.sessions.some((s) => s.items.some((i) => Object.keys(i.votes ?? {}).length > 0)));
+  return d ? { council: d.council, legendNote: d.legend_note ?? "", votesNotLoaded, votesPartial, resultOnly, groupLevel: (d.granularity ?? "").includes("議案×会派"),
     /** 会派ごとの賛否の対象。"result"＝資料の凡例が議決結果と明記／"unspecified"＝資料に明記なし／null＝会派ごとの資料ではない（vote_object が無い） */
     voteObject: !d.vote_object ? null : d.vote_object.startsWith("議決結果") ? ("result" as const) : ("unspecified" as const) } : null;
 }

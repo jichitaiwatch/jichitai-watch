@@ -55,7 +55,7 @@ export default async function GiketsuIndexPage({ params }: { params: Promise<Pag
               <span className="sr-only">{m.label} </span>
               {t("gk-card-h1")}
             </h1>
-            <p>{t(meta.resultOnly ? "gk-index-short-result" : meta.groupLevel ? "gk-index-short-group" : "gk-index-short")}</p>
+            <p>{t(meta.votesNotLoaded ? "gk-index-short-not-loaded" : meta.votesPartial ? "gk-index-short-partial" : meta.resultOnly ? "gk-index-short-result" : meta.groupLevel ? "gk-index-short-group" : "gk-index-short")}</p>
           </div>
           <Hall />
         </div>

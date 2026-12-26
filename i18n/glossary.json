@@ -11878,6 +11878,28 @@
       "gloss_en": ""
     },
     {
+      "id": "gk-index-short-not-loaded",
+      "ja": "議案ごとの議決結果を会期ごとに確認できます。議員や会派ごとの賛否は、このサイトにはまだ収録していません。",
+      "en": "See the result of each bill, by session. Votes by member or by political group are not yet included on this site.",
+      "kind": "ui",
+      "official": false,
+      "source": "",
+      "decided_by": "Claude（公開前に運営者が確認）",
+      "decided_on": "2026-12-26",
+      "gloss_en": ""
+    },
+    {
+      "id": "gk-index-short-partial",
+      "ja": "議案ごとの議決結果を会期ごとに確認できます。議員別の賛否を載せているのは、一部の議案だけです。",
+      "en": "See the result of each bill, by session. Votes by member are shown for only some bills.",
+      "kind": "ui",
+      "official": false,
+      "source": "",
+      "decided_by": "Claude（公開前に運営者が確認）",
+      "decided_on": "2026-12-26",
+      "gloss_en": ""
+    },
+    {
       "id": "gk-index-short-result",
       "ja": "議案ごとの議決結果を会期ごとに確認できます。公開資料に議員別の賛否の記載はありません。",
       "en": "See the result of each bill, by session. The published sources have no votes by member.",

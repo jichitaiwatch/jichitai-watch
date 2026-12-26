@@ -41,8 +41,10 @@ export default async function GiketsuYearPage({ params }: { params: Promise<Page
   const gikai = ENTRANCE_TABS.find((et) => et.tab === "gikai")?.label ?? "";
   const base = `/${m.prefSlug}/${m.slug}`;
   const meta = giketsuMeta(m.areaCode);
+  // 賛否が一部の議案だけの議会は、賛否のある年にだけ記号の説明を出す
+  const noVotes = meta?.resultOnly && !y.sessions.some((s) => s.items.some((i) => i.votes.type === "members"));
   const notes = [
-    ...(meta?.resultOnly ? [] : [t(meta?.groupLevel ? "gk-note-legend-group" : "gk-note-legend")]),
+    ...(noVotes ? [] : [t(meta?.groupLevel ? "gk-note-legend-group" : "gk-note-legend")]),
     ...(meta?.voteObject ? [t(meta.voteObject === "result" ? "gk-note-vote-object-result" : "gk-note-vote-object-unspecified")] : []),
     ...(LOCALE === "en" ? [t("gk-note-en")] : []),
     t("gk-note-neutral"),
