@@ -7940,6 +7940,28 @@
       "gloss_en": ""
     },
     {
+     "id": "co-log-20261228-target",
+     "ja": "首長と選挙（三重県・岐阜県養老町・愛知県犬山市・弥富市・阿久比町）",
+     "en": "Head of government and elections (Mie Prefecture; Yoro Town, Gifu Prefecture; Inuyama City, Yatomi City and Agui Town, Aichi Prefecture)",
+     "kind": "ui",
+     "official": false,
+     "source": "",
+     "decided_by": "Claude（公開前に運営者が確認）",
+     "decided_on": "2026-12-28",
+     "gloss_en": ""
+    },
+    {
+     "id": "co-log-20261228-summary",
+     "ja": "直近の選挙の結果が反映されておらず、一つ前の選挙の結果を載せていました。直近の選挙の結果（氏名・当選日・当選回数・投票率・得票数など）に直しました。",
+     "en": "The results of the most recent elections had not been reflected, and the pages showed the results of the previous elections. They now show the most recent results (name, election date, times elected, turnout, votes received and so on).",
+     "kind": "ui",
+     "official": false,
+     "source": "",
+     "decided_by": "Claude（公開前に運営者が確認）",
+     "decided_on": "2026-12-28",
+     "gloss_en": ""
+    },
+    {
       "id": "p-yen",
       "ja": "{amount}円",
       "en": "{amount}",

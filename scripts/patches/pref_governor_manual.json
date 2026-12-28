@@ -100,6 +100,27 @@
       "status": "web_patched_pending_primary_resync",
       "_source_year_file": null,
       "_patch_note": "元副知事。大石賢吾(前職)を破り初当選。就任予定2026-03-02。"
+    },
+    {
+      "pref_code": "24",
+      "pref_name": "三重県",
+      "氏名": "一見　勝之",
+      "当選回数": 2,
+      "当選年月日": "2025-09-07",
+      "投票率": 39.77,
+      "得票数": 366887,
+      "得票率": 65.54,
+      "当日有権者数": 1422251,
+      "絶対得票率": 25.8,
+      "党派": "無所属",
+      "無投票": {
+        "is_mutou": false,
+        "token": null
+      },
+      "status": "web_patched_pending_primary_resync",
+      "_source_year_file": null,
+      "_note": "得票数・投票率・当日有権者数は、三重県選挙管理委員会の投票結果・開票結果（https://www.pref.mie.lg.jp/SENKAN/HP/0002571940001.htm）による。",
+      "_patch_note": "現職の再選。三重県選挙管理委員会の投票結果（22時20分発表）・開票結果（24時20分確定）（https://www.pref.mie.lg.jp/SENKAN/HP/0002571940001.htm）で確認（2026-12-28）。得票率は有効投票559,820に対する割合。"
     }
   ],
   "merge": {

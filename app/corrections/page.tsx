@@ -2,12 +2,13 @@ import type { Metadata } from "next";
 import Link from "@/components/SiteLink";
 import { pageMeta, pageTitle } from "@/lib/site";
 import { t } from "@/lib/i18n";
+import { ymd } from "@/lib/ymd";
 import { CONTACT_EMAIL, CONTACT_FORM_URL, contactFormEnabled } from "@/lib/contact";
 import { SitePageShell, DocSection } from "@/components/SitePageShell";
 
 // app/corrections/page.tsx — 訂正・お問い合わせ。
 // 本文は確定稿の転記：gate4-staleness-correction-spec.md C（訂正公開文）・B-2（手順）・B-3（訂正履歴）。
-// 訂正履歴は現時点で該当なし。履歴の中身（対象・要旨）はデータとして日本語で持ち、英語版での出し方は作業単位7（データ由来の語）で決める。履歴が生じた時点で下記リストに時系列で追記する運用（B-3）。
+// 訂正履歴（B-3）は、数値・出典・定義の訂正があるたびに下のリストへ足す。
 
 export const metadata: Metadata = pageMeta({
   title: pageTitle(t("ui-nav-corrections")),
@@ -15,8 +16,9 @@ export const metadata: Metadata = pageMeta({
   path: "/corrections",
 });
 
-const CORRECTION_LOG: { date: string; target: string; summary: string }[] = [
-  // 例: { date: "2026-10-01", target: "岐阜市／介護保険料", summary: "第9期基準額を6,900円に訂正（出典差し替え）" }
+// 新しい訂正を先頭に足す。日付は本番に出た日。文言は用語辞書（co-log-*）に日英で置く
+const CORRECTION_LOG: { date: string; targetId: string; summaryId: string }[] = [
+  { date: "2026-12-28", targetId: "co-log-20261228-target", summaryId: "co-log-20261228-summary" },
 ];
 
 export default function CorrectionsPage() {
@@ -58,8 +60,8 @@ export default function CorrectionsPage() {
           <ul className="space-y-3">
             {CORRECTION_LOG.map((c, i) => (
               <li key={i} className="border-l-2 pl-4" style={{ borderColor: "#d8e2ed" }}>
-                <span className="block text-base font-bold" style={{ color: "#062657" }}>{c.date}{t("ui-label-space")}{c.target}</span>
-                <span className="mt-1 block text-base" style={{ color: "#1f3350" }}>{c.summary}</span>
+                <span className="block text-base font-bold" style={{ color: "#062657" }}>{ymd(c.date)}{t("ui-label-space")}{t(c.targetId)}</span>
+                <span className="mt-1 block text-base" style={{ color: "#1f3350" }}>{t(c.summaryId)}</span>
               </li>
             ))}
           </ul>
